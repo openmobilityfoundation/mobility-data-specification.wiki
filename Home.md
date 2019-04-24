@@ -11,6 +11,10 @@ On March 18th, 2019 LADOT and Remix announced a new release process for the MDS 
 * 4/25:  Final review and approval from maintainers
 * 4/30:  Target release date
 
+### Release recommendations
+
+[0.3.1 release](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+
 ### Web conferences
 * 2019-03-28 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-3.28.2019), [recording and transcript](https://remix.zoom.us/recording/share/WlVYfDSAGYGyRKrAMeeJXjxKfKYEiYlChGdK08U5IimwIumekTziMw)
 * 2019-04-04 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.4.2019), [recording and transcript](https://remix.zoom.us/recording/share/E_ThCGt_eryiaF8zSEySBV_6i-hgIZyc2ihOYcRK9SewIumekTziMw)
