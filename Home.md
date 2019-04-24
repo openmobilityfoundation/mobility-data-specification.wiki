@@ -4,8 +4,8 @@ On March 18th, 2019 LADOT and Remix announced a new release process for the MDS 
 
 ## 0.3.1
 ### Schedule
-*3/20 - 3/26:  Proposals collected via GitHub issues and pull requests*
-*3/27 - 4/16:  Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
+* 3/20 - 3/26:  Proposals collected via GitHub issues and pull requests*
+* 3/27 - 4/16:  Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
 * 4/18:  Web conference work session to finalize release
 * 4/24:  Remix provides release recommendation to maintainers
 * 4/25:  Final review and approval from maintainers
