@@ -4,12 +4,12 @@ On March 18th, 2019 LADOT and Remix announced a new release process for the MDS 
 
 ## 0.3.1
 ### Schedule
-`3/20 - 3/26:  Proposals collected via GitHub issues and pull requests`
-`3/27 - 4/16:  Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11`
-> 4/18:  Web conference work session to finalize release
-> 4/24:  Remix provides release recommendation to maintainers
-> 4/25:  Final review and approval from maintainers
-> 4/30:  Target release date
+*3/20 - 3/26:  Proposals collected via GitHub issues and pull requests*
+*3/27 - 4/16:  Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
+* 4/18:  Web conference work session to finalize release
+* 4/24:  Remix provides release recommendation to maintainers
+* 4/25:  Final review and approval from maintainers
+* 4/30:  Target release date
 
 ### Web conferences
 * 2019-03-28 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-3.28.2019), [recording and transcript](https://remix.zoom.us/recording/share/WlVYfDSAGYGyRKrAMeeJXjxKfKYEiYlChGdK08U5IimwIumekTziMw)
