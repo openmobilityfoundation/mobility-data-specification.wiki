@@ -7,6 +7,7 @@
 * [Joseph Kerwin, DDOT](https://github.com/josephkerwin)
 * Sylvain Hippolyte, Blue Systems
 * Vishal Kapoor, Lyft
+* [Morgan Herlocker, SharedStreets](https://github.com/morganherlocker)
 
 ## Agenda
  
