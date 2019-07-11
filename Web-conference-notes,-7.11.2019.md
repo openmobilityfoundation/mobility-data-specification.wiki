@@ -14,7 +14,7 @@
 * Sergio Garcia, City of Austin, ATD
 * Mateo Clarke, City of Austin
 * Brian Kent, Skip
-* Henri Bourdeau, Blue Systems
+* [Henri Bourdeau, Blue Systems](https://github.com/Retzoh)
 
 ## Agenda
  
