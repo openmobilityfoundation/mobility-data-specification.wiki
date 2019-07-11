@@ -15,6 +15,7 @@
 * Mateo Clarke, City of Austin
 * Brian Kent, Skip
 * [Henri Bourdeau, Blue Systems](https://github.com/Retzoh)
+* Michael Schnuerle, Louisville Metro
 
 ## Agenda
  
