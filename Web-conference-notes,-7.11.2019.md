@@ -16,6 +16,7 @@
 * Brian Kent, Skip
 * [Henri Bourdeau, Blue Systems](https://github.com/Retzoh)
 * Michael Schnuerle, Louisville Metro
+* Thibault Castagne, Vianova
 
 ## Agenda
  
