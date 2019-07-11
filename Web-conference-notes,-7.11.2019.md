@@ -9,6 +9,7 @@
 * Vishal Kapoor, Lyft
 * [Morgan Herlocker, SharedStreets](https://github.com/morganherlocker)
 * [Sam Wu, Stae](https://github.com/samwu8912)
+* Adam Kidder, Uber
 
 ## Agenda
  
