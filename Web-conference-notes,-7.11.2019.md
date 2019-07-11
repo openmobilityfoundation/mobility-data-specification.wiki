@@ -6,7 +6,7 @@
 * [Nathan Selikoff, Omnimodal](https://github.com/nselikoff)
 * [Joseph Kerwin, DDOT](https://github.com/josephkerwin)
 * [Sylvain Hippolyte, Blue Systems]
-* [Sylvain Hippolyte, Blue Systems]
+* [Vishal Kapoor, Lyft]
 
 ## Agenda
  
