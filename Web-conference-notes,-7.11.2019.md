@@ -10,8 +10,8 @@
 * [Morgan Herlocker, SharedStreets](https://github.com/morganherlocker)
 * [Sam Wu, Stae](https://github.com/samwu8912)
 * Adam Kidder, Uber
-* Wesam Manassra, Uber
 * Chris Crosby, Xaqt
+* Sergio Garcia, City of Austin, ATD
 
 ## Agenda
  
