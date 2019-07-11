@@ -23,6 +23,7 @@
 * Dmitriy Yakovlev, Remix
 * Ryan Fitzgerald, Remix
 * Leon Kitain, Lime
+* Bill Dirks, Ride Report
 
 ## Agenda
  
