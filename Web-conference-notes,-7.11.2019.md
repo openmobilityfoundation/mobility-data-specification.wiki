@@ -3,4 +3,17 @@
 * [Hunter Owens, LA City](https://github.com/hunterowens) 
 * [Geoffrey Bir, Urban Radar](https://github.com/geobir) 
 
+## Agenda
+
+Agenda:
+ 
+1. Introducing the Open Mobility Foundation  
+2. Github Issues & PR: Multimodal Provider. 
+3. Github Issues: State Machine
+4. Github Issues, Policy, Compliance and Audit (and associated Service Areas PRs / Issues)
+5. Github Issue: Making Queries more predictable / maintaining MDS data over years 
+6. Reconciliation between Agency and Provider 
+7. Open Discussion / Pain Points / New Issues
+
 ## Minutes
+
