@@ -4,8 +4,6 @@
 * [Geoffrey Bir, Urban Radar](https://github.com/geobir) 
 
 ## Agenda
-
-Agenda:
  
 1. Introducing the Open Mobility Foundation  
 2. Github Issues & PR: Multimodal Provider. 
