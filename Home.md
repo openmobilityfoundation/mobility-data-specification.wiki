@@ -1,9 +1,14 @@
-# MDS provider release process
+# MDS provider release schedule
 
-On March 18th, 2019 LADOT and Remix announced a new release process for the MDS provider API. This process is documented [here](https://groups.google.com/forum/#!topic/mds-announce/IOM0vSBplxU). The first release under the new process is 0.3.1. Documents related to each release are below.
+See the general documentation for the [release process](https://github.com/CityOfLosAngeles/mobility-data-specification/blob/master/ReleaseGuidelines.md). The first release under the new process was [0.3.1](https://github.com/CityOfLosAngeles/mobility-data-specification/releases/tag/0.3.1).
+
+## 0.4.0
+* 7/11 - 9/4: Proposals collected via GitHub issues and pull requests
+* 7/11 - 9/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
+* 10/3: Web conference work session to finalize release
+* 10/10:  Target release date
 
 ## 0.3.1
-### Schedule
 * 3/20 - 3/26:  Proposals collected via GitHub issues and pull requests
 * 3/27 - 4/16:  Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
 * 4/18:  Web conference work session to finalize release
