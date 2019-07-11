@@ -12,6 +12,7 @@
 * Adam Kidder, Uber
 * Chris Crosby, Xaqt
 * Sergio Garcia, City of Austin, ATD
+* Mateo Clarke, City of Austin
 * Brian Kent, Skip
 * Henri Bourdeau, Blue Systems
 
