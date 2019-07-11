@@ -4,6 +4,7 @@
 * [Geoffrey Bir, Urban Radar](https://github.com/geobir) 
 * [Marcel Porras, LA City](https://github.com/xxmarcelxx)
 * [Nathan Selikoff, Omnimodal](https://github.com/nselikoff)
+* [Joseph Kerwin, DDOT] (https://github.com/josephkerwin)
 
 ## Agenda
  
