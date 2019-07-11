@@ -2,7 +2,7 @@
 
 * [Hunter Owens, LA City](https://github.com/hunterowens) 
 * [Geoffrey Bir, Urban Radar](https://github.com/geobir) 
-
+* [Marcel Porras, LA City](https://github.com/xxmarcelxx) 
 ## Agenda
  
 1. Introducing the Open Mobility Foundation  
