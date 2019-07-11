@@ -12,6 +12,7 @@
 * Adam Kidder, Uber
 * Chris Crosby, Xaqt
 * Sergio Garcia, City of Austin, ATD
+* Brian Kent, Skip
 
 ## Agenda
  
