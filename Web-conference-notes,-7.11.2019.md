@@ -13,6 +13,7 @@
 * Chris Crosby, Xaqt
 * Sergio Garcia, City of Austin, ATD
 * Brian Kent, Skip
+* Henri Bourdeau, Blue Systems
 
 ## Agenda
  
