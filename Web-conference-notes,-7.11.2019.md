@@ -19,6 +19,9 @@
 * [Henri Bourdeau, Blue Systems](https://github.com/Retzoh)
 * Michael Schnuerle, Louisville Metro
 * Thibault Castagne, Vianova
+* Caitlin Colgrove, Remix
+* Dmitriy Yakovlev, Remix
+* Ryan Fitzgerald, Remix
 
 ## Agenda
  
