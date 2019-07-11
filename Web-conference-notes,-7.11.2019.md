@@ -22,6 +22,7 @@
 * Caitlin Colgrove, Remix
 * Dmitriy Yakovlev, Remix
 * Ryan Fitzgerald, Remix
+* Leon Kitain, Lime
 
 ## Agenda
  
