@@ -24,6 +24,7 @@
 * Ryan Fitzgerald, Remix
 * Leon Kitain, Lime
 * Bill Dirks, Ride Report
+* JR Heard, Ride Report
 * [Kegan Maher, Santa Monica](https://github.com/thekaveman)
 * Margo Dawes, Seattle Department of Transportation
 
