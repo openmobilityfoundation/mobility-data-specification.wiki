@@ -17,6 +17,8 @@
 * [Boris Chan](https://github.com/borisc), Roundtrip.ai
 * [Alex Demisch](https://github.com/alexdemisch), San Francisco Municipal Transportation Agency
 * Guillaume Attia, Vianova
+* [Caitlin Colgrove](https://github.com/ccolgrove), Remix
+* [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
 
 
 ## **Agenda**
