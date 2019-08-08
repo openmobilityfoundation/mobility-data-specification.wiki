@@ -8,6 +8,7 @@
 * [Brady Law](https://github.com/babldev), Lyft (Developer)
 * [Shiv Toolsidass](https://github.com/shivtools), Lyft (Developer)
 * [Fletcher Foti](https://github.com/fscottfoti), Populus
+* [Roy Feague](https://github.com/rfeague), Independent
 
 ## **Agenda**
 
