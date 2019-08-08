@@ -7,6 +7,7 @@
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * [Brady Law](https://github.com/babldev), Lyft (Developer)
 * [Shiv Toolsidass](https://github.com/shivtools), Lyft (Developer)
+* [Fletcher Foti](https://github.com/fscottfoti), Populus
 
 ## **Agenda**
 
