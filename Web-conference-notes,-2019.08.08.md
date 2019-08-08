@@ -16,6 +16,7 @@
 * Margo Dawes, Seattle DOT
 * [Boris Chan](https://github.com/borisc), Roundtrip.ai
 * [Alex Demisch](https://github.com/alexdemisch), San Francisco Municipal Transportation Agency
+* Guillaume Attia, Vianova
 
 
 ## **Agenda**
