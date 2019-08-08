@@ -1,5 +1,5 @@
 ## **Attendees**
-
+* [Hunter Owens](https://github.com/hunterowens), LA City
 ## **Agenda**
 
 1. https://github.com/CityOfLosAngeles/mobility-data-specification/issues/347 
