@@ -22,6 +22,8 @@
 * [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
 * Trevor Thomas, City of Santa Monica
 * [Henri Bourdeau](https://github.com/Retzoh), Bluesystems
+* JR Heard, Ride Report
+* Bill Dirks, Ride Report
 
 ## **Agenda**
 
