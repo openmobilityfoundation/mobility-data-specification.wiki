@@ -9,6 +9,8 @@
 * [Shiv Toolsidass](https://github.com/shivtools), Lyft (Developer)
 * [Fletcher Foti](https://github.com/fscottfoti), Populus
 * [Nishchal Chaudhary](https://github.com/eigenvector7), City of Long Beach
+* [Ben Handzo](https://github.com/bhandzo), Bird
+
 
 ## **Agenda**
 
