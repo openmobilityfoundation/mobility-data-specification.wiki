@@ -14,6 +14,7 @@
 * [John Pena](https://github.com/johnpena), Lime
 * Theresa Her, Lime
 * Margo Dawes, Seattle DOT
+* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 * [Boris Chan](https://github.com/borisc), Roundtrip.ai
 * [Alex Demisch](https://github.com/alexdemisch), San Francisco Municipal Transportation Agency
 * Guillaume Attia, Vianova
