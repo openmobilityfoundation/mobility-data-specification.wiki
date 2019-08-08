@@ -9,6 +9,7 @@
 * [Brady Law](https://github.com/babldev), Lyft (Developer)
 * [Shiv Toolsidass](https://github.com/shivtools), Lyft (Developer)
 * [Fletcher Foti](https://github.com/fscottfoti), Populus
+* [Morgan Herlocker](https://github.com/morganherlocker), SharedStreets
 * [Nishchal Chaudhary](https://github.com/eigenvector7), City of Long Beach
 * [Ben Handzo](https://github.com/bhandzo), Bird
 * [John Pena](https://github.com/johnpena), Lime
