@@ -13,6 +13,7 @@
 * [John Pena](https://github.com/johnpena), Lime
 * Theresa Her, Lime
 * Margo Dawes, Seattle DOT
+* Boris Chan, Roundtrip.ai
 
 
 ## **Agenda**
