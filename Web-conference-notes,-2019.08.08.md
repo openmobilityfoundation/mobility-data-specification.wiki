@@ -5,6 +5,8 @@
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville, KY
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* [Brady Law](https://github.com/babldev), Lyft (Developer)
+* [Shiv Toolsidass](https://github.com/shivtools), Lyft (Developer)
 
 ## **Agenda**
 
