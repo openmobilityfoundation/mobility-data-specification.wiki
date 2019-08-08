@@ -4,6 +4,7 @@
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville, KY
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
 
 ## **Agenda**
 
