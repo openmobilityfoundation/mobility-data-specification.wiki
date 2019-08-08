@@ -19,7 +19,7 @@
 * Guillaume Attia, Vianova
 * [Caitlin Colgrove](https://github.com/ccolgrove), Remix
 * [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
-
+* Trevor Thomas, City of Santa Monica
 
 ## **Agenda**
 
