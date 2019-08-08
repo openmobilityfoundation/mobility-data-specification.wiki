@@ -1,5 +1,8 @@
 ## **Attendees**
+
 * [Hunter Owens](https://github.com/hunterowens), LA City
+* [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
+
 ## **Agenda**
 
 1. https://github.com/CityOfLosAngeles/mobility-data-specification/issues/347 
