@@ -3,6 +3,7 @@
 * [Hunter Owens](https://github.com/hunterowens), LA City
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
+* [Brian Ng](https://github.com/brianngca), Ellis & Associates
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville, KY
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * [Brady Law](https://github.com/babldev), Lyft (Developer)
