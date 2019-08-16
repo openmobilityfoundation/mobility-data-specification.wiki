@@ -26,7 +26,7 @@
 * Bill Dirks, Ride Report
 * JR Heard, Ride Report
 * [Kegan Maher, Santa Monica](https://github.com/thekaveman)
-* Margo Dawes, Seattle Department of Transportation(https://github.com/margodawes)
+* [Margo Dawes, Seattle Department of Transportation](https://github.com/margodawes)
 
 ## Agenda
  
