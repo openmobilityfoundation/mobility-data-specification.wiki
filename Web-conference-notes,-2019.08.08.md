@@ -14,7 +14,7 @@
 * [Ben Handzo](https://github.com/bhandzo), Bird
 * [John Pena](https://github.com/johnpena), Lime
 * Theresa Her, Lime
-* Margo Dawes, Seattle DOT
+* [Margo Dawes](https://github.com/margodawes), Seattle DOT
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 * [Boris Chan](https://github.com/borisc), Roundtrip.ai
 * [Alex Demisch](https://github.com/alexdemisch), San Francisco Municipal Transportation Agency
