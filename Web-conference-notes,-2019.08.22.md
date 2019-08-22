@@ -13,6 +13,7 @@
 * [JR Heard](https://github.com/jrheard), Ride Report
 * Bill Dirks, Ride Report
 * [Ash Roughani](https://github.com/roughani), City of Sacramento
+* [Adam Kidder](https://github.com/thekidder), Uber
 
 ## **Agenda**
 
