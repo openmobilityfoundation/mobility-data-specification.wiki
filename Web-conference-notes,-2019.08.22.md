@@ -2,6 +2,7 @@
 
 * [Hunter Owens](https://github.com/hunterowens), LA City
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
 
 ## **Agenda**
 
