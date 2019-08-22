@@ -20,6 +20,8 @@
 * [Sean Roberts](https://github.com/sarob), CCSF
 * Alex Demisch, San Francisco MTA
 * [Fletcher Foti](https://github.com/fscottfoti), Populus
+* [Caitlin Colgrove](https://github.com/ccolgrove), Remix
+* [Ryan Fitzgerald](https://github.com/rf-), Remix
 
 ## **Agenda**
 
