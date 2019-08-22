@@ -19,6 +19,7 @@
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 * [Sean Roberts](https://github.com/sarob), CCSF
 * Alex Demisch, San Francisco MTA
+* [Fletcher Foti](https://github.com/fscottfoti), Populus
 
 ## **Agenda**
 
