@@ -9,7 +9,9 @@
 * [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 * [Shiv Toolsidass](https://github.com/shivtools) Lyft
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
-* [Fletcher Foti](https://github.com/fscottfoti), Populus
+* [Mateo Clarke](https://github.com/mateoclarke), City of Austin
+* [JR Heard](https://github.com/jrheard), Ride Report
+* Bill Dirks, Ride Report
 
 ## **Agenda**
 
