@@ -9,7 +9,7 @@
 * [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 * [Shiv Toolsidass](https://github.com/shivtools) Lyft
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
-* [Mateo Clarke](https://github.com/mateoclarke), City of Austin
+* [Fletcher Foti](https://github.com/fscottfoti), Populus
 
 ## **Agenda**
 
