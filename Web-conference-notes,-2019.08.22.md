@@ -8,6 +8,7 @@
 * [John Pena](https://github.com/johnpena) and members of the GovTech team, Lime
 * [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 * [Shiv Toolsidass](https://github.com/shivtools) Lyft
+* [Mark Maxham](https://github.com/karcass), Ellis & Associates
 
 ## **Agenda**
 
