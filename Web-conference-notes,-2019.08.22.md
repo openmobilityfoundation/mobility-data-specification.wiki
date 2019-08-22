@@ -4,6 +4,7 @@
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Guillaume Attia, Vianova
+* [Morgan Herlocker](https://github.com/morganherlocker), SharedStreets
 
 ## **Agenda**
 
