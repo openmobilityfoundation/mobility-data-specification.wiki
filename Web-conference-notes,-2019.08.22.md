@@ -15,7 +15,7 @@
 * [Ash Roughani](https://github.com/roughani), City of Sacramento
 * [Adam Kidder](https://github.com/thekidder), Uber
 * Trevor Thomas, City of Santa Monica
-* Michael Durling, Ellis & Associates
+* [Michael Durling](https://github.com/mdurling), Ellis & Associates
 
 ## **Agenda**
 
