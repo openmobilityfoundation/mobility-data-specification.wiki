@@ -16,6 +16,7 @@
 * [Adam Kidder](https://github.com/thekidder), Uber
 * Trevor Thomas, City of Santa Monica
 * [Michael Durling](https://github.com/mdurling), Ellis & Associates
+* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 
 ## **Agenda**
 
