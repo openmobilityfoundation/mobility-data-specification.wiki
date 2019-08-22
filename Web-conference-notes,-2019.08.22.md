@@ -5,6 +5,7 @@
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Guillaume Attia, Vianova
 * [Morgan Herlocker](https://github.com/morganherlocker), SharedStreets
+* [John Pena](https://github.com/johnpena) and members of the GovTech team, Lime
 
 ## **Agenda**
 
