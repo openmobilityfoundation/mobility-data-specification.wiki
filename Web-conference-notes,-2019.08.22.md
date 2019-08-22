@@ -12,7 +12,7 @@
 * [Mateo Clarke](https://github.com/mateoclarke), City of Austin
 * [JR Heard](https://github.com/jrheard), Ride Report
 * Bill Dirks, Ride Report
-* [Ash Roughani)(https://github.com/roughani), City of Sacramento
+* [Ash Roughani](https://github.com/roughani), City of Sacramento
 
 ## **Agenda**
 
