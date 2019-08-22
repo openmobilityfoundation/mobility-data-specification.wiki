@@ -14,6 +14,7 @@
 * Bill Dirks, Ride Report
 * [Ash Roughani](https://github.com/roughani), City of Sacramento
 * [Adam Kidder](https://github.com/thekidder), Uber
+* Trevor Thomas, City of Santa Monica
 
 ## **Agenda**
 
