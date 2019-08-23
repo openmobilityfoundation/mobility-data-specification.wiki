@@ -22,6 +22,7 @@
 * [Fletcher Foti](https://github.com/fscottfoti), Populus
 * [Caitlin Colgrove](https://github.com/ccolgrove), Remix
 * [Ryan Fitzgerald](https://github.com/rf-), Remix
+* [Henri Bourdeau](https://github.com/Retzoh), Bluesystems
 
 ## **Agenda**
 
