@@ -7,6 +7,7 @@
 * [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
+* [John Pena](https://github.com/johnpena), Lime
 
 
 ## **Agenda** 
