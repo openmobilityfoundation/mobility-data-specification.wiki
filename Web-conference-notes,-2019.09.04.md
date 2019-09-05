@@ -13,8 +13,8 @@
 * Trevor Thomas, City of Santa Monica
 * [Ryan Fitzgerald](https://github.com/rf-), Remix
 * [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
-Alex Demisch, SFMTA
-Cheong-Tseng Eng, SFMTA
+* Alex Demisch, SFMTA
+* Cheong-Tseng Eng, SFMTA
 
 
 ## **Agenda** 
