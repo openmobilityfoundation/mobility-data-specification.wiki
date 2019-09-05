@@ -4,6 +4,7 @@
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Sean Roberts](https://github.com/sarob), CCSF
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 
 ## **Agenda** 
 
