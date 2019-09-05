@@ -8,6 +8,7 @@
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [John Pena](https://github.com/johnpena), Lime
+* Guillaume, Vianova
 
 
 ## **Agenda** 
