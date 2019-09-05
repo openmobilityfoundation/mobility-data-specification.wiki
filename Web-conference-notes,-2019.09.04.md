@@ -12,6 +12,7 @@
 * Nishchal Chaudhary, City Of Long Beach
 * Trevor Thomas, City of Santa Monica
 * [Ryan Fitzgerald](https://github.com/rf-), Remix
+* [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
 
 
 ## **Agenda** 
