@@ -16,6 +16,7 @@
 * [Dmitriy Yakovlev](https://github.com/dyakovlev), Remix
 * Alex Demisch, SFMTA
 * Cheong-Tseng Eng, SFMTA
+* [Adam Kidder](https://github.com/thekidder), Uber
 
 
 ## **Agenda** 
