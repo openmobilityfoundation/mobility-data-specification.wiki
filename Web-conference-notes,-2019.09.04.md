@@ -6,6 +6,8 @@
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * [Nathan Selikoff](https://github.com/nselikoff), Omnimodal
 * [Michael Schnuerle](https://github.com/schnuerle), Louisville
+* [Mark Maxham](https://github.com/karcass), Ellis & Associates
+
 
 ## **Agenda** 
 
