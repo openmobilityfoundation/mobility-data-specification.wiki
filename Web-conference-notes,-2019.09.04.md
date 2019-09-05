@@ -9,7 +9,7 @@
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [John Pena](https://github.com/johnpena), Lime
 * Guillaume, Vianova
-* [Nishchal Chaudhary], City Of Long Beach
+* Nishchal Chaudhary, City Of Long Beach
 
 
 ## **Agenda** 
