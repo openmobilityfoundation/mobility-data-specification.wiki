@@ -3,6 +3,7 @@
 * [Henri Bourdeau](https://github.com/Retzoh), Blue Systems
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Sean Roberts](https://github.com/sarob), CCSF
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
 
 ## **Agenda** 
 
