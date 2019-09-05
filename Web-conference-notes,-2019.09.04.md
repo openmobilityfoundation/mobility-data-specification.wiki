@@ -10,6 +10,7 @@
 * [John Pena](https://github.com/johnpena), Lime
 * Guillaume, Vianova
 * Nishchal Chaudhary, City Of Long Beach
+* Trevor Thomas, City of Santa Monica
 
 
 ## **Agenda** 
