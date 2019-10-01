@@ -1,0 +1,15 @@
+Web Conference 10.3.2019
+
+* biweekly call at 11am PST / 2pm EST
+## **Attendees**
+add your name at beginning or end of call
+
+## **Agenda**
+before the call starts, posted here and on https://groups.google.com/forum/#!forum/mds-announce
+
+1) [Static File backed Query Parameters](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/357) 
+
+1) [Policy API Endpoint](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/322) for cities to express policy. [Related PR around service areas.](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/203) 
+
+## **Minutes**
+Notes and or transcript of the call
