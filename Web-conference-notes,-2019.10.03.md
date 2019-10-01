@@ -1,6 +1,12 @@
 Web Conference notes 2019.10.03
 
 * biweekly call at 11am PST / 2pm EST
+* Join Hangouts Meet
+meet.google.com/fxq-xate-ize
+Phone Numbers
+‎(‪US‬)
+‪+1 413-893-3105‬
+PIN: ‪322 693 255#‬
 
 ## **Attendees**
 
