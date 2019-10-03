@@ -7,12 +7,11 @@ Web Conference notes 2019.10.03
 PIN: ‪322 693 255#‬
 
 ## **Attendees**
-add your name at beginning or end of call
-
 
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Thibault Castagne, Vianova.io
 * Guillaume Attia, Vianova.io
+* [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
 
 ## **Agenda**
 
