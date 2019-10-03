@@ -17,6 +17,7 @@ PIN: ‪322 693 255#‬
 * [Fletcher Foti](https://github.com/fscottfoti) Populus
 * [Shivam Vohra](https://github.com/basedshivam) Scoot/Bird
 * [Taylor Boudreau](https://github.com/TaylorBoudreau) Ride Report
+* [Michael Durling](https://github.com/mdurling) Ellis & Associates
 
 ## **Agenda**
 
