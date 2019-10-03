@@ -7,12 +7,12 @@ Web Conference notes 2019.10.03
 PIN: ‪322 693 255#‬
 
 ## **Attendees**
-
-* [Geoffrey Bir](https://github.com/geobir), Urban Radar
 add your name at beginning or end of call
 
-Thibault Castagne, Vianova.io
-Guillaume Attia, Vianova.io
+
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* Thibault Castagne, Vianova.io
+* Guillaume Attia, Vianova.io
 
 ## **Agenda**
 
