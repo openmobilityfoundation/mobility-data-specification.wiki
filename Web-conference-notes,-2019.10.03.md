@@ -18,6 +18,8 @@ before the call starts, posted here and on https://groups.google.com/forum/#!for
 
 1) [Policy API Endpoint](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/322) for cities to express policy. [Related PR around service areas.](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/203) 
 
+1) [Removing Warehouses from `status_changes`](https://github.com/CityOfLosAngeles/mobility-data-specification/issues/373)
+
 ## **Minutes**
 
 Notes and or transcript of the call
