@@ -15,6 +15,7 @@ PIN: ‪322 693 255#‬
 * [Mark Maxham](https://github.com/karcass) Ellis & Associates for LADOT
 * [Fletcher Foti](https://github.com/fscottfoti) Populus
 * [Shivam Vohra](https://github.com/basedshivam) Scoot/Bird
+* [Taylor Boudreau](https://github.com/TaylorBoudreau) Ride Report
 
 ## **Agenda**
 
