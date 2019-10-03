@@ -9,7 +9,7 @@ PIN: ‪322 693 255#‬
 ## **Attendees**
 
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
-* Nathalie Bguyen, Urban Radar
+* Nathalie Nguyen, Urban Radar
 * Thibault Castagne, [Vianova](vianova.io)
 * Guillaume Attia, [Vianova](vianova.io)
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
