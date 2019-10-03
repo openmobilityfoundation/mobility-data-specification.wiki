@@ -10,6 +10,8 @@ PIN: ‪322 693 255#‬
 
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 add your name at beginning or end of call
+Thibault Castagne, Vianova.io
+Guillaume Attia, Vianova.io
 
 ## **Agenda**
 
