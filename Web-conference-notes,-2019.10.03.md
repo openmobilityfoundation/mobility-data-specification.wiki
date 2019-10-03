@@ -20,6 +20,7 @@ PIN: ‪322 693 255#‬
 * [Michael Durling](https://github.com/mdurling) Ellis & Associates
 * [Sean Roberts](https://github.com/sarob) CCSF
 * [Ash Roughani](https://github.com/roughani), City of Sacramento
+* [Morgan Herlocker](https://github.com/morganherlocker) SharedStreets
 
 ## **Agenda**
 
