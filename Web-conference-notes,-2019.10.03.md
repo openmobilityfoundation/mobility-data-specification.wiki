@@ -13,7 +13,7 @@ PIN: ‪322 693 255#‬
 * [Guillaume Attia], Vianova.io
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
 * [Mark Maxham](https://github.com/karcass) Ellis & Associates for LADOT
-* [Fletcher Foti], Populus
+* [Fletcher Foti](https://github.com/fscottfoti) Populus
 
 ## **Agenda**
 
