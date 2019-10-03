@@ -9,6 +9,7 @@ PIN: ‪322 693 255#‬
 ## **Attendees**
 
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* Nathalie Bguyen, Urban Radar
 * Thibault Castagne, [Vianova](vianova.io)
 * Guillaume Attia, [Vianova](vianova.io)
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
@@ -16,7 +17,6 @@ PIN: ‪322 693 255#‬
 * [Fletcher Foti](https://github.com/fscottfoti) Populus
 * [Shivam Vohra](https://github.com/basedshivam) Scoot/Bird
 * [Taylor Boudreau](https://github.com/TaylorBoudreau) Ride Report
-* [JR Heard](https://github.com/jrheard) Ride Report
 
 ## **Agenda**
 
