@@ -19,6 +19,7 @@ PIN: ‪322 693 255#‬
 * [Taylor Boudreau](https://github.com/TaylorBoudreau) Ride Report
 * [Michael Durling](https://github.com/mdurling) Ellis & Associates
 * [Sean Roberts](https://github.com/sarob) CCSF
+* [Ash Roughani](https://github.com/roughani), City of Sacramento
 
 ## **Agenda**
 
