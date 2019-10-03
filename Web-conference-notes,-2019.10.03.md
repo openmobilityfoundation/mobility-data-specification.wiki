@@ -22,6 +22,7 @@ PIN: ‪322 693 255#‬
 * [Ash Roughani](https://github.com/roughani), City of Sacramento
 * [Morgan Herlocker](https://github.com/morganherlocker) SharedStreets
 * [Neil Goldader](https://github.com/avatarneil) Ellis & Associates
+* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
 
 ## **Agenda**
 
