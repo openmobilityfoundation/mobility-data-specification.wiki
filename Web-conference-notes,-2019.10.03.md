@@ -12,6 +12,7 @@ PIN: ‪322 693 255#‬
 * Thibault Castagne, Vianova.io
 * Guillaume Attia, Vianova.io
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
+* Dmitriy Yakovlev, Raja Gandopadhya, Ryan Fitzgerald, Remix
 
 ## **Agenda**
 
