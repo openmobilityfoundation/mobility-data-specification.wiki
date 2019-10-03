@@ -12,6 +12,7 @@ PIN: ‪322 693 255#‬
 * Nathalie Nguyen, Urban Radar
 * Thibault Castagne, Vianova
 * Guillaume Attia, Vianova
+* Thibaud Castagne, Vianova
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
 * [Mark Maxham](https://github.com/karcass) Ellis & Associates for LADOT
 * [Fletcher Foti](https://github.com/fscottfoti) Populus
