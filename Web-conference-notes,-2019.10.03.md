@@ -9,8 +9,8 @@ PIN: ‪322 693 255#‬
 ## **Attendees**
 
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
-* Thibault Castagne, Vianova.io
-* Guillaume Attia, Vianova.io
+* [Thibault Castagne], Vianova.io
+* [Guillaume Attia], Vianova.io
 * [Kegan Maher](https://github.com/thekaveman) City of Santa Monica
 * [Mark Maxham](https://github.com/karcass) Ellis & Associates for LADOT
 
