@@ -8,6 +8,7 @@ PIN: ‪322 693 255#‬
 
 ## **Attendees**
 
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
 add your name at beginning or end of call
 
 ## **Agenda**
