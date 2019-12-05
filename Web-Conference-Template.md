@@ -7,7 +7,7 @@ Web Conference YYYY.MM.DD
 add your name at beginning or end of call
 
 ## **Agenda**
-before the call starts, posted here and on https://groups.google.com/forum/#!forum/mds-announce
+before the call starts, posted here and on https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce
 
 ## **Minutes**
 Notes and or transcript of the call
