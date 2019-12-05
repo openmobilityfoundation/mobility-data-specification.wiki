@@ -1,6 +1,12 @@
-# MDS provider release schedule
+# MDS release schedule
 
 See the general documentation for the [release process](https://github.com/CityOfLosAngeles/mobility-data-specification/blob/master/ReleaseGuidelines.md). The first release under the new process was [0.3.1](https://github.com/CityOfLosAngeles/mobility-data-specification/releases/tag/0.3.1).
+
+## 0.4.1 
+* 2019.11.01 - 2019.12.31: Proposals Collected 
+* 2020.12.1 - 2020.2.18: Refinement 
+* 2020.2.27: Final Working Group Call 
+* 2020.3.1: Release (hopefully!) 
 
 ## 0.4.0
 * 7/11 - 9/4: Proposals collected via GitHub issues and pull requests
