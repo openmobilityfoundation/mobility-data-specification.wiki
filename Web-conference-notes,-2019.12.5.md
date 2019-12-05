@@ -32,6 +32,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Thibault Castagne, Vianova
 * [Neil Goldader](https://github.com/avatarneil), Ellis and Associates
 * [Adam Kidder](https://github.com/thekidder), Uber
+* [Boris Chan](https://github.com/borisc), Roundtrip.ai
+* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 
 ## **Agenda**
 * 0.4.1 Planning Session 
