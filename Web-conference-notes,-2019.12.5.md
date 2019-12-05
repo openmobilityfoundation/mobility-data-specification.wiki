@@ -20,6 +20,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## **Attendees**
 * [Hunter Owens](https://github.com/hunterowens), City of Los Angeles
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 ## **Agenda**
 * 0.4.1 Planning Session 
 * Open Discussion of Issues 
