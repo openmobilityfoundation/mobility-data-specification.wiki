@@ -23,6 +23,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 * Ashley Summers, Denver Regional Council of Governments
 * Bill Dirks, Ride Report
+* [JR Heard](https://github.com/jrheard), Ride Report
 
 ## **Agenda**
 * 0.4.1 Planning Session 
