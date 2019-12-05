@@ -29,7 +29,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Durling](https://github.com/drtyh2o), Ellis and Associates
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Thibaud Febvre](https://github.com/Thiburce), Vianova
-* [Thibault Castagne], Vianova
+* Thibault Castagne, Vianova
 
 
 ## **Agenda**
