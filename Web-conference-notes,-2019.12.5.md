@@ -35,7 +35,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 - Please add any priority issues here. [Milestone](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A%220.4.1+%22)
 
-before the call starts, posted here and on https://groups.google.com/forum/#!forum/mds-announce
+before the call starts, posted here and on https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce
 
 ## **Minutes**
 Notes and or transcript of the call
