@@ -44,3 +44,21 @@ before the call starts, posted here and on https://groups.google.com/a/groups.op
 
 ## **Minutes**
 Notes and or transcript of the call
+
+
+* Hunter: Has anybody implemented 0.4.0 yet? 
+- Adam, Uber: Too early to tell 
+- Bill: Implementation experience is worthwhile 
+- Hunter: Will not release 0.4.1 until 0.4.1 is 
+
+- Vehicles: In two week's time, discuss PR [#376](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
+- Concurrence on needing to add it, @jfh01 to coordinate with MobilityData around what we need to add. 
+
+- GBFS / Vehicles vs Status Changes: @morganherlocker brings up issues in distinguishing, thought is to potentially distribute use-case best practices. 
+
+- @neil - Docked Bike Share 
+
+- Jascha: SAE Standard possible. 
+
+- SM (Kegan), LADOT (Vlad) - Do compare data, key element is where they are parked.
+ 
