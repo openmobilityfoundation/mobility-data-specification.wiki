@@ -31,7 +31,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Thibaud Febvre](https://github.com/Thiburce), Vianova
 * Thibault Castagne, Vianova
 * [Neil Goldader](https://github.com/avatarneil), Ellis and Associates
-
+* [Adam Kidder](https://github.com/thekidder), Uber
 
 ## **Agenda**
 * 0.4.1 Planning Session 
