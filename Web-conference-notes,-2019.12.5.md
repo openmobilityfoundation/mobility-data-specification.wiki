@@ -22,7 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 * Ashley Summers, Denver Regional Council of Governments
-* Bill Dirks, Ride Report
+* [Bill Dirks](https://github.com/billdirks), Ride Report
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
@@ -32,8 +32,6 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Thibault Castagne, Vianova
 * [Neil Goldader](https://github.com/avatarneil), Ellis and Associates
 * [Adam Kidder](https://github.com/thekidder), Uber
-* [Boris Chan](https://github.com/borisc), Roundtrip.ai
-* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip.ai
 
 ## **Agenda**
 * 0.4.1 Planning Session 
