@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Michael Durling](https://github.com/drtyh2o), Ellis and Associates
+* [Matt Davis](https://github.com/jiffyclub), Populus
 
 ## **Agenda**
 * 0.4.1 Planning Session 
