@@ -18,8 +18,7 @@ Dial by your location
 Meeting ID: 627 957 166
 Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## **Attendees**
-add your name at beginning or end of call
-
+* [Hunter Owens](https://github.com/hunterowens), City of Los Angeles
 ## **Agenda**
 * 0.4.1 Planning Session 
 * Open Discussion of Issues 
