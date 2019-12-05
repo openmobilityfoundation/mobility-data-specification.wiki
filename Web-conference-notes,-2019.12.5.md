@@ -24,7 +24,7 @@ add your name at beginning or end of call
 * 0.4.1 Planning Session 
 * Open Discussion of Issues 
 
-- Please add any priority issues here. 
+- Please add any priority issues here. [Milestone](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A%220.4.1+%22)
 
 before the call starts, posted here and on https://groups.google.com/forum/#!forum/mds-announce
 
