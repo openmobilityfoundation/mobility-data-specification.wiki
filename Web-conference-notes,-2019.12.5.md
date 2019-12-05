@@ -30,6 +30,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Thibaud Febvre](https://github.com/Thiburce), Vianova
 * Thibault Castagne, Vianova
+* [Neil Goldader](https://github.com/avatarneil), Ellis and Associates
 
 
 ## **Agenda**
