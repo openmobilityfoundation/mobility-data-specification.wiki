@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 * Ashley Summers, Denver Regional Council of Governments
+* Bill Dirks, Ride Report
 
 ## **Agenda**
 * 0.4.1 Planning Session 
