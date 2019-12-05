@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Ashley Summers, Denver Regional Council of Governments
 * Bill Dirks, Ride Report
 * [JR Heard](https://github.com/jrheard), Ride Report
+* [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 
 ## **Agenda**
 * 0.4.1 Planning Session 
