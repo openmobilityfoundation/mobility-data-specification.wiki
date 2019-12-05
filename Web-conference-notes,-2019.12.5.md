@@ -28,6 +28,9 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Michael Durling](https://github.com/drtyh2o), Ellis and Associates
 * [Matt Davis](https://github.com/jiffyclub), Populus
+* [Thibaud Febvre](https://github.com/Thiburce), Vianova
+* [Thibault Castagne], Vianova
+
 
 ## **Agenda**
 * 0.4.1 Planning Session 
