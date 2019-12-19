@@ -9,6 +9,7 @@ Web Conference 2019.12.19
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Michael Schnuerle](https://github.com/schnuerle/), City of Louisville, KY
 * Vladimir Gallegos, City of LA LADOT 
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 
 
 ## **Agenda**
