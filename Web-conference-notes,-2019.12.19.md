@@ -11,6 +11,7 @@ Web Conference 2019.12.19
 * Vladimir Gallegos, City of LA LADOT 
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
+* [Boris Chan](https://github.com/borisc), Roundtrip
 * Alex Demisch, San Francisco MTA
 * [JR Heard](https://github.com/jrheard), Ride Report
 * Mateo Clarke, City of Austin Transportation Department
