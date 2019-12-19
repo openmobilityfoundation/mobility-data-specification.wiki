@@ -6,8 +6,7 @@ Web Conference 2019.12.19
 ## **Attendees**
 * Hunter Owens, City of LA
 * Mark Maxham, Ellis and Associates
-* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
-
+* [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
