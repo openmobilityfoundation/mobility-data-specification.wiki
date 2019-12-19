@@ -11,7 +11,7 @@ Web Conference 2019.12.19
 * Vladimir Gallegos, City of LA LADOT 
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
-
+* Alex Demisch, San Francisco MTA
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
