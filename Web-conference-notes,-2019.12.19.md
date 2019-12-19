@@ -5,6 +5,7 @@ Web Conference 2019.12.19
 
 ## **Attendees**
 * Hunter Owens, City of LA
+* Mark Maxham, Ellis and Associates
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
