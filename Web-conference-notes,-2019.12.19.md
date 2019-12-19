@@ -7,6 +7,7 @@ Web Conference 2019.12.19
 * Hunter Owens, City of LA
 * Mark Maxham, Ellis and Associates
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
+* [Michael Schnuerle](https://github.com/schnuerle/), City of Louisville, KY
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
