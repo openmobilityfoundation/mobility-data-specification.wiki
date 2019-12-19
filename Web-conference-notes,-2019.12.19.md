@@ -12,6 +12,7 @@ Web Conference 2019.12.19
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
 * Alex Demisch, San Francisco MTA
+* [JR Heard](https://github.com/jrheard), Ride Report
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
