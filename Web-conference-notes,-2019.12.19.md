@@ -6,7 +6,8 @@ Web Conference 2019.12.19
 ## **Attendees**
 * Hunter Owens, City of LA
 * Mark Maxham, Ellis and Associates
-* [JR Heard](https://github.com/jrheard), Ride Report
+* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
