@@ -8,6 +8,8 @@ Web Conference 2019.12.19
 * Mark Maxham, Ellis and Associates
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Michael Schnuerle](https://github.com/schnuerle/), City of Louisville, KY
+* Vladimir Gallegos, City of LA LADOT 
+
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
