@@ -34,6 +34,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Adam Kidder](https://github.com/thekidder), Uber
 * [Henri Bourdeau](https://github.com/retzoh), Bluesystems
 * [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
+* [Andrew Scherkus(https://github.com/ascherkus), Roundtrip
 
 ## **Agenda**
 * 0.4.1 Planning Session 
