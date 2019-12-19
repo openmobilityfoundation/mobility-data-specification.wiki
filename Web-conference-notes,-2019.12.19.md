@@ -10,6 +10,7 @@ Web Conference 2019.12.19
 * [Michael Schnuerle](https://github.com/schnuerle/), City of Louisville, KY
 * Vladimir Gallegos, City of LA LADOT 
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
 
 
 ## **Agenda**
