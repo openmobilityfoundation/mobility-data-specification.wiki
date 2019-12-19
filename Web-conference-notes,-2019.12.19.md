@@ -16,6 +16,7 @@ Web Conference 2019.12.19
 * Mateo Clarke, City of Austin Transportation Department
 * [Bill Dirks](https://github.com/billdirks), Ride Report
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), Bluesystems
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
