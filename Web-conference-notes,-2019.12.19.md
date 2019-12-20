@@ -18,6 +18,7 @@ Web Conference 2019.12.19
 * [Bill Dirks](https://github.com/billdirks), Ride Report
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), Bluesystems
+* [Matt Davis](https://github.com/retzoh), Populus
 
 ## **Agenda**
 * [Vehicles PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
