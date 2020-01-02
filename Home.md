@@ -1,3 +1,7 @@
+# MDS meetings
+* Provider Services, next 11:00 PT 16 Jan 2020, occuring every two weeks, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
+* City Services, next 11:00 PT 09 Jan 2020, occuring every two weeks, on [https://zoom.us/j/871635200](https://zoom.us/j/871635200) and dialup +19294362866,,871635200# . Agenda to be published to the [mds-city-services@openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
+
 # MDS release schedule
 
 See the general documentation for the [release process](https://github.com/CityOfLosAngeles/mobility-data-specification/blob/master/ReleaseGuidelines.md). The first release under the new process was [0.3.1](https://github.com/CityOfLosAngeles/mobility-data-specification/releases/tag/0.3.1).
