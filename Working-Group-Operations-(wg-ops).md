@@ -54,3 +54,42 @@ The following best practices are intended to create clarity around each release 
 * Assign a due date for said Milestone that aligns with proposed release date
 * Pull requests and release notes should include a summary of the major changes / impacts associated with the change or release
 * Proposed changes should come in the form of PRs to give the community ample awareness and time for feedback
+
+# Daily Triage spec issues for labels and assigned milestones
+* Review the project backlog for unassigned issues and PRs
+* It should be obvious in most cases which API and change type the item should be assigned
+* Allow the working group chairs to assign items to a milestone
+
+# Labels, milestones (for issues, PRs)
+Each issue and PR has these tag options:
+
+## API type: Most have either one of these labels
+
+* agency
+* policy
+* provider
+
+## Change type: Most have either one of these labels
+
+* bug
+* enhancement
+* documentation
+
+## Other: These are one offs that only a few get assigned
+
+* JSON Schema
+* question
+* state-machine
+* OMF Transfer
+
+## Operations: These are one offs that only a few get assigned
+
+* admin
+* duplicate
+* wontfix
+
+## Each issue and PR must have one of these milestones:
+
+* 0.4.1
+* 0.5.0
+* Future
