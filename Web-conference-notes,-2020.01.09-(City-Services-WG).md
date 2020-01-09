@@ -10,6 +10,8 @@ Web conference notes, 2020.01.09 : City Services WG
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Antoine Garcia](https://github.com/toniogarcia07), BlueSystems
 * [Mark Maxham](https://github.com/karcass), Ellis and Associates
+* [Geoffrey Bir](https://github.com/geobir), Urban Radar
+* Philippe Rapin, Urban Radar
 * TODO
 
 ## **Agenda & minutes**
