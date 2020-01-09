@@ -12,7 +12,7 @@ Web conference notes, 2020.01.09 : City Services WG
 * [Mark Maxham](https://github.com/karcass), Ellis and Associates
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Philippe Rapin, Urban Radar
-* [Sean Roberts]((https://github.com/sarob), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 * TODO
 
 ## **Agenda & minutes**
