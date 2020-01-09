@@ -63,7 +63,11 @@ By [Mark Maxham](https://github.com/karcass)
 
 Code repository : https://github.com/openmobilityfoundation/mds-core
 Only LA is using it for now
-* Documentation is mostly outstanding. Mark needs to know what the community considers to be documentation priorities
+
+uestion by Andrew Scherkus : Does LA or E&A handle the deployment ? E&A
+Question by Michael Schnuerle (Louisville) : Automated deployment ? An Azure & GCP deployment systems are being prototyped. Long-term goal is to be cloud agnostic (using Docker&Kubernetes)
+Question by Jascha : State of documentation ? Documentation is mostly outstanding. Mark needs to know what the community considers to be documentation priorities
+Question by Michael Schnuerle (Louisville) : Fee to deploy system ? Offer will exist in the future
 
 ### Review 0.4.1 milestone issues & PRs
 
