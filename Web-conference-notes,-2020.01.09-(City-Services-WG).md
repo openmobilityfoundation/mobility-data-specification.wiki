@@ -66,7 +66,7 @@ Only LA is using it for now
 
 * Question by Andrew Scherkus : Does LA or E&A handle the deployment ? E&A
 * Question by Michael Schnuerle (Louisville) : Automated deployment ? An Azure & GCP deployment systems are being prototyped. Long-term goal is to be cloud agnostic (using Docker&Kubernetes)
-* Question by Jascha : State of documentation ? Documentation is mostly outstanding. Mark needs to know what the community considers to be documentation priorities
+* Question by Jascha : State of documentation ? Documentation is mostly outstanding. Mark needs to know what the community considers to be documentation priorities. Mark and Sean Holman discussed how to implement locally using Helm. This would be a good place to start on detailed documentation with the community at large.
 * Question by Michael Schnuerle (Louisville) : Fee to deploy system ? Offer will exist in the future
 
 ### Review 0.4.1 milestone issues & PRs
