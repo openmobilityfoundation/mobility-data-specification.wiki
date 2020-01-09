@@ -10,8 +10,6 @@ Web conference notes, 2020.01.09 : City Services WG
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Antoine Garcia](https://github.com/toniogarcia07), BlueSystems
 * [Mark Maxham](https://github.com/karcass), Ellis and Associates
-* [Geoffrey Bir](https://github.com/geobir), Urban Radar
-* Philippe Rapin, Urban Radar
 * TODO
 
 ## **Agenda & minutes**
@@ -27,7 +25,12 @@ Audience : Everybody interested
 
 By [Jascha Franklin-Hodge](https://github.com/jfh01/) & [Sean Roberts](https://github.com/sarob/)
 
-TODO
+The OMF has 2 open-source WG :
+* Provider Services : Provider API
+* City Services : Agency & Policy APIs + https://github.com/openmobilityfoundation/mds-core + https://github.com/openmobilityfoundation/mds-compliance-mobile
+
+Process document (WIP) : TODO (link)
+
 
 ### Discussion on a community survey
 
@@ -40,7 +43,9 @@ Audience : Everybody interested
 
 By [Henri Bourdeau](https://github.com/retzoh)
 
-TODO
+Interested agencies :
+* LADOT
+* Long Beach
 
 ### Overview of mds-core
 
