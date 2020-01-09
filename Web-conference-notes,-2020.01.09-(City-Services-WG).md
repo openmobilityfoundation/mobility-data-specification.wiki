@@ -28,8 +28,9 @@ By [Jascha Franklin-Hodge](https://github.com/jfh01/) & [Sean Roberts](https://g
 The OMF has 2 open-source WG :
 * Provider Services : Provider API
 * City Services : Agency & Policy APIs + https://github.com/openmobilityfoundation/mds-core + https://github.com/openmobilityfoundation/mds-compliance-mobile
-
-Process document (WIP) : TODO (link)
+* [Working group operations wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops))
+* Mailing list email address <wg-ops@gopenmobilityfoundation.org>
+* Mailing list history can be found in the [wg-ops archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
 
 
 ### Discussion on a community survey
