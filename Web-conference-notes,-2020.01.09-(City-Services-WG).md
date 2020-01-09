@@ -48,6 +48,8 @@ Interested agencies :
 * LADOT
 * Long Beach
 
+=> Please share your ideas for the survey on the ML : https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services
+
 ### Overview of mds-core
 
 ```
@@ -59,7 +61,8 @@ Audience : Technical
 
 By [Mark Maxham](https://github.com/karcass)
 
-TODO
+Code repository : https://github.com/openmobilityfoundation/mds-core
+Only LA is using it for now
 
 ### Review 0.4.1 milestone issues & PRs
 
