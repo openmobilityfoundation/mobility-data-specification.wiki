@@ -1,0 +1,78 @@
+Web conference notes, 2020.01.09 : City Services WG
+
+* biweekly call at 11am PST / 2pm EST
+
+## **Attendees**
+
+* [Henri Jouhaud](https://github.com/henrij), BlueSystems
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+* [Antoine Garcia](https://github.com/toniogarcia07), BlueSystems
+* [Mark Maxham](https://github.com/karcass), Ellis and Associates
+* TODO
+
+## **Agenda & minutes**
+
+### Overview of the City Services Working Group operations
+
+```
+Goal : Introduce the working group, the frequency and typical agenda of meetings
+Non-goal : Discuss in detail operations. The discussions will be taken offline on the ML and a specific meeting will be held
+Timing : 5 minutes
+Audience : Everybody interested
+```
+
+By [Jascha Franklin-Hodge](https://github.com/jfh01/) & [Sean Roberts](https://github.com/sarob/)
+
+TODO
+
+### Discussion on a community survey
+
+```
+Goal : Gauge community interest in creating a survey to understand the maturity level of the stakeholders (who uses which API and for what purpose) and actual needs
+Non-goal : Discuss in detail the content of such survey. Another specific meeting will be held
+Timing : 5 minutes
+Audience : Everybody interested
+```
+
+By [Henri Bourdeau](https://github.com/retzoh)
+
+TODO
+
+### Overview of mds-core
+
+```
+Goal : Presentation by Mark Maxham of an open source implementation of the agency & policy APIs
+Non-goal : Go into the implementation detail of the software
+Timing : 5 minutes
+Audience : Technical
+```
+
+By [Mark Maxham](https://github.com/karcass)
+
+TODO
+
+### Review 0.4.1 milestone issues & PRs
+
+```
+Goal : Review issues & PRs for the 0.4.1 milestone
+Timing : 30 minutes
+Audience : Technical
+```
+
+* Agency: Autogenerate image documentation https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
+* Agency: additional events https://github.com/openmobilityfoundation/mobility-data-specification/pull/275
+* Agency: Agency: Additional event_types https://github.com/openmobilityfoundation/mobility-data-specification/issues/274
+* Policy: JSON Schemas for the Policy Endpoints https://github.com/openmobilityfoundation/mobility-data-specification/issues/389
+* Agency, Policy, Provider: Align provider and agency event_type and event_type_reason https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+
+### Prioritize other issues & PRs for 0.5.0 milestone or later if not ready
+
+```
+Goal : Select issues & PRs for the next milestone
+Non-goal : Go into detail
+Timing : remaining time
+Audience : Technical
+```
+
