@@ -31,7 +31,7 @@ The OMF has 2 open-source WG :
 * [Working group operations wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops))
 * Mailing list email address <wg-ops@gopenmobilityfoundation.org>
 * Mailing list history can be found in the [wg-ops archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
-* **We should follow up on the wg-ops mailing list the outstanding implementation(s) of 0.4.0 that may delay the release of 0.4.1 and if the release schedule has or will slipped due to the holidays**
+* **We should follow up on the wg-ops mailing list the outstanding implementation(s) of 0.4.0 that may delay the release of 0.4.1 and if the release schedule has or will slipped due to the holidays**. [Existing 0.4.1 release schedule](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041)
 
 ### Discussion on a community survey
 
