@@ -63,6 +63,7 @@ By [Mark Maxham](https://github.com/karcass)
 
 Code repository : https://github.com/openmobilityfoundation/mds-core
 Only LA is using it for now
+* Documentation is mostly outstanding. Mark needs to know what the community considers to be documentation priorities
 
 ### Review 0.4.1 milestone issues & PRs
 
