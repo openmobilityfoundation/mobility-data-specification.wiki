@@ -12,6 +12,7 @@ Web conference notes, 2020.01.09 : City Services WG
 * [Mark Maxham](https://github.com/karcass), Ellis and Associates
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Philippe Rapin, Urban Radar
+* [JR Heard](https://github.com/jrheard), Ride Report
 * ... (add your name)
 
 ## **Agenda & minutes**
