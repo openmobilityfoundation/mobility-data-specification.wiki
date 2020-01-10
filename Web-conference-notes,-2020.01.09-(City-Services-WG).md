@@ -50,7 +50,7 @@ Interested agencies :
 * LADOT
 * Long Beach
 
-=> Please share your ideas for the survey on the ML : https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services
+=> [Henri Bourdeau](https://github.com/retzoh) will share the draft on the ML for further discussion https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services
 
 ### Overview of mds-core
 
@@ -93,4 +93,3 @@ Non-goal : Go into detail
 Timing : remaining time
 Audience : Technical
 ```
-
