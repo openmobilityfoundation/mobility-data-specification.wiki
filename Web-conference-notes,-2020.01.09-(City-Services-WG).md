@@ -13,6 +13,7 @@ Web conference notes, 2020.01.09 : City Services WG
 * [Geoffrey Bir](https://github.com/geobir), Urban Radar
 * Philippe Rapin, Urban Radar
 * [JR Heard](https://github.com/jrheard), Ride Report
+* [Thibaud Febvre](https://github.com/Thiburce), Vianova
 * ... (add your name)
 
 ## **Agenda & minutes**
