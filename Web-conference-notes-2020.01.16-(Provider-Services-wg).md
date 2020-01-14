@@ -1,4 +1,4 @@
-Web Conference 2020.01.16 (Provider Services wg)
+Web conference notes 2020.01.16 (Provider Services wg)
 
 * biweekly call at 11am PST / 2pm EST
 * Conference Call info: phone: 213-260-9667 (no pin needed), web: www.uberconference.com/ladotinnovation 
