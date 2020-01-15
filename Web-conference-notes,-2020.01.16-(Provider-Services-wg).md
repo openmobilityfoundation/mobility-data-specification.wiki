@@ -20,10 +20,15 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 add your name at beginning or end of call
 
 ## **Agenda**
-4.0.1 PRs
+
+* Chair Announcement 
+
+* 4.0.1 PRs
 1. [Adding a /vehicles endpoint to show the current status of the fleet #376 opened on Oct 11, 2019 by bhandzo](https://github.com/openmobilityfoundation/mobility-data-specification/pull/376)
 1. [Add membership type field #123 opened on Oct 5, 2018 by cttengsfmta](https://github.com/openmobilityfoundation/mobility-data-specification/pull/123)
 1. [Access method #76 opened on Sep 15, 2018 by mattwigway](https://github.com/openmobilityfoundation/mobility-data-specification/pull/76)
+
+* 4.0.1 Issues
 1. [Docked Bike Share in Provider](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374)
 
 0.4.1 issues to discuss?
