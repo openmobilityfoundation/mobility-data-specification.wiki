@@ -21,6 +21,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - Michael Schnuerle (Louisville) - [schnuerle](https://github.com/schnuerle)
 - [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 - [Hunter Owens](https://github.com/hunterowens), City of Los Angeles
+- [Mark Maxham](https://github.com/karcass), Ellis & Associates
+
 ## **Agenda**
 
 * Chair Announcement 
