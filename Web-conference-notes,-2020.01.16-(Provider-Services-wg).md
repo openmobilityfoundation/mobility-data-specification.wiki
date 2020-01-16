@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 - [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
+- [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 
 ## **Agenda**
 
