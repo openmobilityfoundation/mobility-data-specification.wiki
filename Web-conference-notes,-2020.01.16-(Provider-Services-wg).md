@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation
 - [Bill Dirks](https://github.com/billdirks), Ride Report
 - [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
+- [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 
 ## **Agenda**
 
