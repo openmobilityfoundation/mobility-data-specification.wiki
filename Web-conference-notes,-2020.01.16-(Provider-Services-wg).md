@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 - [Hunter Owens](https://github.com/hunterowens), City of Los Angeles
 - [Mark Maxham](https://github.com/karcass), Ellis & Associates
+- [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation
 
 ## **Agenda**
 
