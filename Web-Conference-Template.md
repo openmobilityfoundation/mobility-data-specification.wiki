@@ -1,7 +1,7 @@
 Web Conference YYYY.MM.DD
 
 * biweekly call at 11am PST / 2pm EST
-* Conference Call info: phone: 213-260-9667 (no pin needed), web: www.uberconference.com/ladotinnovation 
+* Conference Call info: 
 
 ## **Attendees**
 add your name at beginning or end of call
