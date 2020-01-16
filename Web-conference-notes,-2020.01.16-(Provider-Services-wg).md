@@ -34,6 +34,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Ben Handzo](https://github.com/bhandzo) and [Jay Williams](https://github.com/wellorder), Bird
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Boris Chan](https://github.com/borisc), Roundtrip.ai
+- [Adam Kidder](https://github.com/thekidder), Uber
 
 ## **Agenda**
 
