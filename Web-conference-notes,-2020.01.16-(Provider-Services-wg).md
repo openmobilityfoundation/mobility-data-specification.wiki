@@ -35,6 +35,9 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Boris Chan](https://github.com/borisc), Roundtrip.ai
 - [Adam Kidder](https://github.com/thekidder), Uber
+- Charles Noling, Uber
+- Joanna Jacob, Uber
+- Emily Strand, Uber
 
 ## **Agenda**
 
