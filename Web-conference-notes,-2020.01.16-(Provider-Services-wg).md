@@ -18,9 +18,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## **Attendees**
 
-add your name at beginning or end of call
-
 - Michael Schnuerle (Louisville) - [schnuerle](https://github.com/schnuerle)
+- [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 
 ## **Agenda**
 
