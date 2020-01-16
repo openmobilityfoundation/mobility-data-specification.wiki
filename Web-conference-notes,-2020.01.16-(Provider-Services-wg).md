@@ -30,6 +30,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 - [Aaron Antrim](https://github.com/antrim), MobilityData IO
 - [Max Arnell](https://github.com/maxarnell), MIT
+- [Ben Handzo](https://github.com/bhandzo) and [Jay Williams](https://github.com/wellorder), Bird
 
 ## **Agenda**
 
