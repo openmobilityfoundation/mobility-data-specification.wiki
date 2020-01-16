@@ -29,6 +29,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
 - [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 - [Aaron Antrim](https://github.com/antrim), MobilityData IO
+- [Max Arnell](https://github.com/maxarnell), MIT
 
 ## **Agenda**
 
