@@ -20,6 +20,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 add your name at beginning or end of call
 
+- Michael Schnuerle (Louisville) - [schnuerle](https://github.com/schnuerle)
+
 ## **Agenda**
 
 * Chair Announcement 
