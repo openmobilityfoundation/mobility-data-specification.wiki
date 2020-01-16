@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
 - [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+- [Aaron Antrim](https://github.com/antrim), MobilityData IO
 
 ## **Agenda**
 
