@@ -33,6 +33,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Max Arnell](https://github.com/maxarnell), MIT
 - [Ben Handzo](https://github.com/bhandzo) and [Jay Williams](https://github.com/wellorder), Bird
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [Boris Chan](https://github.com/borisc), Roundtrip.ai
 
 ## **Agenda**
 
