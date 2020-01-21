@@ -1,5 +1,5 @@
 # OMF Public Calendar
-* Add the OMF public calendar through an [ICS file](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics). [Find more help here adding a ICS file to your calendar.](https://support.google.com/calendar/answer/37100?hl)
+* Add the OMF public calendar through an ICS link [https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics). [Find more help here adding a calendar.](https://support.google.com/calendar/answer/37100?hl)
 * [You can also view the OMF public calendar online here.](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
 # MDS meetings
