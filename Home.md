@@ -1,5 +1,5 @@
 # OMF Public Calendar
-* Add the OMF public calendar through an [ICS link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics)
+* Always get the latest OMF event information by using the OMF public calendar. No more individual meeting invites. Add the OMF public calendar through an [ICS link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics)
 `https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics`. [Find help here to add a google calendar](https://support.google.com/calendar/answer/37100?hl) OR [more generic help can be found here.](https://duckduckgo.com/?q=adding+an+ics+file)
 * [You can also view the OMF public calendar online here.](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
