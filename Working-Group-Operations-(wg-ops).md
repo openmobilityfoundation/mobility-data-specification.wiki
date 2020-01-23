@@ -11,22 +11,51 @@ This team is for everyone involved in managing OMF working groups. We don't have
 1. [MDS release notes, all releases](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
 1. [MDS contributor guidelines](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/CONTRIBUTING.md)
 
-# OMF Projects Overloaded
-project        | version | release date | features | code         | meetings
--------------- | ------- | ------------ | -------- | ------------ | ------------
-OMF            | ??? | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf) | ??? | N/A
-mds provider services - city services | 0.3.1   | 21 May 2019 | [0.3.1 feature plans](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations) -  [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki) - [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1) | [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x) | N/A
-mds provider services - city services | 0.3.2   | 27 Jun 2019 | [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki) - [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1) | [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x) | N/A
-mds provider services - city services | 0.4.0   | 31 Oct 2019 | [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki) - [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1) | [MDS master branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/master) | N/A
-mds provider services | 0.4.1   | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf) - [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10) | under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-mds city services   | 0.4.1   | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf)  - [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10) | under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-mds provider services  | 0.5.0   | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf)  - [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) | under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-mds city services   | 0.5.0   | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf) - [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9) | under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-mds core       | 0.0.3   | 10 Sept 2019 | N/A | [release/0.0.3 branch](https://github.com/openmobilityfoundation/mds-core/tree/release/0.0.3) | N/A
-mds core       | 0.0.4   | 03 Oct 2019 | N/A | [master branch](https://github.com/openmobilityfoundation/mds-core/tree/master) | N/A
-mds core       | ??? | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf) | under development [develop branch](https://github.com/openmobilityfoundation/mds-core) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-mds compliance mobile | ??? | ??? | [arch landscape](https://www.openmobilityfoundation.org/wp-content/uploads/2019/10/OMF-Transitional-Architectural-Landscape-FINAL.pdf) | under development [master branch](https://github.com/openmobilityfoundation/mds-compliance-mobile) | [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-Lacuna mds-core | ??? | ??? | N/A | under development [develop branch](https://github.com/lacuna-tech/mds-core) | N/A
+# OMF Release
+TBD
+
+# OMF MDS Provider and MDS City Services wg
+* MDS Provider email <mds-provider-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services)
+* MDS City Services email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
+* Release 0.3.1, published on 21 May 2019, with [0.3.1 feature plans](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
+    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
+* Release 0.3.2, published on 27 Jun 2019, with unknown 0.3.2 features
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
+    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
+* Release 0.4.0, published on 31 Oct 2019, with unknown 0.4.0 features
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
+    * [MDS master branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/master)
+* Release 0.4.1, planned publish date of 01 Mar 2020, with unknown 0.4.1 features
+    * release notes TBD
+    * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
+    * under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification)
+    * [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+* Release 0.5.0, planned publish date of 24 Jun 2020, with unknown 0.5.0 features
+    * release notes TBD
+    * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+
+# MDS-core project
+* Release 0.0.3, publish date of 10 Sept 2019, with unknown 0.0.3 features
+    * release notes TBD
+    * milestone issues and PRs TBD
+    * [release/0.0.3 branch](https://github.com/openmobilityfoundation/mds-core/tree/release/0.0.3)
+* Release 0.0.4, publish date of 03 Oct 2019, with unknown 0.0.4 features
+    * release notes TBD
+    * milestone issues and PRs TBD
+    * [master branch](https://github.com/openmobilityfoundation/mds-core/tree/master)
+* Next release TBD
+    * under development [develop branch](https://github.com/openmobilityfoundation/mds-core)
+
+# MDS compliance mobile project
+* Next release TBD
+    * under development [master branch](https://github.com/openmobilityfoundation/mds-compliance-mobile)
+
+# OMF Privacy, Security, and Transparency Committee
+* Privacy, Security, and Transparency Committee email <privcomm@openmobilityfoundation.org> and [email archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/privcomm)
 
 # Working Group Release Schedule
 
