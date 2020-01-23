@@ -16,6 +16,9 @@ Web conference notes, 2020.01.23 : City Services WG
 * Thibault Castagne, Vianova
 * Diego Canales, Populus
 * [Pinky Parsons](https://github.com/pinkeerach), Passport
+* [Adam Kidder](https://github.com/thekidder), Uber
+* Emily Strand, Uber
+* Joanna Jacob, Uber
 * ... (add your name)
 
 ## **Agenda & minutes**
