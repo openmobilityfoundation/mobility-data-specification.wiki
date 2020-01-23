@@ -13,6 +13,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
+* Thibault Castagne, Vianova
 * ... (add your name)
 
 ## **Agenda & minutes**
