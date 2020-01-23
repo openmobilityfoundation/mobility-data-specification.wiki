@@ -12,6 +12,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
+* [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * ... (add your name)
 
 ## **Agenda & minutes**
