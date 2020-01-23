@@ -15,6 +15,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * Thibault Castagne, Vianova
 * Diego Canales, Populus
+* Pinky Parsons, Passport
 * ... (add your name)
 
 ## **Agenda & minutes**
