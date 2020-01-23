@@ -4,8 +4,8 @@
 * [You can also view the OMF public calendar online here.](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
 # MDS meetings
-* Provider Services, next 11:00 PT 30 Jan 2020, occurring every two weeks, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
-* City Services, next 11:00 PT 23 Jan 2020, occurring every two weeks, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,, 671331832# . Agenda to be published to the [mds-city-services@openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
+* Provider Services, next 11:00 PT 30 Jan 2020, occurring every two weeks, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
+* City Services, next 11:00 PT 23 Jan 2020, occurring every two weeks, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,, 671331832# . Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
 
 # MDS release schedule
 
