@@ -9,6 +9,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Marc Chetcuti](https://github.com/mchetcuti/)
+* [JR Heard](https://github.com/jrheard), Ride Report
 * ... (add your name)
 
 ## **Agenda & minutes**
