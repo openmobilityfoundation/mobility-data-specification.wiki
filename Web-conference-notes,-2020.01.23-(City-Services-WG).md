@@ -39,6 +39,8 @@ By [Jascha Franklin-Hodge](https://github.com/jfh01/)
 // Minutes
 
 
+### PR's review
+
 ```
 Goal : Review issues & PRs for the 0.4.1 milestone
 Timing : 45 minutes
