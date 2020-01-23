@@ -8,6 +8,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+* [Marc Chetcuti](https://github.com/mchetcuti/)
 * ... (add your name)
 
 ## **Agenda & minutes**
@@ -16,7 +17,6 @@ Web conference notes, 2020.01.23 : City Services WG
 
 ```
 Goal : Present the consensus that has been reached on the specification document for the survey and decide about the next steps
-Non-goal : Discuss in detail operations. The discussions will be taken offline on the ML and a specific meeting will be held
 Timing : 10 minutes
 Audience : Everybody interested
 ```
