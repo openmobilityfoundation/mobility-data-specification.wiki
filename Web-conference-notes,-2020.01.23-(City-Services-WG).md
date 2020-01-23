@@ -1,0 +1,56 @@
+Web conference notes, 2020.01.23 : City Services WG
+
+* biweekly call at 11am PST / 2pm EST
+
+## **Attendees**
+
+* [Henri Jouhaud](https://github.com/henrij), BlueSystems
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+* ... (add your name)
+
+## **Agenda & minutes**
+
+### Discussion on the community survey
+
+```
+Goal : Present the consensus that has been reached on the specification document for the survey and decide about the next steps
+Non-goal : Discuss in detail operations. The discussions will be taken offline on the ML and a specific meeting will be held
+Timing : 10 minutes
+Audience : Everybody interested
+```
+
+By [Marc Chetcuti](https://github.com/mchetcuti/) & [Henri Bourdeau](https://github.com/retzoh/)
+
+// Minutes
+
+
+### City-services working group neutrality
+
+```
+We had great feedback in the survey about the first WG meeting. However, some software publishers emitted concerns about the involvement of private companies in the process and how it might create a bias in future potential business. We feel it is important to address this issue early and see how the OMF and this WG specifically can stay as impartial as possible.
+Timing : 5 minutes
+Audience : Everybody interested
+```
+
+By [Jascha Franklin-Hodge](https://github.com/jfh01/)
+
+// Minutes
+
+
+```
+Goal : Review issues & PRs for the 0.4.1 milestone
+Timing : 45 minutes
+Audience : Technical
+```
+
+* Agency & Policy: API versioning https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
+* Agency: Autogenerate image documentation https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
+* Agency: additional events
+  * PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/275
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/274
+* Agency, Policy, Provider: Align provider and agency event_type and event_type_reason 
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+  * Mail thread by Mark Maxham: https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!topic/mds-city-services/PqqwcxNiPGk
+* Agency, Policy & Provider: moped vehicle type https://github.com/openmobilityfoundation/mobility-data-specification/pull/416
