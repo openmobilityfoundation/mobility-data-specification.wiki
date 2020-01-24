@@ -19,6 +19,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Adam Kidder](https://github.com/thekidder), Uber
 * Emily Strand, Uber
 * Joanna Jacob, Uber
+* [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * ... (add your name)
 
 ## **Agenda & minutes**
