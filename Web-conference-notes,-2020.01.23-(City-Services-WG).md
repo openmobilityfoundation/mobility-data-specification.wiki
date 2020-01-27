@@ -8,7 +8,7 @@ Web conference notes, 2020.01.23 : City Services WG
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
-* [Marc Chetcuti](https://github.com/mchetcuti/)
+* [Marc Chetcuti](https://github.com/mchetcuti/), Blue Systems
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
