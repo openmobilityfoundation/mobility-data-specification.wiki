@@ -34,8 +34,15 @@ Audience : Everybody interested
 
 By [Marc Chetcuti](https://github.com/mchetcuti/) & [Henri Bourdeau](https://github.com/retzoh/)
 
-// Minutes
+The specification document for the community survey is now closed. You can view the final draft document including the comments and edit history at the following link: https://docs.google.com/document/d/1gKF5mgbE2YitsHVfua1endY9zrcR3vhSVfWGbVIi8yE/
 
+The survey was presented to participants during the call. The final edits regarding the document were: 
+* Have a more detailed introduction page presenting the purpose of this survey
+* Add some more questions on the participants and include an option to stay anonymous
+* Question added on which APIs are used
+* Open question added on privacy impact assessment outcome
+
+The final survey will be sent through the mailing list on Jan 28. The OMF city service working group encourages people to share this document to any agency, city or organisation that may be concerned. 
 
 ### City-services working group neutrality
 
