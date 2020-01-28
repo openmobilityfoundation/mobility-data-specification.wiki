@@ -42,7 +42,10 @@ The survey was presented to participants during the call. The final edits regard
 * Question added on which APIs are used
 * Open question added on privacy impact assessment outcome
 
-The final survey will be sent through the mailing list on Jan 28. The OMF city service working group encourages people to share this document to any agency, city or organisation that may be concerned. 
+The final survey has been sent through the mailing list on Jan 28. The OMF city service working group encourages people to share this document to any agency, city or organisation that may be concerned. 
+
+Link to respond to the survey:
+https://docs.google.com/forms/d/e/1FAIpQLSeYbsbR9NqAL2ctxid1xHgPasi9CdjMGkbghXe6PNSjz7UfwQ/viewform
 
 ### City-services working group neutrality
 
