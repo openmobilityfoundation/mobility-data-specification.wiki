@@ -100,6 +100,7 @@ proposed by the Technology Council and approved as part of the review of the Arc
 How to run a meeting:
 * Use the meeting template off the wiki for each new meeting agenda
 * Publish the meeting agenda to the mailing list at least one day before the meeting
+* As each meeting is starting ask for one person to takes notes and ask the rest to add their names to the attendance section of the wiki page
 * After each meeting, the chair updates next meeting date on the top of the wiki page
 
 How to run the working group day to day:
