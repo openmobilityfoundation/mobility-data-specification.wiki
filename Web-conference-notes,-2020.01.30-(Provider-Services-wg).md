@@ -1,0 +1,44 @@
+Web conference notes 2020.01.30 (Provider Services wg)
+* biweekly call at 11am PST / 2pm EST
+* Join Zoom Meeting https://zoom.us/j/627957166
+
+Meeting ID: 627 957 166
+
+One tap mobile:
+* +16699006833,,627957166# US (San Jose)
+* +19294362866,,627957166# US (New York)
+
+Dial by your location:
+* +1 669 900 6833 US (San Jose)
+* +1 929 436 2866 US (New York)
+
+Find your local number: https://zoom.us/u/aeJWJsuC2b 
+
+## **Attendees**
+
+add your name at beginning or end of call
+
+## **Agenda**
+
+### Quick updates
+
+* Add "moped" vehicle type https://github.com/openmobilityfoundation/mobility-data-specification/pull/416
+ 
+* Clarify no pagination on static provider endpoints `/trips` and `/status_changes` https://github.com/openmobilityfoundation/mobility-data-specification/pull/424
+ 
+* `reserved` now explicitly means taking possession https://github.com/openmobilityfoundation/mobility-data-specification/pull/421
+
+### Discussion Items
+
+* Docked Micromobility / Stops
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/427
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/428
+ 
+* Align provider and agency
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+  * https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!topic/mds-city-services/PqqwcxNiPGk
+
+## **Minutes**
+
+Notes and or transcript of the call
