@@ -14,50 +14,65 @@ This team is for everyone involved in managing OMF working groups. We don't have
 # OMF Release
 TBD
 
-# OMF MDS Provider and MDS City Services wg
-* MDS Provider email <mds-provider-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services)
-* MDS City Services email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
-* Release 0.3.1, published on 21 May 2019, with [0.3.1 feature plans](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
-    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-    * [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
-    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
-* Release 0.3.2, published on 27 Jun 2019, with unknown 0.3.2 features
-    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-    * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
-    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
-* Release 0.4.0, published on 31 Oct 2019, with unknown 0.4.0 features
-    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-    * [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
-    * [MDS master branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/master)
+# OMF Mobility-Data-Specification project
+`A project of the Open Mobility Foundation (OMF), is a set of Application Programming Interfaces (APIs) focused on dockless e-scooters, bicycles and carshare. Inspired by projects like GTFS and GBFS, the goals of MDS are to provide a standardized way for municipalities or other regulatory agencies to ingest, compare and analyze data from mobility service providers, and to give municipalities the ability to express regulation in machine-readable formats.`
+* Provider Services working group manages the Provider API specification, email <mds-provider-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services)
+* City Services working group manages the Agency and Policy API specification, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
+* Release 0.5.0, planned publish date of 24 Jun 2020, with unknown 0.5.0 features
+    * release notes TBD
+    * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 * Release 0.4.1, planned publish date of 01 Mar 2020, with unknown 0.4.1 features
     * release notes TBD
     * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
     * under development [MDS dev branch](https://github.com/openmobilityfoundation/mobility-data-specification)
     * [bi-weekly meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
-* Release 0.5.0, planned publish date of 24 Jun 2020, with unknown 0.5.0 features
-    * release notes TBD
-    * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+* Release 0.4.0, published on 31 Oct 2019, with unknown 0.4.0 features
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
+    * [MDS master branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/master)
+* Release 0.3.2, published on 27 Jun 2019, with unknown 0.3.2 features
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
+    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
+* Release 0.3.1, published on 21 May 2019, with [0.3.1 feature plans](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+    * [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki)
+    * [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
+    * [0.3.x branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/0.3.x)
 
 # MDS-core project
-* Release 0.0.3, publish date of 10 Sept 2019, with unknown 0.0.3 features
-    * release notes TBD
-    * milestone issues and PRs TBD
-    * [release/0.0.3 branch](https://github.com/openmobilityfoundation/mds-core/tree/release/0.0.3)
+`LADOT MDS implementation for contribution to the Open Mobility Foundation. It represents what is currently up and running for Los Angeles production MDS as well as new features under development. Includes the following:`
+
+`A current LADOT implementation of all MDS endpoints`
+`Development versions of mds-audit, mds-policy, and mds-compliance`
+`MDS logging (mds-logger), daily metrics (mds-daily) and Google sheet reporting app for technical compliance.`
+* City Services working group manages the mds-core project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
+* Next release TBD
+    * under development [develop branch](https://github.com/openmobilityfoundation/mds-core)
 * Release 0.0.4, publish date of 03 Oct 2019, with unknown 0.0.4 features
     * release notes TBD
     * milestone issues and PRs TBD
     * [master branch](https://github.com/openmobilityfoundation/mds-core/tree/master)
-* Next release TBD
-    * under development [develop branch](https://github.com/openmobilityfoundation/mds-core)
+* Release 0.0.3, publish date of 10 Sept 2019, with unknown 0.0.3 features
+    * release notes TBD
+    * milestone issues and PRs TBD
+    * [release/0.0.3 branch](https://github.com/openmobilityfoundation/mds-core/tree/release/0.0.3)
 
 # MDS compliance mobile project
+`Project used to verify that the data provided to MDS by mobility service providers actually matches what's happening on the street.`
+
+`Currently this takes two forms:`
+`1) Monitoring Vehicle Compliance as Reported by Providers`
+`2) Auditing Vehicle Trips`
+* City Services working group manages the mds compliance mobile project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
 * Next release TBD
     * under development [master branch](https://github.com/openmobilityfoundation/mds-compliance-mobile)
 
 # OMF Privacy, Security, and Transparency Committee
+`Advise the Foundation on principles and practices that ensure the secure handling of mobility data`
 * Privacy, Security, and Transparency Committee email <privcomm@openmobilityfoundation.org> and [email archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/privcomm)
+* [Work is found at the repository](https://github.com/openmobilityfoundation/privacy-committee)
 
-# Working Group Release Schedule
+# Mobility Data Specification Release Schedule
 
 The project operates on a six-week release cycle for both major updates (0.x) and patches (0.x.y). In general, major updates (0.x) are expected no more than once per quarter. The release cycle is broken down as follows:
 
