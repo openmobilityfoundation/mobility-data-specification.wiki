@@ -22,6 +22,8 @@ add your name at beginning or end of call
 
 ### Quick updates
 
+* MDS maturity survey https://docs.google.com/forms/d/e/1FAIpQLSeYbsbR9NqAL2ctxid1xHgPasi9CdjMGkbghXe6PNSjz7UfwQ/viewform
+
 * Add "moped" vehicle type https://github.com/openmobilityfoundation/mobility-data-specification/pull/416
  
 * Clarify no pagination on static provider endpoints `/trips` and `/status_changes` https://github.com/openmobilityfoundation/mobility-data-specification/pull/424
