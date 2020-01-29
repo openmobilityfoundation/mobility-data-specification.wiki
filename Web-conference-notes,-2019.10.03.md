@@ -39,7 +39,7 @@ before the call starts, posted here and on https://groups.google.com/forum/#!for
 
 Notes and or transcript of the call
 
-Host Keegan/Santa Monica 
+Host Kegan/Santa Monica 
 
 Static File backed Query Parameters](https://github.com/CityOfLosAngeles/mobility-data-specification/pull/357
 
