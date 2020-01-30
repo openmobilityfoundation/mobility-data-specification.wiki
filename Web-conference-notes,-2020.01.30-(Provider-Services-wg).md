@@ -66,6 +66,6 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
     * Agency has trip start and reserved states. Reserved means holding while waiting for possession.  (Jump) Adam Kidder follow reserved def. of holding for possession. Jump right now creates a TripID in the reservation as a hopeful trip event. TripID doesnt get removed if the trip does not happen. Pinky (Passport) the reserved def between providers and cities is a issue due to conflicting uses. 
     * More conversation around reserved https://github.com/openmobilityfoundation/mobility-data-specification/issues/417
     * Kegan should create new event type called future-hold to get away from confusion
-    * Lets clearly def the event type def between different APIs for now
-    * For the likely required new event type, lets wait until 0.5.0 spec release
+    * Let's clearly def the event type def between different APIs for now
+    * For the likely required new event type(s), let's wait until 0.5.0 spec release
 * 
