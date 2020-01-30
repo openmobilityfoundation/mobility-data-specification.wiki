@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 - [Jay Williams](https://github.com/wellorder) and Tom Santinelli, Bird
 - [Sean Roberts](https://github.com/sarob) OMF
+- [Henri Bourdeau](https://github.com/retzoh) Blue Systems
 
 *add your name at beginning or end of call*
 
