@@ -60,4 +60,5 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Moped new vehicle type not considered a breaking change. Likely new propulsion and vehicle types will not be considered a breaking change.
 * No pagination going forward on trips and status changes endpoints
 * Reserved def means take into possession. Perhaps new event types are needed. 
+    * Consider https://github.com/openmobilityfoundation/mobility-data-specification/pull/426
 * 
