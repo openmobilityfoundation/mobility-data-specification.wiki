@@ -21,7 +21,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 - [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 - [Jay Williams](https://github.com/wellorder) and Tom Santinelli, Bird
-
+- [Sean Roberts](https://github.com/sarob) OMF
 *add your name at beginning or end of call*
 
 ## **Agenda**
