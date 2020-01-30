@@ -20,6 +20,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [JR Heard](https://github.com/jrheard), Ride Report
 - [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 - [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
+- [Jay Williams](https://github.com/wellorder) and Tom Santinelli, Bird
 
 *add your name at beginning or end of call*
 
