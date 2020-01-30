@@ -91,19 +91,16 @@ At the conclusion of week 9, the release partner will review all items for which
 Documentation will be updated, release notes will be merged, a tag will be created and `master` updated to point to it, and the new version will be formally released. See [Release Checklist](#release-checklist) for details about the release process.
 
 # Working Group Communication and Workflow
-How to run a release cycle:
-* WG Charter may be proposed by any Member, but the normal practice is for new WGs to be
-proposed by the Technology Council and approved as part of the review of the Architecture
-* The release announcements and process schedule will be communicated via [mds-announce](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
-* Deliverables from a WG are developed by its Contributors
-
 How to run a meeting:
 * Use the meeting template off the wiki for each new meeting agenda
+* The OMF public calendar is where the meetings are published. Verify the meeting information there is correct.
 * Publish the meeting agenda to the mailing list at least one day before the meeting
 * As each meeting is starting ask for one person to takes notes and ask the rest to add their names to the attendance section of the wiki page
 * After each meeting, the chair updates next meeting date on the top of the wiki page
 
 How to run the working group day to day:
+* The release announcements and process schedule will be communicated via [mds-announce](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
+* Deliverables from a WG are developed by its Contributors
 * Each WGSC shall elect one or two chairs from among its members, who serve at the
 pleasure of the WGSC members
 * Chair decides who are a maintainers
