@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Mark Maxham](https://github.com/karcass) Ellis & Associates
 - Jonathan Internicola https://github.com/NYC-AIRlab NYC Taxi & Limousine Commission
 - [Michael Durling](https://github.com/drtyh2o) Ellis & Associates
+- [Jascha Franklin-Hodge](https://github.com/jfh01) Open Mobility Foundation
 
 *add your name at beginning or end of call*
 
