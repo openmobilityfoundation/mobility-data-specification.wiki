@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - Jonathan Internicola https://github.com/NYC-AIRlab NYC Taxi & Limousine Commission
 - [Michael Durling](https://github.com/drtyh2o) Ellis & Associates
 - [Jascha Franklin-Hodge](https://github.com/jfh01) Open Mobility Foundation
+- [Mike McDonald](https://github.com/mike-mcdonald) Portland Bureau of Transportation
 
 *add your name at beginning or end of call*
 
