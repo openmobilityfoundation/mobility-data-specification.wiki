@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Sean Roberts](https://github.com/sarob) OMF
 - [Henri Bourdeau](https://github.com/retzoh) Blue Systems
 - [Pinky Parsons](https://github.com/pinkeerach) Passport
+- [Mark Maxham](https://github.com/karcass) Ellis & Associates
 
 *add your name at beginning or end of call*
 
