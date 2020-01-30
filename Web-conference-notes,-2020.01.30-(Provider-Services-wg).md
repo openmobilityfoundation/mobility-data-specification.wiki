@@ -60,6 +60,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * call out to MDS survey
 * Moped new vehicle type not considered a breaking change. Likely new propulsion and vehicle types will not be considered a breaking change.
 * No pagination going forward on trips and status changes endpoints
-* Reserved def means take into possession. Perhaps new event types are needed. 
+* Provider reserved def means take into possession. Perhaps new event types are needed. 
     * Consider https://github.com/openmobilityfoundation/mobility-data-specification/pull/426
+    * Agency has trip start and reserved states. Reserved means holding while waiting for possession.  Jump Adam Kidder follow reserved def. of holding for possession. 
 * 
