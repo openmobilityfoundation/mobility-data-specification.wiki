@@ -55,6 +55,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## **Minutes**
 
+* 31 attendees on the call
 * Thanks to Hunter
 * Each meeting will need a notes taker
 * call out to MDS survey
