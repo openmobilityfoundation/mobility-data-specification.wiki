@@ -80,4 +80,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Kegan puts https://github.com/openmobilityfoundation/mobility-data-specification/issues/428 out there asking for feedback or PR
     * Kegan will need to enum other parts of the API impacted by stops. Additional issues will come out of this. 
 * Kegan thx for the work on https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
-* 
+* Mark and Antonio have been working on long running https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+    * https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!topic/mds-city-services/PqqwcxNiPGk
+    * work on concensus recommendations found here https://docs.google.com/spreadsheets/d/1mjN-cgpya6Sci09t7wSpP41Hm-ok-fTa84qWWICA1Cc/edit?usp=sharing
+    * likely meeting will be published the ML for next week
+    * generally making provider canonical verses newer APIs
