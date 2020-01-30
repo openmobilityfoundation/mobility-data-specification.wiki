@@ -25,7 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Henri Bourdeau](https://github.com/retzoh) Blue Systems
 - [Pinky Parsons](https://github.com/pinkeerach), Kate Wagoner Passport
 - [Mark Maxham](https://github.com/karcass) Ellis & Associates
-- [Jonathan Internicola] (https://github.com/NYC-AIRlab) NYC Taxi & Limousine Commission
+- Jonathan Internicola https://github.com/NYC-AIRlab NYC Taxi & Limousine Commission
 
 *add your name at beginning or end of call*
 
