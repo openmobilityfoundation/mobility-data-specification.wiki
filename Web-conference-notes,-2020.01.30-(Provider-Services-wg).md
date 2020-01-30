@@ -52,4 +52,6 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## **Minutes**
 
-Notes and or transcript of the call
+* Thanks to Hunter
+* Each meeting will need a notes taker
+* 
