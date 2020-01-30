@@ -17,6 +17,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## **Attendees**
 
 - [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
+- [JR Heard](https://github.com/jrheard), Ride Report
 
 *add your name at beginning or end of call*
 
