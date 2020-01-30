@@ -63,4 +63,5 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Provider reserved def means take into possession. Perhaps new event types are needed. 
     * Consider https://github.com/openmobilityfoundation/mobility-data-specification/pull/426
     * Agency has trip start and reserved states. Reserved means holding while waiting for possession.  Jump Adam Kidder follow reserved def. of holding for possession. 
+    * Kegan should create new event type called future-hold to get away from confusion
 * 
