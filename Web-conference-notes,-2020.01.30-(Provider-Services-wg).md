@@ -23,6 +23,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Jay Williams](https://github.com/wellorder) and Tom Santinelli, Bird
 - [Sean Roberts](https://github.com/sarob) OMF
 - [Henri Bourdeau](https://github.com/retzoh) Blue Systems
+- [Pinky Parsons](https://github.com/pinkeerach) Passport
 
 *add your name at beginning or end of call*
 
