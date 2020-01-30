@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Pinky Parsons](https://github.com/pinkeerach), Kate Wagoner Passport
 - [Mark Maxham](https://github.com/karcass) Ellis & Associates
 - Jonathan Internicola https://github.com/NYC-AIRlab NYC Taxi & Limousine Commission
+- [Michael Durling](https://github.com/drtyh2o) Ellis & Associates
 
 *add your name at beginning or end of call*
 
