@@ -98,12 +98,16 @@ How to run a meeting:
 * As each meeting is starting ask for one person to takes notes and ask the rest to add their names to the attendance section of the wiki page
 * After each meeting, the chair updates next meeting date on the top of the wiki page
 
+Working Group Leadership:
+* Each WG is administered by a WG Steering Committee (“WGSC”)
+* The WG Steering Committee members can be an employee or representative of a Member of the Foundation, must be nominated by the Member who employs or engages them, and serve subject to the consent of that Member. 
+* WGSC shall elect one or two chairs from among its members, who serve at the pleasure of the WGSC members 
+* WGSC composed of five Contributors
+* WGSC is responsible for assigning maintainer and reviewer roles to Contributors of the WG, and determining the status of Deliverables.
+
 How to run the working group day to day:
 * The release announcements and process schedule will be communicated via [mds-announce](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
 * Deliverables from a WG are developed by its Contributors
-* Each WGSC shall elect one or two chairs from among its members, who serve at the
-pleasure of the WGSC members
-* Chair decides who are a maintainers
 * Maintainers review and approval of contributions
 * Contributors fork the repository, make their PR on the OMF repository
 * Chairs and maintainers triage the backlog of issues and PRs
