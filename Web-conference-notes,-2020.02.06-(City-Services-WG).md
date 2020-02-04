@@ -1,0 +1,45 @@
+Web conference notes, 2020.02.06 : City Services WG
+
+* biweekly call at 11am PST / 2pm EST
+
+## **Attendees**
+
+* [Henri Jouhaud](https://github.com/henrij), BlueSystems
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+* ... (add your name)
+
+## **Agenda & minutes**
+
+### Discussion on the community survey
+
+```
+Goal : Present and discuss the results of the survey
+Timing : 10 minutes
+Audience : Everybody interested
+```
+
+By [Marc Chetcuti](https://github.com/mchetcuti/) & [Henri Bourdeau](https://github.com/retzoh/)
+
+Link to respond to the survey:
+https://docs.google.com/forms/d/e/1FAIpQLSeYbsbR9NqAL2ctxid1xHgPasi9CdjMGkbghXe6PNSjz7UfwQ/viewform
+
+// Minutes
+
+
+### PR's review
+
+```
+Goal : Review issues & PRs for the 0.4.1 milestone
+Timing : 50 minutes
+Audience : Technical
+```
+
+* Agency & Provider: add missing status https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
+* Agency & provider: add Stops API https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
+* Agency & Policy: API versioning https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
+* Agency: Autogenerate image documentation https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
+* Agency, Policy, Provider: Align provider and agency event_type and event_type_reason 
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+  * Mail thread by Mark Maxham: https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!topic/mds-city-services/PqqwcxNiPGk
