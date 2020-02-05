@@ -4,7 +4,6 @@ Web conference notes, 2020.02.06 : City Services WG
 
 ## **Attendees**
 
-* [Henri Jouhaud](https://github.com/henrij), BlueSystems
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
