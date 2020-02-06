@@ -1,3 +1,5 @@
+[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.18.2019), [recording and transcript](https://remix.zoom.us/recording/share/CAzYAvmjGjvB9_7G2eeNu1oBE-taeHg9-mqxe0hqSg6wIumekTziMw)
+
 **Attendees**
 - Mony Patel, LADOT
 - Caitlin Colgrove, Remix
