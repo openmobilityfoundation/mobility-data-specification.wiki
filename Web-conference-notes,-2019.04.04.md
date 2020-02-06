@@ -1,3 +1,5 @@
+[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.4.2019), [recording and transcript]
+
 **Attendees**
 * Jascha Franklin-Hodge, Remix
 * Max Arnell, MIT
