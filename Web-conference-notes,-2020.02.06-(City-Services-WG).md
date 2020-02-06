@@ -14,6 +14,7 @@ Web conference notes, 2020.02.06 : City Services WG
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Regina Clewlow](https://github.com/mobilitygirl), Populus
 * [JR Heard](https://github.com/jrheard), Ride Report
+* [Matt Davis](https://github.com/jiffyclub), Populus
 * ... (add your name)
 
 ## **Agenda & minutes**
