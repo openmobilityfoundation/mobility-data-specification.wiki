@@ -46,7 +46,10 @@ Timing: 35 minutes
 Audience: Technical
 ```
 
-* Agency & Provider: add missing status https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
+* Agency & Provider: add missing status 
+  * Provider PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/443
+  * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/67
 * Agency & provider: add Stops API 
   * Provider PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/427
   * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
