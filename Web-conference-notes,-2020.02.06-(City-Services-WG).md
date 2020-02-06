@@ -41,13 +41,16 @@ Issue: https://github.com/openmobilityfoundation/mds-core/issues/244
 ### PR's review
 
 ```
-Goal : Review issues & PRs for the 0.4.1 milestone
-Timing : 35 minutes
-Audience : Technical
+Goal: Review issues & PRs for the 0.4.1 milestone
+Timing: 35 minutes
+Audience: Technical
 ```
 
 * Agency & Provider: add missing status https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
-* Agency & provider: add Stops API https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
+* Agency & provider: add Stops API 
+  * Provider PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/427
+  * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
 * Agency & Policy: API versioning https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
 * Agency: Autogenerate image documentation https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
 * Agency, Policy, Provider: Align provider and agency event_type and event_type_reason 
