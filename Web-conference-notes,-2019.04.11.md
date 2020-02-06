@@ -1,3 +1,5 @@
+[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.11.2019), [recording and transcript](https://remix.zoom.us/recording/share/DbE_mX9UQaVwVHF7agGk_OC4yiF8_3Eq_ScwCFzslPSwIumekTziMw)
+
 **Attendees**
 * Mark Maxham, Ellis & Associates
 * Alex Demisch, SFMTA
