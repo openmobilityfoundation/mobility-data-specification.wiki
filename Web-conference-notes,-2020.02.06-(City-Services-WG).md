@@ -12,6 +12,7 @@ Web conference notes, 2020.02.06 : City Services WG
 * [Tom Santinelli](https://github.com/tomsant), Bird
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+* [Regina Clewlow](https://github.com/mobilitygirl), Populus
 * ... (add your name)
 
 ## **Agenda & minutes**
