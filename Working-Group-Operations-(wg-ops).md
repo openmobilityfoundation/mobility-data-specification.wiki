@@ -1,4 +1,5 @@
-This team is for everyone involved in managing OMF working groups. We don't have formal meetings yet.
+This team is for everyone involved in managing OMF working groups
+* Weekly at on [https://zoom.us/j/503523996](https://zoom.us/j/503523996) and dialup +16699006833,,503523996#. [Agenda found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
 * Mailing list <wg-ops@openmobilityfoundation.org>
 * [Mailing list archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
 
