@@ -1,3 +1,5 @@
+[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-3.28.2019), [recording and transcript](https://remix.zoom.us/recording/share/WlVYfDSAGYGyRKrAMeeJXjxKfKYEiYlChGdK08U5IimwIumekTziMw)
+
 **Attendees**
 * Jascha Franklin-Hodge: Former CIO of the city of Boston, fellow at the Kennedy School working on mobility data issues, currently consulting with Remix on data strategy and helping LADOT bring more voices into the MDS Provider process
 * Ryan Fitzgerald: Software Engineer on the New Mobility team at Remix
