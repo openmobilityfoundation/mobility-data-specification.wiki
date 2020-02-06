@@ -47,14 +47,16 @@ Audience: Technical
 ```
 
 * Agency & Provider: add missing status 
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/67
   * Provider PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/443
   * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
-  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/67
 * Agency & provider: add Stops API 
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
   * Provider PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/427
   * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
-  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
-* Agency & Policy: API versioning https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
+* Agency & Policy: API versioning 
+  * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
+  * Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/444
 * Agency: Autogenerate image documentation https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
 * Agency, Policy, Provider: Align provider and agency event_type and event_type_reason 
   * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
