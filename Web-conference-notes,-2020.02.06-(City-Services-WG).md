@@ -9,6 +9,7 @@ Web conference notes, 2020.02.06 : City Services WG
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
+* [Tom Santinelli](https://github.com/tomsant), Bird
 * ... (add your name)
 
 ## **Agenda & minutes**
