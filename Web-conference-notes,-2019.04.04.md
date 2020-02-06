@@ -1,4 +1,4 @@
-[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.4.2019), [recording and transcript]
+[minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.4.2019), [recording and transcript](https://remix.zoom.us/recording/share/E_ThCGt_eryiaF8zSEySBV_6i-hgIZyc2ihOYcRK9SewIumekTziMw)
 
 **Attendees**
 * Jascha Franklin-Hodge, Remix
