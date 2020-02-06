@@ -1,6 +1,6 @@
 Web conference notes, 2020.02.06 : City Services WG
 
-* biweekly call at 11am PST / 2pm EST
+* biweekly call at 10am PST / 1pm EST
 
 ## **Attendees**
 
