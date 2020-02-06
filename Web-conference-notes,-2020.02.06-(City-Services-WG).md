@@ -11,6 +11,7 @@ Web conference notes, 2020.02.06 : City Services WG
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * [Tom Santinelli](https://github.com/tomsant), Bird
 * [Andrew Scherkus](https://github.com/ascherkus), Roundtrip
+* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * ... (add your name)
 
 ## **Agenda & minutes**
