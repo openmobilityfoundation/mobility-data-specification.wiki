@@ -26,12 +26,23 @@ https://docs.google.com/forms/d/e/1FAIpQLSeYbsbR9NqAL2ctxid1xHgPasi9CdjMGkbghXe6
 
 // Minutes
 
+### MDS-core transition
+
+```
+Goal : Present the plans to integrate and maintain MDS-core in the OMF
+Timing : 15 minutes
+Audience : Everybody interested
+```
+
+By [Jascha Franklin-Hodge](https://github.com/jfh01/).
+
+Issue: https://github.com/openmobilityfoundation/mds-core/issues/244
 
 ### PR's review
 
 ```
 Goal : Review issues & PRs for the 0.4.1 milestone
-Timing : 50 minutes
+Timing : 35 minutes
 Audience : Technical
 ```
 
