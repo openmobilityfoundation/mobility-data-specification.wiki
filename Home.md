@@ -18,12 +18,18 @@ See the general documentation for the [release process](https://github.com/CityO
 * 2020.12.1 - 2020.2.18: Refinement 
 * 2020.2.27: Final Working Group Call 
 * 2020.3.1: Release (hopefully!) 
+* Release Notes TBD
 
 ## 0.4.0
 * 7/11 - 9/4: Proposals collected via GitHub issues and pull requests
 * 7/11 - 9/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
 * 10/3: Web conference work session to finalize release
 * 10/10:  Target release date
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#040)
+
+## 0.3.2
+* Release Date 13-Jun-2019
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#032)
 
 ## 0.3.1
 * 3/20 - 3/26:  Proposals collected via GitHub issues and pull requests
@@ -32,13 +38,25 @@ See the general documentation for the [release process](https://github.com/CityO
 * 4/24:  Remix provides release recommendation to maintainers
 * 4/25:  Final review and approval from maintainers
 * 4/30:  Target release date
+* [Release Recommendations](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#031)
 
-### Release recommendations
+## 0.3.0
+* Release Date 15-Feb-2019
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#030)
 
-[0.3.1 release](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+## 0.2.1
+* Release Date 03-Dec-2018
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#021)
 
-### Web conferences
-* 2019-03-28 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-3.28.2019), [recording and transcript](https://remix.zoom.us/recording/share/WlVYfDSAGYGyRKrAMeeJXjxKfKYEiYlChGdK08U5IimwIumekTziMw)
-* 2019-04-04 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.4.2019), [recording and transcript](https://remix.zoom.us/recording/share/E_ThCGt_eryiaF8zSEySBV_6i-hgIZyc2ihOYcRK9SewIumekTziMw)
-* 2019-04-11 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.11.2019), [recording and transcript](https://remix.zoom.us/recording/share/DbE_mX9UQaVwVHF7agGk_OC4yiF8_3Eq_ScwCFzslPSwIumekTziMw)
-* 2019-04-18 web conference: [minutes](https://github.com/CityOfLosAngeles/mobility-data-specification/wiki/Web-conference-notes,-4.18.2019), [recording and transcript](https://remix.zoom.us/recording/share/CAzYAvmjGjvB9_7G2eeNu1oBE-taeHg9-mqxe0hqSg6wIumekTziMw)
+## 0.2.0
+* Release Date 01-Oct-2018
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#020)
+
+## 0.1.1
+* Release Date 15-Oct-2018
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#011)
+
+## 0.1.0 
+* Release Date 11-Sep-2018
+* [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#010)
