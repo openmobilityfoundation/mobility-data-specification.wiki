@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Jay Williams](https://github.com/wellorder), Bird
+* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * ...
 
 ## Agenda
