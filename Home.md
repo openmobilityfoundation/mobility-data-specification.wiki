@@ -18,6 +18,7 @@ See the general documentation for the [release process](https://github.com/CityO
 * 2020.12.1 - 2020.2.18: Refinement 
 * 2020.2.27: Final Working Group Call 
 * 2020.3.1: Release (hopefully!) 
+* [Issues and pull requests in 0.4.1 milestone](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
 * Release Notes TBD
 
 ## 0.4.0
