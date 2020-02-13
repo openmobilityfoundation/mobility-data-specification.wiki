@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [James Hsu](https://github.com/mrjameshsu), Lyft
 * [Naman Gupta](https://github.com/namangupta98), University of Maryland
+* [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 
 ## Agenda
 
