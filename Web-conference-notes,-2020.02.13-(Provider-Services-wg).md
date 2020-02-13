@@ -19,6 +19,9 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 *add your name at beginning or end of call*
 
+* [Matt Davis](https://github.com/jiffyclub), Populus
+* ...
+
 ## Agenda
 
 * 0.4.1 timeline check
