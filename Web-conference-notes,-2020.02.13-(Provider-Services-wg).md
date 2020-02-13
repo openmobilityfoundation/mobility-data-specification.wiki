@@ -36,5 +36,6 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/427
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/441
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/442
 
 ## Minutes
