@@ -20,6 +20,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 *add your name at beginning or end of call*
 
 * [Matt Davis](https://github.com/jiffyclub), Populus
+* [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * ...
 
 ## Agenda
