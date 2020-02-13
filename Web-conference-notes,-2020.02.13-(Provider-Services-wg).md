@@ -21,10 +21,14 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Agenda
 
-* 0.4.1 timeline check https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041
-* Align Provider and Agency https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
-* Reserved state ambiguity https://github.com/openmobilityfoundation/mobility-data-specification/pull/439
-* Missing/lost event https://github.com/openmobilityfoundation/mobility-data-specification/pull/443
+* 0.4.1 timeline check
+  * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041
+* Align Provider and Agency
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
+* Reserved state ambiguity
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/439
+* Missing/lost event
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/443
 * /vehicles endpoint
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/310
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/376
