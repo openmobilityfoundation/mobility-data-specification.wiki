@@ -28,7 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [James Hsu](https://github.com/mrjameshsu), Lyft
 * [Naman Gupta](https://github.com/namangupta98), University of Maryland
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
-* [JR Heard](https://github.com/jrheard), Ride Report
+* [Mark Maxham](https://github.com/karcass), Ellis & Associates
 
 ## Agenda
 
