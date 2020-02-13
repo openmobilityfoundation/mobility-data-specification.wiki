@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [James Hsu](https://github.com/mrjameshsu), Lyft
+* [Naman Gupta](https://github.com/namangupta98), University of Maryland
 
 ## Agenda
 
