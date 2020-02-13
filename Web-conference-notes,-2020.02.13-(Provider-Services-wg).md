@@ -29,6 +29,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Naman Gupta](https://github.com/namangupta98), University of Maryland
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
+* Brian Ng, Ellis & Associates
 
 ## Agenda
 
