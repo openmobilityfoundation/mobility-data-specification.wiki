@@ -25,7 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
-* [James Hsu] (https://github.com/mrjameshsu), Lyft
+* [James Hsu](https://github.com/mrjameshsu), Lyft
 
 ## Agenda
 
