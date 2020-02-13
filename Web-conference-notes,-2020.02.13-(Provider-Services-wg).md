@@ -23,6 +23,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 * [Jay Williams](https://github.com/wellorder), Bird
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * ...
 
 ## Agenda
