@@ -4,10 +4,10 @@
 * [You can also view the OMF public calendar online here.](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 
 # OMF meetings
-* Privacy, Security, and Transparency Committee, occurring every month on the third Wednesday at 12:30pm PT
-* MDS Provider Services, occurring every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
-* MDS City Services, occurring every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832# . Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
-* Working Group Operations (wg-ops), weekly at on [https://zoom.us/j/833846852](https://zoom.us/j/833846852) and dialup +16699006833,,833846852#. [Agenda found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
+* Privacy, Security, and Transparency Committee is responsible for the principles and practices that ensure the secure handling of mobility data, occurring every month on the third Wednesday at 12:30pm PT
+* MDS Provider Services is responsible for the Provider APIs, occurring every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
+* MDS City Services is responsible for the Agency and Policy APIs, occurring every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832# . Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
+* Working Group Operations (wg-ops) is for everyone involved in managing OMF working groups, weekly at on [https://zoom.us/j/833846852](https://zoom.us/j/833846852) and dialup +16699006833,,833846852#. [Agenda found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
 
 # MDS release schedule
 
