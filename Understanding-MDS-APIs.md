@@ -1,4 +1,5 @@
-# DRAFT - Understanding the different MDS APIs
+# Understanding the different MDS APIs
+## DRAFT AS OF FEBRUARY 2020 - SEE DISCUSSION [HERE](https://github.com/openmobilityfoundation/mobility-data-specification/issues/451)
 
 The Mobility Data Specification offers three primary Application Programming Interfaces (APIs): `agency`, `provider`, and `policy`.
 
