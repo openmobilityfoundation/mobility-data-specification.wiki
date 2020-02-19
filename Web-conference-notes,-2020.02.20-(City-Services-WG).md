@@ -32,6 +32,10 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041
 * Mar 1 is target for release
 
+Community survey
+
+* Results sent by email on Feb 19
+
 MDS Agency API Validator presentation
 
 * By [Antoine Laurent](https://github.com/tonial)
