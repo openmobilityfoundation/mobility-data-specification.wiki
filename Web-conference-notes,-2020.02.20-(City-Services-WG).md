@@ -31,7 +31,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 0.4.1 timeline check
 
 * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041
-* Mar 1 is target for release
+* Target date for release: Mar 1
 
 Community survey
 
@@ -46,17 +46,17 @@ Agency & Policy: API versioning
 
 * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
 * PR (Agency, Policy and Provider API): https://github.com/openmobilityfoundation/mobility-data-specification/pull/444
-* State: The PR is ready to be discussed for approval.
+* State: PR ready to be discussed for approval.
 
 Agency: Autogenerate image documentation 
 
 * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
-* State: We are waiting for inputs from [Mark Maxham](https://github.com/karcass) to decide if we move this subject to the 0.5.0 timeframe.
+* State: Waiting for inputs from [Mark Maxham](https://github.com/karcass) to decide whether or not we move this topic to the 0.5.0 timeframe.
 
 Agency, Policy, Provider: Align Provider and Agency event_type and event_type_reason 
 
 * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
-* State: a temporary working group has been set up: https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-reconciliation
+* State: Temporary working group has been set up: https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-reconciliation
 
 Agency & Provider: add `missing` status 
 
@@ -74,4 +74,4 @@ Additional event_types
 Agency & provider: add Stops API 
 
 * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
-* State: Discussed mainly during the provider-services call, suggestion to hold off until after 0.4.1
+* State: Discussed mainly during the provider-services call. We suggest to hold off until after 0.4.1
