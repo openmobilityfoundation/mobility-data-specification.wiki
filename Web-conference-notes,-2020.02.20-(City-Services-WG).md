@@ -35,7 +35,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 Community survey
 
-* Results to be sent before the meeting.
+* Waiting for more answers before sending the results.
 
 MDS Agency API Validator presentation
 
