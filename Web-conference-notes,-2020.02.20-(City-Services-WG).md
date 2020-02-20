@@ -33,14 +33,14 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#041
 * Target date for release: Mar 1
 
-Community survey
-
-* Waiting for more answers before sending the results.
-
 MDS Agency API Validator presentation
 
 * By [Antoine Laurent](https://github.com/tonial)
 * Repository: https://github.com/Polyconseil/mds-agency-validator
+
+Community survey
+
+* Waiting for more answers before sending the results.
 
 Agency & Policy: API versioning 
 
