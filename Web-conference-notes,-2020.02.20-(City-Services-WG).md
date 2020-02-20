@@ -74,4 +74,5 @@ Additional event_types
 Agency & provider: add Stops API 
 
 * Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
+* PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
 * State: Discussed mainly during the provider-services call. We suggest to hold off until after 0.4.1
