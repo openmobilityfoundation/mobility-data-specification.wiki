@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Antoine Laurent](https://github.com/tonial), BlueSystems
 * [Jay Williams](https://github.com/wellorder), Bird
+* [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 
 ## Agenda & minutes
 
