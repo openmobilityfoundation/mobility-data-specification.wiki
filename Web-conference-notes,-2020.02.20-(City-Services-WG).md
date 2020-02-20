@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Antoine Laurent](https://github.com/tonial), BlueSystems
+* [Jay Williams](https://github.com/wellorder), Bird
 
 ## Agenda & minutes
 
