@@ -51,4 +51,4 @@ See the general documentation for the [release process](https://github.com/CityO
 * Release Date 15-Feb-2019
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#030)
 
-## [Unsupported Releases Schedule](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule)
+## [Unsupported / Older Releases](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule)
