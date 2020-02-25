@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Jay Williams](https://github.com/wellorder), Bird
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+* [Thibaud Febvre](https://github.com/Thiburce), Vianova
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 
