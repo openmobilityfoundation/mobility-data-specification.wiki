@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 * [Tom Santinelli](https://github.com/tomsant), Bird
 * [Becky Beauchamp](https://github.com/beckybeauchamp1), Bird
+* [Brady Law](https://github.com/babldev), Lyft
 
 *add your name at beginning or end of call*
 
