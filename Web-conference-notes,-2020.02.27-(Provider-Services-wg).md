@@ -94,7 +94,8 @@ Ben, please sign the CLA (blocking the merge) :). Becky at Bird is on it.
 
 Consensus on returning “only vehicles in reserved/avail/unavailable” = public right-of-way.  No "removed".
 
-Action items (Kegan/Jascha):  
+## Action items (Kegan/Jascha):
+
 * Release guidelines 
 * Release notes
 * RC Sunday 3/1
