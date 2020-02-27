@@ -47,11 +47,11 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Minutes
 
-#### Provider/Agency reconciliation WG progress
+### Provider/Agency reconciliation WG progress
 
 Meetings are Wed 9a PT.  Currently working through the spreadsheet referenced above.  All are welcome and encouraged to participate.  Ideally each session contains more than one mobility provider, city representative, and tooling company representative.
 
-#### 0.4.1 Milestone check
+### 0.4.1 Milestone check
 
 0.4.1 80% complete as far as open v closed issues.
 
@@ -80,7 +80,7 @@ current plan is to tag dev branch as RC and wait for board approval to merge.
 
 related, going to switch default branch “master” per WG-ops.  
 
-#### /vehicles endpoint
+### /vehicles endpoint
 
 Kegan added schema
 
