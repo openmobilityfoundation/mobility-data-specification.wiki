@@ -18,7 +18,7 @@
 
 # Supported Releases
 
-See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md).
+As of February 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md) for more details.
 
 ## `0.4.1`
 
