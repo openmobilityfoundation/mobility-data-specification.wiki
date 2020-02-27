@@ -27,6 +27,10 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Agenda
 
+* Provider/Agency reconciliation WG progress
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#gid=0)
+  * [State-machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit)
+
 * 0.4.1 Milestone check
   * https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10
 
