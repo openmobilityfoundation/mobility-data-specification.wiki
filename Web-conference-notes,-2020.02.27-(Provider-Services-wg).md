@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation
 * [Akshay Malik](https://github.com/akshay-malik), City of Philadelphia
 * [Matt Davis](https://github.com/jiffyclub), Populus
+* [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 
 *add your name at beginning or end of call*
 
