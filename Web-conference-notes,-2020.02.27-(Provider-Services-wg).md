@@ -66,7 +66,7 @@ No major issues blocking release.
 
 ### MDS Release Process / OMF Review
 
-Release guideline updates are in PR #453
+Release guideline updates are in [PR #453](https://github.com/openmobilityfoundation/mobility-data-specification/pull/453)
 
 Clarified 12w cycle (6w too short)
 
@@ -83,7 +83,7 @@ Question: How will the community at large be informed of formal adoption of rele
 Answer (Jascha): RC should be a “preview” but they should hold off until board approves.  Will add some verbiage in the release guidelines to this effect.  Longer-term we may make a diagram.  Changing verbiage in wiki also to change “target release” to “target release candidate” and adding additional steps with dates.
 Current plan is to tag dev branch as RC and wait for board approval to merge.
 
-Related, going to switch default branch “master” per WG-ops.  
+Related, going to switch default branch “master” per [WG-ops mailing list](https://groups.google.com/a/openmobilityfoundation.org/forum/?utm_medium=email&utm_source=footer#!msg/wg-ops/ie9h85VtAl0/lbNmVFgYBQAJ)
 
 ### /vehicles endpoint
 
