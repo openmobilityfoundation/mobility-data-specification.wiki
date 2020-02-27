@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
 * [Tom Santinelli](https://github.com/tomsant), Bird
+* [Becky Beauchamp](https://github.com/beckybeauchamp1), Bird
 
 *add your name at beginning or end of call*
 
