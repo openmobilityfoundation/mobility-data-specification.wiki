@@ -46,3 +46,52 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/376
 
 ## Minutes
+
+#### Provider/Agency reconciliation WG progress
+
+Meetings are Wed 9a PT.  Currently working through the spreadsheet referenced above.  All are welcome and encouraged to participate.  Ideally each session contains more than one mobility provider, city representative, and tooling company representative.
+
+#### 0.4.1 Milestone check
+
+0.4.1 80% complete as far as open v closed issues.
+
+Clarification of required/optional #456.
+
+Optional events may become non-optional after getting some road-testing.
+
+Policy schema (#310) might not get done.  Punt to City Services group?
+
+No major issues blocking release.
+
+### MDS Release Process / OMF Review
+
+Release guideline updates are in PR #453
+
+clarified 12w cycle (6w too short)
+discussion of OMF board approval after review by tech council
+until fully approved it’s a “release candidate”
+next board meeting is Apr 1
+tech council are expected to participate in the 12w cycle to minimize surprise
+exceptions should be rare but WG will be asked to address any concerns
+
+question: how will the community at large be informed of formal adoption of release candidate vs release?
+answer (Jascha): RC should be a “preview” but they should hold off until board approves.  will add some verbiage in the release guidelines to this effect.  longer-term we may make a diagram.  changing verbiage in wiki also to change “target release” to “target release candidate” and adding additional steps with dates.
+current plan is to tag dev branch as RC and wait for board approval to merge.
+
+related, going to switch default branch “master” per WG-ops.  
+
+#### /vehicles endpoint
+
+Kegan added schema
+
+Feedback almost 100% addressed
+
+Ben, please sign the CLA (blocking the merge) :). Becky at Bird is on it.
+
+Consensus on returning “only vehicles in reserved/avail/unavailable” = public right-of-way.  No "removed".
+
+Action items (Kegan/Jascha):  
+* Release guidelines 
+* Release notes
+* RC Sunday 3/1
+
