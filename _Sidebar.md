@@ -5,6 +5,7 @@
 [Working Group Operations (wg ops)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops))
 
 0.4.1 Release Planning Meetings
+* [Web conference notes, 2020.02.27 (Provider Services WG)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.27-(Provider-Services-wg))
 * [Web conference notes, 2020.02.20 (City Services WG)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.20-(City-Services-WG))
 * [Web conference notes, 2020.02.13 (Provider Services WG)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.13-(Provider-Services-WG))
 * [Web conference notes, 2020.02.06 (City Services WG)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.06-(City-Services-WG))
