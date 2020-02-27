@@ -23,6 +23,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Akshay Malik](https://github.com/akshay-malik), City of Philadelphia
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Michael Schnuerle](https://github.com/schnuerle), City of Louisville
+* [Tom Santinelli] (https://github.com/tomsant), Bird
 
 *add your name at beginning or end of call*
 
