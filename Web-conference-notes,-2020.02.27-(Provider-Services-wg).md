@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Tom Santinelli](https://github.com/tomsant), Bird
 * [Becky Beauchamp](https://github.com/beckybeauchamp1), Bird
 * [Brady Law](https://github.com/babldev), Lyft
+* [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
 
 *add your name at beginning or end of call*
 
