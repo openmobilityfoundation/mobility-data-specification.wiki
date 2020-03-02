@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Becky Beauchamp](https://github.com/beckybeauchamp1), Bird
 * [Brady Law](https://github.com/babldev), Lyft
 * [Sean Roberts](https://github.com/sarob), Open Mobility Foundation
+* [Matthew Baker](https://github.com/mbaker-miami), City of Miami
 
 *add your name at beginning or end of call*
 
