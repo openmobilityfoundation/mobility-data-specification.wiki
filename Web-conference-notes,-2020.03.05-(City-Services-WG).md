@@ -37,46 +37,12 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/461
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/462
 
-MDS Agency API Validator presentation
+## Minutes
 
-* By [Antoine Laurent](https://github.com/tonial)
-* Repository: https://github.com/Polyconseil/mds-agency-validator
+### MDS maturity survey
 
-Community survey
+### 0.4.1 release candidate
 
-* Waiting for more answers before sending the results.
+### Provider/Agency reconciliation WG progress
 
-Agency & Policy: API versioning 
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/422 
-* PR (Agency, Policy and Provider API): https://github.com/openmobilityfoundation/mobility-data-specification/pull/444
-* State: PR ready to be discussed for approval.
-
-Agency: Autogenerate image documentation 
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/375
-* State: Waiting for inputs from [Mark Maxham](https://github.com/karcass) to decide whether or not we move this topic to the 0.5.0 timeframe.
-
-Agency, Policy, Provider: Align Provider and Agency event_type and event_type_reason 
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/271
-* State: Temporary working group has been set up: https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-reconciliation
-
-Agency & Provider: add `missing` status 
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/67
-* Provider PR (closed): https://github.com/openmobilityfoundation/mobility-data-specification/pull/443
-* Agency PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/429
-* State: Proposition to skip adding missing/lost in 0.4.1 since it will be included in the Agency - Provider reconciliation (previous subject, issue #271).
-
-Additional event_types
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/274
-* PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/275
-* State: Proposition to skip this in 0.4.1 since it will be included in the Agency - Provider reconciliation (previous subject, issue #271).
-
-Agency & provider: add Stops API 
-
-* Issue: https://github.com/openmobilityfoundation/mobility-data-specification/issues/374
-* PR: https://github.com/openmobilityfoundation/mobility-data-specification/pull/430
-* State: Discussed mainly during the provider-services call. We suggest to hold off until after 0.4.1
+### New issues and PR
