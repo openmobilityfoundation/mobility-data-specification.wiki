@@ -14,7 +14,8 @@ Web conference notes, 2020.01.09 : City Services WG
 * Philippe Rapin, Urban Radar
 * [JR Heard](https://github.com/jrheard), Ride Report
 * [Thibaud Febvre](https://github.com/Thiburce), Vianova
-* ... (add your name)
+* Jean Kao, Populus
+* [Regina Clewlow](https://github.com/mobilitygirl), Populus
 
 ## **Agenda & minutes**
 
