@@ -50,3 +50,11 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ### Provider/Agency reconciliation WG progress
 
 ### New issues and PR
+* mds-core OMF release planning
+* 15 April 2020 target for mds-core merging PRs, mds-core release candidate 
+* Code https://github.com/openmobilityfoundation/mds-core/pull/249
+* Docs https://github.com/lacuna-tech/mds-core/pull/202, 
+* https://github.com/openmobilityfoundation/mds-core/pull/248 , 
+* https://github.com/openmobilityfoundation/mds-core/pull/247 , 
+* https://github.com/openmobilityfoundation/mds-core/pull/246 , 
+* https://github.com/openmobilityfoundation/mds-core/pull/240 
