@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
+* [Mark Maxham](https://github.com/karcass), Ellis & Associates
 
 ## Agenda 
 
