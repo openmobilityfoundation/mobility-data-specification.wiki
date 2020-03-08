@@ -1,3 +1,7 @@
+# Subscribe to the mds-announce mailing list
+* Always stay informed to what is happening in the OMF community
+* [mds-announce@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce).
+
 # OMF Public Calendar
 
 Always get the latest OMF event information by using the OMF public calendar. No more individual meeting invites.
