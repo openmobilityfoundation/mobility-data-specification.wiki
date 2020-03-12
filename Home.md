@@ -23,6 +23,15 @@ Always get the latest OMF event information by using the OMF public calendar. No
 
 * [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/privacy-committee) is responsible for the principles and practices related to data privacy and security of mobility data. The Committee meetings occur every month on the third Wednesday at 12:30pm PT, on [https://zoom.us/j/179628085](https://zoom.us/j/179628085) and dialup +19294362866,,179628085# . Agenda to be published to the [privcomm@openmobilityfoundation.org mailing list](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/privcomm).
 
+# Under development MDS Releases
+
+## `0.5.0/1.0.0`
+
+* 2020/03/23 - 2020/04/10: Proposals Collected 
+* 2020/04/13 - 2020/05/22: Refinement 
+* 2020/05/25 - 2020/06/05: Final Working Group discussions 
+* 2020/06/15: Targeted Release Candidate submission date
+
 # Supported MDS Releases
 
 As of February 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md) for more details.
