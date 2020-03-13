@@ -13,15 +13,11 @@ Always get the latest OMF event information by using the OMF public calendar. No
 
 # OMF meetings
 
-* MDS Provider Services Working Group is responsible for the Provider APIs, occurring every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166# . Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
-
-* MDS City Services Working Group is responsible for the Agency and Policy APIs, occurring every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832# . Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
-
-* Working Group Operations (wg-ops) is for everyone involved in managing OMF working groups, weekly on Wednesday at 8am PT, on [https://zoom.us/j/833846852](https://zoom.us/j/833846852) and dialup +16699006833,,833846852#. [Agenda found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
-
-* MDS API reconciliation (Temporary Working Group) working out the inconsistencies between the Agency and Provider APIs. The proposed changes to be significant and will likely impact all users of MDS APIs. You can find more details in [mds issue #271](https://github.com/openmobilityfoundation/mobility-data-specification/issues/271). Currently targeted for MDS version 0.5 later this year. Weekly on Wednesday at 9am PT, on [https://zoom.us/j/390994946](https://zoom.us/j/390994946) and dialup +19294362866,,390994946# . Agenda will be published to [mds-reconciliation@groups.openmobilityfoundation.org](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-reconciliation).
-
-* [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/privacy-committee) is responsible for the principles and practices related to data privacy and security of mobility data. The Committee meetings occur every month on the third Wednesday at 12:30pm PT, on [https://zoom.us/j/179628085](https://zoom.us/j/179628085) and dialup +19294362866,,179628085# . Agenda to be published to the [privcomm@openmobilityfoundation.org mailing list](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/privcomm). Work is found at the [privacy-committee repository](https://github.com/openmobilityfoundation/privacy-committee).
+* [MDS Provider Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
+* [MDS City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
+* [Working Group Operations (wg-ops)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops))
+* [MDS API reconciliation (Temporary Working Group)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation)
+* [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
 # Under development MDS Releases
 
