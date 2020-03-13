@@ -73,24 +73,6 @@ TBD
 * Privacy, Security, and Transparency Committee email <privcomm@openmobilityfoundation.org> and [email archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/privcomm)
 * [Work is found at the repository](https://github.com/openmobilityfoundation/privacy-committee)
 
-# Mobility Data Specification Release Schedule
-
-The project operates on a six-week release cycle for both major updates (0.x) and patches (0.x.y). In general, major updates (0.x) are expected no more than once per quarter. The release cycle is broken down as follows:
-
-**week 1-2 - proposals**
-Contributors submit proposals for inclusion in the release cycle in the form of pull requests and issues tagged. If known, note what release you intended a proposal for in its description. Maintainers will tag appropriate pull requests and issues with the Milestone for the upcoming release. Proposals should come with enough explanation to allow all stakeholders to understand intent and implementation strategy.
-
-**weeks 3-9 - consensus building, refinement, and implementation**
-Contributors will provide feedback on proposals. Where possible, discussion will happen via GitHub. Weekly calls will support dialog around more complex or controversial issues. By the end of week 4, all active proposals must be in the form of a pull request. Proposals can be withdrawn or split apart for inclusion in future releases.
-
-**week 10-11 - decision making**
-The week will start with an in-person/web conference work session for all contributors to review and discuss current proposals. Goal is to achieve consensus where possible, or to clearly articulate areas of disagreement where not. Minor changes may be accepted at this stage if they bring contributors to consensus.
-
-At the conclusion of week 9, the release partner will review all items for which consensus was not reached and provide a recommended release plan to maintainers for approval. Any remaining approved pull requests will be merged, and a maintainer or release partner will open a pull request containing release notes for the proposed release.
-
-**week 12 - release**
-Documentation will be updated, release notes will be merged, a tag will be created and `master` updated to point to it, and the new version will be formally released. See [Release Checklist](#release-checklist) for details about the release process.
-
 # Working Group Communication and Workflow
 How to run a meeting:
 * Use the meeting template off the wiki for each new meeting agenda
