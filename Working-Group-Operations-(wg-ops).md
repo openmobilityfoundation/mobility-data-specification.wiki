@@ -1,7 +1,7 @@
 This team is for everyone involved in managing OMF working groups
-* Weekly at on [https://zoom.us/j/833846852](https://zoom.us/j/833846852) and dialup +16699006833,,503523996#. [Agenda found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
-* Mailing list <wg-ops@openmobilityfoundation.org>
-* [Mailing list archive](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
+* Weekly on Wednesday at 8am PT, on [https://zoom.us/j/833846852](https://zoom.us/j/833846852) and dialup +16699006833,,503523996#.
+* [Agenda and meeting notes found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
+* Mailing list [wg-ops@openmobilityfoundation.org](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
 
 # OMF Documentation
 1. [OMF Bylaws 2019](https://members.openmobilityfoundation.org/wp-content/uploads/2019/08/OMF-Bylaws-CURRENT-1.pdf)
