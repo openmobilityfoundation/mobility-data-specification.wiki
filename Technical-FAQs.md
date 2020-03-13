@@ -1,7 +1,7 @@
 **Contents**
 * [Working Group Communication and Workflow](#Working-Group-Communication-and-Workflow)
 * [Daily triage issues PRs for labels milestones](#daily-triage-issues-prs-for-labels-milestones)
-* [Labels, milestones (for issues, PRs)](#labels-milestones-for-issues-prs)****
+* [Labels, milestones (for issues, PRs)](#labels-milestones-for-issues-prs)
 
 # Working Group Communication and Workflow
 How to run a meeting:
