@@ -36,6 +36,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * OMF Architectural Landscape document update
 
 * WG Operations versioning update
+  * https://semver.org/
 
 * Provider/Agency reconciliation update
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
@@ -70,13 +71,13 @@ IBI group has been leading work on development, interviewing stakeholders, etc.
 
 Tech Council has reviewed, OMF Board has received a draft and most of their feedback has been submitted.
 
-Not yet definitive approval date, but potential to be approved at the next OMF Board meeting next week (April ). Should be finalized in April or May.
+Not yet definitive approval date, but potential to be approved at the next OMF Board meeting next week (April 1). Should be finalized in April or May.
 
 Once finalized, the document will be shared with broader community.
 
 ### WG Operations versioning update
 
-Long running discussion, general consensus that we should be use SemVer as intended.
+Long running discussion, general consensus that we should be using SemVer as intended.
 
 Upcoming changes will be "MAJOR" enough that we should move to 1.0.0 for the upcoming release.
 
