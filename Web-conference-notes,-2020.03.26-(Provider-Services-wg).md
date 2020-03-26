@@ -31,7 +31,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/468
 
 * Current release cycle check
-  * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#050100
+  * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#100
 
 * OMF Architectural Landscape document update
 
