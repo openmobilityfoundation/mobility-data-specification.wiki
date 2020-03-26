@@ -21,7 +21,12 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Agenda
 
-* Release Process / timeline check
+* 0.4.1 Release Candidate check
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/459
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/468
+
+* Current release cycle check
+  * https://github.com/openmobilityfoundation/mobility-data-specification/wiki#050100
 
 * OMF Architectural Landscape document update
 
