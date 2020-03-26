@@ -17,7 +17,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Attendees
 
-* [Kegan Maher](https://gihub.com/thekaveman), City of Santa Monica
+* [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
 
 *add your name at beginning or end of call*
 
