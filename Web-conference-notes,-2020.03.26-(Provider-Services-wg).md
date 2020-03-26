@@ -68,7 +68,7 @@ Hybrid of product/tech strategy document.
 
 IBI group has been leading work on development, interviewing stakeholders, etc.
 
-TC has reviewed, OMF Board has received a draft and most of their feedback has been submitted.
+Tech Council has reviewed, OMF Board has received a draft and most of their feedback has been submitted.
 
 Not yet definitive approval date, but potential to be approved at the next OMF Board meeting next week (April ). Should be finalized in April or May.
 
