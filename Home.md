@@ -21,7 +21,7 @@ Always get the latest OMF event information by using the OMF public calendar. No
 
 # Under development MDS Releases
 
-## `0.5.0/1.0.0`
+## `1.0.0`
 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 * 2020/04/13 - 2020/05/22: Refinement 
