@@ -18,6 +18,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Attendees
 
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
+* [Mark Maxham](https://github.com/karcass), Ellis & Associates
 
 *add your name at beginning or end of call*
 
