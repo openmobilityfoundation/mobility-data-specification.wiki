@@ -30,7 +30,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Agenda 
 
-* City Services Working group meeting time: proposal to move to 9AM PST
+* DONE City Services Working group meeting time: proposal to move to 9AM PST
 * 0.4.1 release candidate review
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/459
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/468
