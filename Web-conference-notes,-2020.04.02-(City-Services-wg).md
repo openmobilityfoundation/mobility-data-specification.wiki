@@ -28,17 +28,24 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 
-## Agenda 
+## Agenda and Minutes
 
-* DONE City Services Working group meeting time: proposal to move to 9AM PST
+* City Services Working group meeting time: moved to 9AM PST.
+
 * 0.4.1 release candidate review
-  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/459
-  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/468
+  * Review in progress by the tech council, vote to submit candidate to OMF board expected next week.
+  * Issue tracking the review: https://github.com/openmobilityfoundation/mobility-data-specification/issues/459
+  * "Beta feature" wording update: https://github.com/openmobilityfoundation/mobility-data-specification/pull/468
 * Next MDS release cycle
+  * Next version will be 1.0.0, MDS will be strictly following semver from now on.
+  * The next weeks will be dedicated to collect propositions for the 1.0.0 version. Please submit ideas or discussions subjects as issues or PRs on github for discussion.
+  * Expected date for freeze of the 1.0.0 release candidate: 15 June.
 * MDS maturity survey results
-* Provider/Agency reconciliation progress: proposition by dedicated working group
-  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
+  * Presentation of the results in preparation, to be sent through the same channels as the survey.
+* Provider/Agency reconciliation progress
+  * PRs for Agency and Provider expected in the coming weeks.
   * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
   * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
 * New issues and PR
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/469
@@ -46,5 +53,4 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/465
   * https://github.com/openmobilityfoundation/mobility-data-specification/pull/470
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
-
-## Minutes
+* Motivations and use-cases from cities for Policy API to be collected by Jasha and Mark Maxham. 
