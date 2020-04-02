@@ -24,7 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
-* [Neil Goldader](https://github.com/avatarneil), E&A
+* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 
 ## Agenda 
 
