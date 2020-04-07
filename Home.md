@@ -36,7 +36,7 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * 2020/02/27: Final Working Group Call 
 * 2020/03/01: [Release Candidate submitted](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1-rc1)
 * Currently under review by OMF Technology Council and Board of Directors per the process outlined [here](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseGuidelines.md#approval-by-the-open-mobility-foundation).
-   * As of 4/7, the Technology Council has voted to recommend the Board of Directors approve the release. The council introduced #468 as a change to the original release candidate.
+   * As of 4/7, the Technology Council has voted to recommend the Board of Directors approve the release. The council introduced [#468](https://github.com/openmobilityfoundation/mobility-data-specification/pull/468) as a change to the original release candidate.
    * Board of Directors review has begun with a vote expected by mid-May.
 * Release Notes TBD
 * [32 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
