@@ -35,7 +35,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
 
 * What else for 1.0.0?
-  * https://github.com/openmobilityfoundation/mobility-data-specification/milestone/4
+  * Future Milestone / backlog https://github.com/openmobilityfoundation/mobility-data-specification/milestone/4
+  * 1.0.0 Milestone https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9
 
 ## Minutes
 
