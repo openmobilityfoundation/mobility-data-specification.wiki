@@ -67,12 +67,12 @@ Put forward by Jascha and Neil Goldader
 
 #### Privacy tweaks
 
-Per ancient (#61)[https://github.com/openmobilityfoundation/mobility-data-specification/issues/61], consider options for de-identification techniques rather than always sending high-res location data.  Put forward by Emily at Uber.  In light of much thought on topic since #61 was opened, Jascha closed #61 with the intent of replacing it with more current thinking.
+Per ancient [#61](https://github.com/openmobilityfoundation/mobility-data-specification/issues/61), consider options for de-identification techniques rather than always sending high-res location data.  Put forward by Emily at Uber.  In light of much thought on topic since #61 was opened, Jascha closed #61 with the intent of replacing it with more current thinking.
 
 #### Add fees to Policy
 
-Put forward by Ride Report, per (#472)[https://github.com/openmobilityfoundation/mobility-data-specification/issues/472].
+Put forward by Ride Report, per [#472](https://github.com/openmobilityfoundation/mobility-data-specification/issues/472).
 
 #### Generic version handling 
 
-(#455)[https://github.com/openmobilityfoundation/mobility-data-specification/issues/455] Put forward by Kegan.
+[#455](https://github.com/openmobilityfoundation/mobility-data-specification/issues/455) Put forward by Kegan.
