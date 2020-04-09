@@ -27,6 +27,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
+* Thibault Castagne, Vianova
+* [Frédérique Robinet] {https://github.com/robinef}, Vianova
 
 ## Agenda and Minutes
 
