@@ -37,3 +37,4 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * 1.0.0 Milestone : https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9
 * New issues and PR
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/472 - adding fees to policy
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/480 - Policy-Driven Trip Events
