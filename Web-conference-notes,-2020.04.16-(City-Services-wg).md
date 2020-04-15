@@ -1,4 +1,4 @@
-Web conference notes, 2020.04.15 : City Services WG
+Web conference notes, 2020.04.16 : City Services WG
 
 * biweekly call at 9am PST / 12pm EST
 * Join Zoom Meeting https://zoom.us/j/671331832
