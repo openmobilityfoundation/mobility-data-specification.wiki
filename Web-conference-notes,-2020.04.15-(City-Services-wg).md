@@ -1,0 +1,39 @@
+Web conference notes, 2020.04.15 : City Services WG
+
+* biweekly call at 9am PST / 12pm EST
+* Join Zoom Meeting https://zoom.us/j/671331832
+
+Meeting ID: 671 331 832
+
+One tap mobile:
+
+* +16699006833,,671331832# US (San Jose)
+* +19294362866,,671331832# US (New York)
+
+Dial by your location:
+
+* +1 669 900 6833 US (San Jose)
+* +1 929 436 2866 US (New York)
+
+Find your local number: https://zoom.us/u/aeJWJsuC2b
+
+## Attendees
+
+*add your name at beginning or end of call*
+
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Sean Roberts](https://github.com/sarob/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+
+## Agenda and Minutes
+
+* 0.4.1 release candidate review
+* MDS maturity survey results
+* Provider/Agency reconciliation progress
+  * PRs for Agency and Provider expected in the coming weeks.
+  * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
+  * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
+* 1.0.0 Milestone : https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9
+* New issues and PR
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/472 - adding fees to policy
