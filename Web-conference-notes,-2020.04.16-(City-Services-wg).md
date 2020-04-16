@@ -47,3 +47,4 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 optional rule_id
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/474 - Policy - clarify "municipality boundaries"
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/389 - Policy - JSON schemas
+  
