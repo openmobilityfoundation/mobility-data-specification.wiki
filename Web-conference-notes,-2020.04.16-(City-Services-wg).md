@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * [Mark Maxham](https://github.com/karcass), Ellis and Associates
 * [Brian Ng](https://github.com/brianngca), Ellis and Associates
+* [Michael Durling](https://github.com/drtyh2o), Ellis and Associates
 
 ## Agenda and Minutes
 
