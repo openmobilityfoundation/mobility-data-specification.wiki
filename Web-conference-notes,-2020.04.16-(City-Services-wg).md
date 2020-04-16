@@ -31,9 +31,10 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Agenda and Minutes
 
 * 0.4.1 release candidate review
-  * Reviewed by Board, leading to the following modifications:
+  * Reviewed by board, leading to the following modifications:
     * https://github.com/openmobilityfoundation/mobility-data-specification/pull/478
     * https://github.com/openmobilityfoundation/mobility-data-specification/pull/479
+  * Next step : formal board approval.
 * MDS maturity survey results
   * The results are ready and to be sent shortly. Please, bring up any subjects you would like to discuss about the results during the next city-services call, on April 30.
 * Provider/Agency reconciliation progress
