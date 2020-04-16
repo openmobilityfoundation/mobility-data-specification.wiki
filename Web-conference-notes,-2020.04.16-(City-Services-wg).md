@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Agenda and Minutes
 
 * 0.4.1 release candidate review
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/478
 * MDS maturity survey results
 * Provider/Agency reconciliation progress
   * PRs for Agency and Provider expected in the coming weeks.
