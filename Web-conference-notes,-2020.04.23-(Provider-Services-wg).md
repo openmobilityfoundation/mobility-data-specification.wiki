@@ -29,4 +29,14 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * [Milestone](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
   * [Provider Issues/PRs](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+label%3AProvider+milestone%3A1.0.0+sort%3Aupdated-desc+)
 
+* Provider/Agency reconciliation update
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
+  * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
+  * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
+
+* Docked Micromobility / Stops
+  * [Original Issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374)
+  * Stops PRs [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427) and [#442](https://github.com/openmobilityfoundation/mobility-data-specification/pull/442)
+  * Stations PR [#441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
+
 ## Minutes
