@@ -27,6 +27,6 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 * 1.0.0
   * [Milestone](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
-  * [Provider Issues/PRs](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+label%3AProvider+milestone%3A1.0.0+sort%3Aupdated-desc)
+  * [Provider Issues/PRs](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+label%3AProvider+milestone%3A1.0.0+sort%3Aupdated-desc+)
 
 ## Minutes
