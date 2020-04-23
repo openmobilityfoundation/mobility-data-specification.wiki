@@ -36,6 +36,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
   * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
   * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
+  * [Slide Deck](https://docs.google.com/presentation/d/1tBMli8dGP6d101UvYnBEqQMCDnSq5xUvBKEMLDwKjEo/edit#slide=id.g83d00f47fd_0_22)
 
 * Docked Micromobility
   * [Original Issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374)
