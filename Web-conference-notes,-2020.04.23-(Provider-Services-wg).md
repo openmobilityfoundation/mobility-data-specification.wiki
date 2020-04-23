@@ -23,6 +23,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * [Heidi Guenin](https://github.com/heidiguenin/), MobilityData
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+* [Frederic ROBINET](https://github.com/robinef), Vianova I/O
 
 *add your name at beginning or end of call*
 
