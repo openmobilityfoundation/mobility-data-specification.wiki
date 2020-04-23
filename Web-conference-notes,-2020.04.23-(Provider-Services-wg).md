@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Heidi Guenin](https://github.com/heidiguenin/), MobilityData
 * [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
 * [Frederic ROBINET](https://github.com/robinef), Vianova I/O
+* [Margo Dawes](https://github.com/margodawes), Seattle Department of Transportation
 
 *add your name at beginning or end of call*
 
