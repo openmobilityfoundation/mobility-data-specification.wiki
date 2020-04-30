@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [James Greenhill](https://github.com/fuziontech), Uber (JUMP)
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
 * [Thibault Castagne](https://github.com/tybaltspark), Vianova
+* [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
 
 ## Agenda and Minutes
 
