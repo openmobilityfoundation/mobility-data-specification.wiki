@@ -1,0 +1,52 @@
+Web conference notes, 2020.04.16 : City Services WG
+
+* biweekly call at 9am PST / 12pm EST
+* Join Zoom Meeting https://zoom.us/j/671331832
+
+Meeting ID: 671 331 832
+
+One tap mobile:
+
+* +16699006833,,671331832# US (San Jose)
+* +19294362866,,671331832# US (New York)
+
+Dial by your location:
+
+* +1 669 900 6833 US (San Jose)
+* +1 929 436 2866 US (New York)
+
+Find your local number: https://zoom.us/u/aeJWJsuC2b
+
+## Attendees
+
+*add your name at beginning or end of call*
+
+* [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+* [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+
+## Agenda and Minutes
+
+* 0.4.1 Release Candidate check
+  * [Clarified that /vehicles is not intended to replace GBFS](https://github.com/openmobilityfoundation/mobility-data-specification/pull/478)
+  * [Clarified review and decision making for beta features](https://github.com/openmobilityfoundation/mobility-data-specification/pull/479)
+* MDS maturity survey results
+  * The results have been sent. Any questions / remarks about them?
+* Provider/Agency reconciliation update
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
+  * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
+  * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
+  * [Slide Deck](https://docs.google.com/presentation/d/1tBMli8dGP6d101UvYnBEqQMCDnSq5xUvBKEMLDwKjEo/edit#slide=id.g83d00f47fd_0_22)
+* Issues and PRs to be discussed for the 1.0.0 version:
+  * Please take a look at the issues and PRs from the 1.0.0 and "Future" milestone for subjects you would like to see move forward in the next version of MDS. Add a comment to notify your interest, or bring them up in the WG meetings.
+  * 1.0.0 milestone https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9
+  * Future milestone : https://github.com/openmobilityfoundation/mobility-data-specification/milestone/4
+* New issues and PR
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/484 Policy Rates PR
+    * https://github.com/openmobilityfoundation/mobility-data-specification/issues/472 Addressed issue
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/481 Policy rules - order of operation
+  * https://github.com/openmobilityfoundation/mobility-data-specification/issues/485 MDS metrics API
+    * https://github.com/openmobilityfoundation/mobility-data-specification/pull/487 Definition PR
+    * https://github.com/openmobilityfoundation/mobility-data-specification/pull/486 Spec PR
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/483 MDS audit spec
+  * https://github.com/openmobilityfoundation/mobility-data-specification/pull/482 Policy speed limit examples
+* https://github.com/openmobilityfoundation/mobility-data-specification/pull/469
