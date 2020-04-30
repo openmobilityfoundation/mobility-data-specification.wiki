@@ -23,10 +23,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
-* [Mark Maxham](https://github.com/karcass), Ellis & Associates
-* [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
-* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
-
+* [William Henderson](http://github.com/quicklywilliam/), Ride Report
+* [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 
 ## Agenda and Minutes
 
