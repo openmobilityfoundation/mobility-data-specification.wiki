@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [William Henderson](http://github.com/quicklywilliam/), Ride Report
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
+* [James Greenhill](https://github.com/fuziontech), Uber (JUMP)
 
 ## Agenda and Minutes
 
