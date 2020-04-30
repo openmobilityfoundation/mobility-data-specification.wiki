@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * [James Greenhill](https://github.com/fuziontech), Uber (JUMP)
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
+* [Thibault Castagne](https://github.com/tybaltspark), Vianova
 
 ## Agenda and Minutes
 
