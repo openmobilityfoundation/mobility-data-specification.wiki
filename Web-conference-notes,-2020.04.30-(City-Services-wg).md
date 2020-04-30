@@ -23,6 +23,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
+* [William Henderson](http://github.com/quicklywilliam/), Ride Report
 
 ## Agenda and Minutes
 
