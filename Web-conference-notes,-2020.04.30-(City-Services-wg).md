@@ -25,7 +25,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Mark Maxham](https://github.com/karcass), Ellis & Associates
 * [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
-* [Frederic ROBINET](https://github.com/robinef), Vianova I/O
+* [Neil Goldader](https://github.com/avatarneil), Ellis & Associates
+
 
 ## Agenda and Minutes
 
