@@ -1,4 +1,4 @@
-Web conference notes, 2020.05.07 (Provider Services wg) - **Special Docked Micromobility Session**
+Web conference notes, 2020.05.07 (Provider Services wg) - **Docked Micromobility Session**
 
 * biweekly call at 11am PST / 2pm EST
 * Join Zoom Meeting https://zoom.us/j/627957166
