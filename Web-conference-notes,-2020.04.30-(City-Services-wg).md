@@ -54,7 +54,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
     * Question from Mike McDonald on how to handle increasing fees over time. Specific example to be added as comment for detailed discussion.
     * Concerns from Charles Noling about keeping policies understandable enough for the providers receiving them.
     * Webinar presenting Policy API scheduled on May 19th, to be announced on the mailing lists @Jascha.
-    * Issue to be created in Compliance API on how to link specific events to policies to enable retro-analysis @Henri Bourdeau.
+    * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/489 created on how to link specific events to policies to enable retro-analysis
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/481 Policy rules - order of operation
     * Proposition: prohibit mixing different rule_types in a policy
     * @Neil Goldader to explicit use-cases for multiple rule-type policies.
