@@ -25,7 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 * Michael Schnuerle - Intro Director of Open Source Operations role
 
-* Discuss Working Group Steering Committee structure: 5 contributors (1-2 chairs, 1 maintainer, 1 reviewer, 1-2 contributors), voted in by WG members, charter
+* Discuss Working Group Steering Committee structure: 5 contributors voted in by WGSC members. Fill in membership per the charter.
 
 ### Background/context setting
 
