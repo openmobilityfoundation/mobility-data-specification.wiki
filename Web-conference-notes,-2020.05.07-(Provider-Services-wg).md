@@ -21,6 +21,12 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Agenda
 
+### Announcements
+
+* Michael Schnuerle - Intro Director of Open Source Operations role
+
+* Discuss Working Group Steering Committee structure: 5 contributors (1-2 chairs, 1 maintainer, 1 reviewer, 1-2 contributors), voted in by WG members, charter
+
 ### Background/context setting
 
 * Issue [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) - Docked Bike Share Systems
