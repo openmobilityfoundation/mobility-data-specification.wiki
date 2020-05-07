@@ -28,6 +28,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Kegan Maher](https://github.com/thekaveman) (City of Santa Monica)
 - [Victor Perron](https://github.com/vperron) (Blue Systems)
 - [Matt Davis](https://github.com/jiffyclub) (Populus)
+- [Raja Gangopadhya](https://github.com/rgangopadhya) (Remix)
 
 ## Agenda
 
