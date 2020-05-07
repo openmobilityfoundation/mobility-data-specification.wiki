@@ -20,6 +20,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - Brady Law (Lyft Software Engineering)
 - Heidi Guenin (MobilityData IO)
 - Tim Millet (MobilityData IO)
+- [Jascha Franklin-Hodge](https://github.com/jfh01) (OMF)
 
 ## Agenda
 
