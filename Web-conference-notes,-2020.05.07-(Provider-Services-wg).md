@@ -17,7 +17,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Attendees
 
-*add your name at beginning or end of call*
+- Brady Law (Lyft Software Engineering)
 
 ## Agenda
 
