@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Michael Schnuerle](https://github.com/schnuerle) (OMF)
 - [Bill Dirks](https://github.com/billdirks) (Ride Report)
 - [Kegan Maher](https://github.com/thekaveman) (City of Santa Monica)
+- [Victor Perron](https://github.com/vperron) (Blue Systems)
 
 ## Agenda
 
