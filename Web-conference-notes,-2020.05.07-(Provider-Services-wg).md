@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - [Neil Goldader](https://github.com/avatarneil) (E&A)
 - [Eric Mai](https://github.com/bigideas) (E&A)
 - [Michael Schnuerle](https://github.com/schnuerle) (OMF)
+- [Bill Dirks](https://github.com/billdirks) (Ride Report)
 
 ## Agenda
 
