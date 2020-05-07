@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 - Tim Millet (MobilityData IO)
 - [Jascha Franklin-Hodge](https://github.com/jfh01) (OMF)
 - [Neil Goldader](https://github.com/avatarneil) (E&A)
+- [Eric Mai](https://github.com/bigideas) (E&A)
 
 ## Agenda
 
