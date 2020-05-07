@@ -18,6 +18,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Attendees
 
 - Brady Law (Lyft Software Engineering)
+- Heidi Guenin (MobilityData IO)
+- Tim Millet (MobilityData IO)
 
 ## Agenda
 
