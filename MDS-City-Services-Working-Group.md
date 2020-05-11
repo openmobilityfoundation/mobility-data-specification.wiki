@@ -22,8 +22,10 @@
 `Development versions of mds-audit, mds-policy, and mds-compliance`
 `MDS logging (mds-logger), daily metrics (mds-daily) and Google sheet reporting app for technical compliance.`
 * City Services working group manages the mds-core project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
-* Next release TBD
+* Next release, 0.1, TBD around May/June 2020
     * under development [develop branch](https://github.com/openmobilityfoundation/mds-core)
+    * active PR at [mds-core #249](https://github.com/openmobilityfoundation/mds-core/pull/249)
+    * [Wiki](https://github.com/openmobilityfoundation/mds-core/wiki) will have instructions on how to help
 * Release 0.0.4, publish date of 03 Oct 2019, with unknown 0.0.4 features
     * release notes TBD
     * milestone issues and PRs TBD
