@@ -49,3 +49,4 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * Adding fees in Policy
   * Policy Rates PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/484
   * Addressed issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
+* Presentation on Audit API (time permitting)
