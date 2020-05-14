@@ -27,6 +27,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Neil Goldader](https://github.com/avatarneil), E&A
 * [Bill Dirks](https://github.com/billdirks), Ride Report
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
+* [Mark Maxham](https://github.com/karcass), E&A
 
 ## Agenda and Minutes
 
