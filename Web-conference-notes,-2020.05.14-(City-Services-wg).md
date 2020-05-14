@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
 * [Neil Goldader](https://github.com/avatarneil), E&A
 * [Bill Dirks](https://github.com/billdirks), Ride Report
+* [Michael Durling](https://github.com/drtyh2o), E&A
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * [Mark Maxham](https://github.com/karcass), E&A
 * [Thibault Castagne](https://github.com/tybaltspark), Vianova
