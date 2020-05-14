@@ -33,6 +33,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Eric Mai](https://github.com/bigideas), E&A
 * [Sean Holman](https://github.com/whereissean), E&A
 * [Matt Davis](https://github.com/jiffyclub), Populus
+* [Brooke McKim](https://github.com/brookemckim), Stae
 
 ## Agenda and Minutes
 
