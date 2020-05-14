@@ -38,6 +38,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/485 
   * Definition PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/487 
   * Spec PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/486
+  * Reports proposal by Spin
 * Jurisdiction API
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/491 
   * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/492
