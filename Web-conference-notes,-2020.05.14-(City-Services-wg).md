@@ -30,6 +30,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Mark Maxham](https://github.com/karcass), E&A
 * [Thibault Castagne](https://github.com/tybaltspark), Vianova
 * [Eric Mai](https://github.com/bigideas), E&A
+* [Sean Holman](https://github.com/whereissean), E&A
 
 ## Agenda and Minutes
 
