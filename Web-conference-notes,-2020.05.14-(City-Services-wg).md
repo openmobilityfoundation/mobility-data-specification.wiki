@@ -32,6 +32,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Thibault Castagne](https://github.com/tybaltspark), Vianova
 * [Eric Mai](https://github.com/bigideas), E&A
 * [Sean Holman](https://github.com/whereissean), E&A
+* [Matt Davis](https://github.com/jiffyclub), Populus
 
 ## Agenda and Minutes
 
