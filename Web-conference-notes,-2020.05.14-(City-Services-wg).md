@@ -29,6 +29,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Mike McDonald](https://github.com/mike-mcdonald), Portland Bureau of Transportation
 * [Mark Maxham](https://github.com/karcass), E&A
 * [Thibault Castagne](https://github.com/tybaltspark), Vianova
+* [Eric Mai](https://github.com/bigideas), E&A
 
 ## Agenda and Minutes
 
