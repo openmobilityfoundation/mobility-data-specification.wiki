@@ -34,6 +34,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Sean Holman](https://github.com/whereissean), E&A
 * [Matt Davis](https://github.com/jiffyclub), Populus
 * [Brooke McKim](https://github.com/brookemckim), Stae
+* [Dirk de Kok](https://github.com/dirkdk), Spin
 
 ## Agenda and Minutes
 
