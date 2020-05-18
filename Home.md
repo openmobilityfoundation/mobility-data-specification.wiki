@@ -33,9 +33,9 @@ Always get the latest OMF event information by using the OMF public calendar. No
 
 As of May 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md) for more details.
 
-## `0.4.1`
+## [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
-* 2020/05/15 - [Released](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
+* 2020/05/15 - Released
 * 2019/11/01 - 2019/12/31: Proposals Collected 
 * 2020/12/01 - 2020/02/18: Refinement 
 * 2020/02/27: Final Working Group Call 
@@ -48,6 +48,7 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 
 ## [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
 
+* 2019/10/31 - Released
 * 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
 * 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
 * 2019/10/03: Web conference work session to finalize release
@@ -57,12 +58,13 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 
 ## [`0.3.2`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
 
-* 2019/06/13: Release date 
+* 2019/06/13 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#032)
 * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
 
 ## [`0.3.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1)
 
+* 2019/04/30 - Released
 * 2019/03/20 - 03/26: Proposals collected via GitHub issues and pull requests
 * 2019/03/27 - 04/16: Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
 * 2019/04/18: Web conference work session to finalize release
@@ -75,7 +77,7 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 
 ## [`0.3.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
 
-* 2019/02/15: Release date
+* 2019/02/15 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#030)
 * [27 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/3?closed=1)
 
