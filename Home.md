@@ -29,8 +29,13 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * 2020/06/15: Targeted Release Candidate submission date
 * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
+# Supported MDS Releases
+
+As of May 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md) for more details.
+
 ## `0.4.1`
 
+* 2020/05/15 - [Released](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 * 2019/11/01 - 2019/12/31: Proposals Collected 
 * 2020/12/01 - 2020/02/18: Refinement 
 * 2020/02/27: Final Working Group Call 
@@ -40,10 +45,6 @@ Always get the latest OMF event information by using the OMF public calendar. No
    * Board of Directors review has begun with a vote expected by mid-May.
 * Release Notes TBD
 * [32 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
-
-# Supported MDS Releases
-
-As of February 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/mobility-data-specification/blob/master/ReleaseGuidelines.md) for more details.
 
 ## [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
 
