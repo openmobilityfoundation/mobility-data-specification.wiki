@@ -22,6 +22,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Bill Dirks](https://github.com/billdirks), Ride Report 
 * [Michael Durling](https://github.com/drtyh2o), E&A 
 * [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation 
+* [Dirk de Kok](https://github.com/dirkdk), Spin 
 
 *add your name at beginning or end of call*
 
