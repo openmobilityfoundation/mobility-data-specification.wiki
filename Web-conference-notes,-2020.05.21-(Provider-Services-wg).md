@@ -23,12 +23,13 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ### Provider Services Working Group Updates
 
-* Charter
-* Steering Committee
+* [Current Charter](https://docs.google.com/document/d/1CyY-gonOoaRIOrT4nhWM36pdBa7nghlLAikQXuHqQmc/edit?usp=sharing)
+  * OMF will be creating Steering Committee mentioned in part 7
+  * OMF writing up roles and descriptions/responsibilities
 
 ### Discussion
 
-* Agency/Provider reconciliation
+* Agency/Provider API Reconciliation - Mark Maxham - PR ready Monday, [Webinar May 27](https://calendar.google.com/event?action=TEMPLATE&tmeid=M3V2NW9iOGp1M2Zwc2hpM2UxODh2a2FlbHMgb3Blbm1vYmlsaXR5Zm91bmRhdGlvbi5vcmdfZzZnc2FjY2p2aWpubWxoaWdmcGowMW5ncDBAZw&tmsrc=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com)
 * Clarify meaning of "elsewhere"
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/471
 * Policy-Driven Trip Events
