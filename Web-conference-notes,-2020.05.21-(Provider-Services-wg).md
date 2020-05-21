@@ -29,8 +29,11 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ### Discussion
 
-* Agency/Provider API Reconciliation - Mark Maxham - PR ready Monday, [Webinar May 27](https://calendar.google.com/event?action=TEMPLATE&tmeid=M3V2NW9iOGp1M2Zwc2hpM2UxODh2a2FlbHMgb3Blbm1vYmlsaXR5Zm91bmRhdGlvbi5vcmdfZzZnc2FjY2p2aWpubWxoaWdmcGowMW5ncDBAZw&tmsrc=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com)
 * Release of 0.4.1 and impact, and scope and timing of 1.0.0.
+* Agency/Provider API Reconciliation - Mark Maxham - PR ready Monday, [Webinar May 27](https://calendar.google.com/event?action=TEMPLATE&tmeid=M3V2NW9iOGp1M2Zwc2hpM2UxODh2a2FlbHMgb3Blbm1vYmlsaXR5Zm91bmRhdGlvbi5vcmdfZzZnc2FjY2p2aWpubWxoaWdmcGowMW5ncDBAZw&tmsrc=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com)
+  * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
+  * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
+  * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
 * Clarify meaning of "elsewhere"
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/471
 * Policy-Driven Trip Events
