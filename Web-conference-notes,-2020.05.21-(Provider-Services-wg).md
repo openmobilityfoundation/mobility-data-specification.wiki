@@ -18,8 +18,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Attendees
 
 * [Kegan Maher](https://github.com/thekaveman), City of Santa Monica
-*Sharada Strasmore, DDOT
-* [Bill Dirks]https://github.com/billdirks), Ride Report 
+* Sharada Strasmore, DDOT
+* [Bill Dirks](https://github.com/billdirks), Ride Report 
 
 *add your name at beginning or end of call*
 
