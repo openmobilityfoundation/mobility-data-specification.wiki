@@ -42,6 +42,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 * Board vote on 0.4.1 
 * Michael Schnuerle - Intro Director of Open Source Operations role
+  * Email to be sent on the google groups to explain the role of the head of open source and working group structure.
 * Discuss Working Group Steering Committee structure: 5 contributors voted in by WGSC members. Fill in membership per the charter.
 
 ## Issues and PR selected for discussion
@@ -49,11 +50,11 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/485 
   * Definition PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/487 
   * Spec PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/486
-  * Reports proposal by Spin
-* Jurisdiction API
+  * See detailed notes in the [corresponding issue comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485#issuecomment-632651276)
+* Jurisdiction API -> pushed to next meeting
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/491 
   * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/492
-* Adding fees in Policy
+* Adding fees in Policy -> pushed to next meeting
   * Policy Rates PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/484
   * Addressed issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
-* Presentation on Audit API (time permitting)
+* Presentation on Audit API (time permitting) -> pushed to next meeting
