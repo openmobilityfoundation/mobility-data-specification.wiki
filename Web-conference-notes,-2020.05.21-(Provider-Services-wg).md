@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Neil Goldader](https://github.com/avatarneil), E&A
 * [Michael Schnuerle](https://github.com/schnuerle), OMF
 * [Mark Maxham](https://github.com/karcass), E&A
+* [Matt Davis](https://github.com/jiffyclub), Populus
 
 *add your name at beginning or end of call*
 
