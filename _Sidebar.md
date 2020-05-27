@@ -3,6 +3,7 @@
 [Understanding MDS APIs](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Understanding-MDS-APIs)
 
 1.0.0 Release Planning Meetings
+* [Web conference notes, 2020.05.27 (City Services wg)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.27-(City-Services-wg))
 * [Web conference notes, 2020.05.21 (Provider Services wg)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.21-(Provider-Services-wg))
 * [Web conference notes, 2020.05.14 (City Services wg)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.14-(City-Services-wg))
 * [Web conference notes, 2020.05.07 (Provider Services wg) - Docked Micromobility Session](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.07-(Provider-Services-wg))
