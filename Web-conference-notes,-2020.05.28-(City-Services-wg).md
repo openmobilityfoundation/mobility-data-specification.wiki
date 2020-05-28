@@ -29,6 +29,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Dirk de Kok](https://github.com/dirkdk) Spin
 * [Sean Holman](https://github.com/whereissean), Ellis & Associates
 * [Michael Durling](https://github.com/drtyh2o), Ellis & Associates
+* [Brooke McKim](https://github.com/brookemckim), Stae
 
 ## Agenda and Minutes
 
