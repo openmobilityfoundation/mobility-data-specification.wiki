@@ -36,11 +36,26 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 ## Issues and PR selected for discussion
 * Provider / Agency reconciliation: follow-up after the 2020-05-27 webinar
   * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/506
+  * Unresolved discussions:
+    * unregistered vs non_operational naming
+    * on_trip vs in_trip vs trip naming
+    * Please add a comment to the PR on how you feel about those names
 * Jurisdiction API
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/491 
   * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/492
+  * Link to slides presented by Biran: to be added
+  * Questions: 
+    * Why is there a put and post in the spec, since the consumer of the API, providers, would not use them?
+    * Why create a separate API and not use the Geography API? Why not include jurisdiction as an endpoint into policy?
+  * Next steps: cover the use cases for the API to answer those questions @E&A & @Blue.
 * Audit API https://github.com/openmobilityfoundation/mobility-data-specification/pull/483
-* Adding fees in Policy
+  * Link to slides presented by Eric mai: https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing
+  * Questions: 
+    * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
+    * Should it live in a separate repo?
+* Adding fees in Policy -> Pushed to next meeting.
   * Policy Rates PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/484
   * Addressed issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
-* Make routes optional in Provider/trips endpoint https://github.com/openmobilityfoundation/mobility-data-specification/pull/504
+* Make routes optional in Provider/trips endpoint -> pushed to next meeting
+  * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/504
+* MDS repository organisation: the repository would benefit from a document providing a general view of the purpose of each part and API, and how they each interact with each other -> @mds-ops working group.
