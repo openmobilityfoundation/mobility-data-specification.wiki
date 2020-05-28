@@ -30,6 +30,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 
 ## Issues and PR selected for discussion
 * Provider / Agency reconciliation: follow-up after the 2020-05-27 webinar
+  * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/506
 * Jurisdiction API
   * Issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/491 
   * PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/492
