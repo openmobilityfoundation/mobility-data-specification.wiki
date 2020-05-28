@@ -25,6 +25,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
 * [Eric Mai](https://github.com/bigideas), Ellis & Associates
+* [Bill Dirks](https://github.com/billdirks), Ride Report
 
 ## Agenda and Minutes
 
