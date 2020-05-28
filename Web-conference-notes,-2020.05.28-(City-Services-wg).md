@@ -24,6 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 * [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 * [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
+* [Eric Mai](https://github.com/bigideas), Ellis & Associates
 
 ## Agenda and Minutes
 
