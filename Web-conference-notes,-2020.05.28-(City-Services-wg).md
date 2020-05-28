@@ -26,6 +26,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * [Michael Schnuerle](https://github.com/schnuerle), Open Mobility Foundation
 * [Eric Mai](https://github.com/bigideas), Ellis & Associates
 * [Bill Dirks](https://github.com/billdirks), Ride Report
+* [Dirk de Kok] (https://github.com/dirkdk) Spin
 
 ## Agenda and Minutes
 
