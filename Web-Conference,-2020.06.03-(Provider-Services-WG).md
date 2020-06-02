@@ -1,0 +1,45 @@
+### Web Conference, 2020.06.03 (Provider Services WG)
+
+* Every other week call at 11am PT / 2pm ET
+
+### Conference Call Info
+
+https://zoom.us/j/627957166
+
+Meeting ID: 627 957 166
+
+One tap mobile:
+
+- +16699006833,,627957166# US (San Jose)
+- +19294362866,,627957166# US (New York)
+
+Dial by your location:
+
+- +1 669 900 6833 US (San Jose)
+- +1 929 436 2866 US (New York)
+
+Find your local number: https://zoom.us/u/aeJWJsuC2b
+
+## **Attendees**
+_Add your own name, link, and organization during call_
+
+- [Michael Schnuerle](https://github.com/schnuerle/), OMF
+- [First and Last Name](https://github.com/USERNAME/), Organization
+- ...
+
+## **Agenda**
+
+- **Reconciliation Naming Options**
+  - Opinions on the two open naming questions in the Reconciliation / ensure everyone has [seen the #506 PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+- **Docked**
+  - See if we can decide on a direction for [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) for 1.0.
+  - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
+  - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
+- **Optional API Fields**
+  - Discussion of ideas around optional (geolocation) info and [proposal for dynamic field exclusion #507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507).
+
+## **Minutes**
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action
+
+- Item 1
+- ...
