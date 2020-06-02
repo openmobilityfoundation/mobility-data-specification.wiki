@@ -31,6 +31,7 @@ _Add your own name, link, and organization during call_
 
 - **Reconciliation Naming Options**
   - Opinions on the two open naming questions in the Reconciliation / ensure everyone has [seen the #506 PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+  - on_trip (vs trip) and non_operational (vs unavialable) are the concensus
 - **Docked**
   - See if we can decide on a direction for [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) for 1.0.
   - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
