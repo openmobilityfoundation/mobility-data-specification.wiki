@@ -38,6 +38,7 @@ _Add your own name, link, and organization during call_
   - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
 - **Optional API Fields**
   - Discussion of ideas around optional (geolocation) info and [proposal for dynamic field exclusion #507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507).
+- **Release 1.0.0 timing and feature inclusion**
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
