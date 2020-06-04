@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
+- [Heidi Guenin](https://github.com/heidiguenin), MobilityData
 - [First and Last Name](https://github.com/USERNAME/), Organization
 - ...
 
