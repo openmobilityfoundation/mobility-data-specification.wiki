@@ -1,6 +1,6 @@
 # MDS Provider Services wg is ...
 * responsible for the Provider APIs
-* Chair [Kegan Maher](https://github.com/thekaveman), City of Santa Monica 
+* Interim Chair [Michael Schnuerle](https://github.com/schnuerle), OMF
 * occurring every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
 * Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
 
