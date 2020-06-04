@@ -29,6 +29,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Josée Sabourin](https://github.com/josee-sabourin), MobilityData
 - [Michael Durling](https://github.com/drtyh2o), E&A
+- [Neil Goldader](https://github.com/avatarneil), E&A
 - [First and Last Name](https://github.com/USERNAME/), Organization
 - ...
 
