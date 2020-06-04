@@ -24,7 +24,7 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
-- [Bill Dirks](https://github.com/billdirks/), RideReport
+- [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [First and Last Name](https://github.com/USERNAME/), Organization
 - ...
 
