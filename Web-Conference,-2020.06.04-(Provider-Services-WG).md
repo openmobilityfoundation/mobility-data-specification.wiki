@@ -39,6 +39,18 @@ _Add your own name, link, and organization during call_
 - **Optional API Fields**
   - Discussion of ideas around optional (geolocation) info and [proposal for dynamic field exclusion #507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507).
 - **Release 1.0.0 timing and feature inclusion**
+  - Move from June 15 to June 29
+  - Proposed for 1.0.0
+    - API Reconciliation
+    - Docked/Stops but w/o stops history - marked as beta
+    - Policy: Fees
+    - Minor Updates: providers.csv, documentation, external links
+  - Proposed for next release (1.1.0) after discussions
+    - Metrics/Reports API
+    - Jurisdiction
+    - Audit 
+    - Docked/Stops history
+    - Field Exclusion through API spec
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
