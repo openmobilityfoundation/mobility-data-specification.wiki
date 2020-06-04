@@ -27,6 +27,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [Heidi Guenin](https://github.com/heidiguenin), MobilityData
 - [Kegan Maher](https://github.com/thekaveman)
+- [Josée Sabourin](https://github.com/josee-sabourin), MobilityData
 - [First and Last Name](https://github.com/USERNAME/), Organization
 - ...
 
