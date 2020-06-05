@@ -62,5 +62,26 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
 
-- Item 1
-- ...
+Audit
+- would like to get it in 1.0.0.  In production in LA as it is now in the PR
+- E&A will clean up the PR to get it ready
+Reconciliation
+- Max making updates, the marking it not draft after agreed name (on_trip, non_operational) changes made
+- Max clarify state machine docs w/ regards to phantom states and transient events.
+- #509 - state machine updates
+- Sharada DC - emergencies, need something for this and weather events, etc. service_closure and service_resume could work.
+- PRs need to be linked
+Docked
+- GBFS alignment is agreed upon where possible
+- #508 mention vehicles endpoint
+- link to guidance doc
+- authenticated GBFS not likely in short term
+- What's left in PR #427?  OMF to leave comments and summarize.
+- If it's defined enough to use it can be beta, otherwise push to next release (no alpha states)
+Policy: Fees
+- OMF in Github summarize and everyone comment
+Exclude fields
+- Dirk points out it breaks pre-calculated data, comment in Github
+- Would make schemas hard to validate
+- Maybe if only trips is optional that could work since that is just double the pre-calculated data
+- William maybe Policy API could be used as cities/providers agree on list of fields to provide?
