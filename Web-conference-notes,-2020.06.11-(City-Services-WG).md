@@ -1,0 +1,70 @@
+### Web Conference, 2020.06.11 (City Services WG)
+
+* Every other week call at 9am PT / 12pm ET
+
+### Conference Call Info
+
+https://zoom.us/j/671331832
+
+Meeting ID: 671 331 832
+
+One tap mobile:
+
+- +16699006833,,671331832# US (San Jose)
+- +19294362866,,671331832# US (New York)
+
+Dial by your location:
+
+- +1 669 900 6833 US (San Jose)
+- +1 929 436 2866 US (New York)
+
+Find your local number: https://zoom.us/u/aeJWJsuC2b
+
+## **Attendees**
+_Add your own name, link, and organization during call_
+
+- [Henri Bourdeau](https://github.com/retzoh), Blue Systems
+- [Michael Schnuerle](https://github.com/schnuerle/), OMF
+- ...
+
+## **Agenda**
+
+- **Reconciliation Naming Options**
+  - [#506 PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+  - Consensus reached: on_trip (vs trip) and non_operational (vs unavailable)
+  - Final PR in progress
+
+* **Adding fees in Policy**
+  * Policy Rates PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/484
+  * Addressed issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
+
+* **Audit API** https://github.com/openmobilityfoundation/mobility-data-specification/pull/483
+  * [Link to slides](https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing)
+  * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
+  * Should it live in a separate repo?
+  * Could it be separated from core?
+
+- **Docked**
+  - Inclusion of [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) stops - w/o history for 1.0 and marked as beta.
+  - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
+  - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
+
+- **Release 1.0.0 timing and feature inclusion**
+  - Move from June 15 to June 29
+  - Proposed for 1.0.0
+    - API Reconciliation PR #[506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+    - Docked/Stops but w/o stops history - mark as beta - PRs #[411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) #[417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
+    - Policy: Fees PR #[484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
+    - Audit API PR #[483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
+    - [Minor Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+label%3A%22Minor+Update%22): providers.csv, documentation, external links
+    - Some other items marked for 1.0.0 currently
+  - Proposed for next release (1.1.0) after discussions
+    - Metrics/Reports API PRs [#487 #486](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+metric+)
+    - Jurisdiction #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
+    - Docked/Stops history
+    - Field Exclusion through API spec Issue #[507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507)
+
+## **Minutes**
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action
+
+- ...
