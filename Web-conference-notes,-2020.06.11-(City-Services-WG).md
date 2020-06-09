@@ -53,16 +53,16 @@ _Add your own name, link, and organization during call_
   - Move from June 15 to June 29
   - Proposed for 1.0.0
     - API Reconciliation PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
-    - Docked/Stops but w/o stops history - mark as beta - PRs #[411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) [#417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
+    - Docked/Stops but w/o stops history - mark as beta - PRs [#411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) [#417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
     - Policy: Fees PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
     - Audit API PR [#483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
     - [Minor Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+label%3A%22Minor+Update%22): providers.csv, documentation, external links
     - Some other items marked for 1.0.0 currently
   - Proposed for next release (1.1.0) after discussions
     - Metrics/Reports API PRs [#487 #486](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+metric+)
-    - Jurisdiction #[492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
+    - Jurisdiction [#492](https://github.com/openmobilityfoundation/mobility-data-specification/pull/492)
     - Docked/Stops history
-    - Field Exclusion through API spec Issue #[507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507)
+    - Field Exclusion through API spec Issue [#507](https://github.com/openmobilityfoundation/mobility-data-specification/issues/507)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
