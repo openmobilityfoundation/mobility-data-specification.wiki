@@ -39,7 +39,7 @@ _Add your own name, link, and organization during call_
 * **Audit API** - PR [#483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
   * [Link to slides](https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing)
   * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
-  * Should it live in a separate repo?
+  * Should it live in a separate repo? (e.g. part of mds-compliance-mobile)
   * Could it be separated from core?
 
 - **Docked** - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
