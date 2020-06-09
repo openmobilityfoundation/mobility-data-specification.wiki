@@ -29,24 +29,21 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-- **Reconciliation Naming Options**
-  - PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+- **Reconciliation Naming Options** - PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
   - Consensus reached: on_trip (vs trip) and non_operational (vs unavailable)
   - Final PR in progress
 
-* **Adding fees in Policy**
-  * Policy Rates PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
+* **Adding fees in Policy** - PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
   * Addressed issue [#472](https://github.com/openmobilityfoundation/mobility-data-specification/issues/472)
 
-* **Audit API** PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
+* **Audit API** - PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
   * [Link to slides](https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing)
   * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
   * Should it live in a separate repo?
   * Could it be separated from core?
 
-- **Docked**
+- **Docked** - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
   - Inclusion of [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) stops - w/o history for 1.0 and marked as beta.
-  - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
   - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
 
 - **Release 1.0.0 timing and feature inclusion**
