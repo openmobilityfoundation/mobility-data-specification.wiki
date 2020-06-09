@@ -30,15 +30,15 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 - **Reconciliation Naming Options**
-  - [#506 PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+  - PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
   - Consensus reached: on_trip (vs trip) and non_operational (vs unavailable)
   - Final PR in progress
 
 * **Adding fees in Policy**
-  * Policy Rates PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/484
-  * Addressed issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/472
+  * Policy Rates PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
+  * Addressed issue [#472](https://github.com/openmobilityfoundation/mobility-data-specification/issues/472)
 
-* **Audit API** https://github.com/openmobilityfoundation/mobility-data-specification/pull/483
+* **Audit API** PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
   * [Link to slides](https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing)
   * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
   * Should it live in a separate repo?
@@ -52,10 +52,10 @@ _Add your own name, link, and organization during call_
 - **Release 1.0.0 timing and feature inclusion**
   - Move from June 15 to June 29
   - Proposed for 1.0.0
-    - API Reconciliation PR #[506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
-    - Docked/Stops but w/o stops history - mark as beta - PRs #[411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) #[417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
-    - Policy: Fees PR #[484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
-    - Audit API PR #[483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
+    - API Reconciliation PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
+    - Docked/Stops but w/o stops history - mark as beta - PRs #[411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) [#417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
+    - Policy: Fees PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
+    - Audit API PR [#483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
     - [Minor Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+label%3A%22Minor+Update%22): providers.csv, documentation, external links
     - Some other items marked for 1.0.0 currently
   - Proposed for next release (1.1.0) after discussions
