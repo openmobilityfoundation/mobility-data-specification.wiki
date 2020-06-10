@@ -51,7 +51,7 @@ _Add your own name, link, and organization during call_
   - Move from June 15 to June 29
   - Proposed for 1.0.0
     - API Reconciliation PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
-    - Docked/Stops but w/o stops history - mark as beta - PRs [#411](https://github.com/openmobilityfoundation/mobility-data-specification/pull/411) [#417](https://github.com/openmobilityfoundation/mobility-data-specification/pull/417)
+    - Docked/Stops but w/o stops history - mark as beta - Active PRs [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427) [#430](https://github.com/openmobilityfoundation/mobility-data-specification/pull/430) [#442](https://github.com/openmobilityfoundation/mobility-data-specification/pull/442) [#441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
     - Policy: Fees PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
     - Audit API PR [#483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
     - [Minor Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+label%3A%22Minor+Update%22): providers.csv, documentation, external links
