@@ -49,6 +49,7 @@ _Add your own name, link, and organization during call_
   - Related PRs [#430](https://github.com/openmobilityfoundation/mobility-data-specification/pull/430) [#442](https://github.com/openmobilityfoundation/mobility-data-specification/pull/442) [#441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
 
 - **Release 1.0.0 timing and feature inclusion**
+  - [Draft notes PR here](https://github.com/openmobilityfoundation/mobility-data-specification/blob/f8f7fbf1338755b822e803aa64aacd8754242f7f/ReleaseNotes.md#100)
   - Move from June 15 to June 29
   - Proposed for 1.0.0
     - API Reconciliation PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
