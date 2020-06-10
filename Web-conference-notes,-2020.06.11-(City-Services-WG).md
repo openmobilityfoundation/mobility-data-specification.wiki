@@ -46,6 +46,7 @@ _Add your own name, link, and organization during call_
 - **Docked** - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
   - Inclusion of [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) stops - w/o history for 1.0 and marked as beta.
   - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
+  - Related PRs [#430](https://github.com/openmobilityfoundation/mobility-data-specification/pull/430) [#442](https://github.com/openmobilityfoundation/mobility-data-specification/pull/442) [#441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
 
 - **Release 1.0.0 timing and feature inclusion**
   - Move from June 15 to June 29
