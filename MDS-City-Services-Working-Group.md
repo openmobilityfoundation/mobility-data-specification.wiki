@@ -5,9 +5,9 @@
 * occurring every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
 * Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
 
-# Past Meeting Notes
+# Meeting Notes
 
-1.0.0 Release Planning Meetings
+## 1.0.0 Release Planning Meetings
 * [Web conference, 2020.06.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.06.11-(City-Services-WG))
 * [Web conference, 2020.05.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.28-(City-Services-wg))
 * [Web conference, 2020.05.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.14-(City-Services-wg))
@@ -15,7 +15,7 @@
 * [Web conference, 2020.04.16](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.16-(City-Services-wg))
 * [Web conference, 2020.04.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.02-(City-Services-wg))
 
-0.4.1 Release Planning Meetings
+## 0.4.1 Release Planning Meetings
 * [Web conference, 2020.03.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.03.05-(City-Services-WG))
 * [Web conference, 2020.02.20](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.20-(City-Services-WG))
 * [Web conference, 2020.02.06](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.06-(City-Services-WG))
