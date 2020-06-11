@@ -26,7 +26,7 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 * 2020/04/13 - 2020/05/22: Refinement 
 * 2020/05/25 - 2020/06/05: Final Working Group discussions 
-* 2020/06/15: Targeted Release Candidate submission date
+* 2020/06/29: Targeted Release Candidate submission date
 * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
 # Supported MDS Releases
