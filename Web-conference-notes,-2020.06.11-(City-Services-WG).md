@@ -57,6 +57,7 @@ _Add your own name, link, and organization during call_
 
 * **Policy: Address unknowns related to change management** - Issue [#517](https://github.com/openmobilityfoundation/mobility-data-specification/issues/517)
   * Discuss issue, identify next steps to develop a potential proposal
+  * Give feedback on issue, likely for 1.1.0
 
 - **Release 1.0.0 timing and feature inclusion**
   - [Draft notes PR here](https://github.com/openmobilityfoundation/mobility-data-specification/blob/f8f7fbf1338755b822e803aa64aacd8754242f7f/ReleaseNotes.md#100)
