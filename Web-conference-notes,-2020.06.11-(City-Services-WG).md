@@ -43,7 +43,7 @@ _Add your own name, link, and organization during call_
   * Should it live in a separate repo? (e.g. part of mds-compliance-mobile)
   * Could it be separated from core?
 
-* ** Policy: Address unknowns related to change management ** - Issue [#517](https://github.com/openmobilityfoundation/mobility-data-specification/issues/517)
+* **Policy: Address unknowns related to change management** - Issue [#517](https://github.com/openmobilityfoundation/mobility-data-specification/issues/517)
   * Discuss issue, identify next steps to develop a potential proposal
 
 - **Docked** - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
