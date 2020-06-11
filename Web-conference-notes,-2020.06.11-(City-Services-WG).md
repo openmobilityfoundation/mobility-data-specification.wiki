@@ -30,6 +30,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](http://github.com/billdirks/), Ride Report
 - [Eric Mai](http://github.com/bigideas/), E&A
 - [John Ellis](http://github.com/thecorconian/), E&A
+- [Michael Durling](https://github.com/drtyh2o), E&A
 - ...
 
 ## **Agenda**
