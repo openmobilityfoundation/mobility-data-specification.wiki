@@ -1,4 +1,4 @@
-# Subscribe to the mds-announce mailing list
+# Subscribe to the Announcement Mailing List
 * Always stay informed to what is happening in the OMF community
 * [mds-announce@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce).
 
