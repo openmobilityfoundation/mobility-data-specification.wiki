@@ -32,7 +32,7 @@ _Add your own name, link, and organization during call_
 - [John Ellis](http://github.com/thecorconian/), E&A
 - [Michael Durling](https://github.com/drtyh2o), E&A
 - [Jane Huang](https://github.com/janedotx), E&A
-- [Thibault Castagne] (https://github.com/tybaltspark), Vianova
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - ...
 
 ## **Agenda**
