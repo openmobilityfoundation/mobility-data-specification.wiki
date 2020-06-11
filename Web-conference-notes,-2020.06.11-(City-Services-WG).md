@@ -60,7 +60,7 @@ _Add your own name, link, and organization during call_
   * Give feedback on issue, likely for 1.1.0
 
 - **Release 1.0.0 timing and feature inclusion**
-  - [Draft notes PR here](https://github.com/openmobilityfoundation/mobility-data-specification/blob/f8f7fbf1338755b822e803aa64aacd8754242f7f/ReleaseNotes.md#100)
+  - [Draft notes via PR here](https://github.com/openmobilityfoundation/mobility-data-specification/pull/516/files?short_path=5e601b5#diff-5e601b5070ec55264211202a7cf0dacd)
   - Move from June 15 to June 29
   - Proposed for 1.0.0
     - API Reconciliation PR [#506](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506)
