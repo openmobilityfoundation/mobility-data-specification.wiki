@@ -33,15 +33,17 @@ _Add your own name, link, and organization during call_
   - Consensus reached: on_trip (vs trip) and non_operational (vs unavailable)
   - Final PR in progress
 
-* **Adding fees in Policy** - PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
+* **Policy: Adding Rates** - PR [#484](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484)
   * Addressed issue [#472](https://github.com/openmobilityfoundation/mobility-data-specification/issues/472)
+  * Propose that it is ready to go for 1.0.0 with minor changes
+  * William at Ride Report can be spokesperson
+  * Mike McDonald from Portland said it was close to what the city could use
 
 * **Audit API** - PR [#483](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
   * [Link to slides](https://docs.google.com/presentation/d/1niNxKNdVXPw9AtdPUEUGfCd35qBI7uq2Bk5FS4m2J3Y/edit?usp=sharing)
   * Is this duplicative of [#326](https://github.com/openmobilityfoundation/mobility-data-specification/issues/326)?
   * Why add it to MDS? This moves away from the core MDS role about Provider-Agency communication.
   * Should it live in a separate repo? (e.g. part of mds-compliance-mobile)
-  * Could it be separated from core?
 - **Docked** - PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427)
   - Inclusion of [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) stops - w/o history for 1.0 and marked as beta.
   - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
@@ -49,9 +51,9 @@ _Add your own name, link, and organization during call_
   - Open Questions:
     - How much information to return about vehicles at the Stop? A few options proposed so far:
       - Returning a list of Vehicles (with same type of information that would be contained in a `/vehicles` response payload)
-      - Returning a list of `vehicle_ids` which contain UUID pointers to vehicle entries you can fetch from the `/vehicles` endpoint.
-    - `lat/lng` vs GeoJSON Feature
-    - Keep the Provider and Agency PRs separate, or consolidate into one with shared data definitions as much as possible?
+      - Returning a list of `vehicle_ids` which contain UUID pointers to vehicle entries you can fetch from the `/vehicles` endpoint. (recommend this to avoid duplication)
+    - `lat/lng` vs GeoJSON Feature (lean towards feature to accommodate large areas). Define buffer to account for GPS inaccuracy?
+    - Keep the Provider and Agency PRs separate, or consolidate into one with shared data definitions as much as possible? (recommend consolidation)
 
 * **Policy: Address unknowns related to change management** - Issue [#517](https://github.com/openmobilityfoundation/mobility-data-specification/issues/517)
   * Discuss issue, identify next steps to develop a potential proposal
