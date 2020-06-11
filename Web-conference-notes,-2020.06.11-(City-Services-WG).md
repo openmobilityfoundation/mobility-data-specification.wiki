@@ -28,6 +28,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [William Henderson](http://github.com/quicklywilliam/), Ride Report
 - [Bill Dirks](http://github.com/billdirks/), Ride Report
+- [Jascha Franklin-Hodge](http://github.com/jfh01/), OMF
 - ...
 
 ## **Agenda**
