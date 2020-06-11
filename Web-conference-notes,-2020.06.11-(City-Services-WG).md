@@ -46,6 +46,12 @@ _Add your own name, link, and organization during call_
   - Inclusion of [docked micromobility](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+docked) stops - w/o history for 1.0 and marked as beta.
   - Issues [#374](https://github.com/openmobilityfoundation/mobility-data-specification/issues/374) [#427](https://github.com/openmobilityfoundation/mobility-data-specification/issues/428) [#438](https://github.com/openmobilityfoundation/mobility-data-specification/issues/438) 
   - Related PRs [#430](https://github.com/openmobilityfoundation/mobility-data-specification/pull/430) [#442](https://github.com/openmobilityfoundation/mobility-data-specification/pull/442) [#441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
+  - Open Questions:
+    - How much information to return about vehicles at the Stop? A few options proposed so far:
+      - Returning a list of Vehicles (with same type of information that would be contained in a `/vehicles` response payload)
+      - Returning a list of `vehicle_ids` which contain UUID pointers to vehicle entries you can fetch from the `/vehicles` endpoint.
+    - `lat/lng` vs GeoJSON Feature
+    - Keep the Provider and Agency PRs separate, or consolidate into one with shared data definitions as much as possible?
 
 * **Policy: Address unknowns related to change management** - Issue [#517](https://github.com/openmobilityfoundation/mobility-data-specification/issues/517)
   * Discuss issue, identify next steps to develop a potential proposal
