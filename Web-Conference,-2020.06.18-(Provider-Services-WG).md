@@ -32,6 +32,9 @@ _Add your own name, link, and organization during call_
 - Docked/Stops merged PR [#427](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427) - mark as beta 
 - [Release notes draft for 1.0.0](https://github.com/schnuerle/mobility-data-specification/blob/ms-releasenotes-1.0.0/ReleaseNotes.md)
 - Audit [moved to new repo](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483#issuecomment-644251262), will have releases matching main repo.
+- Consider removing OPTIONS version negotiation Issue [#510](https://github.com/openmobilityfoundation/mobility-data-specification/issues/510)
+- JSON Schemas for Reconciliation
+- "other" vehicle_type Issue [#518](https://github.com/openmobilityfoundation/mobility-data-specification/issues/518)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
