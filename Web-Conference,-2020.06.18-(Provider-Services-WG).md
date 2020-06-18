@@ -30,6 +30,7 @@ _Add your own name, link, and organization during call_
 - [Joanathan McIntosh](https://github.com/joanathan/), E&A
 - [Dirk de Kok](https://github.com/dirkdk), Spin
 - [Michael Durling](https://github.com/drtyh2o), E&A
+- [Brian Ellin](https://github.com/brianellin), Ride Report
 - ...
 
 ## **Agenda**
