@@ -28,6 +28,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil/), E&A
 - [Kegan Maher](https://github.com/thekaveman)
 - [Joanathan McIntosh](https://github.com/joanathan/), E&A
+- [Dirk de Kok](https://github.com/dirkdk), Spin
 - ...
 
 ## **Agenda**
