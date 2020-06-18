@@ -31,7 +31,7 @@ _Add your own name, link, and organization during call_
 - [Dirk de Kok](https://github.com/dirkdk), Spin
 - [Michael Durling](https://github.com/drtyh2o), E&A
 - [Brian Ellin](https://github.com/brianellin), Ride Report
-- ...
+- Jascha Franklin-Hodge
 
 ## **Agenda**
 
@@ -49,4 +49,9 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
 
-- ...
+- Docked Stops - [array of vehicle IDs, stops options, examples needed, stops/spots wording, use /vehicles time, use GBFS statuses]()
+- Reconciliation - [merge to dev soon, data migration guidance, state machine diagram, JSON schema]()
+- Vehicle Type other - [agreed to add]()
+- Remove Options version negotiation - [agreed to remove]()
+- Audit - [noted that it will be moved to own repo]()
+- Policy rates - [check in on City Services call](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484#issuecomment-642818608)
