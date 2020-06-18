@@ -26,6 +26,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [Neil Goldader](https://github.com/avatarneil/), E&A
+- [Kegan Maher](https://github.com/thekaveman)
 - ...
 
 ## **Agenda**
