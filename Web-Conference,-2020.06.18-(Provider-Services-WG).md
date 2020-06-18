@@ -49,9 +49,9 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
 
-- Docked Stops - [array of vehicle IDs, stops options, examples needed, stops/spots wording, use /vehicles time, use GBFS statuses]()
-- Reconciliation - [merge to dev soon, data migration guidance, state machine diagram, JSON schema]()
-- Vehicle Type other - [agreed to add]()
-- Remove Options version negotiation - [agreed to remove]()
-- Audit - [noted that it will be moved to own repo]()
+- Docked Stops - [array of vehicle IDs, stops options, examples needed, stops/spots wording, use /vehicles time, use GBFS statuses](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-646242472)
+- Reconciliation - [merge to dev soon, data migration guidance, state machine diagram, JSON schema](https://github.com/openmobilityfoundation/mobility-data-specification/pull/506#issuecomment-646257728)
+- Vehicle Type other - [agreed to add](https://github.com/openmobilityfoundation/mobility-data-specification/issues/518#issuecomment-646257909)
+- Remove Options version negotiation - [agreed to remove](https://github.com/openmobilityfoundation/mobility-data-specification/issues/510#issuecomment-646253672)
+- Audit - [noted that it will be moved to own repo](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483#issuecomment-644251262)
 - Policy rates - [check in on City Services call](https://github.com/openmobilityfoundation/mobility-data-specification/pull/484#issuecomment-642818608)
