@@ -44,6 +44,7 @@ _Add your own name, link, and organization during call_
   * State Machine diagram
   * Example data migrations
 - "other" vehicle_type Issue [#518](https://github.com/openmobilityfoundation/mobility-data-specification/issues/518)
+- Check in on https://github.com/openmobilityfoundation/mobility-data-specification/pull/484#issuecomment-642818608
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
