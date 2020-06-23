@@ -26,7 +26,10 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/4a4c89199488f589ce87732c3eca0f9b95ad85d2/ReleaseNotes.md#100)
 * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
-Timeline
+**Timeline**
+* TBD August: Released
+* TBD July/August: Board Review and Approval
+* TBD July: Technology Council Review
 * 2020/05/01 - 2020/06/29: Release Finalized 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 * 2020/04/13 - 2020/05/22: Refinement 
