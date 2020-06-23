@@ -27,15 +27,14 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * [milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
 **Timeline**
-* TBD August: Released
+* TBD August: Official Release
 * TBD July/August: Board Review and Approval
 * TBD July: Technology Council Review
-* 2020/05/01 - 2020/06/29: Release Finalized 
-* 2020/03/23 - 2020/04/10: Proposals Collected 
-* 2020/04/13 - 2020/05/22: Refinement 
-* 2020/05/25 - 2020/06/05: Final Working Group discussions 
 * 2020/06/29: Targeted Release Candidate submission date
-
+* 2020/06/15 - 2020/06/29: Release Finalized 
+* 2020/05/25 - 2020/06/15: Final Working Group discussions 
+* 2020/04/13 - 2020/05/22: Refinement 
+* 2020/03/23 - 2020/04/10: Proposals Collected 
 
 # Supported MDS Releases
 
