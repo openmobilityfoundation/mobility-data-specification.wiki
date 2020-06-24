@@ -52,4 +52,4 @@
 `2) Auditing Vehicle Trips`
 * City Services working group manages the mds compliance mobile project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
 * Next release TBD
-    * under development [master branch](https://github.com/openmobilityfoundation/mds-compliance-mobile)
+    * under development [main branch](https://github.com/openmobilityfoundation/mds-compliance-mobile)
