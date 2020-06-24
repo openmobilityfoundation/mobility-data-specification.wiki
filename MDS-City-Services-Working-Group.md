@@ -38,7 +38,7 @@
 * Release 0.0.4, publish date of 03 Oct 2019, with unknown 0.0.4 features
     * release notes TBD
     * milestone issues and PRs TBD
-    * [master branch](https://github.com/openmobilityfoundation/mds-core/tree/master)
+    * [main branch](https://github.com/openmobilityfoundation/mds-core/tree/main)
 * Release 0.0.3, publish date of 10 Sept 2019, with unknown 0.0.3 features
     * release notes TBD
     * milestone issues and PRs TBD
