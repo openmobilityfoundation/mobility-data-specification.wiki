@@ -8,6 +8,7 @@
 # Meeting Notes
 
 ## 1.0.0 Release Planning Meetings
+* [Web conference, 2020.06.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.06.25-(City-Services-WG))
 * [Web conference, 2020.06.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.06.11-(City-Services-WG))
 * [Web conference, 2020.05.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.28-(City-Services-wg))
 * [Web conference, 2020.05.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.14-(City-Services-wg))
