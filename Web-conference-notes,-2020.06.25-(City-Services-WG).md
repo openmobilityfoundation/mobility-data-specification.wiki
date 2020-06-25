@@ -29,6 +29,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil/), E&A
 - [Eric Mai](https://github.com/bigideas/), E&A
 - [Michael Durling](https://github.com/drtyh2o), E&A
+- [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation
 - ...
 
 ## **Agenda**
