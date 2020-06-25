@@ -31,7 +31,7 @@ _Add your own name, link, and organization during call_
 - [Michael Durling](https://github.com/drtyh2o), E&A
 - [Jascha Franklin-Hodge](https://github.com/jfh01), Open Mobility Foundation
 - [Joanathan McIntosh](https://github.com/joanathan)
-- ...
+- [Joseph Yawn](https://github.com/jyawn), Atlanta Regional Commission
 
 ## **Agenda**
 
