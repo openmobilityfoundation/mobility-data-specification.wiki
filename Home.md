@@ -23,7 +23,7 @@ Always get the latest OMF event information by using the OMF public calendar. No
 
 ## `1.0.0`
 
-* [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/4a4c89199488f589ce87732c3eca0f9b95ad85d2/ReleaseNotes.md#100)
+* [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
 * [Github milestone Issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
 **Timeline**
