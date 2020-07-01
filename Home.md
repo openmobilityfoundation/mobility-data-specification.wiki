@@ -47,49 +47,51 @@ Below is a list of all currently supported MDS versions. See the [release guilde
 
 ### [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
-* 2020/05/15: Released
-* 2020/03/01: Release Candidate made for approvals
-* 2019/11/01 - 2019/12/31: Proposals Collected 
-* 2019/12/01 - 2020/02/18: Refinement 
-* 2020/02/27: Final Working Group Call 
-* 2020/03/01: [Release Candidate submitted](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1-rc1)
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#041)
 * [32 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
 
+* 2020/05/15: Released
+* 2020/03/01: [Release Candidate submitted](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1-rc1)
+* 2020/02/27: Final Working Group Call 
+* 2019/12/01 - 2020/02/18: Refinement 
+* 2019/11/01 - 2019/12/31: Proposals Collected 
+
 ### [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
 
-* 2019/10/31: Released
-* 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
-* 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
-* 2019/10/03: Web conference work session to finalize release
-* 2019/10/31: Release date
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#040)
 * [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
 
+* 2019/10/31: Released
+* 2019/10/03: Web conference work session to finalize release
+* 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
+* 2019/07/11 - 09/19: Discussion, refinement, and implementation of proposed changes, with web conferences on 7/11, 7/25, 8/8, 8/22, 9/5, 9/19
+
 ### [`0.3.2`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
 
-* 2019/06/13 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#032)
 * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
 
+* 2019/06/13 - Released
+
 ### [`0.3.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1)
 
-* 2019/04/30 - Released
-* 2019/03/20 - 03/26: Proposals collected via GitHub issues and pull requests
-* 2019/03/27 - 04/16: Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
-* 2019/04/18: Web conference work session to finalize release
-* 2019/04/24: Remix provides release recommendation to maintainers
-* 2019/04/25: Final review and approval from maintainers
-* 2019/04/30: Release date
-* [Release Recommendations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#031)
 * [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
 
+* 2019/04/30 - Released
+* 2019/04/25: Final review and approval from maintainers
+* [Release Recommendations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.3.1-Release-Recommendations)
+* 2019/04/24: Remix provides release recommendation to maintainers
+* 2019/04/18: Web conference work session to finalize release
+* 2019/03/27 - 04/16: Discussion, refinement, and implementation of proposed change, with web conferences on 3/28, 4/4, and 4/11
+* 2019/03/20 - 03/26: Proposals collected via GitHub issues and pull requests
+
 ### [`0.3.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
 
-* 2019/02/15 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#030)
 * [27 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/3?closed=1)
+
+* 2019/02/15 - Released
 
 ## Unsupported / Older Releases
 
