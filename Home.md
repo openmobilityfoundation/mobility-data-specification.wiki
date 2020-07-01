@@ -1,17 +1,18 @@
-# Subscribe to the Announcement Mailing List
-* Always stay informed to what is happening in the OMF community
+# Mailing List Announcements
+
+Stay informed and participate in the OMF community:
+
 * [mds-announce@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce).
 
 # OMF Public Calendar
 
-Always get the latest OMF event information by using the OMF public calendar. No more individual meeting invites.
+Get the latest OMF event information by using the OMF public calendar.
 
-* Add the OMF public calendar through an ICS link: [`https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics`](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics).
-* [Find help here to add a google calendar](https://support.google.com/calendar/answer/37100?hl)
-* [More generic help can be found here](https://duckduckgo.com/?q=adding+an+ics+file)
-* [You can also view the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
+* Add the OMF public calendar to your device through this [ICS link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics).
+* [How to add to a Google calendar](https://support.google.com/calendar/answer/37100?hl).
+* [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
 
-# OMF meetings
+# OMF Meetings
 
 * [MDS Provider Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 * [MDS City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
@@ -19,12 +20,16 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * [MDS API reconciliation (Temporary Working Group)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation)
 * [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
-# Under development MDS Releases
+# MDS Releases
 
-## `1.0.0`
+The full list of MDS releases can be viewed on the Github [Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
+
+## Under development
+
+### `1.0.0`
 
 * [Draft of Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md)
-* [Github milestone Issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
+* [Github milestone Issues and Pull Requests](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/9)
 
 **Timeline**
 * TBD August: Official Release
@@ -36,11 +41,11 @@ Always get the latest OMF event information by using the OMF public calendar. No
 * 2020/04/13 - 2020/05/22: Refinement 
 * 2020/03/23 - 2020/04/10: Proposals Collected 
 
-# Supported MDS Releases
+## Supported MDS Releases
 
-As of May 2020, below is a list of all officially supported MDS versions. See the general documentation for the [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) for more details.
+Below is a list of all currently supported MDS versions. See the [release guildelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) for more details.
 
-## [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
+### [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
 * 2020/05/15: Released
 * 2019/11/01 - 2019/12/31: Proposals Collected 
@@ -50,7 +55,7 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#041)
 * [32 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/10)
 
-## [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
+### [`0.4.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0)
 
 * 2019/10/31: Released
 * 2019/07/11 - 09/04: Proposals collected via GitHub issues and pull requests
@@ -60,13 +65,13 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#040)
 * [55 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/6?closed=1)
 
-## [`0.3.2`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
+### [`0.3.2`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2)
 
 * 2019/06/13 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#032)
 * [11 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/8?closed=1)
 
-## [`0.3.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1)
+### [`0.3.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1)
 
 * 2019/04/30 - Released
 * 2019/03/20 - 03/26: Proposals collected via GitHub issues and pull requests
@@ -79,12 +84,14 @@ As of May 2020, below is a list of all officially supported MDS versions. See th
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#031)
 * [28 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/7?closed=1)
 
-## [`0.3.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
+### [`0.3.0`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
 
 * 2019/02/15 - Released
 * [Release Notes](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/ReleaseNotes.md#030)
 * [27 milestone issues and PRs](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/3?closed=1)
 
-## [Unsupported / Older Releases](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule)
+## Unsupported / Older Releases
 
-The full list of MDS releases can be viewed on the [Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
+For older releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule) page.
+
+
