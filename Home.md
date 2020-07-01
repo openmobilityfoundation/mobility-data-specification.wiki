@@ -48,6 +48,7 @@ Below is a list of all currently supported MDS versions. See the [release guilde
 ### [`0.4.1`](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
 * 2020/05/15: Released
+* 2020/03/01: Release Candidate made for approvals
 * 2019/11/01 - 2019/12/31: Proposals Collected 
 * 2019/12/01 - 2020/02/18: Refinement 
 * 2020/02/27: Final Working Group Call 
