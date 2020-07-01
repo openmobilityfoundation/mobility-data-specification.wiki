@@ -8,8 +8,7 @@ Stay informed and participate in the OMF community:
 
 Get the latest OMF event information by using the OMF public calendar.
 
-* Add the OMF public calendar to your device through this [ICS link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics).
-* [How to add to a Google calendar](https://support.google.com/calendar/answer/37100?hl).
+* Add the OMF public calendar to your device: [ICS Calendar link](https://calendar.google.com/calendar/ical/openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com/public/basic.ics), [Google calendar help](https://support.google.com/calendar/answer/37100?hl).
 * [View the OMF public calendar online here](https://calendar.google.com/calendar/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0%40group.calendar.google.com&ctz=America%2FLos_Angeles).
 
 # OMF Meetings
