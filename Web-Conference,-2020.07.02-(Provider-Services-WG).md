@@ -26,6 +26,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Jascha Franklin-Hodge](https://github.com/jf01/), OMF
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
+- [Eric Mai](https://github.com/bigideas/), E&A
 - ...
 
 ## **Agenda**
