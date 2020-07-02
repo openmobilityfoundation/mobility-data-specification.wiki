@@ -28,13 +28,13 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-- Release 1.0.0
+- [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) - Tech Council, Board Review
 - Stops
-  - Place vs Space, GBFS language
-- Schema - who uses it and how?
-- New PR guidance - admin edits, resolve own conflicts, Github profiles
+  - [Place vs Space, GBFS language](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-651255934)
+- [Schema](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0/schema) - who uses it and how?
+- New PR guidance - [admin edits, resolve own conflicts, Github profiles](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/.github/pull_request_template.md#mds-pull-request)
 - Looking to 1.1.0
-  - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, 
+  - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
