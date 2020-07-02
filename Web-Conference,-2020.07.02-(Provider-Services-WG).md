@@ -27,19 +27,26 @@ _Add your own name, link, and organization during call_
 - [Jascha Franklin-Hodge](https://github.com/jf01/), OMF
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [Eric Mai](https://github.com/bigideas/), E&A
-- ...
+- Heidi G, MobilityData
+- Populus
+- 4 others
 
-## **Agenda**
+## **Agenda and Minutes**
 
 - [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) - Tech Council, Board Review
 - Stops
   - [Place vs Space, GBFS language](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-651255934)
+  - No opinions on Place vs Space
+  - Heidi with MobilityData says there is a PR to change bikes to vehicles. Car sharing is a new use case.  Bottom line is don't align to GBFS terminology right now.
 - [Schema](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0/schema) - who uses it and how?
+  - No one on calls spoke up
 - New PR guidance - [admin edits, resolve own conflicts, Github profiles](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/.github/pull_request_template.md#mds-pull-request)
+  - No objections from callers
 - Looking to 1.1.0
   - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography
+  - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
 
-- ...
+- See above
