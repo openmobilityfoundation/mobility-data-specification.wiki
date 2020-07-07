@@ -23,6 +23,14 @@ Get the latest OMF event information by using the OMF public calendar.
 
 The full list of MDS releases can be viewed on the Github [Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
 
+## Upcoming
+
+### `1.1.0`
+
+* July: Release Planning Meeting 3 - Steering Committee + Working Group Leadership
+* July: Release Planning Meeting 2 - Steering Committee + Working Group Leadership
+* July: Release Planning Meeting 1 - Steering Committee + Working Group Leadership
+
 ## Under development
 
 ### `1.0.0`
