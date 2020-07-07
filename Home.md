@@ -27,9 +27,9 @@ The full list of MDS releases can be viewed on the Github [Releases page](https:
 
 ### `1.1.0`
 
-* July: Release Planning Meeting 3 - Steering Committee + Working Group Leadership
-* July: Release Planning Meeting 2 - Steering Committee + Working Group Leadership
-* July: Release Planning Meeting 1 - Steering Committee + Working Group Leadership
+* July: Release Planning Meeting 3 - Working Group Steering Committee 
+* July: Release Planning Meeting 2 - Working Group Steering Committee 
+* July: Release Planning Meeting 1 - Working Group Steering Committee 
 
 ## Under development
 
