@@ -32,7 +32,6 @@ _Add your own name, link, and organization during call_
 - [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) - Tech Council, Board Review
 - Policy: Rates
   - How do policy rates handle both currency and amount?
-  - What is the appropriate language consult/communicate for policy rates with agencies and cities?
 - Stops
   - How do you specify a Stop in Policy?
   - [Place vs Space](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-651255934)
