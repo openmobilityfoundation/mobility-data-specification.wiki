@@ -27,6 +27,8 @@ The full list of MDS releases can be viewed on the Github [Releases page](https:
 
 ### `1.1.0`
 
+According to our semantic versioning process, this [minor release](https://semver.org/#summary) will include items that do not break the main functionality of 1.0.0, where we add functionality in a backwards compatible manner.
+
 * October: Release Planning Meeting 4 Final (week 10) - Working Group Steering Committees 
 * September: Release Planning Meeting 3 Midway (week 6) - Working Group Steering Committees 
 * August: Release Planning Meeting 2 Direction (week 3) - Working Group Steering Committees
