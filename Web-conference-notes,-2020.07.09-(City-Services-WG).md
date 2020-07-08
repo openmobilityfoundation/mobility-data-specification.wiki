@@ -30,11 +30,9 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 - [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) - Tech Council, Board Review
-- Policy: Rates
-  - How do policy rates handle both currency and amount?
 - Stops
-  - How do you specify a Stop in Policy? Can't right now, but it's a need.
   - [Place vs Space](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-651255934)
+  - How do you specify a Stop in Policy? Can't right now, but it's a need.
 - [Schema](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0/schema) 
   - who uses it and how? 
   - No Policy schema yet.
