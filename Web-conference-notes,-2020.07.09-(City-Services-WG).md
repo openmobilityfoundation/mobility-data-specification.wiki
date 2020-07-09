@@ -32,6 +32,13 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Joanathan McIntosh](https://github.com/joanathan)
 - [Thibault Castagne](https://github.com/tybaltspark), Vianova
+- Mark Maxham
+- Brian Ng
+- Dheeraj Putlur, Populus
+- Jean Kao, Populus
+- John Ellis
+- Joseph Yawn
+- Doug D
 
 ## **Agenda**
 
