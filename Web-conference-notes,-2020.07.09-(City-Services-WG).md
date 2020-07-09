@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
+- [Michael Durling](https://github.com/drtyh2o/), E&A
 - ...
 
 ## **Agenda**
