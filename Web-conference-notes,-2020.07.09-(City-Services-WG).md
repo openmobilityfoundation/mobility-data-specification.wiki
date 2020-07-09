@@ -38,7 +38,8 @@ _Add your own name, link, and organization during call_
   - No Policy schema yet.
 - Agency
   - Can any [provider_id](https://github.com/openmobilityfoundation/mobility-data-specification/pull/469/files) be added? Remove this because of a [security issue](https://github.com/openmobilityfoundation/mobility-data-specification/pull/469#issuecomment-652063846)?
-- [Providers/Third parties using MDS](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/README.md#providers-using-mds) - interest in listing companies w/ links to pages mentioning MDS?
+- [Providers/Third parties using MDS](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/README.md#providers-using-mds) 
+  - interest in listing companies w/ links to pages mentioning MDS?
 - New PR guidance - [admin edits, resolve own conflicts, Github profiles](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/.github/pull_request_template.md#mds-pull-request)
 - Looking to 1.1.0
   - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography
