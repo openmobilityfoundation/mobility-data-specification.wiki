@@ -27,7 +27,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Michael Durling](https://github.com/drtyh2o/), E&A
 - [Neil Goldader](https://github.com/avatarneil/), E&A
--[Sharada Strasmore], DDOT
+- [Sharada Strasmore], DDOT
 - ...
 
 ## **Agenda**
