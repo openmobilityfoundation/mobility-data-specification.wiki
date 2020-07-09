@@ -45,14 +45,17 @@ _Add your own name, link, and organization during call_
 - [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) - Tech Council, Board Review
 - Stops
   - [Place vs Space](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-651255934)
+  - **NOTE**: resolved in [this commit](https://github.com/openmobilityfoundation/mobility-data-specification/pull/544/commits/fea515a7f93f598c511f7ee9ead9b0cf06c0dd00) and [commented on here](https://github.com/openmobilityfoundation/mobility-data-specification/pull/427#issuecomment-656253463).
   - How do you specify a Stop in Policy? Can't right now, but it's a need.
 - [Schema](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0/schema) 
   - who uses it and how? 
   - No Policy schema yet.
 - Agency
   - Can any [provider_id](https://github.com/openmobilityfoundation/mobility-data-specification/pull/469/files) be added? Remove this because of a [security issue](https://github.com/openmobilityfoundation/mobility-data-specification/pull/469#issuecomment-652063846)?
+  - **NOTE**: Removed in this [RC pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/544/commits/dcb38d28b971a25e143bcd288d87351da58dc84a), added a [comment](https://github.com/openmobilityfoundation/mobility-data-specification/pull/469#issuecomment-656309378), and started a [new issue #551 to discuss](https://github.com/openmobilityfoundation/mobility-data-specification/issues/551).
 - [Providers/Third parties using MDS](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/README.md#providers-using-mds) 
   - interest in listing companies w/ links to pages mentioning MDS?
+  - **NOTE**: Created [Issue #552](https://github.com/openmobilityfoundation/mobility-data-specification/issues/552) to discuss.
 - New PR guidance - [admin edits, resolve own conflicts, Github profiles](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/.github/pull_request_template.md#mds-pull-request)
 - Looking to 1.1.0
   - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography
