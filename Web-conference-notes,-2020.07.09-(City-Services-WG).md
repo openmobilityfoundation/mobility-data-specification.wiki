@@ -58,7 +58,7 @@ _Add your own name, link, and organization during call_
   - **NOTE**: Created [Issue #552](https://github.com/openmobilityfoundation/mobility-data-specification/issues/552) to discuss.
 - New PR guidance - [admin edits, resolve own conflicts, Github profiles](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.0.0/.github/pull_request_template.md#mds-pull-request)
 - Looking to 1.1.0
-  - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography
+  - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
   - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
   - No meeting in two weeks
 
