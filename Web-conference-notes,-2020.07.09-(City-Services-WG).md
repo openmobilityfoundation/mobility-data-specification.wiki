@@ -29,6 +29,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil/), E&A
 - Sharada Strasmore, DDOT
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
+- [Kegan Maher](https://github.com/thekaveman)
 - ...
 
 ## **Agenda**
