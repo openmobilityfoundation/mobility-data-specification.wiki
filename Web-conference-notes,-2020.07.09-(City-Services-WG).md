@@ -31,7 +31,7 @@ _Add your own name, link, and organization during call_
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), Open Mobility Foundation
 - [Kegan Maher](https://github.com/thekaveman)
 - [Joanathan McIntosh](https://github.com/joanathan)
-- ...
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 
 ## **Agenda**
 
