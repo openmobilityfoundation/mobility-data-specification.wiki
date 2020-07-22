@@ -13,19 +13,19 @@ Get the latest OMF event information by using the OMF public calendar.
 
 # OMF Meetings
 
-* [MDS Provider Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
-* [MDS City Services Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
-* [Working Group Operations (wg-ops)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops))
-* [MDS API reconciliation (Temporary Working Group)](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation)
+* [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
+* [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
+* [Working Group Operations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops)) (wg-ops)
+* [MDS API reconciliation](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation) (Temporary Working Group)
 * [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
 # MDS Releases
 
-For a list of all releases with timelines, including in development and upcoming releases, see the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) in our OMF Governance repo.
+- [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) - List of all OMF releases with timelines, including in development and upcoming releases.
 
-The list of approved and published MDS releases can be viewed on the official [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases).
+- [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases) - The list of approved and published MDS releases can be viewed on the official Github page.
 
-See the [Release Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) for information on how releases are crafted.
+- [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
 ## Upcoming
 
@@ -45,11 +45,11 @@ See the [Release Guidelines](https://github.com/openmobilityfoundation/governanc
 
 ## Supported MDS Releases
 
-Below is a list of all currently supported MDS versions.
+Below is a list of all currently supported MDS versions.  See our [Release Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for the details of ongoing version support.
 
-See the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) for more details about each release
+See the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) for more details about each release.
 
-### `0.4.1` 
+### `0.4.1`
 
 [Released 2020-05-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
