@@ -51,7 +51,7 @@ See the [MDS Releases page](https://github.com/openmobilityfoundation/governance
 
 ### `0.4.1`
 
-[Released 2020-05-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
+[Released 2020/05/15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
 
 ### `0.4.0`
 
