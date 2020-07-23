@@ -27,14 +27,6 @@ Get the latest OMF event information by using the OMF public calendar.
 
 - [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
-## Upcoming
-
-### `1.1.0`
-
-**July - November 2020**
-
-[Release details and timeline](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
-
 ## Under development
 
 ### `1.0.0`
@@ -42,6 +34,14 @@ Get the latest OMF event information by using the OMF public calendar.
 **March - July 2020**
 
 [Release details and timeline](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+
+## Upcoming
+
+### `1.1.0`
+
+**July - November 2020**
+
+[Release details and timeline](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
 ## Supported MDS Releases
 
