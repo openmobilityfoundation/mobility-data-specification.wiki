@@ -71,6 +71,6 @@ See the [MDS Releases page](https://github.com/openmobilityfoundation/governance
 
 ## Unsupported / Older Releases
 
-For older releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unsupported-releases-schedule) page.
+For older releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) page.
 
 
