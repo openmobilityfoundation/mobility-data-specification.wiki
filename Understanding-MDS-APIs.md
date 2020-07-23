@@ -1,1 +1,1 @@
-See [new location in our Governance repository](https://github.com/openmobilityfoundation/governance/blob/master/technical/Understanding-MDS-APIs.md).
+See [new location in our Governance repository](https://github.com/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md).
