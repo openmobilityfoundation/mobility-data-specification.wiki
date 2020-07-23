@@ -1,7 +1,7 @@
 **[Home](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/)**
 
 **Helpful Links**
-* [Understanding MDS APIs](https://github.com/openmobilityfoundation/governance/blob/master/technical/Understanding-MDS-APIs.md)
+* [Understanding MDS APIs](https://github.com/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md)
 * [Technical Guidance](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 * [Web Conference Template](https://github.com/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 
