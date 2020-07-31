@@ -31,23 +31,23 @@ Get the latest OMF event information by using the OMF public calendar.
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| ![#951515](https://placehold.it/15/751515?text=+) | **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) (2020-12)      | Upcoming              |
+| ![#951515](https://placehold.it/15/751515?text=+) | **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) (2020-12)      | Future              |
 | ![#757500](https://placehold.it/15/a5a500?text=+) | **1.0.0**  | **Major** | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) (2020-08)      | **Under Development** |
 | ![#157500](https://placehold.it/15/157500?text=+) | **0.4.1**  | _Minor_   | [2020-05-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1) | **Current**           |
 | ![#757500](https://placehold.it/15/a5a500?text=+) | **0.4.0**  | **Major** | [2019-10-31](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0) | Supported             |
 | ![#757500](https://placehold.it/15/a5a500?text=+) | **0.3.2**  | _Minor_   | [2019-06-13](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2) | Supported             |
 | ![#757500](https://placehold.it/15/a5a500?text=+) | **0.3.1**  | _Minor_   | [2019-04-30](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.1) | Supported             |
 | ![#757500](https://placehold.it/15/a5a500?text=+) | **0.3.0**  | **Major** | [2019-02-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0) | Supported             |
-| ![#951515](https://placehold.it/15/751515?text=+) | **0.2.1**  | _Minor_   | [2018-12-03](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.2.1) | _Unsupported_         |
-| ![#951515](https://placehold.it/15/751515?text=+) | **0.2.0**  | **Major** | [2018-10-01](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.2.0) | _Unsupported_         |
-| ![#951515](https://placehold.it/15/751515?text=+) | **0.1.1**  | _Minor_   | [2018-10-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.1.1) | _Unsupported_         |
-| ![#951515](https://placehold.it/15/751515?text=+) | **0.1.0**  | **Major** | [2018-09-11](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.1.0) | _Unsupported_         |
+| ![#951515](https://placehold.it/15/751515?text=+) | **0.2.1**  | _Minor_   | [2018-12-03](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.2.1) | _No Longer Supported_         |
+| ![#951515](https://placehold.it/15/751515?text=+) | **0.2.0**  | **Major** | [2018-10-01](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.2.0) | _No Longer Supported_         |
+| ![#951515](https://placehold.it/15/751515?text=+) | **0.1.1**  | _Minor_   | [2018-10-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.1.1) | _No Longer Supported_         |
+| ![#951515](https://placehold.it/15/751515?text=+) | **0.1.0**  | **Major** | [2018-09-11](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.1.0) | _No Longer Supported_         |
 
 _Key:_ 
 
 - ![#157500](https://placehold.it/15/157500?text=+) Current Release
-- ![#757500](https://placehold.it/15/a5a500?text=+) Supported or Under Development
-- ![#951515](https://placehold.it/15/751515?text=+) Unsupported or Upcoming
+- ![#757500](https://placehold.it/15/a5a500?text=+) No Longer Supported or Under Development
+- ![#951515](https://placehold.it/15/751515?text=+) Unsupported or Future
 
 ## Release Support
 
