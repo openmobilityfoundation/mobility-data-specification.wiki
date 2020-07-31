@@ -27,6 +27,12 @@ Get the latest OMF event information by using the OMF public calendar.
 
 - [Release Guidelines page](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md) - Information on how releases are crafted.
 
+## Current Release
+
+### `0.4.1`
+
+[Released 2020/05/15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
+
 ## Under development
 
 ### `1.0.0`
@@ -43,15 +49,15 @@ Get the latest OMF event information by using the OMF public calendar.
 
 [Release details and timeline](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
-## Supported MDS Releases
+## Supported Releases
 
-Below is a list of all currently supported MDS versions.  See our [Release Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for the details of ongoing version support.
+Below is a list of currently supported MDS versions.  See our [Release Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support) for the details of ongoing version support.
 
 See the [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) for more details about each release.
 
-### `0.4.1`
+### `0.4.1` 
 
-[Released 2020/05/15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1)
+[Released 2020/05/15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1) (current)
 
 ### `0.4.0`
 
@@ -69,7 +75,7 @@ See the [MDS Releases page](https://github.com/openmobilityfoundation/governance
 
 [Released 2019/02/15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.0)
 
-## Unsupported / Older Releases
+## Unsupported Releases
 
 For older releases, see the [Unsupported Releases](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) page.
 
