@@ -29,10 +29,10 @@ Get the latest OMF event information by using the OMF public calendar.
 
 ### Future Releases
 
-| | Version | Type | Released   | Status             |
-|-|---------|------|------------|--------------------|
-| ![#651010](https://placehold.it/15/651010?text=+) | **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) (2020-12)      | Future              |
-| ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | **1.0.0**  | **Major** | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) (2020-08)      | **Under Development** |            |
+| Version | Type | Released   | Status             |
+|---------|------|------------|--------------------|
+| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) (2020-12)      | Upcoming              |
+| **1.0.0**  | **Major** | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0) (2020-08)      | **In Approval** |            |
 
 ### Past Releases
 
