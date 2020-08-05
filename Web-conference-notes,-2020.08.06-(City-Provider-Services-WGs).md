@@ -9,7 +9,7 @@
 
 https://zoom.us/j/671331832
 
-Meeting ID: 671 331 832
+Meeting ID: **671 331 832**
 
 One tap mobile:
 
