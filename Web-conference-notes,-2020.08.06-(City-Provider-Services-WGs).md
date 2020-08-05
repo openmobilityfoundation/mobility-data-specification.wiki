@@ -34,20 +34,20 @@ _Add your own name, link, and organization during call_
 Provider/City WG joint meeting, agenda, pages, announcement. Recording. Standalone slides reading w/o context. New process, up for change/tweaking. 1) Revised Release process. 2) WGSC intro later, board approved, created now to reflect the needs of the moment. Meeting next week. 3) Planning, leftover 1.0, 1.1 projects 4) Call for ideas in Github. Now will get considered, later discretionary. something not fully formed, throw it out there. Needs for your city or company.
 
 1. Revised OMF Release Process
-  - Goals
-  - Timeline
-  - Checkpoints
+   - Goals
+   - Timeline
+   - Checkpoints
 1. Working Group Steering Committee member introduction
-  - 5 members for each WG
-  - Board approved
-  - First joint meeting next week
+   - 5 members for each WG
+   - Board approved
+   - First joint meeting next week
 1. [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) 
-  - Tech Council approved
-  - to Board for review
-  - anticipated release Sept 15
+   - Tech Council approved
+   - to Board for review
+   - anticipated release Sept 15
 1. Looking to 1.1.0
-  - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
-  - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
+   - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
+   - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
 1. Call for release ideas/proposals in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
 
 ## **Minutes**
