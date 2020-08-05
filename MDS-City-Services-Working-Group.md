@@ -1,4 +1,4 @@
-# MDS City Services Working Group
+# City Services WG
 
 * responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency) and [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy) APIs
 * responsible for the [mds-core](https://github.com/openmobilityfoundation/mds-core) and [mds-compliance-mobile](https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
