@@ -1,9 +1,18 @@
-# MDS Provider Services wg is ...
-* responsible for the Provider APIs
-* Interim Chair [Michael Schnuerle](https://github.com/schnuerle), OMF
-* Maintainer [Kegan Maher](https://github.com/thekaveman)
-* occurring every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
-* Agenda to be published to the [mds-provider-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services).
+# MDS Provider Services Working Group
+
+* responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API(https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
+* meetings every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
+* Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services) and here.
+
+# Steering Committee
+
+- [Michael Schnuerle](https://github.com/schnuerle), OMF (interim chair)
+- Christophe Arnaud, Blue Systems
+- Alex Demisch, San Francisco MTA
+- Jonathan Internicola, NYC TLC
+- Josh Johnson, SPIN
+- Sharada Strasmore, Washington, DC, DDOT
+- [Kegan Maher](https://github.com/thekaveman) (maintainer)
 
 # Meeting Notes
 
