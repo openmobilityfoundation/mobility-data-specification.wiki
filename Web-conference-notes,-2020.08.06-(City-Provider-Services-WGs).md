@@ -19,7 +19,7 @@ Dial by phone:
 
 - +1 929 436 2866 (US) 
 
-Find your local number: https://zoom.us/u/aeJWJsuC2b
+[Find your local number](https://zoom.us/u/aeJWJsuC2b)
 
 ## **Attendees**
 _Add your own name, link, and organization during call_
