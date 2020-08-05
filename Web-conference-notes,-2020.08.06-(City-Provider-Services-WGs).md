@@ -31,21 +31,22 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-1. Revised OMF Release Process
+1. Revised OMF [Release Process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
    - Goals
    - Timeline
    - Checkpoints
 1. Working Group Steering Committee member introduction
    - 5 members for each WG
    - Board approved
-   - First joint meeting next week
 1. [Release 1.0.0](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.0.0) 
    - Tech Council approved
    - to Board for review
    - anticipated release Sept 15
+   - [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 1. Looking to 1.1.0
    - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
    - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
+   - [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
 
 ## **Minutes**
