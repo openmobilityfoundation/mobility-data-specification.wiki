@@ -1,4 +1,4 @@
-# MDS Provider Services Working Group
+# Provider Services WG
 
 * responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API(https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
 * meetings every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
