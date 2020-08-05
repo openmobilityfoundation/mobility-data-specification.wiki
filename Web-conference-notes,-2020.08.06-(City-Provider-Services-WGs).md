@@ -13,13 +13,11 @@ Meeting ID: 671 331 832
 
 One tap mobile:
 
-- +16699006833,,671331832# US (San Jose)
-- +19294362866,,671331832# US (New York)
+- +19294362866,,671331832# US
 
-Dial by your location:
+Dial by phone:
 
-- +1 669 900 6833 US (San Jose)
-- +1 929 436 2866 US (New York)
+- +1 929 436 2866 (US) 
 
 Find your local number: https://zoom.us/u/aeJWJsuC2b
 
