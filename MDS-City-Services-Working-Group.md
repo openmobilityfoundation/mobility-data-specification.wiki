@@ -1,9 +1,17 @@
-# MDS City Services wg is ...
-* is responsible for the Agency and Policy APIs
-* Chairs [Henri Bourdeau](https://github.com/retzoh) and [Henri Jouhaud](https://github.com/henrij), BlueSystems
-* also responsible for the mds-core and mds-compliance-mobile projects
-* occurring every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
-* Agenda to be published to the [mds-city-services@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services).
+# MDS City Services Working Group
+
+* responsible for the Agency and Policy APIs
+* responsible for the mds-core and mds-compliance-mobile projects
+* meetings every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
+* Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) and here.
+
+# Steering Committee
+
+- [Henri Bourdeau](https://github.com/retzoh), BlueSystems (chair)
+- Andrea Arjona, City of San Jose
+- [Mark Maxham](https://github.com/karcass), E&A
+- Sanjiv Nanda, SANDAG
+- Joseph Yawn, Atlanta Regional Commission
 
 # Meeting Notes
 
