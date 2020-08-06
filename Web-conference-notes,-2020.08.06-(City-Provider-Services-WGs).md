@@ -33,6 +33,7 @@ _Add your own name, link, and organization during call_
    - Goals
    - Timeline
    - Checkpoints
+   - Governance [PR #9](https://github.com/openmobilityfoundation/governance/pull/9) for feedback
 1. Working Group Steering Committee member introduction
    - 5 members for each WG
    - Board approved
