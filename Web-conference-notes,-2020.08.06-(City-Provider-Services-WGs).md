@@ -29,7 +29,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Neil Goldader](https://github.com/avatarneil/), Ellis & Associates
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSolutions
-- [Anthony Anderson](https://gothub.com/anthonyaanderson/), City of Seattle
+- [Anthony Anderson](https://github.com/anthonyaanderson/), City of Seattle
 * Sharada Strasmore, DDOT
 - ...
 
