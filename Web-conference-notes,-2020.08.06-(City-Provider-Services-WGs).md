@@ -28,6 +28,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass/), Ellis & Associates
 - [Kegan Maher](https://github.com/thekaveman)
 - [Neil Goldader](https://github.com/avatarneil/), Ellis & Associates
+- [Henri Bourdeau](https://github.com/retzoh/), BlueSolutions
 - ...
 
 ## **Agenda**
