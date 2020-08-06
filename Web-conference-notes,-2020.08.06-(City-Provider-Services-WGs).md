@@ -33,6 +33,7 @@ _Add your own name, link, and organization during call_
 - [Jonathan Internicola](https://github.com/internicola), NYC TLC
 - [Joanathan McIntosh](https://github.com/joanathan), Ellis and Associates
 * Sharada Strasmore, DDOT
+- [Joseph Yawn] (https://github.com/jyawn), Atlanta Regional Commission
 - ...
 
 ## **Agenda**
