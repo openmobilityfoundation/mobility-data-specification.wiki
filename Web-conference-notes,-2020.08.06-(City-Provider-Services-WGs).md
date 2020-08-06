@@ -30,6 +30,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil/), Ellis & Associates
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSolutions
 - [Anthony Anderson](https://github.com/anthonyaanderson/), City of Seattle
+- [Jonathan Internicola](https://github.com/internicola), NYC TLC
 * Sharada Strasmore, DDOT
 - ...
 
