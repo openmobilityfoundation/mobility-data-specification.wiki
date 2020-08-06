@@ -29,6 +29,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Neil Goldader](https://github.com/avatarneil/), Ellis & Associates
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSolutions
+- [Jonathan Internicola](https://github.com/Internicola/), NYC TLC
 * Sharada Strasmore, DDOT
 - ...
 
