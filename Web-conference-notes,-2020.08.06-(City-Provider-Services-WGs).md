@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Mark Maxham](https://github.com/karcass/), Ellis & Associates
-- [Neil Goldader](https://github.com/avatarneil/), Ellis & Associates
+- [Kegan Maher](https://github.com/thekaveman)
 - ...
 
 ## **Agenda**
