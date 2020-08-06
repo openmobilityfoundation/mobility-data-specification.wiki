@@ -1,8 +1,8 @@
 ### Web Conference, 2020.08.06 (City/Provider Services WGs)
 
-* Joint working group call
-* This meeting will be recorded and shared
-* Slides will be available later
+* Combined working group call
+* This meeting [recording is here](https://us02web.zoom.us/rec/share/_upEEuj5xE9LT8_87EjVQK4mHJ_aaaa80SFP-PcIz0ltgl3PdW01W8LBP1u_Nhvk) Password: xx?5bG%t
+* Slides are [available here](https://docs.google.com/presentation/d/1CUKa9pQVPKydaKMLY2YGF36JGI64SfTFhetJ77YPC1c/)
 * Usually every other week call at 9am PT / 12pm ET
 
 ### Conference Call Info
