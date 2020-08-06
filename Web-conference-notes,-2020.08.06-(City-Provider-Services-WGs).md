@@ -31,6 +31,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSolutions
 - [Anthony Anderson](https://github.com/anthonyaanderson/), City of Seattle
 - [Jonathan Internicola](https://github.com/internicola), NYC TLC
+- [Joanathan McIntosh](https://github.com/joanathan), Ellis and Associates
 * Sharada Strasmore, DDOT
 - ...
 
