@@ -34,7 +34,15 @@ _Add your own name, link, and organization during call_
 - [Joanathan McIntosh](https://github.com/joanathan), Ellis and Associates
 - Sharada Strasmore, DDOT
 - [Joseph Yawn](https://github.com/jyawn), Atlanta Regional Commission
-- ...
+- Brian Ng
+- John Ellis
+- Josh Johnson
+- Sanjiv Nada
+- Sean Holman
+- JR Heard
+- Jean Koa
+- Jane Huang
+- Matt Davis
 
 ## **Agenda**
 
