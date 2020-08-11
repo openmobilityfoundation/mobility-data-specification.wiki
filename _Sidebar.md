@@ -6,10 +6,12 @@
 * [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 
+**1.1.0 Release**
+* [Release 1.0.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)
+
 **1.0.0 Release**
-* [Release 1.0.0](/openmobilityfoundation/governance/wiki/Release-1.0.0)
-* [City Services WG](/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group#100-release-planning-meetings)
-* [Provider WG](/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group#100-release-planning-meetings)
+* [Release 1.0.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.0.0)
+* [Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings)
 
 **[0.4.1 Release Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.4.1-Release-Planning-Meetings)**
 
