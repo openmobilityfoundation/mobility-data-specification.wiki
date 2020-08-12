@@ -1,0 +1,39 @@
+### Web Conference, 2020.08.12 (Provider Services WG)
+
+* Every other week call at 11am PT / 2pm ET
+
+### Conference Call Info
+
+https://zoom.us/j/627957166
+
+Meeting ID: **627 957 166**
+
+One tap mobile:
+
+- +16699006833,,627957166# US
+
+Dial by phone:
+
+- +1 929 436 2866 (US) 
+
+[Find your local number](https://zoom.us/u/aeJWJsuC2b)
+
+## **Attendees**
+_Add your own name, link, and organization during call_
+
+- [Michael Schnuerle](https://github.com/schnuerle/), OMF
+- ...
+
+## **Agenda**
+
+1. Working Group Steering Committee member introduction
+1. Looking to 1.1.0
+   - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
+   - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
+   - [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
+
+## **Minutes**
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action
+
+- ...
