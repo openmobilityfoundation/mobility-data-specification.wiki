@@ -7,7 +7,7 @@
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 
 **1.1.0 Release**
-* [Release 1.0.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)
+* [Release 1.1.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)
 
 **1.0.0 Release**
 * [Release 1.0.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.0.0)
