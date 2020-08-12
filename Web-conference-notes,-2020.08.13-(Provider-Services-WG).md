@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-1. Working Group Steering Committee member introduction
+1. Working Group Steering Committee [member introduction](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 1. Looking to 1.1.0
    - Metrics/Reports, Compliance/Audit, Jurisdiction, Geography, Policy driven events
    - Will have a formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
