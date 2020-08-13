@@ -57,6 +57,14 @@ _Add your own name, link, and organization during call_
 1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
 
 ## **Minutes**
-Notes and or transcript of the call with presentation, document, GitHub links and calls to action
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+- Michael introduced new WGSC and they give quick hellos.
+- Looked into each of the items on slate for 1.1.0.  See [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) for links to specific PRs and Issues.
+   - Metrics - make sure to support SAE's MDC doc.  [See this comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485#issuecomment-631717385)
+   - Jurisdiction - Noted that this is info about Agencies and can reference a Geography by ID defined elsewhere.
+   - Geography - talked about how it could be use by multiple parts of the MDS spec, from Policy to Agency to Provider to Jurisdiction.
+   - Policy Driven Events - should be added to the Release Plan (done now).
+   - Stops - Tony Cruz from Long Beach shared a use case.  [See new comment on issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-673725203).
+- Talked about the release process, where we are, the Release Plan page.
+- ACTION: Now is the time for everyone to get their feedback, ideas, and proposals [into Github](https://github.com/openmobilityfoundation/mobility-data-specification/issues) for consideration and discussion.
