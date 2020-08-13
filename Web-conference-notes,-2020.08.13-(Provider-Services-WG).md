@@ -26,6 +26,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
+- [Michael Durling](https://github.com/drtyh2o), E&A
 - ...
 
 ## **Agenda**
