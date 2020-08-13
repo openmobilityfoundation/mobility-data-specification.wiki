@@ -29,7 +29,18 @@ _Add your own name, link, and organization during call_
 - [Michael Durling](https://github.com/drtyh2o), E&A
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Neil Goldader](https://github.com/avatarneil), E&A
-- ...
+- Tony Cruz, Long Beach
+- Sharada Strasmore, DDOT
+- Bill Dirks
+- Brian Ng
+- Dirk De Kok
+- Heide Guenin
+- Jean Kao
+- Joanathan McIntosh
+- Josee Sabourin
+- Mark Maxham
+- Matt Davis
+- Sanjiv Nanda
 
 ## **Agenda**
 
