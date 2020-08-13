@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 - [Jonathan Internicola](https://github.com/internicola), NYC TLC
 - [Kegan Maher](https://github.com/thekaveman)
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
+- [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
 - ...
 
 ## **Agenda**
