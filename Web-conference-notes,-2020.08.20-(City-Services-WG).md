@@ -29,7 +29,7 @@ _Add your own name, link, and organization during call_
 
 See minutes from [Provider WG meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.13-(Provider-Services-WG)#minutes) last week.
 
-1. Working Group Steering Committee [member introduction](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
+1. Working Group Steering Committee [member introduction](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
    - [Henri Bourdeau](https://github.com/retzoh), BlueSystems (chair)
    - Andrea Arjona, City of San Jose
    - [Mark Maxham](https://github.com/karcass), E&A
