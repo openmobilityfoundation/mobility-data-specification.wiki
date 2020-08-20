@@ -36,7 +36,7 @@ See minutes from [Provider WG meeting](https://github.com/openmobilityfoundation
    - Sanjiv Nanda, SANDAG
    - Joseph Yawn, Atlanta Regional Commission
 1. Looking to 1.1.0
-   - Metrics/Reports, Jurisdiction, Geography, Stops updates, Policy driven events
+   - Metrics/Reports, Geography, Stops updates, Policy driven events, `/trips` in Agency
    - Currently in the formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
    - [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
 1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
