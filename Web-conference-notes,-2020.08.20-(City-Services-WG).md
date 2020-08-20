@@ -60,9 +60,12 @@ See minutes from [Provider WG meeting](https://github.com/openmobilityfoundation
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
+- Michael introduced new WGSC and they give quick hellos.
 - See links to these items on the new [1.1.0 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0#features) page.
-- Metrics - needs feedback from people. Tries to align to SAE's MDC and uses just data within MDS feeds.  
-- Removed Jurisdiction from the 1.1 release since it is less of a priority than the other items
-- Geography API - used to reference geographies by ID across the MDS spec. Won't be a breaking change. ID can be optional, still defined in existing parts of spec. Max to create a PR to pull it out of Policy.
-- Recommended Rule Option #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) - for Policy. Something to nudge consumer behaviour and provider without repercussions or enforcement required.  An 'incentive' or 'recommended' or 'preferred' rule. Example is preferred device drop off locations.  Could be handled with 'info' rule type now but not in an ideal way. Many ways to solve for this, needs discussion on issue.
-- Discussion about adding /trips endpoint to Agency, minus some fields already in Agency. See #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
+   - Metrics - needs feedback from people. Tries to align to SAE's MDC and uses just data within MDS feeds.  
+   - Removed Jurisdiction from the 1.1 release since it is less of a priority than the other items
+   - Geography API - used to reference geographies by ID across the MDS spec. Won't be a breaking change. ID can be optional, still defined in existing parts of spec. Max to create a PR to pull it out of Policy.
+   - Recommended Rule Option #[557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557) - for Policy. Something to nudge consumer behaviour and provider without repercussions or enforcement required.  An 'incentive' or 'recommended' or 'preferred' rule. Example is preferred device drop off locations.  Could be handled with 'info' rule type now but not in an ideal way. Many ways to solve for this, needs discussion on issue.
+   - Discussion about adding /trips endpoint to Agency, minus some fields already in Agency. See #[550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550)
+- Talked about the release process, where we are, the Release Plan page.
+- **ACTION**: Now is the time for everyone to get their feedback, ideas, and proposals into Github for consideration and discussion.
