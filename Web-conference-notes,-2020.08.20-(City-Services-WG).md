@@ -27,7 +27,7 @@ _Add your own name, link, and organization during call_
 - [Joseph Yawn](https://github.com/jyawn), Atlanta Regional Commission
 - [Mark Maxham](https://github.com/karcass/), E&A / LADOT
 - [Brooke McKim](https://github.com/brookemckim), Stae
-
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 
 ## **Agenda**
 
