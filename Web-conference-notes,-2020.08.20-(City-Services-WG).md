@@ -26,6 +26,8 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [Joseph Yawn](https://github.com/jyawn), Atlanta Regional Commission
 - [Mark Maxham](https://github.com/karcass/), E&A / LADOT
+- [Brooke McKim](https://github.com/brookemckim), Stae
+
 
 ## **Agenda**
 
