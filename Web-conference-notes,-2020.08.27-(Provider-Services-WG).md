@@ -1,0 +1,41 @@
+### Web Conference, 2020.08.27 (Provider Services WG)
+
+* Every other week call at 11am PT / 2pm ET
+
+### Conference Call Info
+
+https://zoom.us/j/627957166
+
+Meeting ID: **627 957 166**
+
+One tap mobile:
+
+- +16699006833,,627957166# US
+
+Dial by phone:
+
+- +1 929 436 2866 (US) 
+
+[Find your local number](https://zoom.us/u/aeJWJsuC2b)
+
+## **Attendees**
+_Add your own name, link, and organization during call_
+
+- [Michael Schnuerle](https://github.com/schnuerle/), OMF
+- ...
+
+## **Agenda**
+
+1. ...
+1. Metrics - #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments, PR #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, PR #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec 
+   - Overview of ideas
+   - Metrics derived from MDS
+   - Metrics **not** derived from MDS
+   - Use cases from the community on the call
+   - Make sure to support SAE's MDC doc.  [See this comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485#issuecomment-631717385)
+1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
+
+## **Minutes**
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
+
+- ...
