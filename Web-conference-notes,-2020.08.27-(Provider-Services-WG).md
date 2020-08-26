@@ -28,7 +28,7 @@ _Add your own name, link, and organization during call_
 
 Discuss a few idea for the [1.1.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0).
 
-1. Discussion on how people are preparing for [1.0.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+1. Discussion on how people are preparing for [1.0.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0), which release people are currently on
 1. Metrics - #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments, PR #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, PR #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec 
    - Overview of ideas
    - Metrics derived from MDS - total trips, trips per vehicle, unridden vehicles, distribution by geography
