@@ -37,7 +37,7 @@ Previous _old_ (0.4.1) `event_type` and `event_type_reason` values used in Provi
 
 Items in **bold** indicate a changed value.
 
-Note this chart does not include **new** values created for 1.0.0, only every 0.4.1 value and its updated value.  
+Note this chart does not include **new** values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
 
 ### Agency Changes
 
