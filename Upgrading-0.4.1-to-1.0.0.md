@@ -17,4 +17,27 @@ The field `event_type` is now called `vehicle_state`, and `event_type_reason` is
 ### Provider Changes
 
 
+Previous _old_ (0.4.1) `event_type` and `event_type_reason` values used in Provider and their _new_ (1.0.0) `vehicle_state` and `event_type` values.
+
+|	event_type _(old)_	|	event_type_reason _(old)_	|	vehicle_state _(new)_	|	event_type _(new)_	|
+|---|---|---|---|
+|	available	|	service_start	|	available	|	unspecified	|
+|	available	|	service_start	|	available	|	battery_charged	|
+|	available	|	service_start	|	available	|	on_hours	|
+|	available	|	rebalance_drop_off	|	available	|	provider_drop_off	|
+|	available	|	maintenance_drop_off	|	available	|	maintenance	|
+|	available	|	agency_drop_off	|	available	|	agency_drop_off	|
+|	available	|	user_drop_off	|	available	|	trip_end	|
+|	reserved	|	user_pick_up	|	reserved	|	reservation_start	|
+|	unavailable	|	low_battery	|	non_operational	|	battery_low	|
+|	unavailable	|	maintenance	|	non_operational	|	maintenance	|
+|	removed	|	service_end	|	removed	|	unspecified	|
+|	removed	|	rebalance_pick_up	|	removed	|	rebalance_pick_up	|
+|	removed	|	maintenance_pick_up	|	removed	|	maintenance_pick_up	|
+|	removed	|	agency_pick_up	|	removed	|	agency_pick_up	|
+
+Note this chart does not include new values created for 1.0.0, just every 0.4.1 value and it's updated value.  
+
+Note `available`,`service_start` now has 3 possible value for use: `unspecified`, `battery_charged`, and `on_hours`. The others have a 1:1 correlation.
+
 ### Agency Changes
