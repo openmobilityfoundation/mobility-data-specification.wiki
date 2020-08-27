@@ -14,7 +14,7 @@ Major work was done to reconcile the names of statues, vehicle states, and event
 
 The field `event_type` is now called `vehicle_state`, and `event_type_reason` is now `event_type`. For Agency, `status` is now `vehicle_state`.
 
-### Provider Changes
+### Provider Updates
 
 You can use this table to see how to upgrade your old data, and how old values correspond to the new values.
 
@@ -39,7 +39,7 @@ Items in **bold** indicate a changed value.
 
 Note this chart does not include _new_ values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
 
-### Agency Changes
+### Agency Updates
 
 You can use this table to see how to upgrade your old data, and how old values correspond to the new values.
 
