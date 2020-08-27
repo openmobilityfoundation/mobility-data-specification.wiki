@@ -32,7 +32,7 @@ Discuss a few idea for the [1.1.0 Release](https://github.com/openmobilityfounda
 1. Metrics - #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments, PR #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, PR #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec 
    - Overview of ideas
    - Metrics derived from MDS - total trips, trips per vehicle, unridden vehicles, distribution by geography
-   - Metrics **not** derived from MDS - access method, membership type, payment type, demographics
+   - Metrics **not** derived from MDS - access method, membership type, payment type, demographics - see #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
    - Use cases from the community on the call
    - Make sure to support SAE's MDC doc.  [See this comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485#issuecomment-631717385)
 1. Call for release ideas/proposals for your city/company in [Github now](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
