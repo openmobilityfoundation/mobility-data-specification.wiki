@@ -64,10 +64,10 @@ Notes and or transcript of the call with presentation, document, GitHub links an
       - Timeframe and geography would need to be further defined.  These should not be so granular that individuals could be identified. Could use Geography API to define areas and start, end, traversal. Time could be day, week, month.
       - k-anonymity values would be key (eg, 5, 10), where a minimum value would have to be returned or else no data is shown.
       - There is likely a common list of these "special group" metrics across cities, but there would need to be room for flexibility to support additional metrics.  Having a standard would provide that flexibility.
-   - Sean discussed the proposal on issue 486 that involves calculating summary metrics to ensure both cities and providers are aligned and use common methodologies. 
+   - Sean discussed the proposal on issue #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) that involves calculating summary metrics to ensure both cities and providers are aligned and use common methodologies. 
       - Issue 486 was written prior to the MDC proposal.  A more thorough analysis of the MDC proposal would be needed.  Jascha and Sean will reach out to MDC.  Try to cover existing metrics out there in specs where relevant: SharedStreets, SAE/MDC, NUMO
       - Need to determine whether that calculation methodologies themselves are part of the spec.
       - Metrics are useful if 1) we create a flexible framework and 2) define the metrics
       - Could have Core Metrics defined in the spec that are more universal, easy and agreed upon, and Supplemental Metrics in a doc/guide external to the spec that are more optional or variable.
-   - Consolidate discussion on Metrics API in issue 486 or 569
+   - Consolidate discussion on Metrics API in issue #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) or #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
 - Mentioned the idea of a 'Policy API but for Providers' where providers could publish their 'policy' back to the city, eg staging areas, drop off locations, fee structures, etc.
