@@ -44,4 +44,26 @@ Note this chart does not include **new** values created for 1.0.0, only every pr
 
 ### Agency Changes
 
-...
+|	status _(old)_	|	event_type _(old)_	|	event_type_reason _(old)_	|	vehicle_state _(new)_	|	event_type _(new)_	|
+|---|---|---|---|---|
+|	available	|	service_start	|		|	available	|	on_hours	|
+|	available	|	provider_drop_off	|		|	available	|	provider_drop_off	|
+|	available	|	trip_end	|		|	available	|	trip_end	|
+|	available	|	cancel_reservation	|		|	available	|	reservation_cancel	|
+|	elsewhere	|	trip_leave	|		|	elsewhere	|	trip_leave_jurisdiction	|
+|	trip	|	trip_enter	|		|	trip	|	trip_enter_jurisdiction	|
+|	trip	|	trip_start	|		|	trip	|	trip_start	|
+|	reserved	|	reserve	|		|	reserved	|	reservation_start	|
+|	unavailable	|	service_end	|		|	non_operational	|	unspecified	|
+|	unavailable	|	service_end	|	low_battery	|	non_operational	|	battery_low	|
+|	unavailable	|	service_end	|	maintenance	|	non_operational	|	maintenance	|
+|	unavailable	|	service_end	|	off_hours	|	non_operational	|	off_hours	|
+|	removed	|	provider_pick_up	|		|	removed	|	agency_pick_up	|
+|	removed	|	provider_pick_up	|	rebalance	|	removed	|	rebalance_pick_up	|
+|	removed	|	provider_pick_up	|	maintenance	|	removed	|	maintenance_pick_up	|
+|	removed	|	city_pick_up	|		|		|		|
+|	removed	|	provider_pick_up	|	charge	|	removed	|	maintenance_pick_up	|
+|	removed	|	provider_pick_up	|	compliance	|	removed	|	compliance_pick_up	|
+|	removed	|	deregister	|		|	removed	|	unspecified	|
+|	inactive	|	deregister	|	decommissioned	|	removed	|	decommissioned	|
+|	inactive	|	deregister	|	missing	|	unknown	|	missing	|
