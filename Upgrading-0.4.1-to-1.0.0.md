@@ -18,25 +18,25 @@ The field `event_type` is now called `vehicle_state`, and `event_type_reason` is
 
 You can use this table to see how to upgrade your old data, and how old values correspond to the new values.
 
-Previous _old_ (0.4.1) `event_type` and `event_type_reason` values used in Provider and their _new_ (1.0.0) `vehicle_state` and `event_type` values.
+The table shows previous _old_ (0.4.1) `event_type` and `event_type_reason` values used in Provider and their _new_ (1.0.0) `vehicle_state` and `event_type` values.
 
-|	event_type _(old)_	|	event_type_reason _(old)_	|	vehicle_state _(new)_	|	event_type _(new)_	|
+| event_type _(old)_ | event_type_reason _(old)_ | vehicle_state _(new)_ | event_type _(new)_ |
 |---|---|---|---|
-|	available	|	service_start	|	available	|	**on_hours**	|
-|	available	|	rebalance_drop_off	|	available	|	**provider_drop_off**	|
-|	available	|	maintenance_drop_off	|	available	|	**maintenance**	|
-|	available	|	user_drop_off	|	available	|	**trip_end**	|
-|	available	|	agency_drop_off	|	available	|	agency_drop_off	|
+| available | service_start | available | **on_hours** |
+| available | rebalance_drop_off | available | **provider_drop_off** |
+| available | maintenance_drop_off | available | **maintenance** |
+| available | user_drop_off | available | **trip_end** |
+| available | agency_drop_off | available | agency_drop_off |
 |---|---|---|---|
-|	removed	|	service_end	|	removed	|	**off_hours**	|
-|	removed	|	rebalance_pick_up	|	removed	|	rebalance_pick_up	|
-|	removed	|	maintenance_pick_up	|	removed	|	maintenance_pick_up	|
-|	removed	|	agency_pick_up	|	removed	|	agency_pick_up	|
+| removed | service_end | removed | **off_hours** |
+| removed | rebalance_pick_up | removed | rebalance_pick_up |
+| removed | maintenance_pick_up | removed | maintenance_pick_up |
+| removed | agency_pick_up | removed | agency_pick_up |
 |---|---|---|---|
-|	reserved	|	user_pick_up	|	reserved	|	**reservation_start**	|
+| reserved | user_pick_up | reserved | **reservation_start** |
 |---|---|---|---|
-|	unavailable	|	low_battery	|	**non_operational**	|	**battery_low**	|
-|	unavailable	|	maintenance	|	**non_operational**	|	maintenance	|
+| unavailable | low_battery | **non_operational** | **battery_low** |
+| unavailable | maintenance | **non_operational** | maintenance |
 
 Items in **bold** indicate a changed value.
 
@@ -44,26 +44,40 @@ Note this chart does not include **new** values created for 1.0.0, only every pr
 
 ### Agency Changes
 
-|	status _(old)_	|	event_type _(old)_	|	event_type_reason _(old)_	|	vehicle_state _(new)_	|	event_type _(new)_	|
+You can use this table to see how to upgrade your old data, and how old values correspond to the new values.
+
+The table shows previous _old_ (0.4.1) `status`, `event_type`, and `event_type_reason` values used in Agency and their _new_ (1.0.0) `vehicle_state` and `event_type` values.
+
+| status _(old)_ | event_type _(old)_ | event_type_reason _(old)_ | vehicle_state _(new)_ | event_type _(new)_ |
 |---|---|---|---|---|
-|	available	|	service_start	|		|	available	|	on_hours	|
-|	available	|	provider_drop_off	|		|	available	|	provider_drop_off	|
-|	available	|	trip_end	|		|	available	|	trip_end	|
-|	available	|	cancel_reservation	|		|	available	|	reservation_cancel	|
-|	elsewhere	|	trip_leave	|		|	elsewhere	|	trip_leave_jurisdiction	|
-|	trip	|	trip_enter	|		|	trip	|	trip_enter_jurisdiction	|
-|	trip	|	trip_start	|		|	trip	|	trip_start	|
-|	reserved	|	reserve	|		|	reserved	|	reservation_start	|
-|	unavailable	|	service_end	|		|	non_operational	|	unspecified	|
-|	unavailable	|	service_end	|	low_battery	|	non_operational	|	battery_low	|
-|	unavailable	|	service_end	|	maintenance	|	non_operational	|	maintenance	|
-|	unavailable	|	service_end	|	off_hours	|	non_operational	|	off_hours	|
-|	removed	|	provider_pick_up	|		|	removed	|	agency_pick_up	|
-|	removed	|	provider_pick_up	|	rebalance	|	removed	|	rebalance_pick_up	|
-|	removed	|	provider_pick_up	|	maintenance	|	removed	|	maintenance_pick_up	|
-|	removed	|	city_pick_up	|		|		|		|
-|	removed	|	provider_pick_up	|	charge	|	removed	|	maintenance_pick_up	|
-|	removed	|	provider_pick_up	|	compliance	|	removed	|	compliance_pick_up	|
-|	removed	|	deregister	|		|	removed	|	unspecified	|
-|	inactive	|	deregister	|	decommissioned	|	removed	|	decommissioned	|
-|	inactive	|	deregister	|	missing	|	unknown	|	missing	|
+| available | service_start |  | available | **on_hours** |
+| available | provider_drop_off |  | available | provider_drop_off |
+| available | trip_end |  | available | trip_end |
+| available | cancel_reservation |  | available | **reservation_cancel** |
+|---|---|---|---|---|
+| elsewhere | trip_leave |  | elsewhere | **trip_leave_jurisdiction** |
+|---|---|---|---|---|
+| inactive | deregister | decommissioned | **removed** | decommissioned |
+| inactive | deregister | missing | **unknown** | missing |
+|---|---|---|---|---|
+| removed | provider_pick_up |  | removed | **agency_pick_up** |
+| removed | provider_pick_up | rebalance | removed | rebalance_pick_up |
+| removed | provider_pick_up | maintenance | removed | **maintenance_pick_up** |
+| removed | city_pick_up |  | **N/A** | **N/A ** |
+| removed | provider_pick_up | charge | removed | **maintenance_pick_up** |
+| removed | provider_pick_up | compliance | removed | **compliance_pick_up** |
+| removed | deregister |  | removed | **unspecified** |
+|---|---|---|---|---|
+| reserved | reserve |  | reserved | **reservation_start** |
+|---|---|---|---|---|
+| trip | trip_enter |  | **on_trip** | **trip_enter_jurisdiction** |
+| trip | trip_start |  | **on_trip** | trip_start |
+|---|---|---|---|---|
+| unavailable | service_end |  | **non_operational** | **unspecified** |
+| unavailable | service_end | low_battery | **non_operational** | **battery_low** |
+| unavailable | service_end | maintenance | **non_operational** | **maintenance** |
+| unavailable | service_end | off_hours | **non_operational** | off_hours |
+
+Items in **bold** indicate a changed value.
+
+Note this chart does not include **new** values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
