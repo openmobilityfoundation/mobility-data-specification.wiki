@@ -39,6 +39,6 @@ Items in **bold** indicate a changed value.
 
 Note this chart does not include **new** values created for 1.0.0, only every 0.4.1 value and its updated value.  
 
-Note `available`,`service_start` now has 3 possible value for use: `unspecified`, `battery_charged`, and `on_hours`. The others have a 1:1 correlation.
-
 ### Agency Changes
+
+...
