@@ -37,7 +37,7 @@ The table shows previous _old_ (0.4.1) `event_type` and `event_type_reason` valu
 
 Items in **bold** indicate a changed value.
 
-Note this chart does not include **new** values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
+Note this chart does not include _new_ values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
 
 ### Agency Changes
 
@@ -71,6 +71,6 @@ The table shows previous _old_ (0.4.1) `status`, `event_type`, and `event_type_r
 
 Items in **bold** indicate a changed value.
 
-Note this chart does not include **new** values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
+Note this chart does not include _new_ values created for 1.0.0, only every previous 0.4.1 value and its updated 1.0.0 value.  
 
 Note `removed`,`city_pick_up` is no longer an option.
