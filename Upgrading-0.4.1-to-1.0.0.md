@@ -27,14 +27,11 @@ The table shows previous _old_ (0.4.1) `event_type` and `event_type_reason` valu
 | available | maintenance_drop_off | -> | available | **maintenance** |
 | available | user_drop_off | -> | available | **trip_end** |
 | available | agency_drop_off | -> | available | agency_drop_off |
-|______________|______________| ___ |______________|______________|
 | removed | service_end | -> | removed | **off_hours** |
 | removed | rebalance_pick_up | -> | removed | rebalance_pick_up |
 | removed | maintenance_pick_up | -> | removed | maintenance_pick_up |
 | removed | agency_pick_up | -> | removed | agency_pick_up |
-|______________|______________| ___ |______________|______________|
 | reserved | user_pick_up | -> | reserved | **reservation_start** |
-|______________|______________| ___ |______________|______________|
 | unavailable | low_battery | -> | **non_operational** | **battery_low** |
 | unavailable | maintenance | -> | **non_operational** | maintenance |
 
@@ -54,12 +51,9 @@ The table shows previous _old_ (0.4.1) `status`, `event_type`, and `event_type_r
 | available | provider_drop_off |  | -> | available | provider_drop_off |
 | available | trip_end |  | -> | available | trip_end |
 | available | cancel_reservation |  | -> | available | **reservation_cancel** |
-|______________|______________|______________| ___ |______________|______________|
 | elsewhere | trip_leave |  | -> | elsewhere | **trip_leave_jurisdiction** |
-|______________|______________|______________| ___ |______________|______________|
 | inactive | deregister | decommissioned | -> | **removed** | decommissioned |
 | inactive | deregister | missing | -> | **unknown** | missing |
-|______________|______________|______________| ___ |______________|______________|
 | removed | provider_pick_up |  | -> | removed | **agency_pick_up** |
 | removed | provider_pick_up | rebalance | -> | removed | rebalance_pick_up |
 | removed | provider_pick_up | maintenance | -> | removed | **maintenance_pick_up** |
@@ -67,12 +61,9 @@ The table shows previous _old_ (0.4.1) `status`, `event_type`, and `event_type_r
 | removed | provider_pick_up | compliance | -> | removed | **compliance_pick_up** |
 | removed | deregister |  | -> | removed | **unspecified** |
 | removed | city_pick_up |  | -> | **N/A** | **N/A** |
-|______________|______________|______________| ___|______________|______________|
 | reserved | reserve |  | -> | reserved | **reservation_start** |
-|______________|______________|______________| ___ |______________|______________|
 | trip | trip_start |  | -> | **on_trip** | trip_start |
 | trip | trip_enter |  | -> | **on_trip** | **trip_enter_jurisdiction** |
-|______________|______________|______________| ___ |______________|______________|
 | unavailable | service_end |  | -> | **non_operational** | **unspecified** |
 | unavailable | service_end | low_battery | -> | **non_operational** | **battery_low** |
 | unavailable | service_end | maintenance | -> | **non_operational** | **maintenance** |
