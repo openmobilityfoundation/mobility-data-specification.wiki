@@ -1,5 +1,7 @@
 ### Web Conference, 2020.09.03 (City Services WG)
 
+[City Services Working Group Homepage](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
+
 * Every other week call at 11am PT / 2pm ET
 
 ### Conference Call Info
