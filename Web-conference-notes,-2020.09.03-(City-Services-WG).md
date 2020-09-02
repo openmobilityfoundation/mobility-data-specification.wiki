@@ -32,7 +32,7 @@ See minutes from [Provider WG meeting](https://github.com/openmobilityfoundation
 1. New items
    - Self driving vehicles and delivery bots [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 1. 1.0.0 items ([Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0))
-   - Currently in the formal proposal time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
+   - Currently in the implementation and coding time according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
    - Geography author service [#498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498)
    - `Recommended` rule type [#557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
    - Policy-driven events [#480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
