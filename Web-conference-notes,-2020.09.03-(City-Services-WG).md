@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Kegan Maher](https://github.com/thekaveman)
+- [Mark Maxham](https://github.com/karcass), E&A / LADOT
 - ...
 
 ## **Agenda**
