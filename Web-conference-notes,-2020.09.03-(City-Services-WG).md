@@ -35,7 +35,7 @@ See minutes from [Provider WG meeting](https://github.com/openmobilityfoundation
 1. 1.1.0 items ([Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0))
    - Metrics: [Catalog](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569#issuecomment-684026574) of known city reporting requirements, street-segment metrics #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556)
    - Currently at end of proposal phase and starting implementation and coding according to [release process](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#schedule)
-   - Geography author service [#498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) - will be proposed soon since so much else is dependent on it.
+   - Geography API [#498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) - will be proposed soon since so much else is dependent on it.
    - `Recommended` rule type [#557](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
    - Policy-driven events [#480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
 1. Still time for new ideas/proposals for your city/company in [Github](https://github.com/openmobilityfoundation/mobility-data-specification/issues).  
