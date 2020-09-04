@@ -54,7 +54,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
    - Blue Systems can speak to their case with Kiwi bots in San Jose. 
    - Henri will create a new issue for delivery bots (keep this issue for off trip movement discussion)
    - Would need to add a new vehicle type
-- Jurisdictions #492 - need to be added in as part of 1.1.0 release plan (done)
+- Jurisdictions #492 - need to be added in as part of 1.1.0 release plan 
 - Metrics
    - note list of existing city use cases compiled as a comment on the issue. Add more.
    - Street segments #556
