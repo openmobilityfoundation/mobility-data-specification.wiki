@@ -1,8 +1,16 @@
-With the major 1.0.0 MDS release, a lot of things have changed.  This guide will help you understand some of the more complicated changes since 0.4.1.
+With the major 1.0.0 MDS release, a lot of things have changed.  This guide will help you understand some of the more complicated and important changes since 0.4.1.
+
+## Version Naming
+
+As of 1.0.0 we are now using proper semantic versioning.  So the first 1.x.x version is a major release with breaking changes. Previously major releases were 0.4.x, 0.3.x, 0.2.x, and 0.1.x.  [Read more about the change](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning). 
+
+## Supported Releases
+
+OMF updates documentation and patches the last two major releases (and minor releases therein) and encourages everyone to upgrade to these. This means older releases (0.3.x, 0.2.x, and 0.1.x) are no longer recommended to use.  See the [MDS Release Chart](https://github.com/openmobilityfoundation/governance/wiki/Releases#past-releases), [list of supported releases](https://github.com/openmobilityfoundation/governance/wiki/Releases#supported-mds-releases), and [list of older release](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases) for more details.
 
 ## Vehicle States and Events
 
-Major work was done to reconcile the names of statues, vehicle states, and event types across all of MDS (Agency, Provider, Policy), and to capture more possible vehicles states and transitions that previously. 
+Major work was done to reconcile the names of statues, vehicle states, and event types across all of MDS (Agency, Provider, Policy), and to capture more possible vehicles states and transitions that before. 
 
 - **Vehicle event types and reasons in 0.4.1** 
    - A [table showing](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-0.4.1-patch-1/agency#vehicle-events) the values of `event_type` and `event_type_reason` and possible `status` values, with a state machine diagram below.
