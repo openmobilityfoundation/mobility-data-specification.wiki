@@ -65,7 +65,6 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - Rule Options 
    - agreed to add a field at policy level to enumerate as required/recommended/optional
    - What to call that field? Enforcement, stipulation, rigor, condition, provision?
-   - 
 - Policy Schema #473
    - use the issue to discuss null or omit optional fields
    - Support for both in 1.1, pick one to support in 2.0
