@@ -31,7 +31,7 @@ _Add your own name, link, and organization during call_
 1. Geography API - new endpoint that defines geographic areas and has ID that can be referenced across MDS.
    - [Current draft](https://github.com/lacuna-tech/mobility-data-specification/tree/add_geography_service/geography)
    - Main Pull Request #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500))
-   - #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service
+   - #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service (not submitted for 1.1)
    - Will discuss fields, endpoints, use cases.
 
 ## **Minutes**
