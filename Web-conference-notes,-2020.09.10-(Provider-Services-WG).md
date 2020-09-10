@@ -50,4 +50,28 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+- **/geographies use cases**. Is it needed?
+   - Caching - so providers and third parties can download it all at once.
+   - Searching - so you can see all geographies at once and how they relate before asking for details on the one you need from another API.
+   - Adding geoJSON fields would make it too unwieldy. 
+   - Agreed for now it's useful and keep as is.
+- **Previous Geographies**
+   - this is written now so these never become 'inactive', they just may not be referenced any more.
+   - Warrants a new section that elaborates on the nuance and implementation here.
+   - Need to check on city capacity to implement this and update
+      - noted that Geography is already in Policy, so if a city is implementing Policy, they can handle the new Geography endpoint.
+      - complexity comes from the prev_geographies - could be hard to keep things up to date
+      - WGSC and OMF can do some outreach to cities and Policy Webinar attendees to ask about challenges
+      - third parties can alleviate these concerns. Eg, in Louisville one employee just managed existing GIS files and one spreadsheet, and Stae took care of translating and publishing to Policy API.
+- **Type of Geography** field
+   - Currently is meant to just be the definition of an area to be used elsewhere
+   - Use can always be found elsewhere in other APIs
+   - Use cases could be to pass in a variable and return just those on /geographies, find specific geographies like city boundaries or parking spots, Metrics to get relevant areas
+   - Discussion if it exists to make an enumerated list of value, or maybe some kind of tagging system, or freeform.
+   - For now leave it out, but could be added later if other endpoints need it
+- **Public feed**
+   - Could be made public (non-authenticated) since there is no sensitive info here
+   - Along with Policy, could be very useful for third party apps, new operators in a city
+   - Needs to be accurate and stay up to date 
+
+- Discussed new more aligned WG Provider and WG City meetings with earlier start time for Provider and topic based discussions. No opposition to ideas.  WGSC will work to move toward this model.
