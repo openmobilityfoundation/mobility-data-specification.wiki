@@ -28,6 +28,7 @@ _Add your own name, link, and organization during call_
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), OMF
 - [Alex Demisch](https://github.com/alexdemisch/), SFMTA
 - [Steve Brining](https://github.com/stevebrining/), Blue Systems
+- [Josh Johnson](https://github.com/joshuaandrewjohnson1/), Spin
 - 20+ attendees
 - ...
 
