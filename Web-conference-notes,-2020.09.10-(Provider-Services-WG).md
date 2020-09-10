@@ -33,6 +33,11 @@ _Add your own name, link, and organization during call_
    - Main Pull Request #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500))
    - #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service (not submitted for 1.1)
    - Will discuss fields, endpoints, use cases.
+1. Future Meetings 
+   - Provider and City WG meetings align more. Weekly by topic instead of by WG. More alignment and overlap with 1.0.0.
+   - Time. Change to early morning Pacific, mid day Eastern, late day Europe?
+   - Start with City WG next week, Provider WG in two weeks.
+   - Topics planned weeks in advance, added to calendar events.
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
