@@ -50,6 +50,8 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
+See these notes in the [#499 Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499#issuecomment-690716089) and leave your thoughts there.
+
 - **/geographies use cases**. Is it needed?
    - Caching - so providers and third parties can download it all at once.
    - Searching - so you can see all geographies at once and how they relate before asking for details on the one you need from another API.
