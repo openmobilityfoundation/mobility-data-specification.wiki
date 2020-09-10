@@ -27,7 +27,8 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A / LADOT
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), OMF
 - [Alex Demisch](https://github.com/alexdemisch/), SFMTA
-- about 20 attendees
+- [Steve Brining](https://github.com/stevebrining/), Blue Systems
+- ...
 
 ## **Agenda**
 
@@ -38,7 +39,6 @@ _Add your own name, link, and organization during call_
    - Main Pull Request #[499](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499) (issue #[500](https://github.com/openmobilityfoundation/mobility-data-specification/issues/500))
    - #[498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498) author service (not submitted for 1.1)
    - Will discuss fields, endpoints, use cases.
-   - [Slide Deck from call](https://docs.google.com/presentation/d/11vHxyj2Uf9a7x8fWJ2lQBt5qDp1wOsDrf2h1zFZyO68/)
 1. Future Meetings 
    - Provider and City WG meetings align more. Weekly by topic instead of by WG. More alignment and overlap with 1.0.0.
    - Time. Change to early morning Pacific, mid day Eastern, late day Europe?
