@@ -2,7 +2,7 @@
 
 * responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency) and [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy) APIs
 * responsible for the [mds-core](https://github.com/openmobilityfoundation/mds-core) and [mds-compliance-mobile](https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
-* meetings every two weeks on Thursday at 10am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
+* meetings every two weeks on Thursdays at 9am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) and here.
 
 # Steering Committee
