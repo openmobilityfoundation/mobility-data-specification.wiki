@@ -1,7 +1,7 @@
 # Provider Services WG
 
 * responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
-* meetings every two weeks on Thursday at 11am PT, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
+* meetings every two weeks on Thursday at 9am PT _(note change from 11am PT)_, on [https://zoom.us/j/627957166](https://zoom.us/j/627957166) and dialup +19294362866,,627957166#
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services) and here.
 
 # Steering Committee
