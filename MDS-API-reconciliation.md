@@ -1,3 +1,7 @@
+# Complete
+
+This Working Group is now complete now that MDS 1.0.0 is released.  
+
 # MDS API reconciliation is ...
 * This temporary working group is working out the inconsistencies between the Agency and Provider APIs. The proposed changes to be significant and will likely impact all users of MDS APIs. 
 * Meeting run by [Mark Maxham](https://github.com/karcass), Ellis and Associates
