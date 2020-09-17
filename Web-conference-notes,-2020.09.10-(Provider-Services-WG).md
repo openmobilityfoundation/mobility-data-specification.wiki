@@ -51,7 +51,7 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-See these notes in the [#499 Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499#issuecomment-690716089) and leave your thoughts there.
+See these notes in the [#499 Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/499#issuecomment-690716089) and leave your thoughts there.  [Slides from today](https://docs.google.com/presentation/d/11vHxyj2Uf9a7x8fWJ2lQBt5qDp1wOsDrf2h1zFZyO68/edit#slide=id.g502fa6f16e_1_534).
 
 - **/geographies use cases**. Is it needed?
    - Caching - so providers and third parties can download it all at once.
