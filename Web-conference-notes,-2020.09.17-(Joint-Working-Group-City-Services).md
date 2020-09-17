@@ -19,6 +19,8 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Mark Maxham](https://github.com/karcass), E&A
+- [Jane Huang](https://github.com/janedotx), E&A
+
 - ...
 
 ## **Agenda**
