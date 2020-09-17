@@ -1,6 +1,6 @@
 ### Web Conference, 2020.09.03 (City Services WG)
 
-* Every other week call at 11am PT / 2pm ET
+* Every other week call at 9am PT / 12pm ET
 
 ### Conference Call Info
 
