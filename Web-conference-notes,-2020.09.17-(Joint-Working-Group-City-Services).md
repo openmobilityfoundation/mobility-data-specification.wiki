@@ -24,6 +24,17 @@ _Add your own name, link, and organization during call_
 - [Eric Mai](https://github.com/BigIdeas), E&A
 - [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - [Bill Dirks](https://github.com/billdirks), Ride Report
+- Andrea Arjona, San Jose
+- Brian Ng
+- Frederic Robinet, Vianova
+- Jack reilly, Vianova
+- Jean Kao, Populus
+- Joanathan McIntosh
+- Joseph Yawn, Atlanta
+- Matt Davis, Populus
+- Meg Young, Baltimore
+- Sean Holman
+- Sherie Tan, San Jose
 - ...
 
 ## **Agenda**
