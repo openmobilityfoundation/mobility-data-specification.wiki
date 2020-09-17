@@ -18,6 +18,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh), Blue Systems
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Neil Goldader](https://github.com/avatarneil), E&A
+- [Mark Maxham](https://github.com/karcass), E&A
 - ...
 
 ## **Agenda**
