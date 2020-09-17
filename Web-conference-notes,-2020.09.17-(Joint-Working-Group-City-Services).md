@@ -20,6 +20,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Mark Maxham](https://github.com/karcass), E&A
 - [Jane Huang](https://github.com/janedotx), E&A
+- [Jonathan Internicola](https://github.com/Internicola), NYC TLC
 
 - ...
 
