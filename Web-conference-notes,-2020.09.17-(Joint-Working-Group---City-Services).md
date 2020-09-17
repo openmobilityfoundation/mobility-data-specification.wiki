@@ -21,14 +21,12 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-[1.1.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
-
-1. MDS 1.0.0 Released
-1. Policy: Stops
-   - Add to Policy
-   - Places
-   - Historic Data
-   - Images
+1. [MDS 1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
+1. Stops
+   - Add to Policy #[554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554)
+   - Images #[555](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555)
+   - Places #[549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549)
+   - Historic Data #[441](https://github.com/openmobilityfoundation/mobility-data-specification/pull/441)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
