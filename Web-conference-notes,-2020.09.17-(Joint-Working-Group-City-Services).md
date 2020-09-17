@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Jane Huang](https://github.com/janedotx), E&A
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
 - [Eric Mai](https://github.com/BigIdeas), E&A
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - ...
 
 ## **Agenda**
