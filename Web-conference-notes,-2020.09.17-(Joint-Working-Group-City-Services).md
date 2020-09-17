@@ -21,7 +21,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A
 - [Jane Huang](https://github.com/janedotx), E&A
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
-
+- [Eric Mai](https://github.com/BigIdeas), E&A
 - ...
 
 ## **Agenda**
