@@ -51,5 +51,5 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 - Adding Stops to MDS, and making Stops public - [see full comments in issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-695050409)
 - Image of Stop - [see comments on issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555#issuecomment-695066359)
-- Adding Places within Stops
-- History of activity in Stops
+- Adding Places within Stops - [see comments in issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549#issuecomment-695070225)
+- History of activity in Stops - 
