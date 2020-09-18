@@ -49,4 +49,7 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+- Adding Stops to MDS, and making Stops public - [see full comments in issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-695050409)
+- Image of Stop 
+- Adding Places within Stops
+- History of activity in Stops
