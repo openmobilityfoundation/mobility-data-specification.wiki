@@ -59,7 +59,7 @@ _Key:_
 
 ## Release Support
 
-- [Recommended Releases List](https://github.com/openmobilityfoundation/governance/wiki/Releases#supported-mds-releases)
+- [Recommended Releases List](https://github.com/openmobilityfoundation/governance/wiki/Releases#recommended-mds-releases)
 - [Older Releases List](https://github.com/openmobilityfoundation/governance/wiki/Older-Releases)
 - [Support Information](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#ongoing-version-support)
 - [Version Information](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#versioning)
