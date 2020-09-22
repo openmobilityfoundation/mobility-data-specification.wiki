@@ -7,11 +7,10 @@
 
 # Steering Committee
 
-- [Michael Schnuerle](https://github.com/schnuerle), OMF (interim chair)
-- Christophe Arnaud, Blue Systems
+- Jonathan Internicola, NYC TLC (co-chair)
+- Josh Johnson, SPIN (co-chair)
+- Steve Brining, Blue Systems
 - Alex Demisch, San Francisco MTA
-- Jonathan Internicola, NYC TLC
-- Josh Johnson, SPIN
 - Sharada Strasmore, Washington, DC, DDOT
 - [Kegan Maher](https://github.com/thekaveman) (maintainer)
 
