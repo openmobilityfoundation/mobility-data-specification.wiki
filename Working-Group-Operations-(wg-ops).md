@@ -2,7 +2,7 @@ This team is for everyone involved in managing OMF working groups.
 
 * Meeting run by [Michael Schnuerle](https://github.com/schnuerle/), Open Mobility Foundation
 * Weekly on Wednesday at 8am PT/11am ET, on [Zoom](https://us02web.zoom.us/j/81947905141?pwd=bHpSeUF2c2lJUG8wSEdLV01xcGYvdz09).
-* [Agenda and meeting notes found at here](https://docs.google.com/document/d/1JZ2Afay-qOAWHlvY1BIRyHZcq4tC0sSmJlhl6plZyLQ/edit?usp=sharing)
+* [Agenda and meeting notes found at here](https://docs.google.com/document/d/1UtrUEZouFNpqXo1pdklbek0f9g_LdF9Jll4FGfgo0Yw/)
 * Mailing list [wg-ops@openmobilityfoundation.org](https://groups.google.com/a/openmobilityfoundation.org/forum/#!forum/wg-ops)
 
 # Reference
