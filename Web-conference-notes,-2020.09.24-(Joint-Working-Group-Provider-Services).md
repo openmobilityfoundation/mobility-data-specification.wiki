@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 
 1. [MDS 1.0.0 Released](https://github.com/openmobilityfoundation/governance/wiki/Release-1.0.0)
 1. [New chairs](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group#steering-committee) of steering committee
-1. Metrics for [1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
+1. Metrics #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) for [1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0)
    - Special Groups aggregated metrics #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
    - Review [Metrics Methodology](https://docs.google.com/document/d/1rOhnaKWPSZApfWhFd1lzurXMbWLuZTJAYCLoxT2PQ14/) document which includes MDC Glossary definitions
 
