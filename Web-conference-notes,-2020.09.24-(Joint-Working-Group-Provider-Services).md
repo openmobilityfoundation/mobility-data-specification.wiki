@@ -18,7 +18,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Kegan Maher](https://github.com/thekaveman)
 - [Alex Demisch](https://github.com/alexdemisch)
-- [Mark Maxham](https://github.com/karcass), E&A / LADOT
+- [Jonathan Internicola](https://github.com/Internicola)
 - ...
 
 ## **Agenda**
