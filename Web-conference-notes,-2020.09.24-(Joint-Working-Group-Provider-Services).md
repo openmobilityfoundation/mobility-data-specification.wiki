@@ -55,8 +55,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
   - Been difficult to track data collection across providers
   - Trying to validate where low income demand is
   - added thoughts to the issue
-- Technical perspective (Michael):
-  - Reviewed Dirk&#39;s metrics
+- Technical perspective
   - Sharada brought up geographies
     - Michael resurfaced the idea to redact data if count is too small (possibly if less than 5 or 10? See census)
     - Idea: Providers make recommendation on right level of granularity
@@ -80,3 +79,9 @@ Notes and or transcript of the call with presentation, document, GitHub links an
     - ...
     - Michael mentioned that metrics should be tied together
     - Sean asked how frequently metrics should be run
+  - ...
+
+**Metrics - Methodology/Calculations**
+
+- ...
+- Noted that even though averages could be calculated by the minute as in the MDC doc, they roll up to the hour for the MDS Metrics
