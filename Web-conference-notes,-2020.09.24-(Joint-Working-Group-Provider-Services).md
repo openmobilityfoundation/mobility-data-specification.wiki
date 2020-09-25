@@ -19,6 +19,19 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Alex Demisch](https://github.com/alexdemisch)
 - [Jonathan Internicola](https://github.com/Internicola)
+- Bill Dirks
+- Sean Holman
+- Seth Herr
+- Jack Reilly
+- Jane Huang
+- Jean Kao
+- Mark Maxham
+- Marla Westervelt
+- Matt Davis
+- Neil Goldader
+- Sanjiv Nanda
+- Sharada Strasmore
+- Steve Brining
 - ...
 
 ## **Agenda**
@@ -32,4 +45,38 @@ _Add your own name, link, and organization during call_
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+**Metrics - Aggregate Groups**
+
+- Alex&#39;s needs:
+  - Understanding utilization is valuable
+  - Having defined approach streamlines across the board
+  - added thoughts to the issue
+- Sharada&#39;s needs:
+  - Been difficult to track data collection across providers
+  - Trying to validate where low income demand is
+  - added thoughts to the issue
+- Technical perspective (Michael):
+  - Reviewed Dirk&#39;s metrics
+  - Sharada brought up geographies
+    - Michael resurfaced the idea to redact data if count is too small (possibly if less than 5 or 10? See census)
+    - Idea: Providers make recommendation on right level of granularity
+    - Has been flagged for the privacy committee, but could also reach out to other privacy entities for guidance like EFF
+    - Bill brought up a question about time range for the geographies
+    - Michael mentioned that this ties to geography API which is underway
+    - Performance was brought back up - need to ask providers what they think about implementing arbitrary geometries
+    - Sean said that time range should be defined by cities, likely 1 hour is minimum
+    - Metrics #486 has certain query interval enumerated values (though not defined yet) to create some guard rails
+  - Sean mentioned that special groups is really just a filter or dimension and that that there might be other trip metrics needed
+    - Michael mentioned that the proposal describes it, and that the implementation method in the PR is still up for debate.
+    - The goal is to keep the first iteration of it pretty simple to solve one or two high value use cases for cities and providers.
+  - Start/End Location
+    - Can you just pick one, or do cities need both? What are the use cases and what is useful for policies and planning.
+    - Sharada mentioned that both are useful
+    - Stadium Scenario
+      - For special group aggregation, this would help us understand number of low income individuals going to destination
+    - Sean mentioned that having both OD (with anonymization) would still be useful
+    - consensus is that having start and end location as a variable option is needed.
+  - Calculation methodologies/thresholds
+    - ...
+    - Michael mentioned that metrics should be tied together
+    - Sean asked how frequently metrics should be run
