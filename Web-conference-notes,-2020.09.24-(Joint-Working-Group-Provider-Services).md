@@ -68,6 +68,8 @@ Notes and or transcript of the call with presentation, document, GitHub links an
   - Sean mentioned that special groups is really just a filter or dimension and that that there might be other trip metrics needed
     - Michael mentioned that the proposal describes it, and that the implementation method in the PR is still up for debate.
     - The goal is to keep the first iteration of it pretty simple to solve one or two high value use cases for cities and providers.
+  - Reviewed the attached [Metrics document](https://docs.google.com/document/d/1rOhnaKWPSZApfWhFd1lzurXMbWLuZTJAYCLoxT2PQ14/edit#heading=h.mux0auts5y53) 
+    - Noted that even though averages could be calculated by the minute as in the MDC doc, they roll up to the hour for the MDS Metrics
   - Start/End Location
     - Can you just pick one, or do cities need both? What are the use cases and what is useful for policies and planning.
     - Sharada mentioned that both are useful
@@ -79,9 +81,5 @@ Notes and or transcript of the call with presentation, document, GitHub links an
     - ...
     - Michael mentioned that metrics should be tied together
     - Sean asked how frequently metrics should be run
-  - ...
 
-**Metrics - Methodology/Calculations**
-
-- ...
-- Noted that even though averages could be calculated by the minute as in the MDC doc, they roll up to the hour for the MDS Metrics
+Please leave more feedback on the Github issues and PR for this.
