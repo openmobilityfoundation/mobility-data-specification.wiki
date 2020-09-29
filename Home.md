@@ -4,6 +4,8 @@ Stay informed and participate in the OMF community:
 
 * [mds-announce@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce).
 
+Contact the OMF on [Twitter](https://twitter.com/OpenMobilityFnd).
+
 # OMF Public Calendar
 
 Get the latest OMF event information by using the OMF public calendar.
