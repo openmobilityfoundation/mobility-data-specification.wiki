@@ -78,8 +78,8 @@ Notes and or transcript of the call with presentation, document, GitHub links an
     - Sean mentioned that having both OD (with anonymization) would still be useful
     - consensus is that having start and end location as a variable option is needed.
   - Calculation methodologies/thresholds
-    - ...
     - Michael mentioned that metrics should be tied together
     - Sean asked how frequently metrics should be run
+  - Metrics may become a feature branch for community to see all together and give feedback on (like we are doing with Geography).
 
 Please leave more feedback on the Github issues and PR for this.
