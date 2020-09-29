@@ -1,4 +1,4 @@
-With the major 1.0.0 MDS release, a lot of things have changed.  This guide will help you understand some of the more complicated and important changes since 0.4.1. If you have any additional questions you would like us to answer, contact us in [our meetings and forums](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) or [on Twitter](https://twitter.com/OpenMobilityFnd).
+With the major 1.0.0 MDS release, a lot of things have changed.  This guide will help you understand some of the more complicated and important changes since 0.4.1. If you have any additional questions you would like us to answer, contact us in [our meetings and forums](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings), on [Twitter](https://twitter.com/OpenMobilityFnd), or our website [contact form](https://www.openmobilityfoundation.org/get-in-touch/).
 
 ## Version Naming
 
