@@ -22,9 +22,10 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 1. *State Machine - unauthorized, service pause*
-   - Add to Policy #[527](https://github.com/openmobilityfoundation/mobility-data-specification/issues/527)
-   - Images #[565](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
-   - Places #[573](https://github.com/openmobilityfoundation/mobility-data-specification/issues/573)
+   - "unauthorized" transitions #[527](https://github.com/openmobilityfoundation/mobility-data-specification/issues/527)
+   - Service Pause #[509](https://github.com/openmobilityfoundation/mobility-data-specification/issues/509)
+   - Unauthorized telemetry error #[565](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
+1. JSON format #[573](https://github.com/openmobilityfoundation/mobility-data-specification/issues/573)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
