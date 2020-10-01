@@ -13,7 +13,6 @@
 - [Mark Maxham](https://github.com/karcass), E&A
 - Sanjiv Nanda, SANDAG
 - Joseph Yawn, Atlanta Regional Commission
-- [Kegan Maher](https://github.com/thekaveman)
 
 # Meeting Notes
 
