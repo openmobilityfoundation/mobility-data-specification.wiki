@@ -19,6 +19,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Ryan Arellano](https://github.com/Sigma-Enigma)
 - [Kegan Maher](https://github.com/thekaveman)
+- [Clemens Rath](https://github.com/c-rath) (new)
 - (add your name here)
 
 ## **Agenda**
