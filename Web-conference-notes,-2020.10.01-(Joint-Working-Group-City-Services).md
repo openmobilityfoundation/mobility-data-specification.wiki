@@ -23,7 +23,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass) E&A / LADOT
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Matt Davis](https://github.com/jiffyclub), Populus
-- (add your name here)
+- [Joseph Yawn](https://github.com/jyawn), ARC
 
 ## **Agenda**
 
