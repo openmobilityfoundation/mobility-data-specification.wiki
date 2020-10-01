@@ -35,7 +35,7 @@ _Add your own name, link, and organization during call_
 - Meg Young, Baltimore
 - Sean Holman
 - Sherie Tan, San Jose
-- ...
+- Seth Herr
 
 ## **Agenda**
 
