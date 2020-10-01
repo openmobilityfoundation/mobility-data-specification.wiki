@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Clemens Rath](https://github.com/c-rath) (new)
 - [Mark Maxham](https://github.com/karcass) E&A / LADOT
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
+- [Matt Davis](https://github.com/jiffyclub), Populus
 - (add your name here)
 
 ## **Agenda**
