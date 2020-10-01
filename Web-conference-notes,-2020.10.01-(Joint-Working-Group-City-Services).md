@@ -30,7 +30,7 @@ _Add your own name, link, and organization during call_
 1. *State Machine - unauthorized, service pause*
    - "unauthorized" transitions #[527](https://github.com/openmobilityfoundation/mobility-data-specification/issues/527)
    - Service Pause #[509](https://github.com/openmobilityfoundation/mobility-data-specification/issues/509)
-   - Unauthorized telemetry error #[565](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
+   - Unregistered telemetry error #[565](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
 1. JSON format #[573](https://github.com/openmobilityfoundation/mobility-data-specification/issues/573)
 1. No distance trips #[399](https://github.com/openmobilityfoundation/mobility-data-specification/issues/399)
 
