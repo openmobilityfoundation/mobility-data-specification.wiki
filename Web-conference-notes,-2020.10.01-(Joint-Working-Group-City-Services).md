@@ -46,7 +46,7 @@ Use cases?
 Vianova: when a device is being moved between operational zones. 
 Alex SF - Unknown might be enough to know - Thibault agreed. 
 Kegan - cap counting was a case in Santa Monica.
-Michael left a comment summarizing, tag Bill in comment.
+Michael left a [comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/527#issuecomment-702278313) summarizing, and Bill replied.
 Looks like this can be closed now and the 'unknown' state can be used.
 
 **Service Pause**
