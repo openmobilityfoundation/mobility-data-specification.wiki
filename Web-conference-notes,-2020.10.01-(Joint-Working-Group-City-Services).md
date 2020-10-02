@@ -36,3 +36,39 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
+
+Each of these discussions generated some action items that were left in the relevant issues and PRs.  
+
+**Unauthorized**
+Use cases? 
+Vianova: when a device is being moved between operational zones. 
+Alex SF - Unknown might be enough to know - Thibault agreed. 
+Kegan - cap counting was a case in Santa Monica.
+Michael left a comment summarizing, tag Bill in comment.
+Looks like this can be closed now and the 'unknown' state can be used.
+
+**Service Pause**
+Michael left a [comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/509#issuecomment-702279102). 
+This may be addressed with #506 in July 1.  
+We will likely close this issue.
+
+**Unregistered**
+Michael left [comment](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565#issuecomment-702279786).
+Max will review and leave a [comment](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565#pullrequestreview-500603910) for feedback.
+When consensus Michael can merge to dev.
+
+**Schema Null**
+Should optional fields be null or leave them out?
+Both supported now in the spec and the schemas. 
+This is now closed and [commented](https://github.com/openmobilityfoundation/mobility-data-specification/issues/573#issuecomment-702255844) on by Kegan.
+
+**Trips no distance**
+Needs some use cases to know if it's need in /trips. 
+
+Some use cases came up related to this, like knowing across a city the percent of fleet devices in use at a time (Blue Systems). Though this could be determined from /events or /status_changes though. Another use case is policies that charge a fee when a reservation is made. Thought this is contained within Policy and relies on /status_changes (and /events maybe in the future), so /trips data is not needed either.
+
+There was a hypothetical use case about if the trip was charged, there may be some useful analysis in looking at the fees, but didn't get a city on the call to confirm this. So we need to get some city feedback.
+
+See details in Michael's [comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/399#issuecomment-702269832).
+
+A new issue [#583](https://github.com/openmobilityfoundation/mobility-data-specification/issues/583) was opened to talk about sse cases for cost data on /trips if reservation made but no ride is taken.
