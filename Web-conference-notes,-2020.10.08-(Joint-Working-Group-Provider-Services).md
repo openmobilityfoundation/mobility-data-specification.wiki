@@ -18,15 +18,13 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-1.[Geography Feature Branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-geography/geography)
-1.Discussion on General State of The Branch
-1.Discuss Thoughts On Merging To Dev
+1. [Geography Feature Branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-geography/geography)
+   1. Discussion on General State of The Branch
+   1. Discuss Thoughts On Merging To Dev
 1. [Jurisdiction Spec](https://github.com/openmobilityfoundation/mobility-data-specification/issues/491)
-1. Max to Justify The Need 
-1. Discussion
-1. Item 3
-   1. Item 3a
-   1. Item 3b
+   1. Max to Justify The Need 
+   1. Discussion
+
 
 
 ## **Minutes**
