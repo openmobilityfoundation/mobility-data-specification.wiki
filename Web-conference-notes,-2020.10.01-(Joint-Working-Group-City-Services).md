@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Joseph Yawn](https://github.com/jyawn), ARC
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - ... about 30 attendees total
 
 ## **Agenda**
