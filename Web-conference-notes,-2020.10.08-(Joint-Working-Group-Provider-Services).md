@@ -48,4 +48,4 @@ _Add your own name, link, and organization during call_
 * Discussion on prev_geographies requirement.  This is helpful to ensure that the relationships of which geographies were applicable at any given time are maintained, but should be optional.  Some clarifying language needed to soften the proposed wording and and make it totally optional to implement - Michael to add draft.  Discussed that maybe it’s removed in the next major release.  But if it’s kept it may need a retire_date/end_date field to show that some geographies are not used at all any more.
 
 **Jurisdiction Spec**
-Brian provided a brief overview, but discussion will be tentatively postponed until [10/29](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) to see if it can make the 1.1.0 release.
+* Brian provided a brief overview, but discussion will be tentatively postponed until [10/29](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) to see if it can make the 1.1.0 release.
