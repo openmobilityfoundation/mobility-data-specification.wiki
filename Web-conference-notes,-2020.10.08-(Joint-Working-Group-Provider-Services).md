@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A
 - [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
-- [Alex Demisch] (https://github.com/alexdemisch), SFMTA
+- [Alex Demisch](https://github.com/alexdemisch), SFMTA
 
 ## **Agenda**
 
