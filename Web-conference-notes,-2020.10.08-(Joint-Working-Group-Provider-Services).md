@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
+- [Bill Dirks](https://github.com/billdirks), Ride Report
 
 ## **Agenda**
 
