@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Mark Maxham](https://github.com/karcass), E&A
 - [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
 - ...
 
 ## **Agenda**
