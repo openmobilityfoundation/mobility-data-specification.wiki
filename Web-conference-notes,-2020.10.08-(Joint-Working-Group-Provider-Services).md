@@ -21,8 +21,9 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 1. [Geography Feature Branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-geography/geography)
-   1. Discussion on General State of The Branch
-   1. Discuss Thoughts On Merging To Dev
+   1. Discussion on General State of the Branch and Changes
+   1. How it connects to the rest of the MDS spec
+   1. Discuss Thoughts On [Merging To Dev](https://github.com/openmobilityfoundation/mobility-data-specification/pull/582)
 1. [Jurisdiction Spec](https://github.com/openmobilityfoundation/mobility-data-specification/issues/491) + [Spec's README](https://github.com/openmobilityfoundation/mobility-data-specification/blob/eafc876242639617c480c457c3f86043888ff148/jurisdiction/README.md)
    1. E&A To Justify The Need 
    1. Discussion
