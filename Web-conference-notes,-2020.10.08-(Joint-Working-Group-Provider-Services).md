@@ -14,6 +14,8 @@
 
 ## **Attendees**
 _Add your own name, link, and organization during call_
+
+- [Michael Schnuerle](https://github.com/schnuerle), OMF
 - ...
 
 ## **Agenda**
@@ -24,8 +26,7 @@ _Add your own name, link, and organization during call_
 1. [Jurisdiction Spec](https://github.com/openmobilityfoundation/mobility-data-specification/issues/491) + [Spec's README](https://github.com/openmobilityfoundation/mobility-data-specification/blob/eafc876242639617c480c457c3f86043888ff148/jurisdiction/README.md)
    1. E&A To Justify The Need 
    1. Discussion
-
-
+1. [Future Meeting Topics](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0#meetings)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
