@@ -20,6 +20,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Kegan Maher](https://github.com/thekaveman)
 - [Mark Maxham](https://github.com/karcass), E&A
+- [Jascha Franklin-Hodge](https://github.com/jfh01), OMF
 - ...
 
 ## **Agenda**
