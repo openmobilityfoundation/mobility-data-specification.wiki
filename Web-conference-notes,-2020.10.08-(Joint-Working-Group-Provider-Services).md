@@ -37,14 +37,4 @@ _Add your own name, link, and organization during call_
 1. [Future Meeting Topics](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0#meetings)
 
 ## **Minutes**
-**Geography Feature Branch**
-* Endpoint for Geography API will be /geographies to be consistent with other pluralized endpoint names (e.g., /policies, /trips)
-* Discussion on authorization.  If Geography will be public along with Policy and other APIs, then authorization need to be optional.  The authorization method also does not need to be JWT.
-* Additional examples would be helpful to illustrate more complex geographies (e.g., multi-polygon)
-* So that there isn't a breaking change, it's expected that the /geographies endpoint in the Policy API is identical to the Geography API.  This is to ensure backwards compatibility, but the overall intent is to remove the /policy/geographies endpoint at the next major release.
-* Need further clarification that agencies are publishing the geographies.
-* Discussion on prev_geographies requirement.  This is helpful to ensure that the relationships of which geographies were applicable at any given time are maintained.  Some clarifying language would be helpful here.
 
-
-**Jurisdiction Spec**
-* Brian provided brief overview, but discussion will be tentatively postponed until 10/29 meeting
