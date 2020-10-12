@@ -21,8 +21,10 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-1. Metrics
-1. Special Groups
+- **Metrics API**
+   - Issues: #[485](https://github.com/openmobilityfoundation/mobility-data-specification/issues/485) main, #[556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556) street segments
+   - PRs: #[487](https://github.com/openmobilityfoundation/mobility-data-specification/pull/487) definitions, #[486](https://github.com/openmobilityfoundation/mobility-data-specification/pull/486) spec
+- Special Groups Aggregate Metrics #[569](https://github.com/openmobilityfoundation/mobility-data-specification/issues/569)
 
 ## **Minutes**
 
