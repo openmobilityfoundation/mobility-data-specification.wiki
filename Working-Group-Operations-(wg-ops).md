@@ -1,4 +1,4 @@
-This team is for everyone involved in managing OMF working groups.
+This operations team for working groups is for the community and OMF staff to discuss high level operations and processes of the OMF.  Open to all.
 
 * Meeting run by [Michael Schnuerle](https://github.com/schnuerle/), Open Mobility Foundation
 * Weekly on Wednesday at 8am PT/11am ET, on [Zoom](https://us02web.zoom.us/j/81947905141?pwd=bHpSeUF2c2lJUG8wSEdLV01xcGYvdz09).
