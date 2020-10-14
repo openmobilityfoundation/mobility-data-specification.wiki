@@ -1,8 +1,9 @@
 # Provider Services WG
 
-* responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
-* **NOTE NEW ZOOM MEETING ID/LINK!** (as of Oct 21, 2020)
-* meetings every two weeks on Thursday at 9am PT _(note change from 11am PT)_, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
+* Responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
+* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK!** (as of Oct 22, 2020) 
+* Meetings every two weeks on Thursday at 9am PT, on [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
+* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **Note time change to two hours earlier!**
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services) and here.
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf))
 
