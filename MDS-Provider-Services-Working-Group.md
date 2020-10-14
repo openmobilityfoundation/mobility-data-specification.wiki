@@ -1,7 +1,7 @@
 # Provider Services WG
 
 * Responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
-* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK!** (as of Oct 22, 2020) 
+* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Oct 22, 2020) 
 * Zoom: [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
 * ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **Note time change to two hours earlier!** (as of Sept 24, 2020)
 * Meetings every two weeks on Thursday at 9am PT / 12pm ET / 6pm CET
