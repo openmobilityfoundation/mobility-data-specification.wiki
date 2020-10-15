@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
+- [Jonathan Internicola](https://github.com/Internicola)
 
 ## **Agenda**
 
