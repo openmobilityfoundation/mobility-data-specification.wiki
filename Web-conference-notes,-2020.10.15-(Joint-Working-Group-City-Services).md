@@ -19,6 +19,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Dirk de Kok](https://github.com/dirkdk/), Spin
 - [Bill Dirks](https://github.com/billdirks/), Ride Report
+- [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - ...
 
 ## **Agenda**
