@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
 - [Neil Goldader](https://github.com/avatarneil), E&A
+- [Joanathan McIntosh](https://github.com/joanathan), E&A
 
 ## **Agenda**
 
