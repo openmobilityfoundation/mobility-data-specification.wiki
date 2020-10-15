@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
+- [Neil Goldader](https://github.com/avatarneil), E&A
 
 ## **Agenda**
 
