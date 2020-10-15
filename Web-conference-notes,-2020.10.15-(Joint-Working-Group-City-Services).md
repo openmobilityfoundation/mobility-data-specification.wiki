@@ -38,13 +38,17 @@ _Add your own name, link, and organization during call_
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
 **Metrics**
+
 - 
 
 **Special Groups**
+
 -
 
 **Geography**
+
 -
 
 **Provider Meeting**
+
 - Will have a [new Zoom link](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group#provider-services-wg), the same one as this meeting.
