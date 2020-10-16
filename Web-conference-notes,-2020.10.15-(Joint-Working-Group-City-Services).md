@@ -40,7 +40,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 **Metrics**
 
-- See previous presentation on this
+- See [previous presentation](https://docs.google.com/presentation/d/1rVwGSYb4d8myGSN9VJrDl1AOGtmdbqvAbXL8-a5VA-o/) on this
 - Authorization should be the same as Agency, eg JWT.
 - Scenarios:
   - Cities can serve API to expose aggregated report data to trusted parties: eg, departments with their city, researchers.
@@ -53,11 +53,21 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 **Special Groups**
 
-- 
+- See [previous doc](https://docs.google.com/document/d/1qZvmJzoWrnOVZeaubqxOLNVYKzueWQEaU3C7H3kQ1dw/) about this
+- From Spin: providers are already sending this data and more to cities in spreadsheets, in different formats and methods and report formats
+- This data will not be added to the raw trips endpoint
+- Will be incorporated as part of the core metrics
+- We should call out in the spec that application of this data should be tied to specific use cases.
+- K-anonymity values should be across all of Metrics to limit reidentification risks. 
+- OMF will establish a minimum in the spec. Maybe different values with different metrics? Spacial/temporal difference of a city can affect values
+- Spin, E&A, and OMF can work on proposed values.
+- No field will be in the spec to pass in a k-value, but maybe the k-value can be returned in the payload so consumers know what it is for that request
+- Low income only for this release. Adaptive vehicles, students, unbanked, subscribers, access methods, etc are other possible future groups, but may have so few trips as to not appear in most requests due to k-value limits.
+- Spin + San Francisco can come up with a example use cases for adaptive vehicles in the future, showing how and why that's measured and how the data could be used.  Could be part of webinar or blog post with more details.
 
 **Geography**
 
-- Has been [merged to dev](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/geography) for community review, comments, changes.
+- Draft has been [merged to dev](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/geography) for community review, comments, changes.
 
 **Provider Meeting**
 
