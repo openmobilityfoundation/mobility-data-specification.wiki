@@ -40,15 +40,24 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 **Metrics**
 
-- 
+- See previous presentation on this
+- Authorization should be the same as Agency, eg JWT.
+- Scenarios:
+  - Cities can serve API to expose aggregated report data to trusted parties: eg, departments with their city, researchers.
+  - Cities can serve API to provide data back to Providers to ensure alignment on counts for billing, enforcement, policy alignment.
+  - Providers can serve API to cities. Bird asked for this previously. Note this would not be a replacement for /trips. (In addition, Special Groups can be used for this.)
+- Need to add the above clarifications to the proposal, including who hosts the file in which scenario.
+- Add not saying this does not replace the requirement for disaggregated data, but it may solve some of the same use cases.
+- Cities can opt into the Metrics endpoint from Providers
+- Need to talk this conversation to other OMF committees. Will present to Privacy Committee at meeting next Wednesday. Will discuss at WGSC Checkpoint next Friday.
 
 **Special Groups**
 
--
+- 
 
 **Geography**
 
--
+- Has been [merged to dev](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/geography) for community review, comments, changes.
 
 **Provider Meeting**
 
