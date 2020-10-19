@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 - **Policy Driven Events**
-   - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480)
+   - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480), PR #[503](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503)
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
