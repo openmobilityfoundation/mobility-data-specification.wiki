@@ -2,6 +2,7 @@
 
 **Helpful Links**
 * [MDS Releases](/openmobilityfoundation/governance/wiki/Releases)
+* [MDS Use Cases](/openmobilityfoundation/governance/wiki/MDS-Use-Cases)
 * [Understanding MDS APIs](/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md)
 * [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 * [City Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
