@@ -27,7 +27,6 @@ _Add your own name, link, and organization during call_
 
 ### Policy Driven Events
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480), PR #[503](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503)
-Mini-agenda for above:
 - Ride Report will run through part of presentation given to OMF Privacy Committee. Cover context, motivation and example use cases.
 - Update on resolved comments/issues with E&A
     - Merged upstream geometry changes from dev
