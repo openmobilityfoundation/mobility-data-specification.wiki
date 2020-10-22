@@ -39,7 +39,7 @@ _Add your own name, link, and organization during call_
 
     *The only aspect of this that is a breaking change is that it is implicit requirement for issuing the new events. From my view, these events should only be required for agencies/providers that opt for policy-driven events (as a beta feature and/or in lieu of full route data). Discuss ideas for how we can make this distinction explicit in the specification.*
 
-- If time: future work: "data contract"
+- If time, cover future work around: MDS Policy "data contract"
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
