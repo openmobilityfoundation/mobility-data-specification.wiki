@@ -27,6 +27,20 @@ _Add your own name, link, and organization during call_
 
 - **Policy Driven Events**
    - Issue: #[480](https://github.com/openmobilityfoundation/mobility-data-specification/issues/480), PR #[503](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503)
+Mini-agenda for above:
+- Ride Report will run through part of presentation given to OMF Privacy Committee. Cover context, motivation and example use cases.
+- Update on resolved comments/issues with E&A
+    - Merged upstream geometry changes from dev
+    - Fixed potential for stale geometries
+    - New event types
+        - [ ]  Mini-discussion: Two events vs one
+        - [ ]  Suggestion: No heading/speed/accuracy data in GPS. File a new issue or building on [#51](https://github.com/openmobilityfoundation/mobility-data-specification/issues/51).
+- [policy events public - #585](https://github.com/openmobilityfoundation/mobility-data-specification/pull/585). not necessarily required but def related. Cover how we see these two PRs working together.
+- How to make this a non-breaking change? Make new events type only conditionality required
+
+    *The only aspect of this that is a breaking change is that it is implicit requirement for issuing the new events. From my view, these events should only be required for agencies/providers that opt for policy-driven events (as a beta feature and/or in lieu of full route data). Discuss ideas for how we can make this distinction explicit in the specification.*
+
+- If time: future work: "data contract"
 
 ## **Minutes**
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action
