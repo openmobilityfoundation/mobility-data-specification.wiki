@@ -23,7 +23,7 @@ _Add your own name, link, and organization during call_
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
 - [Kegan Maher](https://github.com/thekaveman)
 - [Neil Goldader](https://github.com/avatarneil), E&A
-- ...
+- [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 
 ## **Agenda**
 
