@@ -26,6 +26,7 @@ _Add your own name, link, and organization during call_
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Bill Dirks](https://github.com/billdirks), Ride Report
 - [Mitch Vars](https://github.com/mplsmitch), Mobility Data IO
+- [Matt Davis](https://github.com/jiffyclub), Populus
 
 ## **Agenda**
 
