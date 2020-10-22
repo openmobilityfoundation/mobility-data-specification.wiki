@@ -1,10 +1,16 @@
+# MDS Overview
+
+The [Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification) (MDS) helps cities interact with companies who operate vehicles in the public right-of-way. MDS is a key piece of digital infrastructure that supports the effective implementation of mobility policies in almost 100 cities around the world.
+
+For a high level overview of MDS, see the [About MDS](https://www.openmobilityfoundation.org/about-mds/) page on our website.
+
 # Mailing List Announcements
 
 Stay informed and participate in the OMF community:
 
-* [mds-announce@groups.openmobilityfoundation.org mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce).
+* [OMF Announcement mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
 
-Contact the OMF on [Twitter](https://twitter.com/OpenMobilityFnd) or through our website [contact form](https://www.openmobilityfoundation.org/get-in-touch/).
+Discuss your thoughts with the OMF community on our [discussion board](https://github.com/openmobilityfoundation/mobility-data-specification/discussions), or contact the OMF staff directly on [Twitter](https://twitter.com/OpenMobilityFnd) or through our website [contact form](https://www.openmobilityfoundation.org/get-in-touch/).
 
 # OMF Public Calendar
 
