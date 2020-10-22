@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Jonathan Internicola](https://github.com/Internicola), NYC TLC
+- [Kegan Maher](https://github.com/thekaveman)
 - ...
 
 ## **Agenda**
