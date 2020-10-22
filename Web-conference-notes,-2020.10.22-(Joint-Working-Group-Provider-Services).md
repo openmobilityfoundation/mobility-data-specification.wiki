@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Bill Dirks](https://github.com/billdirks), Ride Report
+- [Mitch Vars](https://github.com/mplsmitch), Mobility Data IO
 
 ## **Agenda**
 
