@@ -1,1 +1,1 @@
-![omf-sig-icon-small](https://github.com/sarob/operations/blob/master/omf-sig-icon-small.png)
+![omf-mds-github-footer](https://i.imgur.com/nEeYrQP.png)
