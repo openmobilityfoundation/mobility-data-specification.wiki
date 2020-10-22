@@ -27,6 +27,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks), Ride Report
 - [Mitch Vars](https://github.com/mplsmitch), Mobility Data IO
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [Alex Demisch](https://github.com/alexdemisch), SFMTA
 
 ## **Agenda**
 
