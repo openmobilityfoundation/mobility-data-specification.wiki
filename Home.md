@@ -4,6 +4,8 @@ The [Mobility Data Specification](https://github.com/openmobilityfoundation/mobi
 
 Read a high level overview [About MDS](https://www.openmobilityfoundation.org/about-mds/) on our website, and browse and interactive database of [use cases](https://github.com/openmobilityfoundation/governance/wiki/MDS-Use-Cases).
 
+![MDS Mobility Data Specification Logo Github](https://i.imgur.com/pWMqISj.png)
+
 # Mailing List Announcements
 
 Stay informed and participate in the OMF community:
