@@ -48,9 +48,9 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 **Jurisdiction**
 
-Brian Ng [presentation](https://docs.google.com/presentation/d/17TWfnrt_5K8y0qpHofx_nQevIS3lMByduF-yYEHvy-0/0
+Brian Ng [presentation](https://docs.google.com/presentation/d/17TWfnrt_5K8y0qpHofx_nQevIS3lMByduF-yYEHvy-0/)
 
-- LA and Miami Dade - communicate boundaries between jurisdictions
+- LA and Miami-Dade - communicate boundaries between jurisdictions
 - Some agencies manage overlapping jurisdictions
 - Not exactly Policies and more than Geographies
 - It's an agency’s authority to the outside world
@@ -72,10 +72,10 @@ Conversation
 
 - Joseph Yawn - interface across MD. Could layer on roles.
 - Sanjiv - benefit? Structure is important
-- Bill ride report - policy - mode, geo id. 
-- Bird - not convinced adding another layer of complexity to policy/geo right now. Could be a burden. 
-- E&A, LADOT - valid use case in LA, MD.  
-- Sharada - capital bike share 6 jurisdictions, state lines. 
+- Bill ride report - use policy instead? Possible but it's a bit limiting. 
+- Bird - not convinced adding another layer of complexity to policy/geo right now. Could be a burden for providers. 
+- E&A, LADOT - valid use case in LA, M-D.  
+- Sharada - capital bike share 6 jurisdictions, state lines. Could be useful in DC. 
 - Andrea - San Jose. Good for certain larger cities, but also San Jose could be useful for smaller cities and other modes in the future
 - Alex - SF Bay Area, golden gate park, presidio sub jurisdictions. Thinks good to put it out there now. 
 - Max - optional for anyone to use. Can solve these now with API, beta, optional. Kit of parts.
@@ -85,8 +85,8 @@ Conversation
 - Agency key in geography? Geography is only one attribute of an agency. Want a stable id.
 - Could it be Public? Eventually yes, but authenticated for now
 - Brian - different agencies in SF area with different modes. 
-- Alex - is it important enough to have its own API. 
-- Ben - keeping geographies clean is a good idea. 
+- Alex - is it important enough to have its own API. Likely.
+- Ben - keeping geographies clean is a good idea. Left a comment about that in [discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/588)
 
 Other Points
 
@@ -95,3 +95,7 @@ Other Points
 - Will get a beta designation
 - Could be more valuable in the future, this is a simple first step
 - May be beta and optional and simple and ready for 1.1.0 as long as we get some community feedback on the PR in the next 2 weeks and resolve any discussions brought up there. 
+
+**Metrics**
+
+Updated with links to geography and with feature branch updates. See #(594)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/594]
