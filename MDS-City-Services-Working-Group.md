@@ -1,4 +1,5 @@
 # City Services WG
+<img src="https://i.imgur.com/Df2Z7wp.png" width="100" align="right" alt="MDS Policy Icon"><img src="https://i.imgur.com/zYknoRh.png" width="100" align="right" alt="MDS Agency Icon">
 
 * Responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency) and [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy) APIs
 * Responsible for the [mds-core](https://github.com/openmobilityfoundation/mds-core) and [mds-compliance-mobile](https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
