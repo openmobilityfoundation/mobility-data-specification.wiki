@@ -6,6 +6,7 @@
 * [Understanding MDS APIs](/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md)
 * [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 * [City Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
+* [Curb WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group)
 * [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 
