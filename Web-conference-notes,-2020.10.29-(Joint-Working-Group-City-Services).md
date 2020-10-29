@@ -19,7 +19,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Bill Dirks](https://github.com/billdirks), Ride Report
-- ...
+- [Alex Demisch](https://github.com/alexdemisch), SFMTA
 
 ## **Agenda**
 
