@@ -23,6 +23,11 @@ _Add your own name, link, and organization during call_
 
 - **Jurisdiction API**
    - Issue: #[491](https://github.com/openmobilityfoundation/mobility-data-specification/issues/491)
+   - PR: #[593](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593)
+- [Release 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) Status
+   - 2 weeks left to finish all PRs and have agreement on code, 1 to finalize release
+   - Will cut features instead of extend release timeline, per the Working Group Steering Committees' Consensus Checkpoint last Fridays
+   - Next two meetings will be about last minute discussions around open issues and work
 
 ## **Minutes**
 
