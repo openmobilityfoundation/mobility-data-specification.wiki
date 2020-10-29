@@ -1,6 +1,7 @@
 # Provider Services WG
+<img src="https://i.imgur.com/Ebm3XzW.png" width="100" align="right" alt="MDS Provider Icon">
 
-* Responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
+*  Responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf))
 
 # Meeting Info
