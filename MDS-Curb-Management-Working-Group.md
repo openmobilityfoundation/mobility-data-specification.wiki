@@ -55,10 +55,6 @@ policy approaches such as:
 - Pricing of curb access or parking on a static or demand-responsive basis
 - Dynamic or flexible curb use regulations that respond to changing use patterns
 
-# Steering Committee
-
-TBD
-
 # Meeting Notes
 
 TBD
