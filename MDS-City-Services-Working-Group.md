@@ -19,7 +19,6 @@
 - [Jane Huang](https://github.com/janedotx), E&A
 - Sanjiv Nanda, SANDAG
 - Joseph Yawn, Atlanta Regional Commission
-- [Alex Demisch](https://github.com/alexdemisch), SFMTA
 
 # Meeting Notes
 
