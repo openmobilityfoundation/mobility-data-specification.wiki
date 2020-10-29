@@ -1,7 +1,23 @@
 # Curb Management WG
 
-* Responsible for Curb related work
+* Responsible for **Curb** related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
+
+# Meeting Info
+
+* Meetings TBD
+* Zoom: TBD
+* Details in the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-curb) (OMF members only for now)
+
+# Steering Committee
+
+- Danielle Elkins - City of Minneapolis
+- Brian Hamlin - Seattle Department of Transportation
+- Elias Khoury - City of San Jose
+- Karina Macias - LADOT
+- Marisa Mangan - SANDAG
+- Kenya Wheeler - San Francisco MTA
+- Daniella Gutlansky - Waymo
 
 # Summary
 
