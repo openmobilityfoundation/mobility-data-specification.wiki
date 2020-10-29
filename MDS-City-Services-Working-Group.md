@@ -16,6 +16,8 @@
 - [Henri Bourdeau](https://github.com/retzoh), BlueSystems (chair)
 - Andrea Arjona, City of San Jose
 - [Mark Maxham](https://github.com/karcass), E&A
+- [Mark Maxham](https://github.com/karcass), E&A
+- [Jane Huang](https://github.com/janedotx), E&A
 - Sanjiv Nanda, SANDAG
 - Joseph Yawn, Atlanta Regional Commission
 
