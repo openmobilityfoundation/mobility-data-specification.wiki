@@ -7,7 +7,7 @@
 
 * Meetings TBD
 * Zoom: TBD
-* Details in the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-curb) (OMF members only for now)
+* Details in the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
 
 # Steering Committee
 
