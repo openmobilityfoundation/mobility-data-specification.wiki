@@ -97,4 +97,4 @@ Other Points
 
 **Metrics**
 
-Updated with links to geography and with feature branch updates. See #(594)[https://github.com/openmobilityfoundation/mobility-data-specification/pull/594]
+Updated with links to geography and with feature branch updates. See #[594](https://github.com/openmobilityfoundation/mobility-data-specification/pull/594)
