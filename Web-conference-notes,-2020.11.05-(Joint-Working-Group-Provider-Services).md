@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Wiliam Henderson](https://github.com/quicklywilliam), [Ride Report](https://www.ridereport.com)
 - [Mark Maxham](https://github.com/karcass), E&A / LADOT
+- [Neil Goldader](https://github.com/avatarneil), E&A
 - ...
 
 ## **Agenda**
