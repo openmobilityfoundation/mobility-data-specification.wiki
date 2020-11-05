@@ -24,7 +24,7 @@
 # Meeting Notes
 
 ## 1.1.0 Release Planning Meetings
-* [Web conference, 2020.11.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.05-(Joint-Working-Group-City-Services)) - Release Prep #1
+* [Web conference, 2020.11.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.05-(Joint-Working-Group-Provider-Services)) - Release Prep #1
 * [Web conference, 2020.10.22](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.22-(Joint-Working-Group-Provider-Services)) - Policy Driven Events
 * [Web conference, 2020.10.08](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.08-(Joint-Working-Group-Provider-Services)) - Geography
 * [Web conference, 2020.09.24](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.09.24-(Joint-Working-Group-Provider-Services)) - Metrics - Aggregate Groups
