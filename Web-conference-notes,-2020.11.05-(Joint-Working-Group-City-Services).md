@@ -20,19 +20,21 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-**[Stops in Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-721845396)
+**Main Topics**
 
-**[Making Policy/Geo public](https://github.com/openmobilityfoundation/mobility-data-specification/pull/585#issuecomment-722127093)**
+1. [Stops in Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-721845396)
 
-**[Geography 'Type'](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/588)**
+2. [Making Policy/Geo public](https://github.com/openmobilityfoundation/mobility-data-specification/pull/585#issuecomment-722127093)
 
-**[Jurisdiction](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593#issuecomment-719869773) followup**
+3. [Geography 'Type'](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/588)
 
-**Other Items**
+4. [Jurisdiction](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593#issuecomment-719869773) followup
 
-- [Adding retire date to geography](https://github.com/openmobilityfoundation/mobility-data-specification/pull/590)
-- The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
-- [Discussing](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
+5. Other Items
+
+   - [Adding retire date to geography](https://github.com/openmobilityfoundation/mobility-data-specification/pull/590)
+   - The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
+   - [Discussing](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
 
 **Next Week**
 
