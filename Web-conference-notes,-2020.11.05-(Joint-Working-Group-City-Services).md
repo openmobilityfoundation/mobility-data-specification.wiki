@@ -20,19 +20,9 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-- **...**
-   - 
+**[Stops in Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-721845396)
 
-## **Minutes**
-
-Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
-
-**Stops**
-
-- [Stops in Policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-721845396)
-- [Image in Stops](https://github.com/openmobilityfoundation/mobility-data-specification/issues/555)
-
-**[Making Policy/Geo public](https://github.com/openmobilityfoundation/mobility-data-specification/pull/585)**
+**[Making Policy/Geo public](https://github.com/openmobilityfoundation/mobility-data-specification/pull/585#issuecomment-722127093)**
 
 **[Geography 'Type'](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/588)**
 
@@ -52,3 +42,9 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 **In Two Weeks**
 
 - Release 1.1.0 Finalization Review
+
+## **Minutes**
+
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
+
+...
