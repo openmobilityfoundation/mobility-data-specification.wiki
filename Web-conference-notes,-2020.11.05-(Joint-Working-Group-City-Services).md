@@ -1,10 +1,14 @@
 ### Web Conference, 2020.10.29
 
-**Joint Working Group** - **City Services**
+**Joint Working Group** - **Provider Services**
+
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW TIME TWO HOURS SOONER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
 
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
+
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE NUMBER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
 
 **Meeting ID:** 671 331 832 - https://zoom.us/j/671331832
 
