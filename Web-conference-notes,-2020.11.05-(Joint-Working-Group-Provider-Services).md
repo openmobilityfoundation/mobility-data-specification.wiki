@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A / LADOT
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Jack Reilly](https://github.com/jackdreillyvia), Vianova
-- ...
+- 18 attendees
 
 ## **Agenda**
 
