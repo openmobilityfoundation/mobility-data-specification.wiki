@@ -23,6 +23,7 @@
 # Meeting Notes
 
 ## 1.1.0 Release Planning Meetings
+* [Web conference, 2020.11.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.05-(Joint-Working-Group-City-Services)) - Release Prep #1
 * [Web conference, 2020.10.29](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.29-(Joint-Working-Group-City-Services)) - Jurisdiction
 * [Web conference, 2020.10.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.15-(Joint-Working-Group-City-Services)) - Metrics, Special Groups
 * [Web conference, 2020.10.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.01-(Joint-Working-Group-City-Services)) - Unauthorized, Special Events
