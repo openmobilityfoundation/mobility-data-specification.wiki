@@ -1,4 +1,4 @@
-**[Home](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/)**
+**[MDS Wiki Home](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/)**
 
 **Helpful Links**
 * [MDS Releases](/openmobilityfoundation/governance/wiki/Releases)
