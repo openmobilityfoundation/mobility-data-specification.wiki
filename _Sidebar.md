@@ -4,13 +4,13 @@
 * [MDS Releases](/openmobilityfoundation/governance/wiki/Releases)
 * [MDS Use Cases](/openmobilityfoundation/governance/wiki/MDS-Use-Cases)
 * [Understanding MDS APIs](/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md)
-* [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
 **Working Groups**
 * [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 * [City Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
 * [Curb WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group)
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
+* [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
 **1.1.0 Release**
 * [Release 1.1.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)
