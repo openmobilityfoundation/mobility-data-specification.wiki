@@ -59,4 +59,40 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-...
+**Stops in Policy**
+
+- Jack from Vianova, wants to allow parking in spray painted areas only in a city. Could be done with Rule Layering with ordering. 1st permits in regions, then 2nd not permitted. Need example of how it could be done now: [Jack added this here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554#issuecomment-722920269). 
+- Discussion:
+   - Could add Stops row in location. 
+   - Where are stops defined? Stop Id in rules for policy? Jurisdictions. Remove geography info from stop, reference a geography instead? 
+   - Rule has stop id as well. Geographies can be omitted. List of stop ids.
+   - Layered ruling is required to forbid, else stops can be optional.
+   - Define stops, add rules. 
+- **Action**: Add stops to rules (like geographies). Need a PR. Michael can start.
+
+**Geography**
+
+- What is geography (a point, a polygon)? 
+- **Action**: Need to clarify no points or specify in spec a buffer around any points. Geographic data in general info - polygon. Point in route for stop. Connect to geography for stop as a feature collection
+- Kegan and Neil - points are what some cities make by default, could be changed polygons though. Buffer - if you encounter a point in the data (eg, 30ft)
+
+**Beta**
+
+- **Action**: Update beta language to include breaking changes. Michael
+
+**Recommended rule type**
+
+- Preferred parking. New rule type? Recommended, necessity, requirement? 
+- Informational benefit. 
+- Not sure of consensus.
+
+**Geography type**
+
+- Stops are in there and defined. Stops are fine here. 
+- Will operators understand it? Confusing? Will operators use it?
+- Can use name and description, need a way to make it easy to filter.
+- Sherie Tan, San Jose - sees value - want them in policy. (Andrea moving to new position)
+- William look at use cases, give me all the geo or policy that is relevant. 
+- Address querying in Metrics.
+- Maybe query Geographies by type could be added later
+- Action: roll policy types into new geo type
