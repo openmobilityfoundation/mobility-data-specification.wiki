@@ -27,6 +27,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Jack Reilly](https://github.com/jackdreillyvia), Vianova
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
+- 18 attendees
 
 ## **Agenda**
 
