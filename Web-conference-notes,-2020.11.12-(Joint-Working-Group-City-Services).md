@@ -27,9 +27,9 @@ _Add your own name, link, and organization during call_
    - Recent updates
 - City discussion on disaggregated data
 - [Release 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) Status
-   - 2 weeks left to finish all PRs and have agreement on code, 1 to finalize release
-   - Will cut features instead of extend release timeline, per the Working Group Steering Committees' Consensus Checkpoint last Fridays
-   - Next two meetings will be about last minute discussions around open issues and work
+   - 1 week to finalize release
+   - Will cut features instead of extend release timeline, per the Working Group Steering Committees' Consensus 
+   - Next week's meeting will be a release review
 
 ## **Minutes**
 
