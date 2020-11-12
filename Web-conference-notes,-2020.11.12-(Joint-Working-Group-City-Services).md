@@ -20,7 +20,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSystems
 - [Bill Dirks](https://github.com/billdirks/), [Ride Report](https://www.ridereport.com)
 - Stephen Zoepf, E&A
-- [Neil Goldader](https://github.com/avatarneil), E&A
+- Dirk de Kok, Spin
 
 ## **Agenda**
 
