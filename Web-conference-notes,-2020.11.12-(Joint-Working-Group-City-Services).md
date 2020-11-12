@@ -28,6 +28,7 @@ Release preparation meeting #2
 - **Geography-Driven Events**
    - [Recent updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503#issuecomment-722505429)
 - City discussion on disaggregated data
+- [Jurisdictions](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593) if time
 - [Release 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) Status
    - 1 week to finalize release
    - Will cut features instead of extend release timeline, per the Working Group Steering Committees' Consensus 
