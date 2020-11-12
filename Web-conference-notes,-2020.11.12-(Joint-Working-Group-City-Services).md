@@ -20,7 +20,7 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-Release planning meeting #2
+Release preparation meeting #2
 
 - **Metrics**
    - State of feature
