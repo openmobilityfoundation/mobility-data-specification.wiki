@@ -19,7 +19,7 @@ _Add your own name, link, and organization during call_
 - [Wiliam Henderson](https://github.com/quicklywilliam), [Ride Report](https://www.ridereport.com)
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSystems
 - [Bill Dirks](https://github.com/billdirks/), [Ride Report](https://www.ridereport.com)
-- [Stephen Zoepf], [E&A]
+- Stephen Zoepf, E&A
 
 ## **Agenda**
 
