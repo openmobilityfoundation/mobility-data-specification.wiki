@@ -23,10 +23,10 @@ _Add your own name, link, and organization during call_
 Release preparation meeting #2
 
 - **Metrics**
-   - State of feature
-   - k-value discussion
+   - [State of feature](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-metrics/metrics#implementation)
+   - [k-value discussion](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-metrics/metrics#data-redaction)
 - **Geography-Driven Events**
-   - Recent updates
+   - [Recent updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/503#issuecomment-722505429)
 - City discussion on disaggregated data
 - [Release 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) Status
    - 1 week to finalize release
