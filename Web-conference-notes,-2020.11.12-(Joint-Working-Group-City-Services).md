@@ -21,7 +21,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks/), [Ride Report](https://www.ridereport.com)
 - Stephen Zoepf, E&A
 - Dirk de Kok, Spin
-- [Joseph Yawn] (https://github.com/jyawn), ARC
+- [Joseph Yawn](https://github.com/jyawn), ARC
 
 ## **Agenda**
 
