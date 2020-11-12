@@ -49,7 +49,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 **Metrics**
 
-- K-value presentation applies to geospatial data, so only aligns to Metrics based on geographic slices of data (eg smaller than a whole city).
+- [K-value presentation](https://docs.google.com/presentation/d/1MK8Uo1Z-0bgXX1zkkkyX2OIK3vstCrTGEJ3rPec9FcE/edit?usp=sharing) applies to geospatial data, so only aligns to Metrics based on geographic slices of data (eg smaller than a whole city).
 - K-value can affect policy outcomes, could be too high to make good decisions
 - K-value should be variable based on use case needs and audience accessing the data.
 - LADOT has built a k-value analysis mapping tool called Flow that can show how much data is affected by k-values sliced by time and geography. Shows that k-value is not consistently good for all use cases, especially when trip counts dropped during Covid.
