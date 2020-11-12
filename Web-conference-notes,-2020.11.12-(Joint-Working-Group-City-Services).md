@@ -47,7 +47,7 @@ Release preparation meeting #2
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-Metrics
+**Metrics**
 
 - K-value presentation applies to geospatial data, so only aligns to Metrics based on geographic slices of data (eg smaller than a whole city).
 - K-value can affect policy outcomes, could be too high to make good decisions
@@ -63,8 +63,8 @@ Metrics
 - Noted that k-value is not the only solution. Eg, some tiny geographies and timeframes could be defined and if someone is taking lots of trips to and from the same locations, that could still be discovered.
 - This topic needs more discussions.
 
-GDE - leave comments over in PR about changes, especially merger or start/end locations into just geography change
+**GDE** - leave comments over in PR about changes, especially merger or start/end locations into just geography change
 
-Jurisdictions needs a presentation - got cut twice now.
+**Jurisdictions** - needs a presentation - got cut twice now.
 
-Cities and aggregate data - Michael shared that the Strategy Committee is convening OMF city members to talk about concerns about aggregate data raised by the Board, in order to get consensus and address issues before we get into the release approval phase.
+**Cities and aggregate data** - Michael shared that the Strategy Committee is convening OMF city members to talk about concerns about aggregate data raised by the Board, in order to get consensus and address issues before we get into the release approval phase. May affect release timeline, will know more in a week or so. William offered to make any language changes needed for GDEs.
