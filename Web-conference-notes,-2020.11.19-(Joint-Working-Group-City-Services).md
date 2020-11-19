@@ -34,7 +34,7 @@ _Add your own name, link, and organization during call_
 
 1. Other Items
 
-   - The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
+   - The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/pull/605)
    - [Discussing self-driving vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
 
 1. Release status
