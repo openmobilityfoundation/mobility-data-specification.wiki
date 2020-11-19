@@ -26,6 +26,8 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
+1. Release 1.1.0 extended 2 weeks to finalize multiple conversations including the ones below. The [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) has been updated to reflect this.
+
 1. [Jurisdiction](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593#issuecomment-719869773) followup
 
 1. [Stops in Policy, Stop image](https://github.com/openmobilityfoundation/mobility-data-specification/pull/603)
