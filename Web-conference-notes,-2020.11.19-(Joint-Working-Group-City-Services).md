@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Mark Maxham](https://github.com/karcass), E&A
+- 20 attendees
 
 ## **Agenda**
 
@@ -42,10 +43,10 @@ _Add your own name, link, and organization during call_
    - The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/pull/605)
    - [Discussing self-driving vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
 
-1. Release status
+**Next week's meeting is cancelled for the US holidays.**
 
 ## **Minutes**
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-...
+- ...
