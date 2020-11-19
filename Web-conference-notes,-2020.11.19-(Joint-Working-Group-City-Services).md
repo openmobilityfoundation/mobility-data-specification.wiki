@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - [Mark Maxham](https://github.com/karcass), E&A
+- [Bill Dirks](https://github.com/billdirks), [Ride Report](https://www.ridereport.com/)
 - 20 attendees
 
 ## **Agenda**
