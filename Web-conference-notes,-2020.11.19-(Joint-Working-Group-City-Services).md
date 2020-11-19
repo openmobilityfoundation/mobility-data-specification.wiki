@@ -28,7 +28,7 @@ _Add your own name, link, and organization during call_
 
 1. [Jurisdiction](https://github.com/openmobilityfoundation/mobility-data-specification/pull/593#issuecomment-719869773) followup
 
-1. [Stops in Policy and Stop image](https://github.com/openmobilityfoundation/mobility-data-specification/pull/603)
+1. [Stops in Policy, Stop image](https://github.com/openmobilityfoundation/mobility-data-specification/pull/603)
 
 1. [Geography 'Type', retire date, MultiPolygon](https://github.com/openmobilityfoundation/mobility-data-specification/pull/604)
 
