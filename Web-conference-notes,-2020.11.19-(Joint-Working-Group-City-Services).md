@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Sean Holman](https://github.com/whereissean), E&A
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
 
 ## **Agenda**
 
