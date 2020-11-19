@@ -30,13 +30,12 @@ _Add your own name, link, and organization during call_
 
 1. [Stops in Policy and Stop image](https://github.com/openmobilityfoundation/mobility-data-specification/pull/603)
 
-1. [Geography 'Type'](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/588)
+1. [Geography 'Type', retire date, MultiPolygon](https://github.com/openmobilityfoundation/mobility-data-specification/pull/604)
 
 1. Other Items
 
-   - [Adding retire date to geography](https://github.com/openmobilityfoundation/mobility-data-specification/pull/590)
    - The idea of requirement/necessity to [rule types in policy](https://github.com/openmobilityfoundation/mobility-data-specification/issues/557)
-   - [Discussing](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
+   - [Discussing self-driving vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521) 1) modifying the state machine and 2) describing non-trip movement.
 
 1. Release status
 
