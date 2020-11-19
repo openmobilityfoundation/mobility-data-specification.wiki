@@ -26,7 +26,8 @@
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.11.26](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.26-(Joint-Working-Group-City-Services)) - Release Prep #4  - Metrics, k-values, Geography Driven Events final review
+* [Web conference, 2020.12.10](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.03-(Joint-Working-Group)) - Release Finalization
+* Web conference, 2020.11.26 - Cancelled for holiday
 * [Web conference, 2020.11.12](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.12-(Joint-Working-Group-City-Services)) - Release Prep #2 - Metrics, k-values, Geography Driven Events
 * [Web conference, 2020.10.29](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.29-(Joint-Working-Group-City-Services)) - Jurisdiction
 * [Web conference, 2020.10.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.15-(Joint-Working-Group-City-Services)) - Metrics, Special Groups
