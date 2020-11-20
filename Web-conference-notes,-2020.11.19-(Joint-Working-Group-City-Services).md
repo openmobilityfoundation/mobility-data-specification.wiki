@@ -50,4 +50,30 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+
+Jurisdiction followup
+
+- Recap: Proposed Jurisdiction API is a method to communicate agency boundaries and jurisdictions, especially important in multi-jurisdiction environment.  References geographies, mobility_mode (also in development), and provides immutability.
+- Proposal is to start narrow in scope.  Future changes may include making it public and allow agencies with separate MDS deployments to communicate with each other.
+- There has been good community discussion on this and we will plan to include it in the next release
+
+Stops in Policy, Stop image
+
+- This PR consolidates a number of Stops-related PRs:
+- Stop Image: Allows for URL to an image of the stop
+- Adding Stops to policy: Stops can be referenced in policy as a list of UUIDS that are defined in Geographies.  This may be confusing since Stops could be defined separately in Agency or Provider, depending on how it’s implemented, and the implementer would need to ensure consistency in the definition of points across various endpoints.  There was a proposal to simplify/streamline this, but the group needs to digest this.  Michael will attempt to integrate this into the PR.  The group should add comments to help flesh this out.
+
+Geography 'Type', retire date, MultiPolygon
+
+- Geography_type: Added a policy_zone as a reference to Policy
+- Retire_date: Added as optional field that can be updated.  However this could invalidate immutability.  Future digital signing of each fields could add a layer of authenticity to the immutability.  Also need to further clarify language on what retiring means, e.g., future policies can no longer reference it, old policies referencing it should be updated, and retired geographies should continue to be returned.
+- Location as point: Proposal that if point is used then a 20 meter buffer should be assumed.
+
+Other Items
+
+- The idea of requirement/necessity to rule types in policy: Briefly discussed and we need further discussion about how will this be used. - - Leave comments in the PR.
+- Discussing self-driving vehicles 1) modifying the state machine and 2) describing non-trip movement.  Leave comments in the PR.  This hasn’t been fully discussed so will be pushed to 1.2
+
+Release status
+
+- Pushed out two weeks due to discussions on aggregated data in Metrics and Geography-driven events.
