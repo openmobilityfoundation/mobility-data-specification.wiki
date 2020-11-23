@@ -2,6 +2,7 @@
 
 * Responsible for **Curb** related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
+* Member Slack: #wg-curb
 
 # Goal
 
@@ -23,9 +24,11 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - Kenya Wheeler - San Francisco MTA
 - Daniella Gutlansky - Waymo
 
+_Additional private sector members expected to join._
+
 # Timeline
 
-1. **Discovery Phase** (OMF members): Explore existing efforts in curb data and management practices (Nov 2020 - February 2021)
+1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - February 2021)
 2. **Implementation Phase** (public): Start work towards an technical release
 
 # Summary
