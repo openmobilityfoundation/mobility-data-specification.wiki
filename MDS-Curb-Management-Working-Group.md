@@ -3,9 +3,13 @@
 * Responsible for **Curb** related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 
+# Goal
+
+Build tools to help cities better manage and operate their curb space, and support curb management policy experimentation, innovation, and scaling.
+
 # Meeting Info
 
-* Meetings TBD
+* Meetings: TBD
 * Zoom: TBD
 * Details in the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
 
@@ -18,6 +22,11 @@
 - Marisa Mangan - SANDAG
 - Kenya Wheeler - San Francisco MTA
 - Daniella Gutlansky - Waymo
+
+# Timeline
+
+1. **Discovery Phase** (OMF members): Explore existing efforts in curb data and management practices (Nov 2020 - February 2021)
+2. **Implementation Phase** (public): Start work towards an technical release
 
 # Summary
 
