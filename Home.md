@@ -26,6 +26,7 @@ Get the latest OMF event information by using the OMF public calendar.
 * [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
 * [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
 * [Combined List of Release Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings)
+* [MDS Curb Management](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group)
 * [Working Group Operations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops)) (wg-ops)
 * [Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
