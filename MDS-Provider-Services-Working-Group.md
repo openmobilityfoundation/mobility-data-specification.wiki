@@ -14,9 +14,9 @@
 
 # Steering Committee
 
-- Jonathan Internicola, NYC TLC (co-chair)
-- Josh Johnson, SPIN (co-chair)
-- Steve Brining, Blue Systems
+- Steve Brining, Blue Systems (chair)
+- Jonathan Internicola, NYC TLC
+- Josh Johnson, SPIN
 - Alex Demisch, San Francisco MTA
 - Sharada Strasmore, Washington, DC, DDOT
 - [Kegan Maher](https://github.com/thekaveman) (maintainer)
