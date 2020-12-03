@@ -63,11 +63,13 @@ _Community seemed ok with recommended changes._ Not sure about the details of ho
 
 Brian - GPS variability means it’s good to require location data for beta for validation
 Do we need some OMF Guidance for consistency of GPS data for providers when implementing?
+William - noted that one client city was ready for only geography-driven events.
 
 _Community seemed ok with recommended changes._ William to make adjustments to PR
 
 **General Comments**
 
+_Community discussed balancing needs of cities that either want data or only want geography-driven events to ensure that either could be an acceptable choice as a data requirement for operators._
 Josh - comments as privacy committee co-chair: underlying tension with MDS - new privacy features are needed 
 Todd - clear on use cases, auditability is big city concern
 William - this GDE change may not impact city power dynamics with providers. Danger of people forking spec, which no one wants. 
