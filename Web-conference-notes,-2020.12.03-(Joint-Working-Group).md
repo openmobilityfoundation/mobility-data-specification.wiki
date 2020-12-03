@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. City suggestions to proposed features
+1. City suggestions to new proposed release features
    1. Metrics
    1. Special Groups
    1. Geography-Driven Events
