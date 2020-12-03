@@ -70,6 +70,7 @@ _Community seemed ok with recommended changes._ William to make adjustments to P
 **General Comments**
 
 _Community discussed balancing needs of cities that either want data or only want geography-driven events to ensure that either could be an acceptable choice as a data requirement for operators._
+
 Josh - comments as privacy committee co-chair: underlying tension with MDS - new privacy features are needed 
 Todd - clear on use cases, auditability is big city concern
 William - this GDE change may not impact city power dynamics with providers. Danger of people forking spec, which no one wants. 
