@@ -44,8 +44,8 @@ Intro of Steve Brining as new chair of [Provider Working Group](https://github.c
 
 **Metrics**
 
-William Ride Report - supports idea
-Todd - wondered about K values, but we don't have clarity yet. Maybe a normative statement is appropriate.
+- William Ride Report - supports idea
+- Todd - wondered about K values, but we don't have clarity yet. Maybe a normative statement is appropriate.
 
 _Community seemed ok with recommended changes._
 
@@ -64,12 +64,11 @@ _Community seemed ok with recommended changes._ Not sure about the details of ho
 - Brian - GPS variability means it’s good to require location data for beta for validation
 - Do we need some OMF Guidance for consistency of GPS data for providers when implementing?
 - William - noted that one client city was ready for only geography-driven events.
+- Community discussed balancing needs of cities that either want data or only want geography-driven events to ensure that either could be an acceptable choice as a data requirement for operators.
 
 _Community seemed ok with recommended changes._ William to make adjustments to PR
 
 **General Comments**
-
-_Community discussed balancing needs of cities that either want data or only want geography-driven events to ensure that either could be an acceptable choice as a data requirement for operators._
 
 - Josh - comments as privacy committee co-chair: underlying tension with MDS - new privacy features are needed 
 - Todd - clear on use cases, auditability is big city concern
