@@ -23,7 +23,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/schnuerle), Blue Systems
 - [Kegan Maher](https://github.com/thekaveman)
 - [Neil Goldader](https://github.com/avatarneil), E&A
-- ...
+- 25 attendees
 
 ## **Agenda**
 
