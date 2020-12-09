@@ -3,6 +3,7 @@
 * Responsible for **Curb** related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 * Member Slack: #wg-curb
+* [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
 
 # Goal
 
@@ -10,9 +11,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Meeting Info
 
-* Meetings: TBD
-* Zoom: TBD
-* Details in the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
+* Meetings: TBD after Discovery Phase
+* Zoom: TBD after Discovery Phase
 
 # Steering Committee
 
@@ -75,4 +75,4 @@ policy approaches such as:
 
 # Meeting Notes
 
-TBD
+Posted after Discovery Phase
