@@ -16,13 +16,21 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Steering Committee
 
+**Public Sector**
+
 - Danielle Elkins - City of Minneapolis
 - Brian Hamlin - Seattle Department of Transportation
 - Elias Khoury - City of San Jose
 - Karina Macias - LADOT
 - Marisa Mangan - SANDAG
 - Kenya Wheeler - San Francisco MTA
+
+**Private Sector**
+
 - Daniella Gutlansky - Waymo
+- Jacob Baskin - Coord
+- Aryan Davani - Automotus
+- Mariko Davidson - Ford AV
 
 _Additional private sector members expected to join._
 
