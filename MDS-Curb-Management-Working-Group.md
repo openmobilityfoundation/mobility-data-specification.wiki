@@ -32,8 +32,6 @@ Build tools to help cities better manage and operate their curb space, and suppo
 - Aryan Davani - Automotus
 - Mariko Davidson - Ford AV
 
-_Additional private sector members expected to join._
-
 # Timeline
 
 1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - February 2021)
