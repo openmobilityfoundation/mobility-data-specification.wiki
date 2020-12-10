@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Kegan Maher](https://github.com/thekaveman)
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
+- [Jascha Franklin-Hodge](https://github.com/jfh01/), OMF
 
 ## **Agenda**
 
