@@ -30,6 +30,7 @@ _Add your own name, link, and organization during call_
    - [Special Groups PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/606)
    - k-values - resolved during approval phase
    - [telemetry `unregistered` error](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
+   - [Policy necessity](https://github.com/openmobilityfoundation/mobility-data-specification/pull/605) - next release
 
 ## **Minutes**
 
