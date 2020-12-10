@@ -26,9 +26,9 @@ _Add your own name, link, and organization during call_
    - Open [PRs](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev)
    - Open [Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.1.0)
 1. Special notes:
-   - Data aggregation updates
-   - Special Groups PR
-   - k-values
+   - Data aggregation updates - Metrics, GDEs
+   - [Special Groups PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/606)
+   - k-values - resolved during approval phase
    - [telemetry `unregistered` error](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
 
 ## **Minutes**
