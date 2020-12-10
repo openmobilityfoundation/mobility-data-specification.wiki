@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A / LADOT
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), OMF
+- [Thibault Castagne](https://github.com/tybaltspark/), Vianova
 
 ## **Agenda**
 
