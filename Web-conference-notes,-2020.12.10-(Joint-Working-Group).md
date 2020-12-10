@@ -22,7 +22,9 @@ _Add your own name, link, and organization during call_
 ## **Agenda**
 
 1. [1.1.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) review for finalization. 
-   - See [dev](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev) branch and open [PRs](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev)/[Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.1.0)
+   - See [dev](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev) branch
+   - Open [PRs](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev)
+   - Open [Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.1.0)
 1. Special notes:
    - Data aggregation updates
    - Special Groups PR
