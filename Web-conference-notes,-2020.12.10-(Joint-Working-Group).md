@@ -35,7 +35,7 @@ _Add your own name, link, and organization during call_
 1. Special notes:
    - Data aggregation updates - Metrics, GDEs - both changed and in dev
    - k-values - resolved during approval phase
-   - [Special Groups PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/606)
+   - [Provider Reports PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/606) (Special Groups) 
    - [telemetry `unregistered` error](https://github.com/openmobilityfoundation/mobility-data-specification/pull/565)
    - [Policy necessity](https://github.com/openmobilityfoundation/mobility-data-specification/pull/605) - next release
 
