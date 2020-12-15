@@ -19,7 +19,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 **Public Sector**
 
 - Danielle Elkins - City of Minneapolis
-- Brian Hamlin - Seattle Department of Transportation
+- Brian Hamlin - Seattle Department of Transportation (co-chair)
 - Elias Khoury - City of San Jose
 - Karina Macias - LADOT
 - Marisa Mangan - SANDAG
@@ -27,10 +27,10 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 **Private Sector**
 
-- Daniella Gutlansky - Waymo
 - Jacob Baskin - Coord
-- Aryan Davani - Automotus
+- Aryan Davani - Automotus (co-chair)
 - Mariko Davidson - Ford AV
+- Daniella Gutlansky - Waymo
 
 # Timeline
 
