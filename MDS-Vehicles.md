@@ -28,6 +28,6 @@ For a full chart of all fields with more details, and a link to presentation sli
 
 There are some fields that are included with Vehicles that are not in Free Bike Status:
 
-- Battery percent
-- 2
-- 3
+- Static vehicle ID
+- More vehicle information around non-public operations (company drop off, maintenance, rebalance.)
+- Battery percent (instead of estimated range)
