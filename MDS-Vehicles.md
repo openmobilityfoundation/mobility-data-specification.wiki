@@ -12,8 +12,17 @@ _Vehicles_ is authenticated and secure between the provider and the agency.
 
 How the [MDS vehicles fields](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) map to the [GBFS free bike status](https://github.com/NABSA/gbfs/blob/master/gbfs.md#free_bike_statusjson) fields.
 
-|---|---|---|
-| x | x | x |
+## Real-time Status Differences
+
+Chart of items that are significantly divergent between GBFS and MDS’s real-time status endpoints.
+
+|  | **GBFS** - [free_bike_status](https://github.com/NABSA/gbfs/blob/v2.1-RC/gbfs.md#free_bike_statusjson) v2.1rc | **MDS** - [Provider vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/provider#vehicles) v1.0.0 |
+| ---- | ---- | ---- |
+| **Identifier** | Randomized ID | Unchanging ID |
+| **Status** | 4 possible types | 12 types/reasons including user/company drop-offs, maintenance, rebalancing. |
+| **Visibility** | Public: visible to all | Private: for internal city management and policy enforcement |
+
+For a full chart of all fields with more details, and a link to presentation slides, see this supporting [MDS / GBFS Real-time Status Comparison Document](https://docs.google.com/document/d/13hDgRn5wBPi5M5qN8H6-bbWiSkvvenGlViy0Q0h4sFI/edit#).
 
 ### Additional Information
 
@@ -22,4 +31,3 @@ There are some fields that are included with Vehicles that are not in Free Bike 
 - Battery percent
 - 2
 - 3
-
