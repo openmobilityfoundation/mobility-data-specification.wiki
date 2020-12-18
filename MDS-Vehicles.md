@@ -1,4 +1,4 @@
-A guide for how the real-time MDS [Provider Vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) status endpoint can be used to help cities manage fleets of devices anywhere in the public right of way.
+A guide for how the real-time MDS [Provider Vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) status endpoint can be used to help cities manage fleets of devices anywhere in and out of the public right of way.
 
 ## Using Vehicles
 
@@ -31,8 +31,8 @@ There are some fields that are included with Vehicles that are not in Free Bike 
 
 - Static vehicle ID
   - Important to track how devices are used around a city and how companies are managing them.
-- More vehicle information around non-public operations (company drop off, maintenance, rebalance, missing)
-  - This is important to know about vehicles that are in the public right of way (streets, sidewalks, parks, etc) and what the provider knows about them. These vehicles are not available to be ridden and hence not visible in a public data feed.
+- More vehicle information around non-public operations (company drop off, maintenance, rebalancing, missing, removed)
+  - This is important to know about vehicles that are in the public right of way (streets, sidewalks, parks, etc) or outside of it (left jurisdiction, removed from service) and what the provider knows about them. These vehicles are not available to be ridden and hence not visible in a public data feed.
 - Battery percent (instead of estimated range)
   - Current percent of battery level on the device.
 
