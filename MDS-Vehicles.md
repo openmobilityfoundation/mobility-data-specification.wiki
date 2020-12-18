@@ -18,7 +18,7 @@ Chart of items that are significantly divergent between GBFS and MDS’s real-ti
 
 |  | **MDS** - [Provider vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/provider#vehicles) v1.0.0 | **GBFS** - [free_bike_status](https://github.com/NABSA/gbfs/blob/v2.1-RC/gbfs.md#free_bike_statusjson) v2.1rc |
 | ---- | ---- | ---- |
-| **Identifier** | Unchanging ID | Randomized ID |
+| **Identifier** | Unchanging vehicle ID | Randomized vehicle IDs |
 | **Status** | 12 types/reasons including user/company drop-offs, maintenance, rebalancing. | 4 possible types (available, disabled) |
 | **Visibility** | Private: for internal city management and policy enforcement | Public: visible to all |
 
@@ -29,7 +29,10 @@ For a full chart of all fields with more details, and a link to presentation sli
 There are some fields that are included with Vehicles that are not in Free Bike Status:
 
 - Static vehicle ID
+  - Important to track how devices are used around a city and how companies are managing them.
 - More vehicle information around non-public operations (company drop off, maintenance, rebalance, missing)
+  - This is important to know about vehicles that are in the public right of way (streets, sidewalks, parks, etc) and what the provider knows about them. These vehicles are not available to be ridden and hence not visible in a public data feed.
 - Battery percent (instead of estimated range)
+  - Current percent of battery level on the device.
 
 For general differences between MDS and GBFS, see our [detailed guide](https://github.com/openmobilityfoundation/governance/blob/main/technical/GBFS_and_MDS.md).
