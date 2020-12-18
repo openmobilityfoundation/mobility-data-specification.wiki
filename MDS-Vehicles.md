@@ -10,7 +10,7 @@ _Vehicles_ is authenticated and secure between the mobility service provider and
 
 ## Field Mapping to GBFS
 
-How the [MDS vehicles fields](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) map to the [GBFS free bike status](https://github.com/NABSA/gbfs/blob/master/gbfs.md#free_bike_statusjson) fields.
+How the [MDS _Vehicles_ fields](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) map to the [GBFS free bike status](https://github.com/NABSA/gbfs/blob/master/gbfs.md#free_bike_statusjson) fields.
 
 ### Real-time Status Differences
 
@@ -27,7 +27,7 @@ For a full chart of all fields with more details, and a link to presentation sli
 
 ### Additional Information
 
-There are some information is included with MDS Vehicles that is not available in GBFS Free Bike Status:
+There are some information is included with MDS _Vehicles_ that is not available in GBFS Free Bike Status:
 
 - Static vehicle ID
   - Important to track how devices are used around a city and how companies are managing them.
