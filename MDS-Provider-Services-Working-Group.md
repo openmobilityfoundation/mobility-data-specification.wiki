@@ -7,7 +7,7 @@
 # Meeting Info
 
 * ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
-* Zoom: [https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09) and dial-in +19294362866,,84170989462# passcode 612987
+* [Zoom Meeting Link](https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09), and dial-in +19294362866,,84170989462# passcode 612987
 * ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **Note time change to two hours earlier!** (as of Sept 24, 2020)
 * Meetings every two weeks on Thursday at 9am PT / 12pm ET / 6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services) and here.
