@@ -7,8 +7,9 @@
 
 # Meeting Info
 
+* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
+* [Zoom Meeting Link](https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09), and dial-in +19294362866,,84170989462# passcode 612987
 * Meetings every two weeks on Thursday at 9am PT / 12pm ET / 6pm CET
-* Zoom: [https://zoom.us/j/671331832](https://zoom.us/j/671331832) and dialup +19294362866,,671331832#
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) and here.
 
 # Steering Committee
