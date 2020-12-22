@@ -1,20 +1,16 @@
-A guide for how the real-time MDS [Provider Vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) status endpoint can be used to help cities manage fleets of devices anywhere in and out of the public right of way.
+## Overview
 
-## Using Vehicles
+The real-time MDS [Provider Vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) status endpoint can be used to help cities manage fleets of devices anywhere in and out of the public right of way. For cities that have been using GBFS to track vehicles for reporting and compliance purposes, _Vehicles_ offers an easy-to-use alternative that delivers several crucial benefits over GBFS when used in the governmental context. MDS is **not** intended as an alternative to GBFS in end-user facing applications.
 
-MDS is a modular 'kit of parts' standard and cities can choose to use the only parts they need. 
+## Using _Vehicles_
 
-A city can choose to use just _Vehicles_ as its only MDS tool.
+MDS is a modular 'kit of parts' standard and cities can choose to use the only parts they need. **A city that is only interested in getting current status of deployed vehicles can choose to use just _Vehicles_ without using the other components of MDS.** A city does not need to collect trip data or event data if they do not need this information.
  
-_Vehicles_ is authenticated and secure between the mobility service provider and the city agency, so it contains some more information than GBFS (like static vehicle IDs).
+_Vehicles_ is authenticated and secure between the mobility service provider and the city agency, so it contains some more information than GBFS. It uses static vehicle IDs, which allows an individual vehicle's deployment to be observed over time. It also provides additional data not present in GBFS.
 
-## Field Mapping to GBFS
+## Comparing MDS _Vehicles_ to GBFS _free bike status_
 
-How the [MDS _Vehicles_ fields](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) map to the [GBFS free bike status](https://github.com/NABSA/gbfs/blob/master/gbfs.md#free_bike_statusjson) fields.
-
-### Real-time Status Differences
-
-Chart of items that are significantly divergent between GBFS and MDS’s real-time status endpoints.
+Both MDS [_Provider Vehicles_](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/provider#vehicles) and GBFS [_free bike status_](https://github.com/NABSA/gbfs/blob/master/gbfs.md#free_bike_statusjson) offer real-time information about vehicles deployed on public streets. The chart below shows key differences between the MDS _Vehicles_ endpoint and GBFS _free bike status_. 
 
 |  | **MDS** - [Provider vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev/provider#vehicles) (_v1.0.0_) | **GBFS** - [free_bike_status](https://github.com/NABSA/gbfs/blob/v2.1-RC/gbfs.md#free_bike_statusjson) (_v2.1rc_) |
 | ---- | ---- | ---- |
