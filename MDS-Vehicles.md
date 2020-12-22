@@ -27,7 +27,7 @@ For a full chart of all fields with more details, and a link to presentation sli
 
 ### Additional Information
 
-There are some information is included with MDS _Vehicles_ that is not available in GBFS Free Bike Status:
+There is some information is included with MDS _Vehicles_ that is not available in GBFS Free Bike Status:
 
 - Static vehicle ID
   - Important to track how devices are used around a city and how companies are managing them.
