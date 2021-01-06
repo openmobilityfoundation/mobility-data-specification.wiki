@@ -75,4 +75,20 @@ policy approaches such as:
 
 # Meeting Notes
 
-Posted after Discovery Phase
+### Discovery Phase Meetings
+
+2020-11-18 - Curb Kickoff Call
+
+2020-12-02 - SharedStreets: CurbLR deep dive
+
+2020-12-16 - Coord deep dive
+
+2021-01-06 - T4A and three member cities curb projects 
+
+2021-01-20 - APDS and two member cities curb projects 
+
+2021-02-03 - TBD
+
+### Implementation Phase Meetings
+
+Meeting notes will be posted for Implementation Phase meetings
