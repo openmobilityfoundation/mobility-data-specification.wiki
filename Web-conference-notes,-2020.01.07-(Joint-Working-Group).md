@@ -6,9 +6,10 @@
 
 ### Conference Call Info
 
-**Meeting ID:** 841 7098 9462 - https://us02web.zoom.us/j/84170989462
+**Meeting ID:** 841 7098 9462 - Passcode 612987  
+https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
-**One tap mobile:** +19294362866,,84170989462# US (New York)
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York)
 
 **Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
 
