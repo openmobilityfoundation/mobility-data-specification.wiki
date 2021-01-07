@@ -25,11 +25,12 @@
 
 # Meeting Notes
 
+* [Web conference, 2020.01.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - Next release Kickoff
+
 ## 1.1.0 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.01.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - Next release Kickoff
 * [Web conference, 2020.12.10](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.10-(Joint-Working-Group)) - Release Finalization
 * [Web conference, 2020.12.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.03-(Joint-Working-Group)) - Metrics, special groups
 * Web conference, 2020.11.26 - Cancelled for holiday
