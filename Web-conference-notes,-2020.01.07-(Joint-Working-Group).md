@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSystems
 - [Steve Brining](https://github.com/stevebrining/), BlueSystems
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [Neil Goldader](https://github.com/avatarneil), E&A
 - (add your name and organisation here)
 
 ## **Agenda**
