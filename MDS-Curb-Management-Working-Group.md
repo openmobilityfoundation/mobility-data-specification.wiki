@@ -85,7 +85,7 @@ policy approaches such as:
 
 2021-01-06 - T4A and three member cities curb projects 
 
-2021-01-20 - APDS and two member cities curb projects 
+2021-01-20 - APDS and three member cities curb projects 
 
 2021-02-03 - TBD
 
