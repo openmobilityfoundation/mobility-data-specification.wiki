@@ -38,4 +38,6 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-> Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
+Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
+
+- ...
