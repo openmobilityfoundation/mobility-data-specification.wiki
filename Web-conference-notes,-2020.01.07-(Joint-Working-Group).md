@@ -17,14 +17,14 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle/), OMF
 - [Henri Bourdeau](https://github.com/retzoh/), BlueSystems
-- (add your name here)
+- (add your name and organisation here)
 
 ## **Agenda**
 
 1. Goals for this release
    - What are the priorities for this next release?
    - Ref: unresolved [PRs](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) and [issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues).
-1. Candidates for new feature 
+1. Next feature candidates
    - Audit API: [PR #493](https://github.com/openmobilityfoundation/mobility-data-specification/pull/483)
    - Compliance API: [PR #333](https://github.com/openmobilityfoundation/mobility-data-specification/pull/333), to be rewritten
    - Policy Author API [Issue #496](https://github.com/openmobilityfoundation/mobility-data-specification/issues/496), [PR #497](https://github.com/openmobilityfoundation/mobility-data-specification/pull/497)
