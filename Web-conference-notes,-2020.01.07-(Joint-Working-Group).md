@@ -6,6 +6,8 @@
 
 ### Conference Call Info
 
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
+
 **Meeting ID:** 841 7098 9462 - Passcode 612987  
 https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
@@ -22,6 +24,7 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
+1. Update on 1.1.0 Approval Process
 1. Goals for this release
    - What are the priorities for this next release?
    - Ref: unresolved [PRs](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) and [issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues).
@@ -30,7 +33,8 @@ _Add your own name, link, and organization during call_
    - Compliance API: [PR #333](https://github.com/openmobilityfoundation/mobility-data-specification/pull/333), to be rewritten
    - Policy Author API [Issue #496](https://github.com/openmobilityfoundation/mobility-data-specification/issues/496), [PR #497](https://github.com/openmobilityfoundation/mobility-data-specification/pull/497)
    - Geography Author API: [PR #498](https://github.com/openmobilityfoundation/mobility-data-specification/pull/498)
-   - City Requirements Provider API - a digital way for cities to express what endpoints and optional fields they require. No issue yet.
+   - City Requirements API - a digital way for cities to express what endpoints and optional fields they require. No issue yet.
+1. Current priority issues/PRs and new suggestions from the community
 
 ## **Minutes**
 
