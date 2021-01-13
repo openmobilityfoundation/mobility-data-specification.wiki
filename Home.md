@@ -46,7 +46,7 @@ Get the latest OMF event information by using the OMF public calendar.
 
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
-| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2020-12 | In Development              |
+| **1.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) | 2021-02 | In Approval              |
 
 ### Past Releases
 
