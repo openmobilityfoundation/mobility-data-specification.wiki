@@ -1,9 +1,11 @@
-**[MDS Wiki Home](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/)**
+**[MDS Wiki Home](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/)** - ([Gov Wiki Home](/openmobilityfoundation/governance/wiki))
 
 **MDS Links**
 * [MDS Releases](/openmobilityfoundation/governance/wiki/Releases)
 * [MDS Use Cases](/openmobilityfoundation/governance/wiki/MDS-Use-Cases)
 * [Understanding MDS APIs](/openmobilityfoundation/governance/blob/main/technical/Understanding-MDS-APIs.md)
+* [Version Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-MDS-Version-Guidance.md)
+* [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-MDS-Policy-Language-Guidance.md)
 
 **Working Groups**
 * [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
@@ -26,4 +28,5 @@
 **[0.4.0 Release Planning Meetings](/openmobilityfoundation/mobility-data-specification/wiki/0.4.0-Release-Planning-Meetings)**
 
 **[0.3.2 and earlier Release Planning Meetings](/openmobilityfoundation/mobility-data-specification/wiki/0.3.2-and-earlier-Release-Planning-Meetings)**
+
 
