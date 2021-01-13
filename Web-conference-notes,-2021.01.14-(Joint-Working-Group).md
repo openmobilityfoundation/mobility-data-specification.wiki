@@ -20,6 +20,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
+- [Steve Brining](https://github.com/stevebrining), BlueSystems
 - ...
 
 ## **Agenda**
