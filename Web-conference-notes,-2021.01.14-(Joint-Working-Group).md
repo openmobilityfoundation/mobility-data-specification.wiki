@@ -7,12 +7,12 @@
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
 
-![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE NUMBER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
+**Meeting ID:** 841 7098 9462 - Passcode 612987  
+https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
-**Meeting ID:** 671 331 832 - https://zoom.us/j/671331832
-
-**One tap mobile:** +19294362866,,671331832# US
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York)
 
 **Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
 
