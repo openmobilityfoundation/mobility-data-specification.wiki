@@ -25,7 +25,7 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-Goal setting for next release.
+Goal setting for next release. [Continuation of last meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group))
 
 **Main Topics**
 
