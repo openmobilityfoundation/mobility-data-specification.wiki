@@ -41,8 +41,8 @@ Goal setting for next release. [Continuation of last meeting](https://github.com
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
 City Requirements 
-- Meg Baltimore - would be great for clarity for 
-- Steve, auto catalog? 
+- Meg Baltimore - would be great for clarity for what cities need
+- Steve, auto catalog these feeds? Maybe if need but manual collection could work too. 
 - Version settings - each supported version would be in the file
 - Good idea to collect options in the Issue, leave thoughts
 
@@ -53,8 +53,8 @@ Authorization consistency
 - May identify areas for improvements
 
 Metrics street segments
-- Sharada - streets segments identified with sharedstreets
-- Burden on providers
+- Sharada - streets segments identified with shared streets
+- Burden on providers?
 - DC can do this if the GPS accuracy is good enough
 - 2 things - disaggregated data with street segments and /trips, and in Metrics to aggregate to street segments (useful for providers offering to cities, not how it is now).
 - Shared streets only ID used? City IDs. Question of analytic tools cities are using.
@@ -64,7 +64,7 @@ Metrics street segments
 - OSM, Coord, CurbLR street segment systems, cities have their own segment ids in Open data. 
 - Curb WG will decide how to define linear space, could be used here, needs to be consistent with rest of MDS
 
-Rich Telemetry data 589
+Rich Telemetry data [#589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589)
 - Providers, is this possible? Speed, heading, accuracy
 - Some could be captured without GPS accuracy
 - Spin doesn’t save this currently
@@ -75,9 +75,9 @@ Rich Telemetry data 589
 - Needs more exploring about what is possible, how accurate, who’s doing it. Then use cases for cities. Then how to implement in MDS.
 - Spin will look, OMF can reach out to other operators.
 - Utility from other operators (Ride Report created this discussion)
-- Note PR #73 brings this up and adds altitude, vertical/horizontal accuracy.
+- Note PR [#73](https://github.com/openmobilityfoundation/mobility-data-specification/issues/73)brings this up and adds altitude, vertical/horizontal accuracy.
 
-Self driving option 521
+Self driving option [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
 - Rebalance, charging, navigate to customer, empty back to new delivery, improve cellular reception
 - Sidewalk delivery robots, last mile delivery
 - Productive trip movement, or other type of travel
