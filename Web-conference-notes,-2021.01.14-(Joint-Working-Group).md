@@ -27,32 +27,14 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. Continuation of discussion from City Services meeting last week
-2. Discussion of unresolved issues
-3. Proposal #608
+1. Goal setting for next release 
+1. Discussion of any [unresolved issues]() that are a priority
+1. City Requirements API - Proposal [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
+1. Authorization Consistency [#584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
+1. Extend Metrics: street segments [#556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556)
 
 ## **Minutes**
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-
-
-**Release Timeline**
-
-_Working Group Dates_
-
-- Dec 3 - WG Discuss city recommendations: metrics, GDEs, special groups
-- Dec 10 - WG Finalize release discussion
-- Dec 17 - WG meeting if needed or open questions
-- Dec 24 - WG cancelled
-- Dec 31 - WG cancelled
-- Jan 7 - Kickoff next release (1.2, 2.0?)
-- Jan 14
-
-_Release Work_
-
-- Dec 11, 14 - Michael work on release candidate
-- Dec 15 - release candidate ready
-- End of Dec - Tech council review
-- Mid January - Board Review
-- February 28 - Board Approval Vote (earliest possible per bylaws)
+- ...
