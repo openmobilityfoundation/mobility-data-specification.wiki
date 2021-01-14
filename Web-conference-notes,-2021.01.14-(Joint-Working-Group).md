@@ -25,13 +25,14 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
+Goal setting for next release.
+
 **Main Topics**
 
-1. Goal setting for next release 
-1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
 1. City Requirements API - Proposal [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
 1. Authorization Consistency [#584](https://github.com/openmobilityfoundation/mobility-data-specification/issues/584)
 1. Extend Metrics: street segments [#556](https://github.com/openmobilityfoundation/mobility-data-specification/issues/556)
+1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
 
 ## **Minutes**
 
