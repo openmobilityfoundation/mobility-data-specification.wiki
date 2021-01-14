@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
+- [Kegan Maher](https://github.com/thekaveman)
 - ...
 
 ## **Agenda**
