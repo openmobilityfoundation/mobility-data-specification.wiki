@@ -27,6 +27,8 @@ _Add your own name, link, and organization during call_
 
 Goal setting for next release. [Meeting 1](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - [Meeting 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.14-(Joint-Working-Group)) 
 
+We aren't sure yet if it will have breaking changes or not, if it will be a major or minor release, or clarity on what changes the community is requesting.  
+
 **Main Topics**
 
 1. ...
