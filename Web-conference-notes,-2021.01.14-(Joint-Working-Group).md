@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Mark Maxham](https://github.com/karcass)
 - [Jascha Franklin-Hodge](https://github.com/jfh01)
+- [Seth Herr](https://github.com/sethherr), Tranzito
 - 26 attendees
 
 ## **Agenda**
