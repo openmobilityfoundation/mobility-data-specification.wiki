@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A/LADOT
 - Sharada Strasmore, DDOT
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
+- 22 attendees
 - ...
 
 ## **Agenda**
