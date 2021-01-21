@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining/), BlueSystems
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Neil Goldader](https://github.com/avatarneil), E&A
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - 25 attendees
 
 ## **Agenda**
