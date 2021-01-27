@@ -21,22 +21,21 @@ _Add your own name, link, and organization during call_
 
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
-- [Mark Maxham](https://github.com/karcass), E&A/LADOT
-- Sharada Strasmore, DDOT
-- [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
-- [Seth Herr](https://github.com/sethherr), Tranzito
-- 22 attendees
 - ...
 
 ## **Agenda**
 
-Goal setting for next release. [Meeting 1](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - [Meeting 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.14-(Joint-Working-Group)) 
+Goal setting for next release. [Meeting 1](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - [Meeting 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.14-(Joint-Working-Group)) - [Meeting 3](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.21-(Joint-Working-Group)) 
 
 We aren't sure yet if it will have breaking changes or not, if it will be a major or minor release, or clarity on what changes the community is requesting.  
 
 **Main Topics**
 
-1. ...
+1. New 'mode' field in provider for how vehicle types are being used. [#614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
+2. Delivery Robots - How to split this out and what tweaks Blue Systems/San Jose has made to MDS to support this on the ground  [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+3. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit),   [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+4. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+
 
 ## **Minutes**
 
