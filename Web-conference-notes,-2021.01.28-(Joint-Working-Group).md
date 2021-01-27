@@ -32,9 +32,10 @@ We aren't sure yet if it will have breaking changes or not, if it will be a majo
 **Main Topics**
 
 1. New 'mode' field in provider for how vehicle types are being used. [#614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
-2. Delivery Robots - How to split this out and what tweaks Blue Systems/San Jose has made to MDS to support this on the ground  [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
-3. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit),   [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+2. Delivery Robots - How to split this out into 2 issues (slight movement of vehicles in the ROW in an automated or remote way VS delivery robots) and what tweaks Blue Systems/San Jose has made to MDS to support this on the ground [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+3. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit), [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
 4. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+    - Note there is a new Milestone of "[Next Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/14)" to track items that are possible for the next release, but not yet assigned to a release number.
 
 
 ## **Minutes**
