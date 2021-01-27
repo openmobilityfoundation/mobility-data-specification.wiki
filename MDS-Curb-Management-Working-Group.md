@@ -87,7 +87,9 @@ policy approaches such as:
 
 2021-01-20 - APDS and three member cities curb projects 
 
-2021-02-03 - TBD
+2021-02-03 - Curb ecosystem, Automotus monitoring API
+
+2021-02-17 - Linear referencing deep dive
 
 ### Implementation Phase Meetings
 
