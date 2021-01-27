@@ -25,6 +25,7 @@
 
 # Meeting Notes
 
+* [Web conference, 2021.01.21](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.21-(Joint-Working-Group)) - Goal setting
 * [Web conference, 2020.01.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - Next release Kickoff
 
 ## 1.1.0 Release Planning Meetings
