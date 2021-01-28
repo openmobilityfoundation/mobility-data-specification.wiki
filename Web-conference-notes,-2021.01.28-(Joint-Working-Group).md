@@ -37,7 +37,7 @@ We aren't sure yet if it will have breaking changes or not, if it will be a majo
 3. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit), [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
 4. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Note there is a new Milestone of "[Next Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/14)" to track items that are possible for the next release, but not yet assigned to a release number.
-
+1. Bylaws change for release approval timeline
 
 ## **Minutes**
 
