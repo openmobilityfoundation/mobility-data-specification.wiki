@@ -73,7 +73,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
   - La, San Jose, blue systems, e&A, tortoise - get people together in public area, gather docs and choices
 - Taxis? GDEs? May be possible now, but keep robots separate from TNCs/taxis as the latter is a much more mature space
 
-Requirements API
+**Requirements API**
 - Which areas/APIs is GPS required, or where you could specify geographies?
 - How does aggregation fit into this, GDEs?
 - Could add telemetry information requirements to metadata
