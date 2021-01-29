@@ -74,15 +74,13 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - Taxis? GDEs? May be possible now, but keep robots separate from TNCs/taxis as the latter is a much more mature space
 
 Requirements API
-- Where is GPS required? 
-- Specify geographies
-- Trips without route?
-- Aggregate, GDEs
-- Telemetry information requirements
-- Discovery, root level api?
-- What can be added to existing? Timezone, contact info into Jurisdiction
+- Which areas/APIs is GPS required, or where you could specify geographies?
+- How does aggregation fit into this, GDEs?
+- Could add telemetry information requirements to metadata
+- Is this for discovery, eg. a root level api?
+- What can be added to existing APIs like Policy/Jurisdiction? Timezone, contact info could be in Jurisdiction
 - What makes it a new API?
-- Healthy for it to be public for transparency and 
-- Add versioning and guidance and date changed. Some with policy. Talk to providers.
+- Healthy for this to be public for transparency and accountability, able to see what agencies are requiring and using
+- Need to add versioning/date changed. And guidance with policy. Need to talk to providers just like Policy now.
 - Notification period could be a parameter in metadata section.
 
