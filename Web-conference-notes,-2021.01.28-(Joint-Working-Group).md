@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](http://github.com/quicklywilliam), Ride Report
 - [Alex Demisch](http://github.com/alexdemisch), SFMTA
 - [Seth Herr](http://github.com/sethherr)
+- 28 attendees
 
 ## **Agenda**
 
@@ -34,9 +35,9 @@ We aren't sure yet if it will have breaking changes or not, if it will be a majo
 **Main Topics**
 
 1. New 'mode' field in provider for how vehicle types are being used. [#614](https://github.com/openmobilityfoundation/mobility-data-specification/issues/614)
-2. Delivery Robots - How to split this out into 2 issues (slight movement of vehicles in the ROW in an automated or remote way VS delivery robots) and what tweaks Blue Systems/San Jose has made to MDS to support this on the ground [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
-3. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit), [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
-4. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+1. Delivery Robots - How to split this out into 2 issues (slight movement of vehicles in the ROW in an automated or remote way VS delivery robots) and what tweaks Blue Systems/San Jose has made to MDS to support this on the ground [#521](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521)
+1. Requirements API, see [Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit), [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) 
+1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Note there is a new Milestone of "[Next Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/14)" to track items that are possible for the next release, but not yet assigned to a release number.
 1. Bylaws change for release approval timeline
 
@@ -44,5 +45,44 @@ We aren't sure yet if it will have breaking changes or not, if it will be a majo
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+**Modes**
+- Should this be high level, in general information, like vehicle type?
+- Autonomous scooter vehicles are combination of all these?
+- Are these service types?
+- Need to look at the combination of type, mode, operation (human hands on, remote camera, AV)
+- How are agencies considering this?
+- Could end up with multiple state machines
+- Policy should govern the available use cases
+
+**Robots**
+- After drop off bot may not be available and might need to move to waiting zone, new state or new transition to unavailable
+- Need to put in provider, possible in agency
+- Drop off, end of trip, and/or linking points along the way
+- Track period between trips - like lifecycle of ride hail trips
+- See https://ww2.arb.ca.gov/sites/default/files/2020-04/April_1_CMS_workshop_slides.pdf Slide 8
+- Develop something for other vehicles, map state machine to that in use in LA
+- LA has remote operated robots
+- Map to existing State Machine first instead of making changes now in MDS - prove it out
+- Scenario where you may want to know the number of packages on board change as deliveries happen - but cities might not care about this
+- Dwell time on sidewalk. Why it’s pausing, where it’s going.
+- PDD - personal delivery device
+- We could add extra states to Policy for testing by city in a fork, then add useful ones back into MDS
+- Fork MDS and then bring back changes later
+- OMF can offer a forum for discussing all the current work happening from all parties
+  - Drop in discussion, affinity group, gathering docs in one place, get contact info, temporary working group could be made
+  - La, San Jose, blue systems, e&A, tortoise - get people together in public area, gather docs and choices
+- Taxis? GDEs? May be possible now, but keep robots separate from TNCs/taxis as the latter is a much more mature space
+
+Requirements API
+- Where is GPS required? 
+- Specify geographies
+- Trips without route?
+- Aggregate, GDEs
+- Telemetry information requirements
+- Discovery, root level api?
+- What can be added to existing? Timezone, contact info into Jurisdiction
+- What makes it a new API?
+- Healthy for it to be public for transparency and 
+- Add versioning and guidance and date changed. Some with policy. Talk to providers.
+- Notification period could be a parameter in metadata section.
 
