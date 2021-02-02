@@ -52,7 +52,7 @@ Get the latest OMF event information by using the OMF public calendar.
 
 | | Version | Type | Released   | Status             |
 |-|---------|------|------------|--------------------|
-| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | **1.0.0**  | **Major**   | [2020-09-16](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) | **Current**           |
+| ![#green](https://placeholder.pics/svg/15x15/159500-159500/442222/green) | **1.0.0**  | **Major**   | [2020-09-16](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/1.0.0) | **Current** (Recommended)           |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow)  | **0.4.1**  | _Minor_   | [2020-05-15](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.1) | Recommended           |
 | ![#yellow](https://placeholder.pics/svg/15x15/c5c555-c5c555/aaaa55/yellow) | **0.4.0**  | **Major** | [2019-10-31](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.4.0) | Recommended             |
 | ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) | **0.3.2**  | _Minor_   | [2019-06-13](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/0.3.2) | _No Longer Recommended_         |
