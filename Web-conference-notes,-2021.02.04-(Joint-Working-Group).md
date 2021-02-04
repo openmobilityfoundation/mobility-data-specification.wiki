@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Mark Maxham](https://github.com/karcass), E&A
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [Alex Demisch](https://github.com/alexdemisch), SFMTA
 - (add your name and organisation here)
 
 ## **Agenda**
