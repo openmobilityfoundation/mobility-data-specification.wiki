@@ -24,13 +24,14 @@ _Add your own name, link, and organization during call_
 
 **Main Topic : Policy**
 
-1. Better support for fee 'schedules' [#621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621)
-1. Support utilization policies [#620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620)
-1. Clarify how to meet min for vehicle distribution policies [#619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) 
 1. Support vehicle distribution by % [#618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) 
+1. Clarify how to meet min for vehicle distribution policies [#619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) 
+1. Support utilization policies [#620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620)
+1. Better support for fee 'schedules' [#621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621)
 1. [Other open policy issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+label%3APolicy+)
 
 ## **Minutes**
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
+- ...
