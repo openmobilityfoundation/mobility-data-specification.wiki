@@ -25,17 +25,12 @@ _Add your own name, link, and organization during call_
 
 ## **Agenda**
 
-Goal setting for next release. [Meeting 1](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.07-(Joint-Working-Group)) - [Meeting 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.14-(Joint-Working-Group)) - [Meeting 3](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.21-(Joint-Working-Group)) - [Meeting 4](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - [Meeting 5](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.04-(Joint-Working-Group))
-
-We aren't sure yet if it will have breaking changes or not, if it will be a major or minor release, or clarity on what changes the community is requesting.  
-
 **Main Topics**
 
 1. Next release as a minor release
 2. Slowing down pace of release changes to reflect on what's successful and what needs more attention
 3. Review of items marked as beta 
-4. MDS survey that OMF is working on
-
+4. MDS version survey that OMF is working on
 
 ## **Minutes**
 
