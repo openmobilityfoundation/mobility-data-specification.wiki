@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Caroline Rieseler](https://github.com/riesel), DB Systel
 - [Kegan Maher](https://github.com/thekaveman)
+- [Matt Davis](https://github.com/jiffyclub), Populus
 
 ## **Agenda**
 
