@@ -26,6 +26,7 @@ _Add your own name, link, and organization during call_
 - [Kegan Maher](https://github.com/thekaveman)
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
+- [Seth Herr](https://github.com/sethherr)
 - 23 attendees
 
 ## **Agenda**
