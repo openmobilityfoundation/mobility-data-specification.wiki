@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 - [Dirk Oberhaus](https://github.com/dirk77), DB Systel
 - [Kegan Maher](https://github.com/thekaveman)
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [William Henderson](https://github.com/quicklywilliam), Ride Report
 
 ## **Agenda**
 
