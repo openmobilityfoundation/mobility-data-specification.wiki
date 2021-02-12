@@ -52,7 +52,6 @@ Notes and or transcript of the call with presentation, document, GitHub links an
    - Leave room for free form text and don't aim for exact precision
    - Focus on what can be directly measured with MDS, but not necessarily the entire universe of a city's policy
    - Is there value in a freeform text field to at least describe/add context to a policy? Metric description.
-
 - Meg Baltimore uses % metric - measure in morning 6-9am, up to 35% then redistribute in afternoon before rush hour
 - How to define a metric so it’s readable in policy
 - Sometimes the details are unclear based on permit language
@@ -62,7 +61,6 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 **#[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) minimum distribution policies**
 - Perhaps introduce concept of recurrence - how often is this measured/applied?  Does it only need to meet the condition once?
 - Evaluate maximum count over time - was this above the min at any point in time?
-
 - William - Could use rates, but question of is it each time, or for a whole day/hour, etc
 - Rate recurrence that could apply to more of the rule types. How often is the rule evaluated?
 - Evaluation is checking for compliance
@@ -77,7 +75,6 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - Even trickier since this involves two counts: trips and devices
 - Using a Metrics API could make this easier.  However, some metrics may be difficult to support. What are the simplest things to be measured vs complex
 - Should we restrict Policy to rules that can be calculated via Metrics? But don’t want to replicate Metrics in policy.
-
 - In order of complexity: Could 1) add things into policy 2) add well established metrics 3) dynamic metrics calculations
 - Jean offered to share what Populus has been tracking policy-wise pulled from all cities 
 
@@ -85,7 +82,6 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - [GBFS has support](https://docs.google.com/document/d/1gJYR2u-rfZI0-HxHkhiXz5nkh7vR1JF2Ux4NwiCI4Gg/edit) for more complex for pricing.  However, the design is intentionally more human-friendly than machine-readable.
 - Car share and e-moped programs are used to parking fee structures - does it make sense to create a parallel structure?
 - Populus works with car share and others, and they use fee tables.
-
 - It can be expressed with spec, but lots of new rules
 - Policy not designed for human readability but 30 rules in Policy vs a table is more complex
 - Looks messy if you put it in Policy now
