@@ -44,45 +44,49 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 **Policy API**
 - Used in a few cities we know of, can support about half of what cities have in their policy docs, would like for it to support more.
 
-**618 Distribution Policy**
-- Percentage of vehicles in zones
-- Max per zone
-- You have to know the number
-- Percent of Cap - on backend
-- Tied to deployment numbers. Mean, max
+**#[618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) % Distribution Policy**
+- Many cities don't have exact number requirements, but a percentage of total fleet.  This is difficult because the number of vehicles fluctuates day to day.
+- Cities approach this in different ways such as total number from previous day, mean deployment
+- Options
+   - Define a way to calculate metric and percentage
+   - Leave room for free form text and don't aim for exact precision
+   - Focus on what can be directly measured with MDS, but not necessarily the entire universe of a city's policy
+   - Is there value in a freeform text field to at least describe/add context to a policy? Metric description.
+
 - Meg Baltimore uses % metric - measure in morning 6-9am, up to 35% then redistribute in afternoon before rush hour
 - How to define a metric so it’s readable in policy
-- Unclear based on permit language
-- Maybe make agencies pick a time 
-- Pick a time window, any time in there if the provider meets it
-- Maybe a string field - metric description
-- Info is there for public, but maybe a free form text field to 
-- Tied to direct measurements and metrics. 
-- Metrics - definition/description/formula in there
+- Sometimes the details are unclear based on permit language
+- Maybe pick a time window, any time in there if the provider meets it
+- Could this be tied to direct measurements and metrics - create a definition/description/formula in Metrics and reference in Policy?
 
-**619 minimum distribution policies**
-- William - Could use rates, but question of each time, or for a whole day/hour, etc
+**#[619](https://github.com/openmobilityfoundation/mobility-data-specification/issues/619) minimum distribution policies**
+- Perhaps introduce concept of recurrence - how often is this measured/applied?  Does it only need to meet the condition once?
+- Evaluate maximum count over time - was this above the min at any point in time?
+
+- William - Could use rates, but question of is it each time, or for a whole day/hour, etc
 - Rate recurrence that could apply to more of the rule types. How often is the rule evaluated?
 - Evaluation is checking for compliance
 - Once the min is hit, then you know it’s good for that interval
 - Jack Reilly Vianova - Max filter over 10 hour enforcement - 5% between 8-12. Look at the previous 4 hours. 
-- Look back over a period and find the max, compare to the min, historic look to see if it’s met
+- Could look back over a period and find the max, compare to the min, historically look to see if it’s met
 - Metrics has min over a time period. Must cross the min once. Metrics could be used.
-- What’s the sentence in English for how you define a policy in MDS - Ride Report can share their work on this
+- What’s the sentence in English for how you define a policy in MDS 
+- Ride Report offered to share their work on this
 
-**620 Utilization**
-- Investigate using metrics API - what are the simplest things to be measured vs complex
-- Things could be added to policy which would be simple, eg percents.
-- Don’t want to replicate Metrics in policy
-- Metrics based policy - anything that can be there can be referenced in Metrics from Policy
-- Metrics has API for digital movement, and then there is Methodology that came from SAE.
+**#[620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) Utilization**
+- Even trickier since this involves two counts: trips and devices
+- Using a Metrics API could make this easier.  However, some metrics may be difficult to support. What are the simplest things to be measured vs complex
+- Should we restrict Policy to rules that can be calculated via Metrics? But don’t want to replicate Metrics in policy.
+
 - In order of complexity: Could 1) add things into policy 2) add well established metrics 3) dynamic metrics calculations
-- Jean could share things pulled from all cities 
+- Jean offered to share what Populus has been tracking policy-wise pulled from all cities 
 
-**621 Fee schedules**
-- Pricing for different times of day or how long parked
-- It can be expressed with spec, but lots of new rules
-- Policy not designed for human readability but 30 rules in Policy vs a table is complex
-- Looks messy if you put it in Policy now
+**[621](https://github.com/openmobilityfoundation/mobility-data-specification/issues/621) Fee schedules**
+- [GBFS has support](https://docs.google.com/document/d/1gJYR2u-rfZI0-HxHkhiXz5nkh7vR1JF2Ux4NwiCI4Gg/edit) for more complex for pricing.  However, the design is intentionally more human-friendly than machine-readable.
+- Car share and e-moped programs are used to parking fee structures - does it make sense to create a parallel structure?
 - Populus works with car share and others, and they use fee tables.
-- GBFS has some complexity https://docs.google.com/document/d/1gJYR2u-rfZI0-HxHkhiXz5nkh7vR1JF2Ux4NwiCI4Gg/edit though it’s not necessarily easy to implement or human readable
+
+- It can be expressed with spec, but lots of new rules
+- Policy not designed for human readability but 30 rules in Policy vs a table is more complex
+- Looks messy if you put it in Policy now
+
