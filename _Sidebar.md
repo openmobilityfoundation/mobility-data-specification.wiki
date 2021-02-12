@@ -15,6 +15,10 @@
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 * [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
+**1.2.0 Release**
+* [Release 1.2.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.2.0)
+* [Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
+
 **1.1.0 Release**
 * [Release 1.1.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)
 * [Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings)
