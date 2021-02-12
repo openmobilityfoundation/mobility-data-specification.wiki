@@ -87,7 +87,7 @@ Survey
 
 Policy Discussions
 - What is a space for city policy discussions for MDS development, when the WGs are technical?
-- Relates through other data streams like custom reports.
+- OMF is structured so the Working Groups are where the most technical discussion happens, and the WG Steering Committees focus on the policy and direction of the releases. The OMF Staff summarizes this for Technology, Privacy and Strategy committees which can ask for more details and clarifications or meetings, before the Board is presented with relevant points for them to consider. OMF member orgs are invited to participate at any and all levels, and the community of non-members has many chances to engage as well along the way.
 - Josh - Policy needs to lead the technical discussion. Use cases should lead the discussion, not be split. 2 WGs (policy and tech) might be bad.
 - Maybe keep the tech/policy folks together. Two phases in a meeting, policy then technical. City policy makers would be engaged first, keep tech people together too and listening to the policy needs. 
 - Maybe solving a policy need for a city, but not for lots of cities. 
