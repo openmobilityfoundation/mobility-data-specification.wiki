@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 
 **Main Topic : 1.0 and BETA use**
 
-1. What is your current or planned use for the BETA features? (follow up on [this email thread](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-announce/c/FS-PgRNNurI)
+1. What is your current or planned use for the BETA features? (follow up on [this email thread](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-announce/c/FS-PgRNNurI))
 1. How far are you with implementing 1.0? Is there a need for more guidance?
 1. Does the MDS specifications need more examples? If yes, where and which?
 
