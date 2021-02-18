@@ -2,8 +2,6 @@
 
 **Joint Working Group** - **City Services**
 
-![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW TIME TWO HOURS SOONER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
-
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
