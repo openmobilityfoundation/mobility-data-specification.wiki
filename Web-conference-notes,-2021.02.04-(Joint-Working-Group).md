@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
+- [Thibault Castagne](https://github.com/tybaltspark), Vianova
 - Jean Kao, Populus
 - 28 attendees
 
