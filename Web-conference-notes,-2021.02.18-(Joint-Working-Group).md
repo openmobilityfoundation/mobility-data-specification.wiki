@@ -20,6 +20,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Matt Davis](https://github.com/jiffyclub), Populus
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
 - ... (add your name and organisation here)
 
 ## **Agenda**
