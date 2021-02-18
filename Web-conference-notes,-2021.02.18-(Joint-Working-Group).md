@@ -2,9 +2,12 @@
 
 **Joint Working Group** - **City Services**
 
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW TIME TWO HOURS SOONER** ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
+
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
 
 **Meeting ID:** 841 7098 9462 - Passcode 612987  
 https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
