@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [Mark Maxham](https://github.com/karcass), E&A/LADOT
-- ... (add your name and organisation here)
+- 21 attendees
 
 ## **Agenda**
 
@@ -34,5 +34,50 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-- ...
+**Beta features**
+
+Provider use:
+- Super pedestrian is serving to cities 
+- Spin - Baltimore required, distribution discrepancies
+- SF intents to use it for investigations, maybe counts of scooters
+- Sharada DC - bespoke GBFS with unavailability, extra knowledge, don’t know how live GBFS is. Bike providers only.
+- Meg Baltimore, vehicles tracking vandalism. Required from spin and lime
+- Ride report - GBFS private
+
+Stops use:
+- Too early to tell. It’s added 1.0.0.
+
+Rates use:
+- Ride Report - several cities are using it. No one is consuming the Policy API and this rule type.
+- DC likes the idea
+
+**1.0 Implementation**
+
+- Blue systems, Ready in a couple of weeks, accept from providers or agencies
+- SF upgrade later this year
+- LA planning on it
+- Superpedestrian - provider, and agency soon. People consuming it
+- Vianova has policy 1.0 on roadmap
+- Blue systems - events and transitions 
+- Alex SF - state transitions docs are useful
+
+**Examples**
+
+- Policy could use more
+- Geography is well done
+- Instead of examples, a validator may be more useful in the long run
+
+**Validation Tool**
+
+- Official validator for MDS would be useful, locally
+- Schemas are good in for first step
+- Ex, status change endpoint start and end, provider sending events too recent after endgame
+- Start and end time check.
+- Examples for non technical folks and for technical solutions too
+- Produce scripts that providers and run locally, and point to APIs. Python. Providers are using it. 
+- Blue systems agency validator: https://github.com/Polyconseil/mds-agency-validator
+- Contribute to a tool that could help.
+- Jack from Vianova - patching system to fix providers
+- WG call for interest and momentum. 
+- Ride Report tool for providers to validate, willing to help
 
