@@ -60,7 +60,7 @@ Who on the call is using or plans to use 1.0.0 release?
 - Blue systems - will be ready in a couple of weeks, accepts from both providers or agencies, events and transitions are useful
 - San Francisco - upgrade later this year. state transitions docs are useful
 - Los Angeles - planning on it
-- Superpedestrian - provider is live now, and agency soon. People consuming it and using it.
+- Superpedestrian - provider to be live soon, and agency under development. People consuming it and using it.
 - Vianova - has policy 1.0 on near term roadmap
 
 ### **Examples**
