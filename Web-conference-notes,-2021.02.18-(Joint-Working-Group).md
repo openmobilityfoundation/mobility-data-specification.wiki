@@ -36,48 +36,54 @@ _Add your own name, link, and organization during call_
 
 **Beta features**
 
-Provider use:
-- Super pedestrian is serving to cities 
-- Spin - Baltimore required, distribution discrepancies
-- SF intents to use it for investigations, maybe counts of scooters
-- Sharada DC - bespoke GBFS with unavailability, extra knowledge, don’t know how live GBFS is. Bike providers only.
-- Meg Baltimore, vehicles tracking vandalism. Required from spin and lime
-- Ride report - GBFS private
+Who on the call is using which beta features?
 
-Stops use:
-- Too early to tell. It’s added 1.0.0.
+Provider Vehicles (0.4) use:
+- Superpedestrian is serving this to cities and ingesting from providers now. Will followup with more details.
+- Spin - Baltimore required it, uses it for distribution discrepancies
+- San Francisco - intents to use it soon, for investigations, maybe to do counts of scooter 
+- Washington DC - created a bespoke GBFS with unavailable devices, allows some extra knowledge. Bike providers only are required now.
+- Baltimore - vehicles tracking vandalism. Required from spin and lime. 
+- Ride report - GBFS private is being used now
 
-Rates use:
-- Ride Report - several cities are using it. No one is consuming the Policy API and this rule type.
-- DC likes the idea
+Stops (0.4) use:
+- Too early to tell. Not much use yet.
+
+Rates (1.0) use:
+- Ride Report - several cities are using it. No one is consuming the Policy API even though it's built and ready and has this rule type.
+- DC likes the idea of using it but hasn't yet.
 
 **1.0 Implementation**
 
-- Blue systems, Ready in a couple of weeks, accept from providers or agencies
-- SF upgrade later this year
-- LA planning on it
-- Superpedestrian - provider, and agency soon. People consuming it
-- Vianova has policy 1.0 on roadmap
-- Blue systems - events and transitions 
-- Alex SF - state transitions docs are useful
+Who on the call is using or plans to use 1.0.0 release?
+
+- Blue systems - will be ready in a couple of weeks, accepts from both providers or agencies, events and transitions are useful
+- San Francisco - upgrade later this year. state transitions docs are useful
+- Los Angeles - planning on it
+- Superpedestrian - provider is live now, and agency soon. People consuming it and using it.
+- Vianova - has policy 1.0 on near term roadmap
 
 **Examples**
 
-- Policy could use more
+Should MDS have more examples and if so where?
+
+- Policy could use more specific use cases
 - Geography is well done
 - Instead of examples, a validator may be more useful in the long run
+- Maybe some examples for non technical folks and for technical solutions too
 
 **Validation Tool**
 
-- Official validator for MDS would be useful, locally
-- Schemas are good in for first step
-- Ex, status change endpoint start and end, provider sending events too recent after endgame
-- Start and end time check.
-- Examples for non technical folks and for technical solutions too
-- Produce scripts that providers and run locally, and point to APIs. Python. Providers are using it. 
-- Blue systems agency validator: https://github.com/Polyconseil/mds-agency-validator
-- Contribute to a tool that could help.
-- Jack from Vianova - patching system to fix providers
-- WG call for interest and momentum. 
-- Ride Report tool for providers to validate, willing to help
+Idea of a validation tool that providers, agencies, third parties could use to validate their data feed.
+
+- Official validator for MDS would be useful, downloaded and run locally
+- MDS Schemas that exist now are good for a first step, but don't have enough detailed checking for issues
+   - Example, status change endpoint start after and end, provider sending events too recent after end, etc
+   - Start and end time check.
+- Produce scripts that providers and run locally, and point to APIs.  
+- Blue systems has an open source agency validator: https://github.com/Polyconseil/mds-agency-validator (adding to OMF [state of practice](https://github.com/openmobilityfoundation/privacy-committee/blob/main/products/state-of-the-practice.md#open-source-code) and [community projects](https://www.openmobilityfoundation.org/community-projects/)). Python.
+- Collectively contribute to a tool that could help everyone.
+- Jack from Vianova - has to build a custom patching system to fix issues with provider feeds
+- OMF will make a call for interest to participate in a temporary working group and see what the momentum is like. 
+- Ride Report has a tool for providers to validate their feeds, is also willing to help
 
