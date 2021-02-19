@@ -34,7 +34,7 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-**Beta features**
+### **Beta features**
 
 Who on the call is using which beta features?
 
@@ -53,7 +53,7 @@ Rates (1.0) use:
 - Ride Report - several cities are using it. No one is consuming the Policy API even though it's built and ready and has this rule type.
 - DC likes the idea of using it but hasn't yet.
 
-**1.0 Implementation**
+### **1.0 Implementation**
 
 Who on the call is using or plans to use 1.0.0 release?
 
@@ -63,7 +63,7 @@ Who on the call is using or plans to use 1.0.0 release?
 - Superpedestrian - provider is live now, and agency soon. People consuming it and using it.
 - Vianova - has policy 1.0 on near term roadmap
 
-**Examples**
+### **Examples**
 
 Should MDS have more examples and if so where?
 
@@ -72,7 +72,7 @@ Should MDS have more examples and if so where?
 - Instead of examples, a validator may be more useful in the long run
 - Maybe some examples for non technical folks and for technical solutions too
 
-**Validation Tool**
+### **Validation Tool**
 
 Idea of a validation tool that providers, agencies, third parties could use to validate their data feed.
 
