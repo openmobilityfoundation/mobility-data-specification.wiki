@@ -27,7 +27,8 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. 
+1. Discussion on 1.2.0 proposed features. This is planned as a minor/non-breaking release [1.2.0 release page](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0#features)
+2. Discussion on the Requirements API. New ideas have been added to the draft, and this API could exist outside of regular MDS releases. [Requirements API page](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-785148400)
 
 ## **Minutes**
 
