@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](http://github.com/quicklywilliam/), Ride Report
 - [Matt Davis](http://github.com/jiffyclub), Populus
 - [Seth Herr](http://github.com/sethherr), Tranzito
-- ...
+- 17 participants
 
 ## **Agenda**
 
@@ -37,3 +37,10 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
+- Notes have been incorporated into the [working draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit#) and welcome feedback in the comments there or on the [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-785148400).
+- Additional notes:
+   - SF and spin like the idea of OMF hosting the files. 
+   - DC brings up a good point that cities could be required to host for legal reasons.
+   - Consensus is OMF could optionally host files.
+   - Manifest of agencies.csv pointing to OMF files or city hosted files should be in MDS repo (not outside), just like providers.csv (and that file should stay there too).
+   - Need to be clear of frequency of updates in spec, and guidance for how to add this to city policy docs.
