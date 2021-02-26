@@ -1,18 +1,34 @@
-_DRAFT: A page about data redaction principles used in the Provider Reports and Metrics areas of MDS._
+_DRAFT._
 
-The MDS 1.1.0 release introduces two new features, Provider Reports and Metrics, that redact low aggregated counts of data. 
+The [MDS 1.1.0 release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) introduces two new beta features, [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#reports) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics). The OMF is using specific data redaction principles, explained in this document.
 
-For aggregated Reports and Metrics data, what “low count” values should be removed to protect rider privacy?
+## Summary
 
-## Data Redaction
+Some uses of these new features may return a small count of trips for a geographic area or time frame.  These low aggregated data counts could increase a privacy risk of re-identification when combined with other data sources or outside knowledge. To correct for that, these features do not return data below a certain count of aggregate results. This is called _k-anonymity_ and the threshold we have set is a _k-value_ of `10`.
 
-Common practice to remove small counts of individuals from aggregated datasets, eg, census, health departments
+## Solution Details
 
-## K-value and K-anonymity
+If the query returns less than `10` trips in an aggregate count, then that row's count value is returned as "-1". Note `0` values are also returned as "-1" to account for privacy risk in some edge case scenarios. 
 
-The value at which you do not share any data, eg, 5, 7, 10, etc. “K” just means a variable you can set, like ‘x’ in algebra.
+Both new features have a "Data Redaction" section that summarizes the information in this document, and link here for more details, context, and guidance. See them here within [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#data-redaction) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics#data-redaction).
 
-During learning phase: lean towards lower risk and greater anonymization.
+## Feedback Welcome
+
+As these new features are in [beta](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/general-information.md#beta-features), the k-value of 10 may be adjusted in future releases and/or may become dynamic to account for specific categories of use cases. To improve the specification and to inform future guidance, beta users are encouraged to share their feedback and questions about k-values on this [discussion thread](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/622), and at our weekly [Working Group meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings).
+
+## Additional Risk
+
+Using this k-value methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection principles, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
+
+## Risk Scenarios
+
+Higher k-values have lower re-identification risk, but may result in less complete data depending on the duration of time periods and size of geographic areas for which the reports are calculated. Some use cases (such as sharing results with trusted parties who already have access to disaggregated trip data) may not require k-anonymization, while others (such as sharing with less trusted partners or extracts for the public) may require substantial k-anonymization. While reports with any k-value are likely to be substantially less sensitive than disaggregated trip records, they should still be treated as potentially sensitive unless a more detailed risk analysis is performed by the hosting organization. 
+
+Because of scenario variability and the dynamic nature of how Reports and Metrics work with MDS data, we recommend a lower risk k-value of `10` during the learning beta period until we get real-world feedback. 
+
+## Methodology
+
+It is a common practice to remove small counts of individuals from aggregated datasets, eg, census areas, health departments maps. In many of these cases a k-value of 5 is sufficient to protect privacy of individuals. However, during the learning phase as cities and companies test out these features in the real world and receive feedback, we are using `10` as it leans towards lower risk and greater data anonymization.
 
 ## Factors in Scenario Variability
 
@@ -29,14 +45,17 @@ Some factors that affect both risk exposure and requirements for more granular d
 
 ![MDS Risk Variability](https://i.imgur.com/VRw4uZX.png)
 
-Based on scenario variability and the dynamic nature of how Reports and Metrics work with MDS data, we recommend a lower risk k-value of 10 during the learning beta period until we get real-world feedback.
+For now we are using a one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
 
-## Providing Feedback
+## Open Questions
 
-- [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/622)
+The OMF acknowledges that there are many ways to use k-anonymity and we have chosen the method presented here as a low risk option until we receive more on the ground feedback.
 
-Questions
+1. The k-value is set now as a flat value of 10. Should it be a range instead? We don't yet have much basis to define ranges for every scenario.
+1. Should there be different k-values for different scenarios? Not sure how to define basis for all scenario combinations until we get some real-world feedback.
+1. Should we show 0 count values separately? Some other k-anonymity methods do this, but for our case we believe 0 and 1-9 should not be distinguishable since the city can define its own geographic areas.
 
-Set now as a value of 10. Should it be a range instead? No basis for ranges defined, 10 is a low risk value.
-Should there be different values for different scenarios? Not sure how to define basis for all scenario combinations.
-Should we show 0 count values separately? Some other anonymity methods do this, but for our case 0 and <10 should not be distinguishable.
+## Definitions
+
+- _k-anonymity_ - Removing low counts of aggregated data to reduce individual re-identification risk.
+- _k-value_ - The threshold at which you redact data. The “K” here just means a variable you can set, like ‘x’ in algebra. Counts below the "k" value are removed.
