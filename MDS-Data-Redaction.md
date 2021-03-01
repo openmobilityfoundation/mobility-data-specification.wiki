@@ -43,7 +43,8 @@ Some factors that affect both risk exposure and requirements for more granular d
 1. Policy reason (enforcement, equity, operations)
 1. Special groups data (all riders, low income)
 
-![MDS Risk Variability](https://i.imgur.com/VRw4uZX.png)
+<img src="https://i.imgur.com/VRw4uZX.png" height="350" align="center" alt="K-value Risk Variability Chart">
+<br><br>
 
 For now we are using a one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
 
