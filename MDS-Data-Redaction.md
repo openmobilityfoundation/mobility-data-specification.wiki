@@ -1,6 +1,6 @@
 _DRAFT._
 
-[MDS 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) introduces two new beta features, [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#reports) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics). The OMF is using specific data redaction principles, explained in this document, to remove low counts of data for privacy.
+[MDS 1.1.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) introduces two new beta features, [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#reports) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics). This OMF guidance document explains the use of specific data redaction principles to remove low counts of data from these new features for privacy.
 
 ## Summary
 
