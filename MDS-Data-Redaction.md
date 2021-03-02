@@ -28,7 +28,7 @@ Because of scenario variability and the dynamic nature of how Provider Reports a
 
 ## Methodology
 
-It is a common practice to remove small counts of individuals from aggregated datasets, eg, census areas, health department maps. In many of these cases a k-value of 5 is sufficient to protect privacy of individuals. However, the OMF community has decided that during the learning phase as cities and companies test out these features in the real world and receive feedback, we should use a value of `10` as it leans towards lower risk and greater data anonymization.
+It is a common practice to remove small counts of individuals from aggregated datasets, eg, census areas, health department maps. In many of these cases a k-value of 5 is sufficient to protect privacy of individuals. However, the OMF community has decided that during the learning phase as cities and companies test out these features in the real world and receive feedback, we should use a value of `10` as it leans towards lower risk and greater data anonymization. See the _References_ section below for some resources.
 
 ## Factors in Scenario Variability
 
@@ -43,10 +43,16 @@ Some factors that affect both risk exposure and the need for more granular data 
 1. Policy reason (enforcement, equity, operations)
 1. Special groups data (all riders, low income)
 
+The combination of these factors could allow different k-values. For now we are using a higher one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
+
+### Hypothetical Scenarios
+
+This hypothetical chart shows the kind of risk incurred with various factors for some fabricated scenarios and data, and can give an idea of the complexity and choices that need to be considered for each use case. 
+
 <img src="https://i.imgur.com/VRw4uZX.png" height="350" align="center" alt="K-value Risk Variability Chart">
 <br><br>
 
-For now we are using a higher one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
+In the real world there are infinite combinations of factors and acceptable risk ranges, which is why we are choosing to use a low risk value of `10` for aggregated vehicle counts until the community has more experience with these new features in practice.
 
 ## Open Questions
 
@@ -63,3 +69,12 @@ For more questions and to leave your thoughts, see our [public discussion area](
 - Disclosure avoidance - a series of techniques that can be used to suppress or redact data, like k-anonymity, record swapping, table collapsing, rounding, top-coding, and differential privacy.
 - _K-anonymity_ - Removing low counts of aggregated data to reduce individual re-identification risk. It's a disclosure avoidance technique called data suppression.
 - _K-value_ - The threshold at which you redact data at a minimum number of cases. The “K” here just means a variable you can set, like ‘x’ in algebra. Counts below the "k" value are removed.
+
+## References
+
+A sampling of external documents that explain some of the concepts and reasoning used in the MDS Metrics and Provider Reports. While many of these examples include data suppression required by federal law when sharing with the public HIPAA-compliant data about individuals, and Metrics and Provider Reports differs significantly in many distinct ways (already aggregated, not HIPAA data, not for public consumption, internal use only, etc), these resources can still be informative.
+
+1. [US Census history of privacy protections diagram](https://www.census.gov/content/dam/Census/library/visualizations/2019/comm/history-privacy-protection.jpg)
+1. [CDC statistical notes on Healthy People 2010 Criteria for
+Data Suppression](https://www.cdc.gov/nchs/data/statnt/statnt24.pdf)
+1. [US Census American Community Survey Data Suppression](https://www2.census.gov/programs-surveys/acs/tech_docs/data_suppression/ACSO_Data_Suppression.pdf)
