@@ -60,5 +60,6 @@ For more questions and to leave your thoughts, see our [public discussion area](
 
 ## Definitions
 
-- _k-anonymity_ - Removing low counts of aggregated data to reduce individual re-identification risk.
-- _k-value_ - The threshold at which you redact data. The “K” here just means a variable you can set, like ‘x’ in algebra. Counts below the "k" value are removed.
+- Disclosure avoidance - a series of techniques that can be used to suppress or redact data, like k-anonymity, record swapping, table collapsing, rounding, top-coding, and differential privacy.
+- _K-anonymity_ - Removing low counts of aggregated data to reduce individual re-identification risk. It's a disclosure avoidance technique called data suppression.
+- _K-value_ - The threshold at which you redact data at a minimum number of cases. The “K” here just means a variable you can set, like ‘x’ in algebra. Counts below the "k" value are removed.
