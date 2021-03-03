@@ -78,3 +78,5 @@ A sampling of external documents that explain some of the concepts and reasoning
 1. [CDC statistical notes on Healthy People 2010 Criteria for
 Data Suppression](https://www.cdc.gov/nchs/data/statnt/statnt24.pdf)
 1. [US Census American Community Survey Data Suppression](https://www2.census.gov/programs-surveys/acs/tech_docs/data_suppression/ACSO_Data_Suppression.pdf)
+1. [CDC FAQ: Suppressed Small Data Values](https://wonder.cdc.gov/wonder/help/faq.html#5)
+1. [CDC Data Use Agreement](https://wonder.cdc.gov/datause.html)
