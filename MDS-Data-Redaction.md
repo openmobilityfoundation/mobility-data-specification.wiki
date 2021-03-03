@@ -16,7 +16,7 @@ As these new features are in [beta](https://github.com/openmobilityfoundation/mo
 
 ## Managing Risk
 
-Using this k-anonymity methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection practice, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
+Using this k-anonymity methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection practice, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf). The _"Managing Risk"_ section has guidance for cities, including "while it is important to protect data with the strongest possible technical measures, these measures should be further buttressed with strong legal and administrative controls, such as contractual commitments not to attempt re-identification, terms of use, etc".
 
 ## Risk Scenarios
 
