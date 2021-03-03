@@ -6,7 +6,7 @@ _DRAFT._
 
 Some uses of Provider Reports and Metrics may return a small count of trips for a certain geographic area or time frame. These low aggregated data counts could increase a privacy risk of re-identification when combined with other data sources or outside knowledge. To correct for that, these features do not return data below a certain count of aggregate results. This is called _k-anonymity_ and the threshold we have set is a _k-value_ of `10`.
 
-If the query returns less than `10` trips in an aggregate count, then that row's count value is returned as a "-1" value. Note `0` values are also returned as "-1" to account for privacy risk in some edge case scenarios. 
+If the query returns fewer than `10` trips in an aggregate count, then that row's count value is returned as a "-1" value. Note `0` values are also returned as "-1" to account for privacy risk in some edge case scenarios. 
 
 Both Provider Reports and Metrics have a "Data Redaction" section that summarizes the information in this document, and link here for more details, context, and guidance. See the Data Redaction sections here within [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#data-redaction) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics#data-redaction).
 
@@ -16,7 +16,7 @@ As these new features are in [beta](https://github.com/openmobilityfoundation/mo
 
 ## Managing Risk
 
-Using this k-anonymity methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection principles, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
+Using this k-anonymity methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection practice, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
 
 ## Risk Scenarios
 
