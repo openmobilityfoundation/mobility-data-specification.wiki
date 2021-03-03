@@ -6,8 +6,6 @@ _DRAFT._
 
 Some uses of Provider Reports and Metrics may return a small count of trips for a certain geographic area or time frame. These low aggregated data counts could increase a privacy risk of re-identification when combined with other data sources or outside knowledge. To correct for that, these features do not return data below a certain count of aggregate results. This is called _k-anonymity_ and the threshold we have set is a _k-value_ of `10`.
 
-## Solution Details
-
 If the query returns less than `10` trips in an aggregate count, then that row's count value is returned as a "-1" value. Note `0` values are also returned as "-1" to account for privacy risk in some edge case scenarios. 
 
 Both Provider Reports and Metrics have a "Data Redaction" section that summarizes the information in this document, and link here for more details, context, and guidance. See the Data Redaction sections here within [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/provider/README.md#data-redaction) and [Metrics](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0/metrics#data-redaction).
@@ -16,13 +14,15 @@ Both Provider Reports and Metrics have a "Data Redaction" section that summarize
 
 As these new features are in [beta](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.1.0/general-information.md#beta-features), the k-value of 10 may be adjusted up or down in future releases and/or may become dynamic to account for specific categories of use cases. To improve the specification and to inform future guidance, beta users are encouraged to share their feedback and questions about k-values on this [discussion thread](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/622) and at our weekly [Working Group meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings).
 
-## Additional Risk
+## Managing Risk
 
 Using this k-anonymity methodology will reduce, but not necessarily eliminate the risk that an individual could be re-identified in a dataset. Redacting low counts using k-anonymity is just one part of good privacy protection principles, which you can read more about in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
 
 ## Risk Scenarios
 
 Higher k-values have lower re-identification risk, but may result in less complete data depending on the duration of time periods and size of geographic areas for which the reports are calculated. Some use cases (such as sharing results with trusted parties who already have access to disaggregated trip data) may not require k-anonymization, while others (such as sharing with less trusted partners or extracts for the public) may require substantial k-anonymization. While reports with any k-value are substantially less sensitive than disaggregated trip records, they should still be treated as potentially sensitive unless a more detailed risk analysis is performed by the hosting organization. 
+
+For example, an aggregate count of trips for a small geography and precise time could allow the determination of the end point of a specific trip, which is why that data is redacted.
 
 Because of scenario variability and the dynamic nature of how Provider Reports and Metrics work with subsets of MDS data, we recommend a lower risk k-value of `10` during the beta learning period until we get real-world feedback and incorporate changes. 
 
@@ -52,7 +52,7 @@ This hypothetical chart shows the kind of risk incurred with various factors for
 <img src="https://i.imgur.com/VRw4uZX.png" height="350" align="center" alt="K-value Risk Variability Chart">
 <br><br>
 
-In the real world there are infinite combinations of factors and acceptable risk ranges, which is why we are choosing to use a low risk value of `10` for aggregated vehicle counts until the community has more experience with these new features in practice.
+Note this graph is not showing actual data or research, but is for illustrative purposes. In the real world there are infinite combinations of factors and acceptable risk ranges. This is why we are choosing to use a low risk value of `10` for aggregated vehicle counts until the community has more experience with these new features in practice.
 
 ## Open Questions
 
