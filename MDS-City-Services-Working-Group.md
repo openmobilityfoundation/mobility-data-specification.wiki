@@ -14,6 +14,7 @@
   * Dial-in +19294362866,,84170989462#,,,,*612987# US (New York)
 * Meetings every two weeks on Thursday at 9am PT / 12pm ET / 6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) and here.
+* Events are on the [OMF Public Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). Subscribe to the calendar for the latest updates.
 
 # Steering Committee
 
