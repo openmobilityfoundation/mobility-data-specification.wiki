@@ -4,6 +4,7 @@
 * Responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency) and [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy) APIs
 * Responsible for the [mds-core](https://github.com/openmobilityfoundation/mds-core) and [mds-compliance-mobile](https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-City-Services.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-City-Services.pdf))
+* Join the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) for updates.
 
 # Meeting Info
 
