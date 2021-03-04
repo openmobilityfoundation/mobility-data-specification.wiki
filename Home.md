@@ -23,6 +23,8 @@ Get the latest OMF event information by using the OMF public calendar.
 
 # OMF Meetings
 
+Meeting available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
+
 * [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
 * [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
 * [MDS Curb Management](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group) Working Group
