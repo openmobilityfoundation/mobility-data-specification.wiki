@@ -45,15 +45,6 @@ Some factors that affect both risk exposure and the need for more granular data 
 
 The combination of these factors could allow different k-values. For now we are using a higher one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
 
-### Hypothetical Scenarios
-
-This hypothetical chart shows the kind of risk incurred with various factors for some fabricated scenarios and data, and can give an idea of the complexity and choices that need to be considered for each use case. 
-
-<img src="https://i.imgur.com/VRw4uZX.png" height="350" align="center" alt="K-value Risk Variability Chart">
-<br><br>
-
-Note this graph is not showing actual data or research, but is for illustrative purposes. In the real world there are infinite combinations of factors and acceptable risk ranges. This is why we are choosing to use a low risk value of `10` for aggregated vehicle counts until the community has more experience with these new features in practice.
-
 ## Open Questions
 
 The OMF acknowledges that there are many ways to use k-anonymity and we have chosen the method presented here as a low risk option until we receive more on the ground feedback.
