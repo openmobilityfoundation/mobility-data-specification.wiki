@@ -45,7 +45,7 @@ We aren't sure yet if it will have breaking changes or not, if it will be a majo
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-**Modes**
+### **Modes**
 - Should this be high level, in general information, like vehicle type?
 - Autonomous scooter vehicles are combination of all these?
 - Are these service types?
@@ -54,7 +54,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - Could end up with multiple state machines
 - Policy should govern the available use cases
 
-**Robots**
+### **Robots**
 - After drop off bot may not be available and might need to move to waiting zone, new state or new transition to unavailable
 - Need to put in provider, possible in agency
 - Drop off, end of trip, and/or linking points along the way
@@ -73,7 +73,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
   - La, San Jose, blue systems, e&A, tortoise - get people together in public area, gather docs and choices
 - Taxis? GDEs? May be possible now, but keep robots separate from TNCs/taxis as the latter is a much more mature space
 
-**Requirements API**
+### **Requirements API**
 - Which areas/APIs is GPS required, or where you could specify geographies?
 - How does aggregation fit into this, GDEs?
 - Could add telemetry information requirements to metadata
