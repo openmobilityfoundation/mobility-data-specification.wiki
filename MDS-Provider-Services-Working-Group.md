@@ -29,7 +29,7 @@
 
 ## 1.2.0 Release Planning Meetings
 
-* [Web conference, 2021.03.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.10-(Joint-Working-Group)) - Stops
+* [Web conference, 2021.03.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.11-(Joint-Working-Group)) - Stops
 * [Web conference, 2021.02.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.25-(Joint-Working-Group)) - Requirements API
 * [Web conference, 2021.02.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.11-(Joint-Working-Group)) - Refinement, survey, beta review
 * [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
