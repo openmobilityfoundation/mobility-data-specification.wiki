@@ -28,9 +28,9 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. Discussion on Stops and how to move it out of beta
-  - Add Stops across all of MDS [#554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554)
-  - Create data type for Places within Stops [#549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549)
-1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+    - Add Stops across all of MDS [#554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554)
+    - Create data type for Places within Stops [#549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549)
+2. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
 
 ## **Minutes**
 
