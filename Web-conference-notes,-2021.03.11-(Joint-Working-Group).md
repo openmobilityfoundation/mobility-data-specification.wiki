@@ -35,6 +35,7 @@ _Add your own name, link, and organization during call_
 2. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Clarifying provider API: https://github.com/openmobilityfoundation/mobility-data-specification/pull/437
     - Crash reporting: https://github.com/openmobilityfoundation/mobility-data-specification/issues/613
+    - Provider Operating date-ranges: https://github.com/openmobilityfoundation/mobility-data-specification/issues/628
 
 ## **Minutes**
 
