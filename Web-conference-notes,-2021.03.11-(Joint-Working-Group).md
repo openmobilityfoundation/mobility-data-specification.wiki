@@ -27,7 +27,7 @@ _Add your own name, link, and organization during call_
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Jack Reilly](https://github.com/jackdreilly), Vianova
 - [Mitch Vars](https://github.com/mplsmitch), [MobilityData](https://www.mobilitydata.org)
-- ...
+- 20 attendees
 
 ## **Agenda**
 
