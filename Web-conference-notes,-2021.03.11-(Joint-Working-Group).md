@@ -45,4 +45,33 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
+**Stops** - [Slides](https://docs.google.com/presentation/d/1Xj83BjDTrW7JDwphxU1Tdj_-ZkLM5qgjBQlCxEb4pd8/edit?usp=sharing)
 
+- (MS) Are stops relevant for micro?  Seems so.
+- (MS) Are individual places relevant?  Seems so.
+- (EM) What benefits does this bring to micro?  Which use cases relate to mobility Policy?  Charging infrastructure?
+- (DD) Stops are important to Spin, capacity is important.  Cities are asking for corrals around transit locations.  Infra ownership is open question.  Data ownership potentially complex.  Behavior incentivization is relevant.
+- (MS) Preferred parking zones are used in Louisville via email+API, made visible to riders
+- (JFH) Open question of how preferred parking is represented
+- (AD) Would love to have more regulatory tools for docked micro.  Would like to unify on MDS, currently not possible because docked bikes not covered.  
+- (AD) What does it mean to take it out of beta?  Should we define a specific set of “beta-exit use cases” and go by that?
+- (EM) GBFS-private has been floated as a way to provide for some of these use cases.  One unified lens means that we have to scrutinize how data can be made public in a privacy-protecting way.
+- (JFH) Coordinating with Mobility Data to move forward.  MDS intended to be a full suite of regulatory tools for both dockless and docked, without emphasizing consumer-facing.
+- (WH) Goal is to have MDS as the source of truth for the PRoW, including vehicle availability.  Bleeds into public-facing use cases. Consider consumer-facing use-cases.
+- (JFH) Cities are responsible for communicating with “the public” things like Policy and Geography, but we are not trying to be a front-end on GBFS-style availability info
+- (WH) Make sure nouns and verbs are unified.  Keep the complexity down so as to not overwhelm the operators while still serving regulatory needs.  Stay grounded in well-defined use cases.
+- (JFH) How can cities get Stop utilization?  Derived from MDS event streams?  Or separate feed from Providers?  (Current design is to get a feed from Providers)
+- (MS) Cities do not have a mechanism for aggregating Stop data in cases where more than one Provider has access.  Do Stops need to be single-Provider?  (Currently, yes)
+- (EM) How are Stops defined physically?  Mechanical docks?  Paint?  Fence?  What sensor(s) are used to perform counts?
+- (JFH) Most docked bikeshare systems have mechanical docks.  Providers can provide utilization data.  Dockless requires (e.g.) GPS geofence testing or other sensors (RFID, machine vision, pucks in pavement).  Generally this puts the responsibility on the Providers, not the Agencies.
+- (MS) MDS 1.0 has stop_id info in trips
+- (MV) Operators decide on capacity; accurate measurement is hard
+- (JFH) What do you want in SF, Alex?
+- (AD) Need to investigate SF’s regulatory ability; has Lyft implemented enough of 1.0 to have any feedback, or provide data?
+- (JFH) Chicago and New York are both using MDS for bikeshare
+- (WH) Lyft does not provide (yet) dock info in PDX
+- (JFH) We can reach out to NY and CHI 
+- (AD) Same :)  Will the “State of MDS Survey” going to inform?
+- (JFH) Not particularly, but we can get prerequisite version info.  We should have an implementation requirement to move out of beta.
+
+Other discussion items will be prioritized by WGSC at future meetings
