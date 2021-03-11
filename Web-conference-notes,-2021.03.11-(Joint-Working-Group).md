@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [William Henderson](https://github.com/quicklywilliam), [Ride Report](https://ridereport.com)
+- [Matt Davis](https://github.com/jiffyclub), Populus
 - ...
 
 ## **Agenda**
@@ -32,6 +33,7 @@ _Add your own name, link, and organization during call_
     - Add Stops across all of MDS [#554](https://github.com/openmobilityfoundation/mobility-data-specification/issues/554)
     - Create data type for Places within Stops [#549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549)
 2. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+    - Clarifying provider API: https://github.com/openmobilityfoundation/mobility-data-specification/pull/437
 
 ## **Minutes**
 
