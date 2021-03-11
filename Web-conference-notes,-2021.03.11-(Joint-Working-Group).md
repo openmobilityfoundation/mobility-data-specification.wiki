@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), [Ride Report](https://ridereport.com)
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
+- [Neil Goldader](https://github.com/avatarneil), E&A
 - ...
 
 ## **Agenda**
