@@ -34,6 +34,7 @@ _Add your own name, link, and organization during call_
     - Create data type for Places within Stops [#549](https://github.com/openmobilityfoundation/mobility-data-specification/issues/549)
 2. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Clarifying provider API: https://github.com/openmobilityfoundation/mobility-data-specification/pull/437
+    - Crash reporting: https://github.com/openmobilityfoundation/mobility-data-specification/issues/613
 
 ## **Minutes**
 
