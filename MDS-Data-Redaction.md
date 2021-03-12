@@ -45,6 +45,14 @@ Some factors that affect both risk exposure and the need for more granular data 
 
 The combination of these factors could allow different k-values. For now we are using a higher one-size-fits all k-value of `10` since it provides the right balance of low risk and adequate data for most policy scenarios.
 
+### Hypothetical Scenarios
+
+This hypothetical chart shows the kind of risk incurred with various factors for some fabricated scenarios and data, and can give a visual idea of the complexity and choices that need to be considered for each use case. Different data sets have different risk profiles, and higher k-values reduce risk, but have lower data utility.
+
+<img src="https://i.imgur.com/fOIkhAZ.png" height="350" align="center" alt="K-value Risk Variability Chart">
+
+Note this graph is for illustrative purposes and is not showing actual data or research. In the real world there are infinite combinations of factors and acceptable risk ranges. 
+
 ## Open Questions
 
 The OMF acknowledges that there are many ways to use k-anonymity and we have chosen the method presented here as a low risk option until we receive more on the ground feedback.
