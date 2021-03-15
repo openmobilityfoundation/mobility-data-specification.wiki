@@ -46,13 +46,29 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-**Stops** - [Slides](https://docs.google.com/presentation/d/1Xj83BjDTrW7JDwphxU1Tdj_-ZkLM5qgjBQlCxEb4pd8/edit?usp=sharing)
+**1. Stops** - [Slides](https://docs.google.com/presentation/d/1Xj83BjDTrW7JDwphxU1Tdj_-ZkLM5qgjBQlCxEb4pd8/edit?usp=sharing)
+
+There are three main use cases for stops
+
+1. For providers to communicate to agencies the features and status of their own dedicated docking/charging infrastructure in the public right of way. 
+   - This is what is implemented now since MDS 1.0.0 in Provider
+   - In beta. Not in use enough yet to know how to improve it or move it out of beta.
+   - _Examples_: Docked bikeshare, scooter charing stations
+1. For cities to communicate to providers where required or preferred parking locations are. 
+   - Would be added to Policy via a change
+   - Policy handles this now so it's not an urgent necessity, but it's a little clunky/unclear.
+   - _Examples_: spray painted corrals, required parking areas, lock to hardware
+1. For cities to communicate to providers/public the current occupancy of generic charging/docking infrastructure so they know whether to direct riders to that location or not
+   - Not currently in existence as far as we know. Could be a future possibility
+   - _Examples_: City owned universal charing station for multiple providers to use
+
+**Raw Notes**
 
 - (MS) Are stops relevant for micro?  Seems so.
 - (MS) Are individual places relevant?  Seems so.
 - (EM) What benefits does this bring to micro?  Which use cases relate to mobility Policy?  Charging infrastructure?
 - (DD) Stops are important to Spin, capacity is important.  Cities are asking for corrals around transit locations.  Infra ownership is open question.  Data ownership potentially complex.  Behavior incentivization is relevant.
-- (MS) Preferred parking zones are used in Louisville via email+API, made visible to riders
+- (MS) Preferred parking zones are used in Louisville via email + Policy API, made visible to riders through providers
 - (JFH) Open question of how preferred parking is represented
 - (AD) Would love to have more regulatory tools for docked micro.  Would like to unify on MDS, currently not possible because docked bikes not covered.  
 - (AD) What does it mean to take it out of beta?  Should we define a specific set of “beta-exit use cases” and go by that?
@@ -74,5 +90,7 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 - (JFH) We can reach out to NY and CHI 
 - (AD) Same :)  Will the “State of MDS Survey” going to inform?
 - (JFH) Not particularly, but we can get prerequisite version info.  We should have an implementation requirement to move out of beta.
+
+**2. Other Topics**
 
 Other discussion items will be prioritized by WGSC at future meetings
