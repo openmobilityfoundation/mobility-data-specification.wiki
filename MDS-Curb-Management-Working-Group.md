@@ -34,7 +34,7 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Timeline
 
-1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - February 2021)
+1. **Discovery Phase** (OMF members + invited guests): Explore existing efforts in curb data and management practices (Nov 2020 - March 2021)
 2. **Implementation Phase** (public): Start work towards an technical release
 
 # Summary
