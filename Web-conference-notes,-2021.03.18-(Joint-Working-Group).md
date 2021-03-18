@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Marie Maxham](https://github.com/karcass), Ellis & Associates
-- 17 attendees
+- 18 attendees
 
 ## **Agenda**
 
@@ -34,6 +34,7 @@ _Add your own name, link, and organization during call_
     - Crash reporting: https://github.com/openmobilityfoundation/mobility-data-specification/issues/613
     - Provider Operating date-ranges: https://github.com/openmobilityfoundation/mobility-data-specification/issues/628
 1. Ending a bit early for the [OMF Federal Transportation webinar](https://www.eventbrite.com/e/using-data-and-open-standards-to-advance-federal-transportation-goals-tickets-144560479285?aff=social).
+1. Reminder: Take the [State of MDS Survey](https://www.openmobilityfoundation.org/announcing-the-state-of-mds-survey/) and share it to your partners!
 
 ## **Minutes**
 
