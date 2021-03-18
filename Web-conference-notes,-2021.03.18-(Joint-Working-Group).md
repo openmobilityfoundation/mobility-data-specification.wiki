@@ -29,6 +29,7 @@ _Add your own name, link, and organization during call_
     - Clarifying provider API: https://github.com/openmobilityfoundation/mobility-data-specification/pull/437
     - Crash reporting: https://github.com/openmobilityfoundation/mobility-data-specification/issues/613
     - Provider Operating date-ranges: https://github.com/openmobilityfoundation/mobility-data-specification/issues/628
+1. Ending a bit early for the [OMF Federal Transportation webinar](https://www.eventbrite.com/e/using-data-and-open-standards-to-advance-federal-transportation-goals-tickets-144560479285?aff=social).
 
 ## **Minutes**
 
