@@ -24,6 +24,7 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
+1. Temporary City Services WG chair and open position
 1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Clarifying provider API: https://github.com/openmobilityfoundation/mobility-data-specification/pull/437
     - Crash reporting: https://github.com/openmobilityfoundation/mobility-data-specification/issues/613
