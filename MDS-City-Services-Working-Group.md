@@ -18,16 +18,17 @@
 
 # Steering Committee
 
-- [Henri Bourdeau](https://github.com/retzoh), BlueSystems (chair)
 - Andrea Arjona, City of San Jose
 - [Mark Maxham](https://github.com/karcass), E&A
 - Sanjiv Nanda, SANDAG
 - Joseph Yawn, Atlanta Regional Commission
+- _open position (chair)_
 
 # Meeting Notes
 
 ## 1.2.0 Release Planning Meetings
 
+* [Web conference, 2021.03.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.18-(Joint-Working-Group)) - Tech updates
 * [Web conference, 2021.02.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.18-(Joint-Working-Group)) -  BETA features
 * [Web conference, 2021.02.04](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.04-(Joint-Working-Group)) - Policy
 * [Web conference, 2021.01.21](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.21-(Joint-Working-Group)) - Goal setting
