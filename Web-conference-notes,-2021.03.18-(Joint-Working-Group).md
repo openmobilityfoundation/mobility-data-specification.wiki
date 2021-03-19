@@ -67,7 +67,7 @@ _Add your own name, link, and organization during call_
 - Deceleration events - providers on call say their hardware doesn't have this yet.
 
 Three main ways this crash data idea could go now:
-1. detailed location info for crashes Privacy a concern. But cities may get this internally and probably more reliably already when there are injuries through police reports
+1. detailed location info for crashes. Privacy a concern. But cities may get this internally and probably more reliably already when there are injuries through police reports
 2. aggregated Provider Reports, useful for some cities
 3. sudden deceleration data - may not have this info, maybe for future
    - Spin and Superpedestrian on the call don't do/have this. 
