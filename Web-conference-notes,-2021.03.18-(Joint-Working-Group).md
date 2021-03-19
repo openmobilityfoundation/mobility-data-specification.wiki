@@ -51,9 +51,11 @@ _Add your own name, link, and organization during call_
 - Already requested from many cities in different ways, and received from providers.
    - Some ask for nature of crash, types of vehicles, location/date/time, alcohol. 
    - SF takes in self reported data knowing it has data quality issues. Pulling in other sources, try to link incident at hospital with where/it happens. 
-   - Use cases: infrastructure and public communication of issues/fixes
+   - Use cases: infrastructure and public communication of issues/fixes, Europe press/issues with intoxication
    - San Jose gets collision data. Including if someone was under influence. 
+   - Minneapolis used it for quick build opportunities
 - Agree it could be monthly but needs to have more granular data
+   - to be useful, at least lat/lon where it happened and time of day. Date in the month is not as important.
 - What is a crash, need to define what it is
 - Could add injury to capture more data 
 - Agree it should be aggregate for sure, not on individual trips
@@ -65,6 +67,10 @@ _Add your own name, link, and organization during call_
 - Deceleration events - providers on call say their hardware doesn't have this yet.
 
 Three main ways this crash data idea could go now:
-1. detailed location info for crashes Privacy a concern. But cities can get this internally and probably more reliably already when there are injuries through police reports
+1. detailed location info for crashes Privacy a concern. But cities may get this internally and probably more reliably already when there are injuries through police reports
 2. aggregated Provider Reports, useful for some cities
 3. sudden deceleration data - may not have this info, maybe for future
+   - Spin and Superpedestrian on the call don't do/have this. 
+   - Note from time at Zipcar it's a hard problem.
+
+**Issue 628 moved to a future meeting**
