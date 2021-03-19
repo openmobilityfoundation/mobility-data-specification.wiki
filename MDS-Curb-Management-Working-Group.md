@@ -77,6 +77,8 @@ policy approaches such as:
 
 ### Discovery Phase Meetings
 
+_For OMF member organizations and invited guests._
+
 2020-11-18 - Curb Kickoff Call
 
 2020-12-02 - SharedStreets: CurbLR deep dive
@@ -95,4 +97,6 @@ policy approaches such as:
 
 ### Implementation Phase Meetings
 
-Meeting notes will be posted for Implementation Phase meetings
+_For the larger OMF community and the public_
+
+Meeting notes will be posted for Implementation Phase meetings.
