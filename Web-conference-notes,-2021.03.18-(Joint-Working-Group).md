@@ -38,4 +38,33 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-...
+**Provider API "data processing" message** - Issue 437
+- would be good to add more things. As is it’s not breaking. 
+- William. What you know and don’t. Tag providers
+- Most operators are sending back 200 response. 
+- Maybe add 102 response - server is working on this
+- 400 class errors don’t capture this. It’s not an error. 
+
+**Crash Reporting** - Issue 613
+- accident info for cities. Knowing there is a place for crashes. 
+- Request from city clients
+- Could be monthly but needs to have more granular data
+- What is a crash, need to define what it is
+- Could add injury to capture more data 
+- Should be aggregate
+- Do cities get this already? Some ask for nature of crash, types of vehicles, location/date/time, alcohol. 
+- SF takes in self reported data knowing it has data quality issues. Pulling in other sources, try to link incident at hospital with where/it happens. 
+- Maybe give exact location and hour, but not day. 
+- Police reports are sometimes public record. But other injuries may not be reported for a reason. 
+- Does it save providers any work? Not if it loses data cities get now. 
+- Quality of data is an issue, self reported. 
+- Getting it through policy reports is more reliable, but harder to get 
+- Could add more data with everything that could be a crash, so there are lots of data points. Perception and interpretation of this could be bad. Renamed to ‘sudden deceleration’
+- Use cases: infrastructure and public communication 
+- San Jose -  collision data. Some under influence. Could not be more detailed. 
+- Deceleration events - if hardware makes it possible. 
+
+Three main ways this idea could go:
+1. detailed location info, privacy, but cities can get this internaly already when there are injuries
+2. aggregated reports for some cities
+3. sudden deceleration - may not have this info, maybe for future
