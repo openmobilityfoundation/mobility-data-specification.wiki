@@ -27,7 +27,8 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
+1. MDS information relocation and simplification update - Michael
+2. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Provider Operating date-ranges: https://github.com/openmobilityfoundation/mobility-data-specification/issues/628
 
 ## **Minutes**
