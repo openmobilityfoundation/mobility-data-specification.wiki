@@ -38,6 +38,3 @@ Notes and or transcript of the call with presentation, document, GitHub links an
 
 
 
-**2. Other Topics**
-
-Other discussion items will be prioritized by WGSC at future meetings
