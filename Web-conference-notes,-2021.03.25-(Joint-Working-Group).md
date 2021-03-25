@@ -39,5 +39,16 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-- ...
+**Moving Info off MDS Main Page**
+- For 1.1 we will be moving a lot of information off the MDS main page to the OMF website
+- Includes the cities using MDS and providers areas, and adds a third party software area. The headers and description will remain in the repo, but the link will go to the website
+- Not mentioned on the call, but the Use Case link will go to the website instead of wiki page since it has more context and framing, and the Related Projects area will link to the existing Community Projects page on the website, and the Privacy Committee's State of Practice doc, since the info on the MDS page is duplicative of these areas and can be more frequently updated.
+- This will help people better read and discover the information, allow better search engine results, allow better formatting and visuals/logos to be added to the data, allow us to update the information more frequently and outside of releases, creates a place to list third party companies for the first time, and provides the only place on the internet where someone is curating this information. 
+
+**Issue 628 Operating Date Ranges**
+1. Utility - it did seem useful to everyone to know in the feed when operations started or when there are current, past, or future gaps in operation. For cities, explaining gaps in data is useful. For cities and third parties, knowing the start data of operations is good to reduce trial and error discovery and over-querying the data. For providers it could reduce the amount questions they get asking where the data is or saying the feed is broken.
+1. GBFS offers some of this already with [system_information](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md#system_informationjson) (start date) and [system_calendar](https://github.com/NABSA/gbfs/blob/v2.2/gbfs.md#system_calendarjson) and system_hours. It seems better if cities/third parties could use this existing data feed than ask providers to duplicate the info or create a similar feed in MDS.
+1. The system_calendar however does not yet support multiple date ranges and other flexibility. There is a new proposal [289](https://github.com/NABSA/gbfs/issues/289) opened last month with an [accompanying document](https://docs.google.com/document/d/1FN_7FnyqqK7g6unN70fqlMMhE3THIoM0jN_AlmSR4VY/edit) that would expand this. But it's not clear to me if this proposal meets the needs here since it seems to talk about hours for stations (not the whole operator system) and removed the system_hours. Maybe @mplsmitch could let us know more.
+1. Another useful suggestion was to add some info at the head of an existing endpoint like /trips that has 1) a text and a link to the correct GBFS feed with more information and 2) possibly the start date of operations. 
+1. The start date could alternatively be included in the proposed Requirements API, at an operator level for the city, or even more granular per operator, per MDS version, and per API endpoint if that is important.
 
