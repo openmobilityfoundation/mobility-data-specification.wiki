@@ -28,7 +28,7 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. Status of MDS 1.1.0 Release - Michael
-1. MDS GitHub homepage information relocation and simplification update - Michael
+1. MDS [GitHub homepage information](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-1.1.0#cities-using-mds) relocation and simplification update - Michael
 1. Discussion of any [unresolved issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) that are a priority
     - Provider Operating date-ranges: https://github.com/openmobilityfoundation/mobility-data-specification/issues/628
 
@@ -36,5 +36,5 @@ _Add your own name, link, and organization during call_
 
 Notes and or transcript of the call with presentation, document, GitHub links and calls to action.
 
-
+- ...
 
