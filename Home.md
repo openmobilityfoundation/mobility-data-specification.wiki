@@ -1,6 +1,6 @@
 # MDS Overview
 
-The [Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification) (MDS) helps cities interact with companies who operate vehicles in the public right-of-way. MDS is a key piece of digital infrastructure that supports the effective implementation of mobility policies for almost 100 cities around the world.
+The [Mobility Data Specification](https://github.com/openmobilityfoundation/mobility-data-specification) (MDS) helps cities interact with companies who operate vehicles in the public right-of-way. MDS is a key piece of digital infrastructure that supports the effective implementation of mobility policies for [over 115 cities](https://www.openmobilityfoundation.org/mds-users/) around the world.
 
 Read a high level overview [About MDS](https://www.openmobilityfoundation.org/about-mds/) on our website, and browse and interactive database of [use cases](https://github.com/openmobilityfoundation/governance/wiki/MDS-Use-Cases).
 
