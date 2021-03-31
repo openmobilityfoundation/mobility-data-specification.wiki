@@ -19,7 +19,7 @@
 # Steering Committee
 
 - Andrea Arjona, City of San Jose
-- [Mark Maxham](https://github.com/karcass), E&A
+- [Marie Maxham](https://github.com/karcass), E&A
 - Sanjiv Nanda, SANDAG
 - Joseph Yawn, Atlanta Regional Commission
 - _open position (chair)_
