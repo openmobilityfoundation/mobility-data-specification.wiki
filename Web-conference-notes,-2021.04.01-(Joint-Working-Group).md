@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Marie Maxham](https://github.com/karcass), Ellis & Associates
+- [Seth Herr](https://github.com/sethherr)
 - ...
 
 ## **Agenda**
