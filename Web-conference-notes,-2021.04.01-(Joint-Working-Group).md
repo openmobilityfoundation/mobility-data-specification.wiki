@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Marie Maxham](https://github.com/karcass), Ellis & Associates
 - [Seth Herr](https://github.com/sethherr)
-- ...
+- 17 attendees
 
 ## **Agenda**
 
@@ -36,4 +36,19 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-...
+**Status of MDS 1.1.0 Release**
+
+- Approved and live in main and dev – Michael
+- MS: Now in the main repository
+- Now there are links to “Who’s using MDS” with links to cities with mobility providers, 3rd party software companies, cities, etc.
+- JF – Thanking everyone who contributed to this for making it possible.
+- MS: FYI We’re working on the 1.2 release now also
+- Working group steering committees are meeting next week for one of our 4 checkpoint meetings. It’s our Midpoint, when we check to see how the proposals for the release are going.
+- We’ll go over what’s here and use a newly developed rubric to help evaluate features and establish agenda for upcoming meetings.
+- Will share results of that at next week’s meeting as well.
+
+#631
+- Cities want to be able to assess a fee due to non-compliance - for example a 10¢ fee for vehicles over a cap, or a 25¢ fee for each time a vehicle goes over the speed limit.
+- Instead of creating separate rate rules, it would be nice to be able to attach a rate to one of the existing rule type (counts, time, speed).
+- would there also be a grace period designed in, so that x amount of time after vehicles exceeded a deployment cap?
+
