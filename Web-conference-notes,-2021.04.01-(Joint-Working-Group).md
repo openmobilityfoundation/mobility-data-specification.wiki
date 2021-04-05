@@ -47,18 +47,18 @@ _Add your own name, link, and organization during call_
 - We’ll go over what’s here and use a newly developed rubric to help evaluate features and establish agenda for upcoming meetings.
 - Will share results of that at next week’s meeting as well.
 
-**#633 add rate options to other rule types**
+**[#633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) add rate options to other rule types**
 
 - Cities want to be able to assess a fee due to non-compliance - for example a 10¢ fee for vehicles over a cap, or a 25¢ fee for each time a vehicle goes over the speed limit.
 - Instead of creating separate rate rules, it would be nice to be able to attach a rate to one of the existing rule type (counts, time, speed).
 - would there also be a grace period designed in, so that x amount of time after vehicles exceeded a deployment cap?
 
-**#632 support one-time fee after a buffer/duration**
+**[#632](https://github.com/openmobilityfoundation/mobility-data-specification/issues/632) support one-time fee after a buffer/duration**
 
 - Cities would like to implement a fee if a parked vehicle isn't moved after for example 2 days. This is a one time fee but there's a buffer/duration before it applies.
 -  We could add a new field for this buffer/duration before the rate is applicable?
 
-**#631 support parking fees by duration Policy**
+**[#631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) support parking fees by duration Policy**
 
 - Some cities have implemented fees where the rate varies by how long the vehicle is parked. This is to encourage operators to move vehicles.
 - Proposals for extending MDS Policy API
@@ -108,7 +108,7 @@ _Add your own name, link, and organization during call_
    - NG: We can look at buffer and duration example in #632, just days not hours, and only charging once.
    - MS: These are good examples. Enumerating a solution to a problem that isn’t clear. NG > can you come up with some examples on the other issues that are open?
 
-**#618 Support vehicle distribution by percentage**
+**[#618](https://github.com/openmobilityfoundation/mobility-data-specification/issues/618) Support vehicle distribution by percentage**
 
 - MM: Said we’d need to add a new rule of percent.
 - MM: We’d need different units. Will do an example.
@@ -121,7 +121,7 @@ _Add your own name, link, and organization during call_
 - JK: Counts could change but the percentage would stay the same.
 - MM: This would add some flexibility for sure
 
-**#620 Support Utilization Policies**
+**[#620](https://github.com/openmobilityfoundation/mobility-data-specification/issues/620) Support Utilization Policies**
 
 - MS: We talked about this in previous meetings.
 - JK: What we have now are counts and times. Even if we refer to the concept of utilization, people know what that means. The concept doesn’t exist for now in the spec.
