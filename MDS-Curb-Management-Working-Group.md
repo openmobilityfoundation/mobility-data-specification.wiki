@@ -11,8 +11,8 @@ Build tools to help cities better manage and operate their curb space, and suppo
 
 # Meeting Info
 
-* Meetings: TBD after Discovery Phase
-* Zoom: TBD after Discovery Phase
+* Meetings: TBD after Discovery Phase, during Implementation Phase, May 2021
+* Zoom: TBD 
 
 # Steering Committee
 
