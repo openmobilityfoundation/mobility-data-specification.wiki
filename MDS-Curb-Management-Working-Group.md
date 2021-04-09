@@ -4,6 +4,7 @@
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 * OMF Member Slack: #wg-curb
 * [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
+* OMF [Blog Post Announcement](https://www.openmobilityfoundation.org/announcing-the-open-mobility-foundations-curb-management-working-group/)
 
 # Goal
 
