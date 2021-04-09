@@ -1,8 +1,8 @@
 # Curb Management WG
 
-* Responsible for **Curb** related work
+* Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
-* Member Slack: #wg-curb
+* OMF Member Slack: #wg-curb
 * [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
 
 # Goal
@@ -94,6 +94,8 @@ _For OMF member organizations and invited guests._
 2021-02-17 - Linear referencing deep dive
 
 2021-03-17 - Implementation Phase - scope feedback
+
+2021-04-16 - Implementation Phase - final scope review
 
 ### Implementation Phase Meetings
 
