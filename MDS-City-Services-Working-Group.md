@@ -1,7 +1,7 @@
 # City Services WG
 <img src="https://i.imgur.com/Df2Z7wp.png" width="100" align="right" alt="MDS Policy Icon"><img src="https://i.imgur.com/zYknoRh.png" width="100" align="right" alt="MDS Agency Icon">
 
-* Responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency) and [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy) APIs
+* Responsible for the [Agency](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency), [Policy](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy), Metrics, Geography, Jurisdiction APIs
 * Responsible for the [mds-core](https://github.com/openmobilityfoundation/mds-core) and [mds-compliance-mobile](https://github.com/openmobilityfoundation/mds-compliance-mobile) projects
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-City-Services.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-City-Services.pdf))
 * Join the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services) for updates.
