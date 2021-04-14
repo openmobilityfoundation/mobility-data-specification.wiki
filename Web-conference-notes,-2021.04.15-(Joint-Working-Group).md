@@ -25,11 +25,11 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. Status of [MDS 1.1.0 Release](https://github.com/openmobilityfoundation/governance/wiki/Release-1.1.0) - Approved and live in `main` and `dev` - Michael
-1. Discussion of new [Policy issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues):
-   - [#633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) add rate options to other rule types 
-   - [#632](https://github.com/openmobilityfoundation/mobility-data-specification/issues/632) support one-time fee after a buffer/duration 
-   - [#631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) support parking fees by duration Policy
+1. 1.2.0 Release and using the new Rubric - Michael
+   - Discussion about [The Rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) add rate options to other rule types 
+   - Rubric [Results](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)  
+1. Nomination request sent for WGCSs 
+
 
 ## **Minutes**
 
