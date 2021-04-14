@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. 1.2.0 Release and using the new Rubric - Michael
-   - Discussion about [The Rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) add rate options to other rule types 
+   - Discussion about [The Rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) 
    - Rubric [Results](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)  
 1. Nomination request sent for WGCSs 
 
