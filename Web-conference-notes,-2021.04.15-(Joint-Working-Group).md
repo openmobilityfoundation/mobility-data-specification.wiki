@@ -25,11 +25,12 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. 1.2.0 Release and using the new Rubric - Michael
-   - Discussion about [The Rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) 
-   - Rubric [Results](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)  
-1. Nomination request sent for WGCSs 
-
+1. 1.2.0 Release Review
+   - The WGSC reviewed the MDS 1.2 release feature ideas at their Midway Checkpoint, and used a new Rubric - Michael
+   - Discussion about [The Rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) - Alex D
+   - [Feature discussion outcomes](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway) and next steps - Michael
+1. FYI for OMF Members: nominations are being accepted for WGCS members, both City and Provider
 
 ## **Minutes**
 
+- ...
