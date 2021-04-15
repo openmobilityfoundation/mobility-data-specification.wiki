@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [William Henderson](http://github.com/quicklywilliam), Ride Report
 - [Matt Davis](http://github.com/jiffyclub), Populus
+- [Dirk de KOk](http://github.com/dirkdk), Spin
 - ...
 
 ## **Agenda**
