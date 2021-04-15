@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](http://github.com/quicklywilliam), Ride Report
 - [Matt Davis](http://github.com/jiffyclub), Populus
 - [Dirk de KOk](http://github.com/dirkdk), Spin
-- ...
+- [Joseph Yawn](https://github.com/jyawn), Atlanta Regional Commission
 
 ## **Agenda**
 
