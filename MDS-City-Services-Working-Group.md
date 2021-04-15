@@ -28,7 +28,7 @@
 
 ## 1.2.0 Release Planning Meetings
 
-* [Web conference, 2021.04.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.04.15-(Joint-Working-Group)) - Rubric
+* [Web conference, 2021.04.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.04.15-(Joint-Working-Group)) - 1.2 Release Review - Midway Checkpoint - Rubric
 * [Web conference, 2021.04.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.04.01-(Joint-Working-Group)) - Policy
 * [Web conference, 2021.03.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.18-(Joint-Working-Group)) - Crash reports
 * [Web conference, 2021.02.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.18-(Joint-Working-Group)) -  BETA features
