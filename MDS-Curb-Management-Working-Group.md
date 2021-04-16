@@ -1,6 +1,6 @@
 # Curb Management WG
 
-* Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** related work
+* Responsible for **[Curb Data Specification](https://github.com/openmobilityfoundation/curb-data-specification)** (CDS) related work
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Curb-Management.pdf))
 * OMF Member Slack: #wg-curb
 * [Curb mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-curb) _(OMF members only for now)_
