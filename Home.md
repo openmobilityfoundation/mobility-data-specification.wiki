@@ -27,7 +27,7 @@ Meetings available for anyone to attend and participate in. Events are listed on
 
 * [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
 * [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
-* [MDS Curb Management](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group) Working Group
+* [Curb](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-info) Working Group
 * [OMF Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
 ### Retired or On Hold
