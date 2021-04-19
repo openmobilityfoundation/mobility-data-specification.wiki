@@ -11,7 +11,7 @@
 **Working Groups**
 * [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
 * [City Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
-* [Curb WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Curb-Management-Working-Group)
+* [Curb WG](https://github.com/openmobilityfoundation/curb-data-specification/wiki)
 * [Web Conference Template](/openmobilityfoundation/governance/wiki/Web-Conference-Template)
 * [Technical Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
