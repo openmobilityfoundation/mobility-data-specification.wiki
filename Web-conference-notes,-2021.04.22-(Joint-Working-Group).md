@@ -25,11 +25,9 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. 1.2.0 Release Review
-   - The WGSC reviewed the MDS 1.2 release feature ideas at their [Midway Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints), and used a new Rubric for evaluation - Michael
-   - Discussion about [the evaluation rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) - Alex D
-   - [Release feature discussion outcomes](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway) and next steps - Michael
-1. FYI for OMF Members: nominations are being accepted for WGCS members, both City and Provider
+1. Discussion on City Requirements API [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
+    - Checkpoint review results for this topic [here](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)
+
 
 ## **Minutes**
 
