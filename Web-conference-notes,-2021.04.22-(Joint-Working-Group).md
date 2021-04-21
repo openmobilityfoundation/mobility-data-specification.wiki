@@ -31,10 +31,10 @@ _Add your own name, link, and organization during call_
 
 **WGSC Organizers**
 
-Host: Steve Brining
-Facilitator:  ... 
-Outreach: Michael Schnuerle
-Note taker: ...  
+- Host: Steve Brining
+- Facilitator:  ... 
+- Outreach: Michael Schnuerle
+- Note taker: ...  
 
 ## **Minutes**
 
