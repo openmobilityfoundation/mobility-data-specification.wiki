@@ -21,7 +21,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Matt Davis](https://github.com/jiffyclub), Populus
-- ...
+- 19 attendees
 
 ## **Agenda**
 
