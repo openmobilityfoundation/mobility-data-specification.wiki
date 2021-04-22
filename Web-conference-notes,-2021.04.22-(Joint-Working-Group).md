@@ -26,7 +26,7 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. Discussion on City Requirements API [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
-    - Michael Schnuerle and Marie Maxham
+    - Michael Schnuerle and Marie Maxham can kick it off
     - Checkpoint review results for this topic [here](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)
 
 **WGSC Organizers**
@@ -34,7 +34,7 @@ _Add your own name, link, and organization during call_
 - Host: Steve Brining
 - Facilitator:  ... 
 - Outreach: Michael Schnuerle
-- Note taker: ...  
+- Note taker: Josh Johnson
 
 ## **Minutes**
 
