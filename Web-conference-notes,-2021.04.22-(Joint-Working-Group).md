@@ -29,7 +29,7 @@ _Add your own name, link, and organization during call_
     - Michael Schnuerle and Marie Maxham can kick it off
     - Checkpoint review results for this topic [here](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Midway)
 
-**WGSC Organizers**
+**WGSC Meeting Organizers**
 
 - Host: Steve Brining
 - Facilitator:  ... 
