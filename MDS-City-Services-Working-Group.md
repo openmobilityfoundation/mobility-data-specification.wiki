@@ -40,39 +40,13 @@
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.12.10](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.10-(Joint-Working-Group)) - Release Finalization
-* [Web conference, 2020.12.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.03-(Joint-Working-Group)) - Metrics, special groups
-* Web conference, 2020.11.26 - Cancelled for holiday
-* [Web conference, 2020.11.12](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.12-(Joint-Working-Group-City-Services)) - Release Prep #2 - Metrics, k-values, Geography Driven Events
-* [Web conference, 2020.10.29](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.29-(Joint-Working-Group-City-Services)) - Jurisdiction
-* [Web conference, 2020.10.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.15-(Joint-Working-Group-City-Services)) - Metrics, Special Groups
-* [Web conference, 2020.10.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.01-(Joint-Working-Group-City-Services)) - Unauthorized, Special Events
-* [Web conference, 2020.09.16](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.09.17-(Joint-Working-Group-City-Services)) - Stops
-* [Web conference, 2020.09.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.09.03-(City-Services-WG))
-* [Web conference, 2020.08.20](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.20-(City-Services-WG))
-* [Web conference, 2020.08.06](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.06-(City-Provider-Services-WGs))
-
 ## 1.0.0 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.07.09](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.07.09-(City-Services-WG))
-* [Web conference, 2020.06.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.06.25-(City-Services-WG))
-* [Web conference, 2020.06.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.06.11-(City-Services-WG))
-* [Web conference, 2020.05.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.28-(City-Services-wg))
-* [Web conference, 2020.05.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.14-(City-Services-wg))
-* [Web conference, 2020.04.30](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.30-(City-Services-wg))
-* [Web conference, 2020.04.16](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.16-(City-Services-wg))
-* [Web conference, 2020.04.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.02-(City-Services-wg))
-
 ## 0.4.1 Release Planning Meetings
-* [Web conference, 2020.03.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.03.05-(City-Services-WG))
-* [Web conference, 2020.02.20](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.20-(City-Services-WG))
-* [Web conference, 2020.02.06](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.06-(City-Services-WG))
-* [Web conference, 2020.01.23](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.23-(City-Services-WG))
-* [Web conference, 2020.01.09](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.09-(City-Services-WG))
-* [Web conference, 2019.12.19](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2019.12.19)
-* [Web conference, 2019.12.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2019.12.05)
+
+See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.4.1-Release-Planning-Meetings).
 
 # MDS-core project
 LADOT MDS implementation for contribution to the Open Mobility Foundation. It represents what is currently up and running for Los Angeles production MDS as well as new features under development. Includes the following:
