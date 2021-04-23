@@ -29,48 +29,16 @@
 
 ## 1.2.0 Release Planning Meetings
 
-* [Web conference, 2021.04.22](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.04.22-(Joint-Working-Group)) - City Requirements followup
-* Web conference, 2021.04.08 - Cancelled
-* [Web conference, 2021.03.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.25-(Joint-Working-Group)) - Date ranges, catalog lists on home page
-* [Web conference, 2021.03.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.03.11-(Joint-Working-Group)) - Stops
-* [Web conference, 2021.02.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.25-(Joint-Working-Group)) - Requirements API
-* [Web conference, 2021.02.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.02.11-(Joint-Working-Group)) - Refinement, survey, beta review
-* [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
-* [Web conference, 2021.01.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.14-(Joint-Working-Group)) - Release planning meeting
+See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings).
 
 ## 1.1.0 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.1.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.12.10](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.10-(Joint-Working-Group)) - Release Finalization
-* [Web conference, 2020.12.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.12.03-(Joint-Working-Group)) - Release Prep #4 -  Metrics, Special Groups, Geography Driven Events city recommendations
-* [Web conference, 2020.11.19](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.19-(Joint-Working-Group-City-Services)) - Release Prep #3 - Jurisdictions
-* [Web conference, 2020.11.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.11.05-(Joint-Working-Group-Provider-Services)) - Release Prep #1
-* [Web conference, 2020.10.22](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.22-(Joint-Working-Group-Provider-Services)) - Policy Driven Events
-* [Web conference, 2020.10.08](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.10.08-(Joint-Working-Group-Provider-Services)) - Geography
-* [Web conference, 2020.09.24](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.09.24-(Joint-Working-Group-Provider-Services)) - Metrics - Aggregate Groups
-* [Web conference, 2020.09.10](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.09.10-(Provider-Services-WG)) - Geography
-* [Web conference, 2020.08.27](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.27-(Provider-Services-WG)) - Metrics
-* [Web conference, 2020.08.13](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.13-(Provider-Services-WG)) - WGSC & Release Plan
-* [Web conference, 2020.08.06](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.08.06-(City-Provider-Services-WGs)) - Release Planning
-
 ## 1.0.0 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.0.0-Release-Planning-Meetings).
 
-* [Web conference, 2020.07.02](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-Conference,-2020.07.02-(Provider-Services-WG))
-* [Web conference, 2020.06.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-Conference,-2020.06.18-(Provider-Services-WG))
-* [Web conference, 2020.06.04](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-Conference,-2020.06.04-(Provider-Services-WG))
-* [Web conference, 2020.05.21](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.21-(Provider-Services-wg))
-* [Web conference, 2020.05.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.05.07-(Provider-Services-wg))
-* [Web conference, 2020.04.23](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.23-(Provider-Services-wg))
-* [Web conference, 2020.04.09](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.04.09-(Provider-Services-wg))
-* [Web conference, 2020.03.26](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.03.26-(Provider-Services-wg))
-
 ## 0.4.1 Release Planning Meetings
-* [Web conference, 2020.02.27](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.27-(Provider-Services-wg))
-* [Web conference, 2020.02.13](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.02.13-(Provider-Services-WG))
-* [Web conference, 2020.01.30](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.30-(Provider-Services-wg))
-* [Web conference, 2020.01.16](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2020.01.16-(Provider-Services-wg))
-* [Web conference, 2019.12.19](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2019.12.19)
-* [Web conference, 2019.12.05](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2019.12.05)
+
+See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.4.1-Release-Planning-Meetings).
