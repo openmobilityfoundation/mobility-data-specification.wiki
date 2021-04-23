@@ -41,35 +41,3 @@ See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility
 ## 0.4.1 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/0.4.1-Release-Planning-Meetings).
-
-# MDS-core project
-LADOT MDS implementation for contribution to the Open Mobility Foundation. It represents what is currently up and running for Los Angeles production MDS as well as new features under development. Includes the following:
-
-- A current LADOT reference implementation of all MDS endpoints
-- Development versions of mds-audit, mds-policy, and mds-compliance
-- MDS logging (mds-logger), daily metrics (mds-daily) and Google sheet reporting app for technical compliance.
-
-City Services working group manages the mds-core project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
-* Next release, 0.1, TBD around May/June 2020
-    * under development [develop branch](https://github.com/openmobilityfoundation/mds-core)
-    * active PR at [mds-core #249](https://github.com/openmobilityfoundation/mds-core/pull/249)
-    * [Wiki](https://github.com/openmobilityfoundation/mds-core/wiki) will have instructions on how to help
-* Release 0.0.4, publish date of 03 Oct 2019, with unknown 0.0.4 features
-    * release notes TBD
-    * milestone issues and PRs TBD
-    * [main branch](https://github.com/openmobilityfoundation/mds-core/tree/main)
-* Release 0.0.3, publish date of 10 Sept 2019, with unknown 0.0.3 features
-    * release notes TBD
-    * milestone issues and PRs TBD
-    * [release/0.0.3 branch](https://github.com/openmobilityfoundation/mds-core/tree/release/0.0.3)
-
-# MDS compliance mobile project
-Project used to verify that the data provided to MDS by mobility service providers actually matches what's happening on the street.
-
-Currently this takes two forms:
-1. Monitoring Vehicle Compliance as Reported by Providers
-1. Auditing Vehicle Trips
-
-City Services working group manages the mds compliance mobile project, email <mds-city-services@groups.openmobilityfoundation.org> and [email archive](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-city-services)
-* Next release TBD
-    * under development [main branch](https://github.com/openmobilityfoundation/mds-compliance-mobile)
