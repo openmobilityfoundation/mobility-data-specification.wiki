@@ -26,9 +26,11 @@ _Add your own name, link, and organization during call_
 
 1. Provider Vehicles, beta, and GBFS
    - Discussion around the Provider /vehicles endpoint, support for moving it out of beta, and a discussion around its connection to GBFS and the GBFS requirement in MDS.
-   - [/vehicles endpoint]() in Provider spec
-   - [#333]() - Moving /vehicles out of beta
-   - 
+   - [/vehicles endpoint](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) in Provider spec
+   - [#637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637) - Moving /vehicles out of beta
+   - Current [GBFS requirement](https://github.com/openmobilityfoundation/mobility-data-specification#gbfs-requirement) in MDS
+   - [MDS Vehicles Guide](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Vehicles) for cities to compare MDS Provider vehicles and GBFS free_bike_status and use cases
+   - [#641](https://github.com/openmobilityfoundation/mobility-data-specification/issues/641) - Discussion around GBFS requirement
 
 **WGSC Meeting Organizers**
 
