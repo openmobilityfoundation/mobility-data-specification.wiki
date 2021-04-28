@@ -24,11 +24,15 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. TBD
+1. Provider Vehicles, beta, and GBFS
+   - Discussion around the Provider /vehicles endpoint, support for moving it out of beta, and a discussion around its connection to GBFS and the GBFS requirement in MDS.
+   - [/vehicles endpoint]() in Provider spec
+   - [#333]() - Moving /vehicles out of beta
+   - 
 
 **WGSC Meeting Organizers**
 
-- Host: ...
+- Host: Michael Schnuerle
 - Facilitator:  ... 
 - Outreach: ...
 - Note taker: ...
