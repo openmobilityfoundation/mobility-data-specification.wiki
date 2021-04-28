@@ -8,6 +8,6 @@ This Working Group is now complete now that MDS 1.0.0 is released.
 * You can find more details in [mds issue #271](https://github.com/openmobilityfoundation/mobility-data-specification/issues/271). 
 * Currently targeted for MDS version 1.0.0 to be released in September 2020. 
 * Weekly on Wednesday at 9am PT, on https://zoom.us/j/390994946 and dialup +19294362866,,390994946# . (no longer held)
-* Agenda will be published to [mds-reconciliation@groups.openmobilityfoundation.org](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-reconciliation).
+* Agenda will be published to [mds-reconciliation@groups.openmobilityfoundation.org](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-reconciliation).
 
-Note this temporary group will be closed when release 1.0.0 is complete.
+Note this temporary group closed when MDS version 1.0.0 was released.
