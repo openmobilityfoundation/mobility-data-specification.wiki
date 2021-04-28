@@ -3,7 +3,7 @@
 
 *  Responsible for the [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider) API project
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-Provider-Services.pdf))
-* Join the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-provider-services) for updates.
+* Join the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-provider-services) for updates.
 
 # Meeting Info
 
