@@ -40,4 +40,4 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-- ...
+- [Minutes Document](https://docs.google.com/document/d/1Cw_5JOocyfWNHVKuNnvVetOYP6lNTtm72T_CLNGiXHY/edit)
