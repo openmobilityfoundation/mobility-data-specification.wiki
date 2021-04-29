@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Dirk De Kok](https://github.com/dirkdk), Spin
 - [Jack Reilly](https://github.com/jackdreillyvia), Vianova
-- [Mitch Vars] (https://github.com/mplsmitch), [MobilityData](https://www.mobilitydata.org)
+- [Mitch Vars](https://github.com/mplsmitch), [MobilityData](https://www.mobilitydata.org)
 
 ...
 
