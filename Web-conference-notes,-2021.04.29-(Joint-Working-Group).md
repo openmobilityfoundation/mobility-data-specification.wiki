@@ -58,6 +58,7 @@ _Add your own name, link, and organization during call_
 **Discussion**
 
 -	Dirk De Kik / Spin brought this topic up
+- Beta: most providers and people they talk to thinks /vehicles is great and could be moved out of beta.
 -	DD – I’m in favor of it. Cities ask, we have a permit, do you have a maximum of scooters you can deploy, and may have a daily/weekly/hourly basis.
 -	Batteries are improving, so vehicle may be on the street for 5 days, but wouldn’t see it in status changes
 -	Aside from status changes, cities have used GBFS for compliance.
@@ -67,9 +68,13 @@ _Add your own name, link, and organization during call_
 -	For SPIN is **doesn’t make sense to keep GBFS around for compliance.**
 -	Wants to leave GBFS just for user acquisition.
 -	MS – Thoughts – the way we have it worded in MDS spec, it’s possibly unclear that it should be used as compliance. We could add language that GBFS isn’t for compliance.
+- ACTION ITEM: Make it clear on MDS main repo home page that MDS is the thing to use for compliance, and GBFS is for public facing. Leave thoughts on #641
+
+**GBFS**
+
 -	Other part > DD would this meet what you’re thinking, or are you thinking of not asking for GBFS at all?
 -	DD – it’s a bit weird to ask for it as all. As a commercial company operating vehicles, there are incentives for providers to have GBFS.
--	WH – thinks Spin has a different perspective. Some operators don’t want to have a public GBFS feed. Useful to go to an operator and let them know they need a public GBFS feed. If it’s not there, he worries > some operators say they don’t need to and WH/Ridereport says it’s a requirement
+-	WH – thinks Spin has a different perspective. Some operators don’t want to have a public GBFS feed. Useful to go to an operator and let them know they need a public GBFS feed. Helps with alignment of overall mobility program. Need to be clear on use cases in general, and this is a chance to do that with MDS/GBFS. If it’s not there, he worries > some operators say they don’t need to and WH/Ridereport says it’s a requirement
 -	Sharada Strasmore in DC > agrees with WH
 -	WH - thinks it’s clear that it’s needed. Pushing in MDS to remove single vehicles identifiers so individual trip paths can’t be identified. Want to be clear about what GBFS is for, and that cities should require both MDS and GBFS.
 -	DD – we’re on 2.2, but want to remove 1.0 feed. Really want to get away from pre-2.0 GBFS but it makes it harder for compliance.
@@ -100,14 +105,21 @@ _Add your own name, link, and organization during call_
 -	MV: NABSA on differences between GBFS and MDS: https://nabsa.net/resources/gbfs/
 -	MS – encouraging people on call to comment on #641 on making it more clear
 -	Thinks GBFS was added since there was a difference, but it’s also a good idea for cities to add so they can make some information public.
+- ACTION ITEM: MobilityData can add talk about MDS vs GBFS use cases and link to the main GBFS repo and MobilityData website to make it clear and create cross links.
+
+**Policy Documents**
 
 -	JJ – thinks this is more about policy and making good policy documents are written. A lot of cities do speak to having a public GBFS feed. Core issue is about having that GBFS requirement written into city requirements.
 -	Shouldn’t this be transferred to city data sharing requirements instead of having it held within provider
 -	WH – maybe this should go into the new data sharing requirement?
--	MS – yes, something we could add, and where is the GBFS feed for each provider.
+-	MS – yes, something we could add, a link to the GBFS feed for each provider.
 -	WH – maybe one of the goals in moving vehicles out of beta should be to study which cities are still using GBFS instead or using it for compliance purposes.
 -	WH > DD do you think OMF should help educate and bring cities along if they are still requiring GBFS or an older version of GBFS?
 -	DD – yes, it’s the compliance requirement. Would prefer vehicles vs GBFS
+- ACTION ITEM: Add 1) is GBFS required optional field in metadata and 2) optional GBFS URLs to provider metadata in Requirements endpoint.
+
+**Adoption** 
+
 -	WH – seems like the argument is over the best way to accomplish. More of an adoption issue.
 -	MS – part of Angela’s work is to work with cities/providers.
 -	MS - Of the 100 cities using MDS, we only have contacts with a few dozen of them.
@@ -123,7 +135,10 @@ _Add your own name, link, and organization during call_
 -	Not always in sync, but there could be glaring issues it could show.
 -	MS – sure cities are using this for that sometimes.
 -	HG – yeah, people are doing it, there is value, and there is a point where people are doing this without guidance, it might undermine the ecosystem in general. If we’re going to do it, need to do it along with precise documentation.
--	MS – this is something we could add to our agenda for a roundtable or webinar. May need some providers/3rd party to help.
+-	MS – this is something we could add to our agenda for a roundtable or webinar. May need some providers/3rd party to help reach the right people.
+- ACTION ITEM: Angela/OMF can think about a roundtable with cities and MobilityData to talk about how to use Vehicles for regulation not GBFS.
+- ACTION ITEM: add to OMF Vehicles guide some language around rate limiting issues with GBFS, and how data may not match up between MDS and GBFS. 
+- ACTION ITEM: Future MD/OMF doc that does a serious side by side comparison of how each are expected to be the same or different, co create the material, agree on hosting location and how to promote it. Then could mention that cities could use it as a secondary source for spot checks or auditing. 
 
 -	WH: I’m really appreciating having the GBFS folks in this call, thank you for joining!
 -	DD: Yes great to have the GBFS people here
