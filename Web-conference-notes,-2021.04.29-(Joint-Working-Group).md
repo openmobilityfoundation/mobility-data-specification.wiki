@@ -21,7 +21,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Dirk De Kok](https://github.com/dirkdk), Spin
-- ...
+- [Jack Reilly](https://github.com/jackdreillyvia), Vianova
 
 ## **Agenda**
 
