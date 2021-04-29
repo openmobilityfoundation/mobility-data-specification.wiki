@@ -23,7 +23,8 @@ _Add your own name, link, and organization during call_
 - [Dirk De Kok](https://github.com/dirkdk), Spin
 - [Jack Reilly](https://github.com/jackdreillyvia), Vianova
 - [Mitch Vars](https://github.com/mplsmitch), [MobilityData](https://www.mobilitydata.org)
-
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
+- 19 attendees
 ...
 
 ## **Agenda**
