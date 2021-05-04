@@ -19,8 +19,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
-
-...
+- ...
 
 ## **Agenda**
 
@@ -28,14 +27,13 @@ _Add your own name, link, and organization during call_
 
 1. Discussion around adding /trips endpoint to Agency API [#550](https://github.com/openmobilityfoundation/mobility-data-specification/issues/550) 
 
-
 **WGSC Meeting Organizers**
 
 - Host: Steve Brining
 - Facilitator:  ... 
-- Outreach: ...
+- Outreach: Michael Schnuerle
 - Note taker: Michael Schnuerle
 
 ## **Minutes**
 
-
+- ...
