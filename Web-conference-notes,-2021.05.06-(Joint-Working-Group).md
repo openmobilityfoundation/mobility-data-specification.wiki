@@ -23,6 +23,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Emmett McKinney](https://github.com/ezmckinn), Superpedestrian (dba LINK)
 - [Marie Maxham](https://github.com/karcass), E&A
+- [Neil Goldader](https://github.com/avatarneil), E&A
 - 16 attendees
 
 ## **Agenda**
