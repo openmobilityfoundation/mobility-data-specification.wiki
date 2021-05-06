@@ -22,6 +22,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Emmett McKinney](https://github.com/ezmckinn), Superpedestrian (dba LINK)
+- [Marie Maxham](https://github.com/karcass), E&A
 
 ## **Agenda**
 
