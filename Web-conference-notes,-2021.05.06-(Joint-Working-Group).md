@@ -19,6 +19,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
+- [William Henderson](https://github.com/quicklywilliam), Ride Report
 - ...
 
 ## **Agenda**
