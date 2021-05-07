@@ -45,7 +45,7 @@ _Add your own name, link, and organization during call_
 - Possible convergence of Agency / Provider in the future?
    - Not sure yet we can do that. Would be a Major release, so would not be until in 2022.
    - If unified, same data in different directions. Provider could get you in sync if Agency goes down.
-   - Make a new Discussion issue around Agency and Policy convergence in future major release
+   - Made a [new Discussion issue](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) to discuss and capture ideas about an Agency and Policy convergence in a future major release
 - Neil: Dangling/orphaned trips from other jurisdictions - push interface in Agency is better than Provider so as not to overwhelm it with requests searching for an end/start to orphaned trop.  May require querying provider a ton to find it.
    - Neil will document orphaned trips use case in the issue.
 - Agency meant more real time, Provider more historic. That may not be how it is used now, but that was intent. Could go back to that more explicitly.
