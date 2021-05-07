@@ -66,6 +66,6 @@ _Add your own name, link, and organization during call_
 
 Notes from OMF: new blog posts
 
-- Survey results blog post: https://www.openmobilityfoundation.org/state-of-mds-survey-results-2021/
+- Survey results blog post: https://www.openmobilityfoundation.org/state-of-mds-survey-results-2021/ - OMF Members roundtable coming soon.
 - Ride Report Post case study: https://www.openmobilityfoundation.org/case-study-ride-report-mds-fees-subsidies/
 - OMF how we work and org chart: https://www.openmobilityfoundation.org/what-it-means-to-co-create-how-mds-is-developed-as-an-open-standard/
