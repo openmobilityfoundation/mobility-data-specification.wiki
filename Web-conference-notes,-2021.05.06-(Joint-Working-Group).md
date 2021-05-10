@@ -48,6 +48,7 @@ _Add your own name, link, and organization during call_
    - Made a [new Discussion issue](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644) to discuss and capture ideas about an Agency and Policy convergence in a future major release
 - Neil: Dangling/orphaned trips from other jurisdictions - push interface in Agency is better than Provider so as not to overwhelm it with requests searching for an end/start to orphaned trop.  May require querying provider a ton to find it.
    - Neil will document orphaned trips use case in the issue.
+   - See new issue created at [#642](https://github.com/openmobilityfoundation/mobility-data-specification/issues/642)
 - Agency meant more real time, Provider more historic. That may not be how it is used now, but that was intent. Could go back to that more explicitly.
 - Per Europe conversations, some are concerned with real time aspect of Agency. Cities could choose more RT vs Historic for GDPR. Provider Trips is not meant to be RT.
    - Mentioned example of Dutch city getting fined $600K Euro for [tracking personal phone mac addresses](https://blog.malwarebytes.com/privacy-2/2021/04/city-fined-for-tracking-its-citizens-via-their-phones/) with no GDPR rules in place, but this is not the same as shared devices with proper GDPR framework.
