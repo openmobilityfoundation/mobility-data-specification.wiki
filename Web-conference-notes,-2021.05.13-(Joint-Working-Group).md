@@ -31,7 +31,7 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. Final changes to move Provider Vehicles out of beta
-    - See information about Issue 637 [here.](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
+    - See information about Issue 637 [here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
 
 
 **WGSC Meeting Organizers**
