@@ -19,12 +19,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
-- [William Henderson](https://github.com/quicklywilliam), Ride Report
-- [Matt Davis](https://github.com/jiffyclub), Populus
-- [Emmett McKinney](https://github.com/ezmckinn), Superpedestrian (dba LINK)
-- [Marie Maxham](https://github.com/karcass), E&A
-- [Neil Goldader](https://github.com/avatarneil), E&A
-- 16 attendees
+- ...
 
 ## **Agenda**
 
@@ -32,7 +27,6 @@ _Add your own name, link, and organization during call_
 
 1. Final changes to move Provider Vehicles out of beta
     - See information about Issue 637 [here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
-
 
 **WGSC Meeting Organizers**
 
