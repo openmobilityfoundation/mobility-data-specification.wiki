@@ -37,6 +37,4 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-
-
-## **Notes from OMF: **
+- ...
