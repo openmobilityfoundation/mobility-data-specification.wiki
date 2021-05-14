@@ -39,4 +39,17 @@ _Add your own name, link, and organization during call_
 
 ## **Minutes**
 
-- ...
+- Marie - Adding only PROW was initially meant to just mimic GBFS. But it should be all locations and not just PROW.
+- Populus - when it leaves the PROW, where it goes, and when it comes back is important
+- E and A - agree
+
+- ACTION ITEM - MS Ask Margo in the issue to highlight what was is inconsistent specifically and then take a look at it.
+
+- Sharada DC - Jurisdictions should be the discussion not just ROW.  PROW and Jurisdiction are different. For example private property partners like national park service, or parking garages.
+
+- ACTION ITEM - Jurisdictions definition needs to be added in a PR. Then update Vehicles to say Jurisdiction, not PROW
+
+- Noted that PROW use and definition in MDS is not the true 'swiss cheese' of a PROW in a city.  MDS States determine PROW without any calculations, more de facto assumptions based on the state.
+- Adding Jurisdiction could increase bounding box calculations if there are nearby jurisdictions 
+- Cities want to know and get data for what’s in their jurisdiction, but it's ok to include a few outside of those.
+- Example: in Louisville, with no neighboring jurisdictions operating scooters, still responsible for devices across state lines, in other counties, or in one of the 85 interior sub-municipalities. So there is a sense of a 'responsibility' beyond that of the official jurisdiction.
