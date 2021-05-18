@@ -8,7 +8,6 @@
 
 # Meeting Info
 
-* ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) **NOTE NEW ZOOM MEETING ID/LINK/PHONE!** (as of Jan 1, 2021) 
 * [Zoom Meeting Link](https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09)
   * Meeting ID: 841 7098 9462 - Passcode: 612987 
   * Dial-in +19294362866,,84170989462#,,,,*612987# US (New York)
