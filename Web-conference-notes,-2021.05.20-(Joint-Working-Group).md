@@ -56,6 +56,7 @@ _Add your own name, link, and organization during call_
 - Michael to add documentation suggesting a link to requirements file go in cities operating requirements
 - File new issue on the concept of OMF (or others like third parties) reviewing things
 - William Henderson to file issue on disallowed_fields/endpoints/apis future field
+- Clarify how you would specify how to use Geography Driven Events with the 'event_geographies' field requirement.
 
 **New Attendees**
 - Zach Bouz from LADOT came. Usually participates in privacy committee, Requirements API came up there recently.
