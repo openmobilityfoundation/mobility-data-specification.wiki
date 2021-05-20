@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Marie Maxham](https://github.com/karcass), E&A
 - [Tijs de Kler](https://github.com/TijsdeKler), City of Amsterdam/CDS-M
+- 19 attendees
 
 ## **Agenda**
 
@@ -38,26 +39,27 @@ _Add your own name, link, and organization during call_
 - Host: Michael Schnuerle
 - Facilitator:  Steve Brining 
 - Outreach: Michael Schnuerle
-- Note taker: TBD
+- Note taker: William Henderson
 
 ## Minutes
 
 **Decisions**
 
 - rename `endpoints` to `required_endpoints`, `mds_apis`=> `required_apis`
-- don't add `required_if_available_fields` or `disallowed_fields` to this PR
-- remove `omf_review` and `omf_review_date` fields
+- don't add `required_if_available_fields` or `disallowed_fields` to this PR. Clarify required come by default.
+- remove `omf_review` and `omf_review_date` fields. Open new issue to discuss in broader context
+- add start/end dating for each MDS API to allow past and future work. EG `effective_date` and `end_date`
 
 **Action Items**
-- Michael to update style to have nested objects documented with a top level table that links to sections defining the sub-objects
-- Michael to consider having Requirements API contain outdated requirements objects, in parallel to the way Policy endpoint does it.
+- Michael to update style to have nested objects documented with a top level table that links to sections defining the sub-objects, like Geography
+- Michael to consider having Requirements API contain outdated and future requirements objects, in parallel to the way Policy endpoint does it.
 - Michael to add documentation suggesting a link to requirements file go in cities operating requirements
-- File issue on the concept of OMF (or others?) reviewing things
-- William Henderson to file issue on disallowed_fields future field
+- File new issue on the concept of OMF (or others like third parties) reviewing things
+- William Henderson to file issue on disallowed_fields/endpoints/apis future field
 
 **New Attendees**
 - Zach Bouz from LADOT came. Usually participates in privacy committee, Requirements API came up there recently.
-- Also joined: Tijs de Kler, from the city of Amsterdam. Developer/technical guy, and involved in the European initiative for CDS-M(City Data Standard Mobility)
+- Also joined: Tijs de Kler, from the city of Amsterdam. Developer/technical guy, and involved in the European initiative for CDS-M (City Data Standard Mobility)
 
 **Discussion of [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) – Ability to express data sharing requirements**
 
@@ -92,6 +94,3 @@ _Add your own name, link, and organization during call_
             - William: plus one'd, larger conversation that warrants a separate issue and discussion
         - Josh: came out of generator discussion. we're still going to do our own review, it's not a rubber stamp but there is still so much copy-pasting of policies, this gives us some assurance and puts us on level-ground with cities.
             - John: to follow on, instead of OMF review, could create OMF-managed set of tool manufacturers who could be help find and fix issues. would be similar to how things are managed today, as the physical manifestation of policy. Tools are under contract to cities to create good policies that are compliant and accurate.
-
-
-- ...
