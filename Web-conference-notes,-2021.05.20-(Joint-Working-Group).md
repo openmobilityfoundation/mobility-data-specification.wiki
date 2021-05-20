@@ -40,7 +40,7 @@ _Add your own name, link, and organization during call_
 - Outreach: Michael Schnuerle
 - Note taker: TBD
 
-**Minutes
+## Minutes
 
 **Decisions**
 
@@ -55,10 +55,11 @@ _Add your own name, link, and organization during call_
 - File issue on the concept of OMF (or others?) reviewing things
 - William Henderson to file issue on disallowed_fields future field
 
+**New Attendees**
 - Zach Bouz from LADOT came. Usually participates in privacy committee, Requirements API came up there recently.
 - Also joined: Tijs de Kler, from the city of Amsterdam. Developer/technical guy, and involved in the European initiative for CDS-M(City Data Standard Mobility)
 
-[#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) – Ability to express data sharing requirements
+**Discussion of [#608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) – Ability to express data sharing requirements**
 
 - This new public endpoint would be served by cities and allow them to clearly describe what data they are asking providers for (and what data they do not want) and could be referenced by city policy/permit documents for clarity and discovery.
 - Michael walked us through the [Working Draft document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit#) which contains a lot of context on why this API is needed and what it intends to do
