@@ -37,7 +37,7 @@ _Add your own name, link, and organization during call_
 **WGSC Meeting Organizers**
 
 - Host: Michael Schnuerle
-- Facilitator:  Steve Brining 
+- Facilitator:  ...
 - Outreach: Michael Schnuerle
 - Note taker: William Henderson
 
