@@ -25,6 +25,7 @@ _Add your own name, link, and organization during call_
 
 1. Requirements endpoint in Policy API
    - Review the first draft of spec work on an in progress [feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/README.md#requirements)
+   - Pull Request [#646](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) is the working area for specific suggestions and review.
    - Based on draft work done in the [City Requirements API document](https://docs.google.com/document/d/1zHhg9YpGhp63mu1T3xUSRxfMmPSk1brn78ER5thTnCI/edit#)
    - Relates to discussion in [Issue #608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
    - This new public endpoint would be served by cities and allow them to clearly describe what data they are asking providers for (and what data they do not want) and could be referenced by city policy/permit documents for clarity and discovery.
