@@ -20,7 +20,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Marie Maxham](https://github.com/karcass), E&A
-- ...
+- [Tijs de Kler](https://github.com/TijsdeKler), City of Amsterdam/CDS-M
 
 ## **Agenda**
 
