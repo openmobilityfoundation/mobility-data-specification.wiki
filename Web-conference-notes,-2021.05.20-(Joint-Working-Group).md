@@ -18,6 +18,7 @@ _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
+- [Matt Davis](https://github.com/jiffyclub), Populus
 - ...
 
 ## **Agenda**
