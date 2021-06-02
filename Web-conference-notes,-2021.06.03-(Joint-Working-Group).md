@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. TBD
+1. Retrieve operational zones from operators #[639](https://github.com/openmobilityfoundation/mobility-data-specification/issues/639)
 
 **WGSC Meeting Organizers**
 
