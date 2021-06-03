@@ -21,6 +21,7 @@ _Add your own name, link, and organization during call_
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Neil Goldader](https://github.com/avatarneil), E&A
+- [Sebastien Berthaud](https://github.com/S-eb), Blue Systems
 - ... attendees
 
 ## **Agenda**
