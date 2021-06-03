@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Sebastien Berthaud](https://github.com/S-eb), Blue Systems
-- ... attendees
+- 21 attendees
 
 ## **Agenda**
 
