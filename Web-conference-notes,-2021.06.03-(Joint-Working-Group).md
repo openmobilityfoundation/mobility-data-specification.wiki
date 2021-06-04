@@ -41,7 +41,7 @@ _Add your own name, link, and organization during call_
 ## Minutes
 
 1. **Introduction**
-    1. No new members for introductions
+    1. No new attendees for introductions
 
 1. **Retrieve operational zones from operators #639**
     
@@ -53,10 +53,10 @@ _Add your own name, link, and organization during call_
 
     1. So should we use MDS and communicate this through Policy API or use GBFS for this. Conversation for today’s meeting continues below.
 
-        1. William supports this idea (using GBFS).  It is good practice to use what’s already available.  MDS could tap into requirements API and make GBFS apart of that.  This simply gives us another use case for incorporating GBFS in requirements API.
+        1. William supports this idea (using GBFS).  It is good practice to use what’s already available.  MDS could tap into requirements API and make GBFS a part of that.  This simply gives us another use case for incorporating GBFS in requirements API.
         1. William: There are definitely cities that would benefit from this (overall how GBFS fits into the regulatory framework).  The thing that stands out specifically about this issue, is there are cities who have chosen not to set specific zones but leaves it up to the operators.  Cities do still need this for planning purposes.  This is specific use case will provide a good start to a larger conversation on GBFS in the regulatory landscape.
 
-        1. William curious if any of the VENOVA folks have any thoughts.
+        1. William curious if any of the originating Vianova folks have any thoughts.
 
             1. GBFS proposal is preferred.
             1. Another question that ties into this is the requirements of operating data alongside of operating zones.
@@ -87,7 +87,7 @@ _Add your own name, link, and organization during call_
 
     1. Comments since last meeting:
 
-        1. Lots of examples that were added.
+        1. Lots of examples that were added, updates based on convesations.
 
     1. Open issues:
 
@@ -138,9 +138,15 @@ _Add your own name, link, and organization during call_
                         1. Mode definition could apply to provider or different MDS versions.
                         1. OMF validators to include in this version?
 
-**Decisions**
+**Decisions/Action Items**
 
-**Action Items**
+- For Requirements, only put agency published URLs in file.
+- In Requirements, maybe split provider and agency APIs since they have different definitions (required_integrations vs required_endpoints).
+- Add GBFS optional endpoint list and version in MDS Requirements endpoint. Maybe split
+- Use true/false for boolean values in MDS.
+- Everyone leave comments on other PR discussions around SLA, latency, modes, feed validators.
+- Future discussion about how MDS URLs are structured, and recommendations/requirements from MDS around the format of these. Major release.
+- Future discussion of a Manifest file for providers, . Minor release.
 
 **New Attendees**
 N/A
