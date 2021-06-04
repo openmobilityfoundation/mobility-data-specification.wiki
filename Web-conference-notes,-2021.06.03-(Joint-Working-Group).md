@@ -142,11 +142,11 @@ _Add your own name, link, and organization during call_
 
 - For Requirements, only put agency published URLs in file.
 - In Requirements, maybe split provider and agency APIs since they have different definitions (required_integrations vs required_endpoints).
-- Add GBFS optional endpoint list and version in MDS Requirements endpoint. Maybe split
+- Add GBFS optional endpoint list and version in MDS Requirements endpoint. Maybe split into its own section within API outside of metadata.
 - Use true/false for boolean values in MDS.
 - Everyone leave comments on other PR discussions around SLA, latency, modes, feed validators.
 - Future discussion about how MDS URLs are structured, and recommendations/requirements from MDS around the format of these. Major release.
-- Future discussion of a Manifest file for providers, . Minor release.
+- Future discussion of a Manifest file for providers, including operating area, urls, other details. Minor release.
 
 **New Attendees**
 N/A
