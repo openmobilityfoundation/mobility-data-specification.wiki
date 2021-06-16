@@ -17,35 +17,31 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 _Add your own name, link, and organization during call_
 
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
-- [Steve Brining](https://github.com/stevebrining), Blue Systems
-- x attendees
+- ...
 
 ## **Agenda**
 
 **Main Topics**
 
-1. TBD
+1. MDS 1.2.0 Release review and status.
+1. WGSC members and nominations update.
+1. Review smaller and more direct [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.2.0) in 1.2 release
+   - #[643](https://github.com/openmobilityfoundation/mobility-data-specification/issues/643) Adding KWh consumption in /trip endpoints
+   - #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589) #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616) Rich telemetry data
+   - other issues the WG would like to focus on
 
 **WGSC Meeting Organizers**
 
-- Host: Steve Brining
-- Facilitator:  
+- Host: Michael Schnuerle
+- Facilitator:  Steve Brining
 - Outreach: Michael Schnuerle
-- Note taker: 
+- Note taker: ...
 
 ## Minutes
 
-1. **Introduction**
-    1. x new attendees for introductions
-
-1. **TBD**
-    
-  
-
-**Decisions/Action Items**
-
-- 
+...
 
 **New Attendees**
-N/A
+
+...
 
