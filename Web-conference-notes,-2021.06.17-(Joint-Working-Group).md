@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 **Main Topics**
 
 1. MDS 1.2.0 Release review and status. Slower pace, working on Delivery Robots in Member Networks, Requirements finishing up, Policy examples and review.
-1. WGSC members and nominations update. 5 nominees. Board vote June 29.
+1. WGSC members and nominations update. 5 nominees. Board vote June 29. Review Checkpoint after that.
 1. Review smaller and more direct [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.2.0) in 1.2 release
    - #[643](https://github.com/openmobilityfoundation/mobility-data-specification/issues/643) Adding KWh consumption in /trip endpoints
    - #[589](https://github.com/openmobilityfoundation/mobility-data-specification/issues/589) #[616](https://github.com/openmobilityfoundation/mobility-data-specification/issues/616) Rich telemetry data
