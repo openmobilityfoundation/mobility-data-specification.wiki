@@ -20,6 +20,7 @@ _Add your own name, link, and organization during call_
 - [Sebastien Berthaud](https://github.com/S-eb), Blue Systems
 - [Marie Maxham](https://github.com/marie-x), E&A
 - [Jack Reilly](https://github.com/jackdreillyvia), Vianova
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
 - ...
 
 ## **Agenda**
