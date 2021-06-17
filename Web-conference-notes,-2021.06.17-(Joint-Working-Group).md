@@ -35,7 +35,7 @@ _Add your own name, link, and organization during call_
 - Host: Michael Schnuerle
 - Facilitator:  Steve Brining
 - Outreach: Michael Schnuerle
-- Note taker: ...
+- Note taker: Alex Demisch
 
 ## Minutes
 
