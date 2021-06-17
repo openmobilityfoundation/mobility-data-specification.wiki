@@ -19,6 +19,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Sebastien Berthaud](https://github.com/S-eb), Blue Systems
 - [Marie Maxham](https://github.com/marie-x), E&A
+- [Jack Reilly](https://github.com/jackdreillyvia), Vianova
 - ...
 
 ## **Agenda**
