@@ -1,6 +1,6 @@
 ### Web Conference, 2021.06.24
 
-**Joint Working Group** - **Provider Services**
+**Joint Working Group** - **City Services**
 
 * Every other week call at 9am PT / 12pm ET / 6pm CET
 
@@ -16,25 +16,30 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 ## **Attendees**
 _Add your own name, link, and organization during call_
 
+- [Steve Brining](https://github.com/stevebrining), Blue Systems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
-
-- x attendees
+- ...
 
 ## **Agenda**
 
 **Main Topics**
 
-1. TBD
+1. Policy Requirements - work session
+   - Work on getting Requirements over the finish line and resolving open issues.
+   - Will involve doing pull requests edits and resolving comments during the meeting.
+
 **WGSC Meeting Organizers**
 
-- Host: Michael Schnuerle
-- Facilitator:  Steve Brining
-- Outreach: Michael Schnuerle
-- Note taker: Alex Demisch
+- Host: Steve Brining
+- Facilitator: Michael Schnuerle
+- Outreach: ...
+- Note taker: ...
 
 ## Minutes
 
+...
 
 **New Attendees**
 
+...
 
