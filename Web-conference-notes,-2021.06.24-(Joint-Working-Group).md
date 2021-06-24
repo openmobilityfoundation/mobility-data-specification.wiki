@@ -24,7 +24,7 @@ _Add your own name, link, and organization during call_
 
 **Main Topics**
 
-1. Policy Requirements - work session
+1. [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - work session
    - Work on getting Requirements over the finish line and resolving open issues.
    - Will involve doing pull requests edits and resolving comments during the meeting.
 
