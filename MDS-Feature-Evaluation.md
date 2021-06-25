@@ -11,7 +11,7 @@ Proposed features are currently being evaluated on the following criteria:
 1. **Utility** - Is this solving a real known or likely problem for multiple groups of stakeholders with real utility and defined use cases?
 1. **Adoption** - Are multiple stakeholders committed to adopting the feature in the next release, and willing to provide feedback?
 1. **Simplicity** - How simple is this solution to understand and implement by both producers and consumers?
-1. **Consensus** - What is the general level of consensus from the WG members about the agreement on the direction and the urgency of this feature?
+1. **Consensus** -  Is this feature designed in a way that will encourage consensus on direction and level of urgency from other working group members? What is the general level of consensus that already exists, if any?
 1. **Work** - How much work is already completed and how much is left to be done to make it a viable addition to the spec?
 
 We welcome feedback on these criteria as we work to put them into practice and solidify them over the coming months.
