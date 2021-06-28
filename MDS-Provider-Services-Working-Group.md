@@ -16,6 +16,8 @@
 
 # Steering Committee
 
+Elected August 4, 2020.
+
 - Steve Brining, Blue Systems (chair)
 - Jonathan Internicola, NYC TLC
 - Josh Johnson, SPIN
