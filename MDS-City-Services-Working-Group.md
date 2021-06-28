@@ -17,6 +17,8 @@
 
 # Steering Committee
 
+Elected August 4, 2020.
+
 - Andrea Arjona, City of San Jose
 - [Marie Maxham](https://github.com/karcass), E&A
 - Sanjiv Nanda, SANDAG
