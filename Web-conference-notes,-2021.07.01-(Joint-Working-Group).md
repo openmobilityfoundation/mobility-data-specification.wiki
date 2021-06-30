@@ -14,28 +14,27 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 **Dial by phone:** +1 929 436 2866 (US) ([Find your local number](https://zoom.us/u/aeJWJsuC2b))
 
 ## **Attendees**
-_Add your own name, link, and organization during call_
 
-- [Steve Brining](https://github.com/stevebrining), Blue Systems
-- [Michael Schnuerle](https://github.com/schnuerle), OMF
-- [William Henderson](https://github.com/quicklywilliam), Ride Report
-- [Matt Davis](https://github.com/jiffyclub), Populus
-- [Frederic Robinet](https://github.com/robinef), Vianova 
-- ...
+_Note_: We are now collecting attendees upon entry into the Zoom meeting. A count will be posted after the meeting.
 
 ## **Agenda**
 
 **Main Topics**
 
-1. [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - work session
-   - Work on getting Requirements over the finish line and resolving open issues.
-   - Will involve doing pull requests edits and resolving comments during the meeting.
+1. Modal Specification in MDS
+   - Architecture of overall MDS API schema for new modes and variants.
+      - Potential future modes: carshare, passenger services/taxis, delivery robots, drones
+      - How does it affect vehicles, trips, events?
+      - What is the impact on the state machine? Are there new version or modifications only?
+   - Related to Issue #[614](https://github.com/openmobilityfoundation/mobility-data-specification/pull/614) 
+   - Want to frame the right questions, discuss possible paths to take, and lay groundwork for mode inclusion.
+   - Will not be discussing specific modes, except in relation to the overall topic.
 
 **WGSC Meeting Organizers**
 
-- Host: Steve Brining
-- Facilitator: Michael Schnuerle
-- Outreach: ...
+- Host: Michael Schnuerle
+- Facilitator: Angela Giacchetti
+- Outreach: Michael Schnuerle
 - Note taker: ...
 
 ## Minutes
