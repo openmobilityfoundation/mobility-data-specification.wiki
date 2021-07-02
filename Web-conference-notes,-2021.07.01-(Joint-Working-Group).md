@@ -42,10 +42,10 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. A coun
 ## Minutes
 
 **Action Items**
-- Comments on [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) about this whole mode topic.
+- Comment in this [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) about this whole mode topic.
 - Turn thoughts into a 3-5 page google doc for sharing and feedback from whole community
 - Followup WG meeting to review
-- OMF Staff help draft initial mode structure in MDS in an objective way
+- OMF Staff help draft initial mode structure in MDS in an objective way for review by working group
 
 WGSCs
 - Board voted in 5 new steering group members 2d ago, 7 per WG, 14 members total
@@ -68,7 +68,7 @@ Considerations
 - Even very similar modes (taxi, TNC) you have different information, resulting in a lot of "in this case, do A, in this case do B" and the complexity makes it difficult to represent.
 - Jurisdiction vary per mode and definitions could be different, eg in LA
 
-Legibility to an implementor vs. legibility (who want a single mode) vs legibility for cross-modal data, being able to compare apples to apples in modes.  Trips should be as comparable as possible.  "Segments" should be comparable.  Goal would be to improve cross-modal analysis. Is a unified state machine needed? Or can we "just" have a design goal to enable cross-modal analysis?
+Legibility to an implementor vs. legibility (who may need only a single mode) vs legibility for cross-modal data, being able to compare apples to apples in modes.  Trips should be as comparable as possible.  "Segments" should be comparable.  Goal would be to improve cross-modal analysis. Is a unified state machine needed? Or can we "just" have a design goal to enable cross-modal analysis?
 
 Model Options
 - Is there a "core" vs. "extension" model?
