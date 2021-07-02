@@ -19,7 +19,7 @@
 | Name | Organization | Role | Elected Date |
 |---|---|---|---|
 | Steve Brining | Blue Systems | Chair | Aug 4, 2020 |
-| Matt Davis | Populus | Member | June 30, 2021 |
+| [Matt Davis](https://github.com/jiffyclub) | Populus | Member | June 30, 2021 |
 | Alex Demisch | San Francisco MTA | Member | Aug 4, 2020 |
 | Ben Handzo | Bird | Member | June 30, 2021 |
 | Jonathan Internicola | NYC TLC | Member | Aug 4, 2020 |
