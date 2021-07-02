@@ -17,8 +17,6 @@
 
 # Steering Committee
 
-Elected August 4, 2020.
-
 | Name | Organization | Role | Elected Date |
 |---|---|---|---|
 | Andrea Arjona | City of San Jose | Member | Aug 4, 2020 |
