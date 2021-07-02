@@ -20,10 +20,10 @@
 |---|---|---|---|
 | Steve Brining | Blue Systems | Chair | Aug 4, 2020 |
 | Matt Davis | Populus | Member | June 30, 2021 |
+| Alex Demisch | San Francisco MTA | Member | Aug 4, 2020 |
 | Ben Handzo | Bird | Member | June 30, 2021 |
 | Jonathan Internicola | NYC TLC | Member | Aug 4, 2020 |
 | Josh Johnson | SPIN | Member | Aug 4, 2020 |
-| Alex Demisch | San Francisco MTA | Member | Aug 4, 2020 |
 | Sharada Strasmore | Washington, DC, DDOT | Member | Aug 4, 2020 |
 | [Kegan Maher](https://github.com/thekaveman) | At Large | Maintainer | Aug 4, 2020 |
 
