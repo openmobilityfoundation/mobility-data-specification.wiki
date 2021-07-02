@@ -20,9 +20,9 @@
 | Name | Organization | Role | Elected Date |
 |---|---|---|---|
 | Andrea Arjona | City of San Jose | Member | Aug 4, 2020 |
-| Sebastien Berthaud | Blue Systems | Member | June 30, 2021 |
-| [Jean Kao](https://github.com/jean-populus) | Populus | Member | June 30, 2021 |
-| Harris Lummis | Automotus | Member | June 30, 2021 |
+| Sebastien Berthaud | Blue Systems | Member | June 29, 2021 |
+| [Jean Kao](https://github.com/jean-populus) | Populus | Member | June 29, 2021 |
+| Harris Lummis | Automotus | Member | June 29, 2021 |
 | [Marie Maxham](https://github.com/karcass) | E&A | Member | Aug 4, 2020 |
 | Sanjiv Nanda | SANDAG | Member | Aug 4, 2020 |
 | Joseph Yawn | Atlanta Regional Commission | Member | Aug 4, 2020 |
