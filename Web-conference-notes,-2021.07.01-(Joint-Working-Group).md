@@ -41,6 +41,12 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. A coun
 
 ## Minutes
 
+**Action Items**
+- Comments on [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652) about this whole mode topic.
+- Turn thoughts into a 3-5 page google doc for sharing and feedback from whole community
+- Followup WG meeting to review
+- OMF Staff help draft initial mode structure in MDS in an objective way
+
 WGSCs
 - Board voted in 5 new steering group members 2d ago, 7 per WG, 14 members total
 - Discussion about merging WGs but in practice the distinction has blurred; proposal to formally merge.  August at earliest, needs board vote.  Might go to bi-weekly meetings.
@@ -91,12 +97,6 @@ Final Thoughts
 - We should create a white-paper with the thinking about modality where we can put down all the arguments e.g. "legibility for whom".  Propose strategies to move forward.
 - Want to be careful about not architecting ourselves into a corner with one mode, or making mode changes 'non breaking' when they should wait and be 'breaking' in a release. 
 - The current 1.2.0 release could be a major release, eg, 2.0.0, if this mode structure needs to be breaking, the proposals are ready, and there is some urgency.
-
-Action Items
-- Comments on discussion area about this whole mode topic.
-- Turn thoughts into a 3-5 page google doc for sharing and feedback from whole community
-- Followup WG meeting to review
-- OMF Staff help draft initial mode structure in MDS in an objective way
 
 **New Attendees**
 
