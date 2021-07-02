@@ -19,11 +19,13 @@
 
 Elected August 4, 2020.
 
-- Andrea Arjona, City of San Jose
-- [Marie Maxham](https://github.com/karcass), E&A
-- Sanjiv Nanda, SANDAG
-- Joseph Yawn, Atlanta Regional Commission
-- _open position (chair)_
+- Andrea Arjona, City of San Jose (Aug 4, 2020)
+- Sebastien Berthaud, Blue Systems (June 30, 2021)
+- [Jean Kao](https://github.com/jean-populus), Populus (June 30, 2021)
+- Harris Lummis, Automotus (June 30, 2021)
+- [Marie Maxham](https://github.com/karcass), E&A (Aug 4, 2020)
+- Sanjiv Nanda, SANDAG (Aug 4, 2020)
+- Joseph Yawn, Atlanta Regional Commission (Aug 4, 2020)
 
 # Meeting Notes
 
