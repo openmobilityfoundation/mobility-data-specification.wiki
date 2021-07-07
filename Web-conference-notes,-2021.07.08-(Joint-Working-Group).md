@@ -23,7 +23,7 @@ x Attendees
 
 **Main Topics**
 
-1. [Policy Program Requirements Part 2](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - work session
+1. [Policy Program Requirements API Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - work session continued
    - Work on getting Requirements over the finish line and resolving open issues.
    - Will involve doing pull requests edits and resolving comments during the meeting.
 
