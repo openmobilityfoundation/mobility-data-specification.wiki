@@ -28,6 +28,7 @@ x Attendees
    - Review most recent changes based on feedback in last meeting
       - Specify parts of any API, not just MDS. Eg, GBFS
       - General structure change to define 'Programs' and agency is running
+      - Use of vehicle types for now per Program, but would switch to modes when those are created and included.
 
 **WGSC Meeting Organizers**
 
