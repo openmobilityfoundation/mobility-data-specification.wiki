@@ -40,6 +40,39 @@ x Attendees
 
 ## Minutes
 
+- Introductions from new steering committee members
+- Michael Schnuerle reviewing updates to <https://github.com/openmobilityfoundation/mobility-data-specification/pull/646>
+  - Added concept of agency "programs" that can have different policies
+    and metadata
+  - Within each program agencies can specify required specs and required
+    endpoints and data within those specs
+  - What are the implications of allowing agencies to make some "optional"
+    fields from MDS required within their programs? How onerous will
+    that be for operators? Need input from operators.
+  - Do we need a notation for specifying required fields, e.g. the name
+    of a potentially nested field within an endpoint. The suggestion of
+    dot-separated field names seems reasonable.
+  - What does it mean to have agency hosted APIs listed as a required
+    API within a requirement program? Maybe a separate section for those?
+    `available_endpoints`?
+    - Available agency endpoints initially informational, but we have the
+      option to specify required usage in the future.
+  - `policy_website_url` and `policy_document_url` have name collisions
+    with the MDS Policy concept, suggestion to rename them to
+    `program_website_url` and `program_document_url`.
+  - Specifying the ID of an MDS policy within a program has some downsides,
+    mainly because policies are immutable and updating a policy would create
+    a new ID and the Requirements file would need to be updated... Do we
+    want the Requirements endpoint to be that malleable/is that a big
+    headache for agencies? Proposal to remove the `policy_id` field from
+    programs and letting policy discovery happen in some other, unspecified
+    way.
+  - Is providing an unrequested optional field within an API response
+    out of spec? Questions around expectations related to fields that
+    are marked optional in MDS and who decides whether to include them.
+  - How to specify fields that _shouldn't_ be included in API responses?
+    `disallowed_fields`?
+
 **Action Items**
 - TBD
 
