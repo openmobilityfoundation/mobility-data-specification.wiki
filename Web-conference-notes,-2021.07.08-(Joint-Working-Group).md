@@ -25,11 +25,13 @@ x Attendees
 
 1. [Policy Program Requirements API Updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - work session continued
    - Work on getting Requirements over the finish line and resolving open issues.
-   - Will involve doing pull requests edits and resolving comments during the meeting.
+   - Review most recent changes based on feedback in last meeting
+      - Specify parts of any API, not just MDS. Eg, GBFS
+      - General structure change to define 'Programs' and agency is running
 
 **WGSC Meeting Organizers**
 
-- Host: Michael Schnuerle
+- Host: Steve Brining
 - Facilitator: Angela Giacchetti
 - Outreach: Michael Schnuerle
 - Note taker: 
