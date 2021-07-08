@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: We are now collecting attendees upon entry into the Zoom meeting. A count will be posted after the meeting.
 
-x Attendees
+18 Attendees
 
 ## **Agenda**
 
@@ -36,7 +36,7 @@ x Attendees
 - Host: Steve Brining
 - Facilitator: Angela Giacchetti
 - Outreach: Michael Schnuerle
-- Note taker: 
+- Note taker: Matt Davis
 
 ## Minutes
 
@@ -49,17 +49,23 @@ x Attendees
   - What are the implications of allowing agencies to make some "optional"
     fields from MDS required within their programs? How onerous will
     that be for operators? Need input from operators.
+    - TO DO: tag operators and ask for feedback on issue [608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
   - Do we need a notation for specifying required fields, e.g. the name
     of a potentially nested field within an endpoint. The suggestion of
     dot-separated field names seems reasonable.
+    - DONE: Added dot notation to PR 
+  - "version" for file version of requirement file is confusing
+    - DONE: renamed to 'file_version' in PR
   - What does it mean to have agency hosted APIs listed as a required
     API within a requirement program? Maybe a separate section for those?
     `available_endpoints`?
     - Available agency endpoints initially informational, but we have the
       option to specify required usage in the future.
+    - DONE: added available_endpoints and related terms to PR
   - `policy_website_url` and `policy_document_url` have name collisions
     with the MDS Policy concept, suggestion to rename them to
     `program_website_url` and `program_document_url`.
+    - DONE: updated in PR
   - Specifying the ID of an MDS policy within a program has some downsides,
     mainly because policies are immutable and updating a policy would create
     a new ID and the Requirements file would need to be updated... Do we
@@ -67,15 +73,19 @@ x Attendees
     headache for agencies? Proposal to remove the `policy_id` field from
     programs and letting policy discovery happen in some other, unspecified
     way.
+    - Note that sometimes policy is used to mean program in MDS, and it's a weird thing at times
+    - DONE: removed from PR
   - Is providing an unrequested optional field within an API response
     out of spec? Questions around expectations related to fields that
     are marked optional in MDS and who decides whether to include them.
-  - How to specify fields that _shouldn't_ be included in API responses?
+    - TO DO: need discussion about this on issue [608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
+    - How to specify fields that _shouldn't_ be included in API responses?
     `disallowed_fields`?
 
 **Action Items**
-- TBD
 
+- Provider feedback on optional fields
+- Discussion about making required fields disallowed
 
 **New Attendees**
 
