@@ -33,7 +33,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. A coun
 - Host: Marie Maxham
 - Facilitator: Angela Giacchetti
 - Outreach: ...
-- Note taker: ...
+- Note taker: Steve Brining
 
 ## Minutes
 
