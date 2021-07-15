@@ -70,6 +70,7 @@ MM > Reviewing the 6 tickets that JK suggested, linked in agenda
     -	WH: Wouldn’t cities want to be in the position of evaluating a metric that affects compliance or fees?
     -	FR: +1 for the ratio, in the case of fleet size, that could vary over time, otherwise it requires to re-adapt/change all related policies with a new count
     -	JFH: Can we compose Metrics inside of Policy, and if not, how do we refer to, or recycle the Metrics definitions? Should metrics be separated from the Metrics API?
+        - Note: Metrics discussion: https://github.com/openmobilityfoundation/mobility-data-specification/discussions/659 
         -	We should take advantage of Policy being immutable, so related calculations could be immutable.
     -	JJ: As an operator, would like if the OMF, show recommendations or how they can use their own? They have a hard time, since even their own utilization calculation is complicated. Maybe for consistency across cities that cities can adopt if they chose to.
         -	BH: +1 from Lime, and maybe more parameters so cities have more flexibility on metrics.
