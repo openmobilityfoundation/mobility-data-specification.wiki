@@ -25,6 +25,8 @@ X Attendees
 
 1. [Policy API updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/646) - review ideas, pull requests, and new examples to address requests to update or clarify the Policy API.
     - 6 example additions can be found [here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus)
+    - [Presentation deck here](https://docs.google.com/presentation/d/1Y-u6fPpYnWvdZix-Hzh5CIBoukI7MiueP-ZhBCKxXEQ/edit?usp=sharing)
+
 
 **WGSC Meeting Organizers**
 
