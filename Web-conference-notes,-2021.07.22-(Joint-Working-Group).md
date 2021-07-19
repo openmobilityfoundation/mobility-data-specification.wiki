@@ -27,10 +27,12 @@ X Attendees
    - The WGSC reviewed the MDS 1.2 release feature ideas at their [Consensus Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints), and used our [rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) for evaluation - Michael and WGSC
    - [Release feature discussion outcomes](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Consensus) and next steps - Michael and WGSC
 
+See our previous [Midway Checkpoint meeting notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.04.15-(Joint-Working-Group)) for details, links, and outcomes from that meeting.
+
 **WGSC Meeting Organizers**
 
 - Host: Michael Schnuerle
-- Facilitator: Steve Brining
+- Facilitator: ...
 - Outreach: ...
 - Note taker: ...
 
