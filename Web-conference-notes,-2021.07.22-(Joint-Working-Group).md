@@ -23,7 +23,7 @@ X Attendees
 
 **Main Topics**
 
-1. 1.2.0 Release Review
+- 1.2.0 Release Review
    - The WGSC reviewed the MDS 1.2 release feature ideas at their [Consensus Checkpoint](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints), and used our [rubric](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Feature-Evaluation) for evaluation - Michael and WGSC
    - [Release feature discussion outcomes](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0-Checkpoint-Consensus) and next steps - Michael and WGSC
 
