@@ -1,8 +1,8 @@
 ### Web Conference, 2021.07.22
 
-**Joint Working Group** - **City Services**
+**Joint Working Group** 
 
-* Every other week call at 9am PT / 12pm ET / 6pm CET
+* Every week call at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
 
