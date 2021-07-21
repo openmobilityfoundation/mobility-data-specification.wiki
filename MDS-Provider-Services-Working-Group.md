@@ -16,16 +16,16 @@
 
 # Steering Committee
 
-| Name | Organization | Role | Elected Date |
-|---|---|---|---|
-| Steve Brining | Blue Systems | Chair | Aug 4, 2020 |
-| [Matt Davis](https://github.com/jiffyclub) | Populus | Member | June 29, 2021 |
-| Alex Demisch | San Francisco MTA | Member | Aug 4, 2020 |
-| Ben Handzo | Bird | Member | June 29, 2021 |
-| Jonathan Internicola | NYC TLC | Member | Aug 4, 2020 |
-| Josh Johnson | SPIN | Member | Aug 4, 2020 |
-| Sharada Strasmore | Washington, DC, DDOT | Member | Aug 4, 2020 |
-| [Kegan Maher](https://github.com/thekaveman) | At Large | Maintainer | Aug 4, 2020 |
+| Name | Organization | Sector | Role | Elected Date |
+|---|---|---|---|---|
+| Steve Brining | Blue Systems | Private | **Chair** | Aug 4, 2020 |
+| [Matt Davis](https://github.com/jiffyclub) | Populus | Private | Member | June 29, 2021 |
+| Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 4, 2020 |
+| Ben Handzo | Bird | Private | Member | June 29, 2021 |
+| Jonathan Internicola | NYC TLC | _Public_ | Member | Aug 4, 2020 |
+| Josh Johnson | SPIN | Private | Member | Aug 4, 2020 |
+| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 4, 2020 |
+| [Kegan Maher](https://github.com/thekaveman) | At Large | At Large | Maintainer | Aug 4, 2020 |
 
 # Meeting Notes
 
