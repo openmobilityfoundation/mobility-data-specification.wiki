@@ -33,12 +33,19 @@ See our previous [Midway Checkpoint meeting notes](https://github.com/openmobili
 
 - Host: Michael Schnuerle
 - Facilitator: ...
-- Outreach: ...
-- Note taker: ...
+- Outreach: Michael Schnuerle
+- Note taker: Michael Schnuerle
 
 ## Minutes
 
-...
+Background
+- Thanks to 14 Steering Committee members (across 2 WGs) who did the work to evaluate these features, including the 5 new members just elected.
+- We are putting a vote before the OMF Board on Aug 11 to merge the 2 WGs into a new single MDS WG.
+- Review of checkpoints per release, and rubric
+- Showcase of all features planned to be included before the review
+
+Policy Requirments
+-
 
 **Action Items**
 
@@ -46,5 +53,5 @@ TBD
 
 **New Attendees**
 
-N/A
+None
 
