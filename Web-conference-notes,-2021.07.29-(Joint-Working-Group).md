@@ -1,6 +1,6 @@
-### Web Conference, 2021.07.29
+### Web Conference
 
-**Joint Working Group** 
+**Joint MDS Working Group** 
 
 * Every week call at 9am PT / 12pm ET / 6pm CET
 
@@ -15,31 +15,38 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 ## **Attendees**
 
-_Note_: We are now collecting attendees upon entry into the Zoom meeting. A count will be posted after the meeting.
+_Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-c Attendees
+X Attendees
 
 ## **Agenda**
 
 **Main Topics**
 
-- 1.2.0 Release Review
+- Policy Requirements - PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/issues/646), Issue #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608)
+   - Note updates from [last meeting](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-876751687)
+   - Is all of Requirements a breaking change as is written?
+      - Yes since if agencies can now require specific optional fields, providers may not have support for these fields in previous 1.0 or 1.1 MDS versions
+      - Can mitigate by clarifying that while in beta, required things are just requested for now, but will be required in the next major release. 
+   - Discuss the concept of 'disallowing' specified endpoints and required fields
+      - Does this place a burden on providers to implement by removing fields that have always been required?
  
-
 **WGSC Meeting Organizers**
 
-- Host: Michael Schnuerle
-- Facilitator: ...
-- Outreach: ...
+- Host: Steve Brining
+- Facilitator: Michael Schnuerle
+- Outreach: Michael Schnuerle
 - Note taker: ...
 
 ## Minutes
 
+- ...
 
 **Action Items**
 
+- ...
 
 **New Attendees**
 
-None
+...
 
