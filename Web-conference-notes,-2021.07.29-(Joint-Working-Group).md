@@ -32,6 +32,7 @@ X Attendees
       - What are the benefits and real-world use cases of this for agencies?
       - What are the repercussions of this if implemented?
       - Does this place a burden on providers to implement by removing fields that have always been required?
+      -[Example for discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-889167578)
  
 **WGSC Meeting Organizers**
 
