@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+19 Attendees
 
 ## **Agenda**
 
@@ -32,7 +32,7 @@ X Attendees
       - What are the benefits and real-world use cases of this for agencies?
       - What are the repercussions of this if implemented?
       - Does this place a burden on providers to implement by removing fields that have always been required?
-      -[Example for discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-889167578)
+      - [Example for discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608#issuecomment-889167578)
  
 **WGSC Meeting Organizers**
 
