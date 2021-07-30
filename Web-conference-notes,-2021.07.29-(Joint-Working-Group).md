@@ -79,8 +79,8 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Discuss the concept of 'disallowing' specified endpoints and required fields**
 
-	- differences in endpoints vs fields in that endpoints are binary - either provided/requested or not (eg, MDS as a kit-of-parts), while fields can be optional
-  - fields can be required or disallowed, but if not specified in either they would be in a third state: required, disallowed, and up to provider
+- differences in endpoints vs fields in that endpoints are binary - either provided/requested or not (eg, MDS as a kit-of-parts), while fields can be optional
+- fields can be required or disallowed, but if not specified in either they would be in a third state: required, disallowed, and up to provider
 	- for endpoints instead of disallowing could flip this around to say only need to provide what’s requested, anything not requested is implicitly not to be provided nor to be given access to
 	- some endpoints have more privacy issues so cities may want to be explicit in disallowing to avoid exposure
 	- however, in MDS endpoints aren’t “required” what does it mean for a city to “disallow” an endpoint that isn’t really required in the first place?
