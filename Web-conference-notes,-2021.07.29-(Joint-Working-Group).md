@@ -45,7 +45,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Action Items**
 
-1. MS to clarify by renaming "Agency Requirements" to “Agency Program Requirements” (DONE)
+1. MS to clarify by renaming "Agency Requirements" to “Agency Program Requirements” ([DONE](https://github.com/openmobilityfoundation/agency-program-requirements))
 1. each beta feature should get its own Issue for discussion, like Vehicles and Stops have ([DONE](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3Abeta) - see new Issues and beta Label)
 1. create wording around how cities can use Requirements endpoint to require data from providers
 1. legal/audit conversation around disallowing endpoints
