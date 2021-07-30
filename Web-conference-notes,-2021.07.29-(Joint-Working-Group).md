@@ -47,9 +47,9 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 1. MS to clarify by renaming "Agency Requirements" to “Agency Program Requirements” ([DONE](https://github.com/openmobilityfoundation/agency-program-requirements))
 1. each beta feature should get its own Issue for discussion, like Vehicles and Stops have ([DONE](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3Abeta) - see new Issues and beta Label)
-1. create wording around how cities can use Requirements endpoint to require data from providers
-1. legal/audit conversation around disallowing endpoints
-1. get feedback from providers about "disallowed" concept since this is harder for them than other things, and on required fields/endpoints too, since there were no representatives on the call
+1. create wording around how cities can use Requirements endpoints to require data from providers - [see discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/675)
+1. legal/audit conversation around disallowing endpoints - [see discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/675)
+1. get feedback from providers about "disallowed" concept since this is harder for them than other things, and on required fields/endpoints too, since there were no representatives on the call - [see discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/675)
 1. William H to start a discussion in the repo about getting trip start/end point data
 1. Neil G to make an issue about SLAs in Reqs
 
