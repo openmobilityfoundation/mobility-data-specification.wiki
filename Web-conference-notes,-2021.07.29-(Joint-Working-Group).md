@@ -43,25 +43,44 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 ## Minutes
 
-**Note on updates from late meeting**
+**Action Items**
+
+- MS to clarify by renaming "Agency Requirements" to “Agency Program Requirements” or something similar (DONE)
+- each beta feature should get its own Issue for discussion, like Vehicles and Stops have (MS)
+- create wording around how cities can use Requirements endpoint to require data from providers
+- legal/audit conversation around disallowing endpoints
+- get feedback from providers about "disallowed" concept since this is harder for them than other things, and on required fields/endpoints too, since there were no representatives on the call
+- William H to start a discussion in the repo about getting trip start/end point data
+- Neil G to make an issue about SLAs in Reqs
+
+**Note on updates from last meeting**
+
+- See link above in agenda for list of updates
+
+**Agency Requirements Repo***
+
 - OMF hosted optional area for Agency Requirements
-	- discussion: the term “agency” could be confusing because it can mean different things in different contexts
-	- action item: MS to clarify by renaming to “agency program requirements” or something similar (DONE)
+  - discussion: the term “agency” could be confusing as is because it can mean different things in different MDS contexts
+  - action item: MS to clarify by renaming to “agency program requirements” or something similar (DONE)
 
 **Is all of Requirements a breaking change as-is written?**
-- background: a new endpoint Requirements under the Policy API that allows agencies to digitally express only the data they need for their jurisdiction and operating permit.
+
+- background: a new Requirements endpoint under the Policy API that allows agencies to digitally express only the data they need for their jurisdiction and operating permit.
 - discussion:
-	- want to be careful about what’s considered a breaking vs nonbreaking change
-	- nonbreaking changes are not just about code but also about downstream impacts
-	-  what does it mean for providers to be “MDS compliant”
-	- “MDS compliant” should only apply to non-beta endpoints
-	- so how do beta endpoints required by cities fit into this
-	- we need to find a way to support city needs, which sometimes include MDS beta endpoints
-- action item: create wording around how cities can use Requirements endpoint to require data from providers
+  - want to be careful about what’s considered a breaking vs nonbreaking change
+  - nonbreaking changes are not just about code but also about downstream impacts
+  - what does it mean for providers to be “MDS compliant” in regards to optional fields (is it optional for providers, or optional for agencies to require)?
+  - Should “MDS compliant” only apply to non-beta endpoints?
+  - so how do beta endpoints required by cities fit into this
+  - we need to find a way to support city needs, which sometimes include MDS beta endpoints
+  - We want to encourage beta usage as written, but cities could chose to implement it differently and bring that feedback to the WG
+- action item: general to MDS, each beta feature should get its own Issue for discussion, like Vehicles and Stops have.
+- action item: add wording around how cities can use Requirements endpoint to require data from providers
 
 **Discuss the concept of 'disallowing' specified endpoints and required fields**
-- discussion:
-	- differences in endpoints vs fields in that endpoints are binary - either provided or not - but fields have a third state - yes, no, and optional
+
+	- differences in endpoints vs fields in that endpoints are binary - either provided/requested or not (eg, MDS as a kit-of-parts), while fields can be optional
+  - fields can be required or disallowed, but if not specified in either they would be in a third state: required, disallowed, and up to provider
 	- for endpoints instead of disallowing could flip this around to say only need to provide what’s requested, anything not requested is implicitly not to be provided nor to be given access to
 	- some endpoints have more privacy issues so cities may want to be explicit in disallowing to avoid exposure
 	- however, in MDS endpoints aren’t “required” what does it mean for a city to “disallow” an endpoint that isn’t really required in the first place?
@@ -69,43 +88,39 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 	- “disallowing” fields makes more sense since fields are explicitly required or optional, and cities may want to “disallow” a required field
 	- real world example: using Trips Endpoint just require O/D but not route geometry (see below)
 - action items: 
-	- would need to have a legal/audit conversation around disallowing endpoints
+	- need to have a legal/audit conversation around disallowing endpoints
 	- need to get feedback from providers since this is harder for them than other things and there are no representatives on the call
 
 **Trips endpoint “hack” wrt "disallowed" fields**
-- discussion:
+- use cases:
 	- SFMTA using MDS for scooters, bike, moped data but they have different permit authorities and the city is interested in different data for them
 		- scooters and bikes have similar permits as they use the same city infrastructure
 		- mopeds operate under a parking permit because they more like automobiles and so the city isn’t interested in route information since it’s just a small percentage of street usage (and they don’t use bike infrastructure) but the city does want start/end point data because of parking
 		- SFMTA using Trips endpoint to request start/end point data from moped providers because they already have a data pipeline to analyze O/D data but have “disallowed” the rest of the route geometry
-	- DDOT’s moped program is still in pilot so haven’t yet required data but see SFMTA’s point
+		- DDOT’s moped program is still in pilot so haven’t yet required data but see SFMTA’s point
 		- moped permit is cross between bike permit and car sharing permit so parking is an issue
 		- tried tracking parking usage with their car share program but it was too complicated so don’t see trying again with mopeds
 	- is this a common use case? 
 	- if so should discuss a way to better support cities in getting trip start/end points by adding fields instead of excluding them, ideas include:
 		- cities can use trip_ID in status changes to get this data without “disallowing” fields but then cities would need to set up a new O/D data process
-		- add start/end points explicitly in trips
-		- drop routes
-		- different forms of geospatial data
-		- change accuracy
-- action item: WH to start a discussion in the repo
+		- Could add properties to the route GeoJSON that describe a point (start, on trip, end) so start and end could only be returned and specified via Req endpoint - might be a breaking change
+		- different forms of geospatial data could be returned (polygons, GDEs)
+		- change accuracy (maybe a way to specify this in Req per endpoint/field/globally)
+- action item: William H to start a Discussion in the repo
 
 **Requirements endpoint and SLAs**
 - discussion:
-	- how could Requirements support route geometry to get accurate data?	- SLAs could be a compelling use case for the Requirements endpoint
-- action item: NG to make an issue on SLAs
+  - how could Requirements support route geometry to get accurate data?	
+  - SLAs could be a compelling use case for the Requirements endpoint
+  - SLAs should be added in next release as it's a good idea but not time for this release
+  - Could include other info like GPS accuracy of some/all points required by agency
+  - Could include number of telemetry points per minute in a route 
+    - Vianova: some providers provide less than 6/m and don't follow rules in spec 
+    - but since it's already specified in spec to return all known points, city should talk to provider to be in compliance with MDS
+- action item: Neil G to make an issue on SLAs in Reqs
 
-
-**Action Items**
-
-- MS to clarify by renaming "Agency Requirements" to “Agency Program Requirements” or something similar (DONE)
-- create wording around how cities can use Requirements endpoint to require data from providers
-- legal/audit conversation around disallowing endpoints
-- get feedback from providers about "disallowed" concept since this is harder for them than other things and there are no representatives on the call
-- WH to start a discussion in the repo about getting trip start/end point data
-- NG to make an issue about SLAs
 
 **New Attendees**
 
-...
+N/A
 
