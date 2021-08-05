@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+15 Attendees
 
 ## **Agenda**
 
