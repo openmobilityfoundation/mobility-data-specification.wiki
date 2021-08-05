@@ -42,7 +42,7 @@ X Attendees
 
 1. ...
 
-** Notes **
+**Notes**
 
 - ...
 
