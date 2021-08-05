@@ -46,8 +46,8 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
    - Agencies need to make sure to filter out states that are not in the PROW if they are doing vehicle counts
    - Use status_changes for historic data and as the ultimate source of truth vs /vehicles
 1. New issue: Should /events be removed since /status_changes and /vehicles now cover the same data ranges? Who is using /events now?
-  - Bird is sending it, Vianova/Populus are consuming it
-  - Related: does adding a vehicle filter back into /events help make it more useful?
+   - Bird is sending it, Vianova/Populus are consuming it
+   - Related: does adding a vehicle filter back into /events help make it more useful?
 
 **Notes**
 
