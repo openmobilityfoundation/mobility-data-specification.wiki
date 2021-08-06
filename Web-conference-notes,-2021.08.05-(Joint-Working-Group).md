@@ -47,7 +47,7 @@ Vehicle updates ([DONE](https://github.com/openmobilityfoundation/mobility-data-
    - Agencies need to make sure to filter out states that are not in the PROW if they are doing vehicle counts
    - Use status_changes for historic data and as the ultimate source of truth vs /vehicles
 
-Events Usage (TBD)
+Events Usage ([DONE](https://github.com/openmobilityfoundation/mobility-data-specification/issues/679))
 1. New issue: Should /events be removed since /status_changes and /vehicles now cover the same data ranges? Who is using /events now?
    - Bird is sending it, Vianova/Populus are consuming it
    - Related: does adding a vehicle filter back into /events help make it more useful?
