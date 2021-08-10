@@ -25,7 +25,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 - Discussion on Board vote on merger of MDS WGs
 - Tiered dwell time rates - #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
-  - Created by Neil under the guidance of Marie.
+  - Created by Neil under the guidance of Marie related to support of duration-based fees in MDS Policy
   - This might solve #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) and #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) for 1.2.0 which Populus created for Policy improvements
 
 
