@@ -24,11 +24,10 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 **Main Topics**
 
 - Discussion on Board vote on merger of MDS WGs
-- Provider Vehicles - Beta 0.4.1 - Feedback #[637](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637)
-  - Final review to move Provider /vehicles out of beta for MDS 1.2.0 release
-  - See PR #[665](https://github.com/openmobilityfoundation/mobility-data-specification/pull/665)
-  - Decide which `states` should be applicable - [see comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637#issuecomment-885884392)
-  - Decide on duration that vehicles should stay in feed - [see comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/637#issuecomment-885884392)
+- Tiered dwell time rates - #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
+  - Created by Neil under the guidance of Marie.
+  - This might solve #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) and #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) for 1.2.0 which Populus created for Policy improvements
+
 
 **WGSC Meeting Organizers**
 
