@@ -31,10 +31,10 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **WGSC Meeting Organizers**
 
-- Host: Michael Schnuerle
-- Facilitator: Steve Brining
+- Host: Steve Brining
+- Facilitator: Michael Schnuerle
 - Outreach: Michael Schnuerle
-- Note taker: 
+- Note taker: ...
 
 ## Minutes
 
