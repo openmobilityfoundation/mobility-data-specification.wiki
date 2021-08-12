@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-15 Attendees
+18 Attendees
 
 ## **Agenda**
 
@@ -27,7 +27,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 - Tiered dwell time rates - #[658](https://github.com/openmobilityfoundation/mobility-data-specification/pull/658)
   - Created by Neil under the guidance of Marie related to support of duration-based fees in MDS Policy
   - This might solve #[631](https://github.com/openmobilityfoundation/mobility-data-specification/issues/631) and #[633](https://github.com/openmobilityfoundation/mobility-data-specification/issues/633) for 1.2.0 which Populus created for Policy improvements
-
+- Modes in MDS scheduled for [Aug 19](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.08.19-(Joint-Working-Group))
 
 **WGSC Meeting Organizers**
 
@@ -40,6 +40,9 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Action Items**
 
+  - Neil to refine #658 with necessary clarifications based on notes and feedback
+  - Community to review "mode" discussion in #652
+  - OMF to broadcast working group merger
 
 **Notes**
 
@@ -47,8 +50,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
   a single MDS Working Group.
   - Consolidating mailing lists, wiki pages
   - Making a new charter
-- Angela noted this new OMF blog post on MDS:
-  https://www.openmobilityfoundation.org/whats-next-for-mds-previewing-upcoming-versions/
+
 - Neil presenting about "Tiered Dwell Time with Rates" pull request
   adding policy examples of parking fees that vary over the duration of
   the parking event
@@ -78,17 +80,17 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
   - Regarding whether rule `minimum` and `maximum` are inclusive (#677),
     Neil suggests that that may need to be configurable to support all rule
     types
+
+
+**OMF Announcements**
+
+- Angela noted this new OMF blog post on MDS:
+  https://www.openmobilityfoundation.org/whats-next-for-mds-previewing-upcoming-versions/
+
 - Michael Schnuerle announces that in the next meeting (2021-08-19) the
   group will be discussing adding "mode" concepts to MDS
   - Attendees to review and discuss on
     https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652
-- Action items:
-  - Neil to refine #658 with necessary clarifications
-  - Community to review "mode" discussion in #652
-  - OMF to broadcast working group merger
-
-**OMF Announcements**
-
 
 **New Attendees**
 
