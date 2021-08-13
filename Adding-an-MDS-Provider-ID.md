@@ -4,7 +4,7 @@ MDS uses Provider IDs through the spec to designate specific providers in a uniq
 
 If you are a new mobility service provider and need an MDS ID you must add a unique `provider_id` to our [providers.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/providers.csv) file.
 
-You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue] here on GitHub.
+You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub.
 
 ## Pull Request
 
