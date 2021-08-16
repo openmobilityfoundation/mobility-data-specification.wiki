@@ -25,13 +25,14 @@ Get the latest OMF event information by using the OMF public calendar.
 
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
 
-* [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
-* [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
-* [Curb](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-info) Working Group
+* [MDS Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group)
+* [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-info)
 * [OMF Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
 ### Retired or On Hold
 
+* [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) Working Group
+* [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) Working Group
 * [OMF Working Group Operations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops)) (wg-ops)
 * [MDS API reconciliation](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation) (work complete)
 
