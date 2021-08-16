@@ -9,8 +9,7 @@
 * [Policy Language Guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-MDS-Policy-Language-Guidance.md)
 
 **Working Groups**
-* [Provider Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group)
-* [City Services WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group)
+* [MDS WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group)
 * [Curb WG](https://github.com/openmobilityfoundation/curb-data-specification/wiki)
 * [Technical & Meeting Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
