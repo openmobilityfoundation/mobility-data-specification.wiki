@@ -1,4 +1,4 @@
-# MDS WG
+# MDS Working Group
 <img src="https://i.imgur.com/SXlzcuU.png" width="220" align="right" alt="MDS Logo - Mobility Data Specification">
 
 * Responsible for the all MDS APIs
