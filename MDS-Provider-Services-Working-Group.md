@@ -1,3 +1,17 @@
+# Closed
+
+**This working group is no longer active and has been merged into the general [MDS Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group) as of August 11, 2021.**
+
+- [MDS Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group)
+
+Please visit the new [MDS WG](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group) page for details and to participate.
+
+***
+
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) Closed: _Information provided below for archival purposes only._ ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
+
+***
+
 # Provider Services WG
 <img src="https://i.imgur.com/Ebm3XzW.png" width="100" align="right" alt="MDS Provider Icon">
 
