@@ -19,17 +19,17 @@
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| Andrea Arjona | City of San Jose | _Public_ | Member | Aug 4, 2020 |
-| [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | Member | June 29, 2021 |
-| Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 4, 2020 |
-| Ben Handzo | Bird | Private | Member | June 29, 2021 |
-| Josh Johnson | SPIN | Private | Member | Aug 4, 2020 |
-| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | June 29, 2021 |
-| Harris Lummis | Automotus | Private | Member | June 29, 2021 |
-| [Marie Maxham](https://github.com/karcass) | E&A | Private | Member | Aug 4, 2020 |
-| Sanjiv Nanda | SANDAG | _Public_ | Member | Aug 4, 2020 |
-| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 4, 2020 |
-| Joseph Yawn | Atlanta Regional Commission | _Public_ | Member | Aug 4, 2020 |
+| Andrea Arjona | City of San Jose | _Public_ | Member | Aug 11, 2021 |
+| [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | Member | Aug 11, 2021 |
+| Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 11, 2021 |
+| Ben Handzo | Bird | Private | Member | Aug 11, 2021 |
+| Josh Johnson | SPIN | Private | Member | Aug 11, 2021 |
+| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Aug 11, 2021 |
+| Harris Lummis | Automotus | Private | Member | Aug 11, 2021 |
+| [Marie Maxham](https://github.com/karcass) | E&A | Private | Member | Aug 11, 2021 |
+| Sanjiv Nanda | SANDAG | _Public_ | Member | Aug 11, 2021 |
+| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 11, 2021 |
+| Joseph Yawn | Atlanta Regional Commission | _Public_ | Member | Aug 11, 2021 |
 
 Maintainers: 
 - [Kegan Maher](https://github.com/thekaveman) 
