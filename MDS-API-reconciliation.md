@@ -1,6 +1,6 @@
 # Complete
 
-This Working Group is now complete now that MDS 1.0.0 is released.  
+![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red) This Working Group is now complete now that MDS 1.0.0 is released.  ![#red](https://placeholder.pics/svg/15x15/651010-651010/bb2222/red)
 
 # MDS API reconciliation is ...
 * This temporary working group is working out the inconsistencies between the Agency and Provider APIs. The proposed changes to be significant and will likely impact all users of MDS APIs. 
