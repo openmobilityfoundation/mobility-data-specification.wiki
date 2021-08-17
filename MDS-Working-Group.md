@@ -1,7 +1,7 @@
 # MDS Working Group
 <img src="https://i.imgur.com/SXlzcuU.png" width="220" align="right" alt="MDS Logo - Mobility Data Specification">
 
-* Responsible for the all MDS APIs
+* Responsible for the all Mobility Data Specification (MDS) APIs
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-MDS.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-MDS.pdf))
 * Join the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/g/wg-mds) for updates.
 * Combined from [City](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) and [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) WGs as of Aug 11 2021.
@@ -11,7 +11,7 @@
 * [Zoom Meeting Link](https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09)
   * Meeting ID: 841 7098 9462 - Passcode: 612987 
   * Dial-in +19294362866,,84170989462#,,,,*612987# US (New York)
-* Meetings every two weeks on Thursday at 9am PT / 12pm ET / 6pm CET
+* Meetings every week on Thursday at 9am PT / 12pm ET / 6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/wg-mds) and here.
 * Events are on the [OMF Public Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). Subscribe to the calendar for the latest updates.
 
