@@ -1,5 +1,5 @@
 # MDS Working Group
-<img src="https://i.imgur.com/SXlzcuU.png" width="220" align="right" alt="MDS Logo - Mobility Data Specification">
+<a href="https://github.com/openmobilityfoundation/mobility-data-specification"><img src="https://i.imgur.com/SXlzcuU.png" width="220" align="right" alt="MDS Logo - Mobility Data Specification" border="0"></a>
 
 * Responsible for the all Mobility Data Specification (MDS) APIs
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-MDS.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-MDS.pdf))
