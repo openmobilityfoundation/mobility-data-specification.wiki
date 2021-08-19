@@ -24,14 +24,14 @@ X Attendees
 **Main Topics**
 
 - Discussion of new modes in MDS 2.0
-  - Review draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
-  - [Review topics of discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
+  - Review draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document - Jascha Franklin-Hodge
+    - [Previous topics of discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
 
 **WGSC Meeting Organizers**
 
-- Host: ...
-- Facilitator: ...
-- Outreach: ...
+- Host: Michael Schnuerle
+- Facilitator: Jascha Franklin-Hodge
+- Outreach: Michael Schnuerle
 - Note taker: ...
 
 ## Minutes
