@@ -32,7 +32,7 @@ X Attendees
 - Host: Michael Schnuerle
 - Facilitator: Jascha Franklin-Hodge
 - Outreach: Michael Schnuerle
-- Note taker: ...
+- Note taker: Joseph Yawn
 
 ## Minutes
 
