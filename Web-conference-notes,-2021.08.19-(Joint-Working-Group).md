@@ -26,6 +26,9 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 - Discussion of new modes in MDS 2.0
   - Review draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document - Jascha Franklin-Hodge
     - [Previous topics of discussion](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
+- Previous WG discussions about modes
+  - [Web conference, 2021.07.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.07.01-(Joint-Working-Group)) - New Modes Discussion
+  - [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
 
 **WGSC Meeting Organizers**
 
