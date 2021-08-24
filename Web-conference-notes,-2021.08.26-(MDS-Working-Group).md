@@ -25,6 +25,8 @@ X Attendees
 
 - Requirements Preview and deep dive
    - #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608), PR #[646](https://github.com/openmobilityfoundation/mobility-data-specification/issues/646) - New endpoint in Policy for agencies to describe program requirements digitally to allow operators and the public to see what MDS and GBFS versions, APIs, endpoints, and fields are required.
+   - We will give an introductory presentation about this forthcoming feature, and take your questions.
+   - Note this meeting will be recorded and posted for anyone to view later.
 
 **WGSC Meeting Organizers**
 
