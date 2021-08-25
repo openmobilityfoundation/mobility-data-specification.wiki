@@ -8,11 +8,11 @@ The agency can host this as a file on their servers, on a third party server, or
 
 If an agency cannot or does not want to host their own Requirements file, there is an option for city/governmental agencies to freely store and link to their MDS program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/tree/ms-requirements/policy#public-hosting) file, hosted by the OMF on GitHub.
 
-## Adding Your File 
+### Adding Your File 
 
 Additions and updates to files can be made by [opening an issue](https://github.com/openmobilityfoundation/agency-program-requirements/issues), [creating a PR](https://github.com/openmobilityfoundation/agency-program-requirements/pulls), or [contacting the OMF](https://www.openmobilityfoundation.org/get-in-touch/). Changes to the file are automatically tracked. OMF Staff is responsible for final approvals and ensures the files are valid.
 
-## Detailed Guidance
+### File Creation
 
-The first step is to create your file per the Requirements spec, in JSON format. You can do this in a text editor, programming application, online, or on GitHub.  We have created some [examples to get you started](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/examples/requirements.md).
+The first step is to create your file per the Requirements spec, in JSON format. You can do this in a text editor, programming application, online, or on GitHub.  We have created some [examples to get you started](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/examples/requirements.md). 
 
