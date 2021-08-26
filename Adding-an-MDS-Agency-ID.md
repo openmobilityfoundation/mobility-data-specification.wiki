@@ -1,6 +1,6 @@
 # How Do I Get an MDS Agency ID?
 
-MDS uses Agency IDs in the Requirements endpoint to reference agencies in a unique, consistent, and comprehensive way.
+MDS uses Agency IDs in the program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/README.md#requirement) endpoint to reference agencies in a unique, consistent, and comprehensive way.
 
 If you are using the Requirements endpoint, agencies must add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/agencies.csv) file.
 
