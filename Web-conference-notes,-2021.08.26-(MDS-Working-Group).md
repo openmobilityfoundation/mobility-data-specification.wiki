@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+26 Attendees
 
 ## **Agenda**
 
@@ -33,14 +33,14 @@ X Attendees
 - Host: Michael Schnuerle
 - Facilitator: Jascha Franklin-Hodge
 - Outreach: Michael Schnuerle
-- Note taker: ...
+- Note taker: Jean Kao
 
 ## Minutes
 
 **Resources**
 
-- Slides
-- Meeting Recording
+- [Slides](https://docs.google.com/presentation/d/1m5A0JmJE7ttxZC1t6NGK1AelenfjAtIGo0a5E3-HbsI/edit?usp=sharing)
+- [Meeting Recording](https://us02web.zoom.us/rec/share/6iX6hycf_pt7OWO0dOIedjHy3gTSJnJSO-D7uBb9byl65_tD9h0lTD6M4QXHtZTc.W0J6mYL-sSAnQ8Ob) - Passcode: wT6G7g^t
 
 **Action Items**
 
@@ -52,9 +52,9 @@ X Attendees
 
 **OMF Announcements**
 
-- TBD
+- Leave your feedback on #608
 
 **New Attendees**
 
-- TBD
+- N/A
 
