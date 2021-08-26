@@ -1,4 +1,4 @@
-# How Do I Get an MDS Agenc ID?
+# How Do I Get an MDS Agency ID?
 
 MDS uses Agency IDs in the Requirements endpoint to reference agencies in a unique, consistent, and comprehensive way.
 
