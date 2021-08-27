@@ -48,7 +48,54 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Notes**
 
-...
+Michael presented overview
+- City Permit Requirements review
+- v1.2.0 new APIs and endpoints
+- Policy Requirements overview
+- Parts of Requirements
+- Examples
+- Reasons to Have Disallowed Items
+- Important Notes
+- Supplemental Support/Additions
+- Future Additions
+- Questions
+
+Discussion
+William Henderson (RideReport): Did we discuss using null instead of dropping values for disallowed fields?
+- creates ambiguity because sometimes fields are null
+- recommends Google style guide
+- could have a special value that’s omitted
+- don’t have great recommendation
+- will leave comment in GitHub
+MS: discussed briefly, open for discussion
+- meant to be nonbreaking release
+- having structure better than removing entirely
+- null on purpose
+- will leave comment in GitHub
+
+Brandon Haydu (Lime): generally excited by this, will be helpful
+- could this be a good place to put in description of count methodology, helpful for providers to have clarity on this
+- lots of cities ask for CSV reports, is there a way to outline those, way for cities to publish what fields they’re requesting outside of MDS
+MS:
+- re: methodology, great idea but maybe future idea
+- recommends using Reports endpoint (https://github.com/openmobilityfoundation/mobility-data-specification/tree/ms-requirements/provider#reports---response), better to enhance this feature than to add reports to Policies API
+
+Sanjiv Nanda (SANDAG): Michael, what is an example of a use case? You mentioned that a use case helps transparency and I wanted to understand that. Thanks.
+MS: see What’s Possible with MDS? (https://www.openmobilityfoundation.org/whats-possible-with-mds/) that contains link to Airtable of use cases
+
+Emmett McKinney (Superpedestrian): reduces uncertainty so useful for them
+
+MS: as a provider is this difficult to support
+EM: difficulty is the same as any proliferation of parallel standards, certainly worth it to support, another difficulty could be version control and completeness - new schema
+
+MS: as initial requestor (https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) what does RideReport think
+WH: all initial use cases are served by these requirements
+- one thing that’s underlying this issue and motivating, re: GDPR the more explicit an agency can be the better to minimize data from a privacy/compliance perspective in the international landscape this is a huge step forward
+- one potential improvement is allowing operators to see ahead of time what’s required allows for efficiencies via precompute vs autogenerating
+
+Alex Demisch (SFMTA): this is helpful, will be more valuable as modes gets built out
+
+JF: Great work Michael!
 
 **OMF Announcements**
 
