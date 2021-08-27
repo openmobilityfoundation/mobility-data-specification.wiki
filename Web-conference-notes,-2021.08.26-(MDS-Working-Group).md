@@ -44,13 +44,15 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Action Items**
 
-- ...  
+- Create new issue about how to add cap counting, other metrics, and how they are calculated in Reqs for a future release. Lime could open this issue, or someone else who has thoughts on this idea.
+- Resolve question about using 'null' for disallowed items. Comment in PR, reference Google example
+- For Reports, look at what other things could be added, per Lime's suggestion.
 
 **Notes**
 
-Michael presented overview
+Michael presented overview of Policy Requirements
 - City Permit Requirements review
-- v1.2.0 new APIs and endpoints
+- v1.2.0 new APIs and endpoints - 1 new one only: requirements
 - Policy Requirements overview
 - Parts of Requirements
 - Examples
@@ -68,25 +70,24 @@ William Henderson (RideReport): Did we discuss using null instead of dropping va
 - don’t have great recommendation
 - will leave comment in GitHub
 MS: discussed briefly, open for discussion
-- meant to be nonbreaking release
+- this feature is meant to be nonbreaking release so we have to be careful
 - having structure better than removing entirely
-- null on purpose
+- null can signify that it's on purpose
 - will leave comment in GitHub
 
 Brandon Haydu (Lime): generally excited by this, will be helpful
 - could this be a good place to put in description of count methodology, helpful for providers to have clarity on this
 - lots of cities ask for CSV reports, is there a way to outline those, way for cities to publish what fields they’re requesting outside of MDS
 MS:
-- re: methodology, great idea but maybe future idea
-- recommends using Reports endpoint (https://github.com/openmobilityfoundation/mobility-data-specification/tree/ms-requirements/provider#reports---response), better to enhance this feature than to add reports to Policies API
+- re: methodology, great idea but maybe future idea - can use Metrics now which has this build in. Not sure how to implement it within Reqs
+- re: other city data - recommends using Reports endpoint (https://github.com/openmobilityfoundation/mobility-data-specification/tree/ms-requirements/provider#reports---response), better to enhance this feature than to add reports to Policies API
 
 Sanjiv Nanda (SANDAG): Michael, what is an example of a use case? You mentioned that a use case helps transparency and I wanted to understand that. Thanks.
-MS: see What’s Possible with MDS? (https://www.openmobilityfoundation.org/whats-possible-with-mds/) that contains link to Airtable of use cases
+MS: see What’s Possible with MDS? (https://www.openmobilityfoundation.org/whats-possible-with-mds/) that contains link to Airtable of use cases. These 50 or so use cases could be added to and given a unique identifier to reference. This is good for GDPR, and any other use case list made by a city, provider, non-profit, data spec, etc.
 
 Emmett McKinney (Superpedestrian): reduces uncertainty so useful for them
-
-MS: as a provider is this difficult to support
-EM: difficulty is the same as any proliferation of parallel standards, certainly worth it to support, another difficulty could be version control and completeness - new schema
+MS: as a provider is this difficult to support?
+EM: difficulty is the same as any proliferation of parallel standards, certainly worth it to support, another difficulty could be version control and completeness - new schema. Still helps to recompute responses, as described in a previous MDS release.
 
 MS: as initial requestor (https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) what does RideReport think
 WH: all initial use cases are served by these requirements
