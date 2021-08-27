@@ -44,6 +44,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 **Action Items**
 
+- Generally positive feedback for this feature! Please leave your positive thoughts (or comments, negative thoughts) on this Issue #[608](https://github.com/openmobilityfoundation/mobility-data-specification/issues/608) so we can catalog and reference them and finish this feature for MDS 1.2.
 - Create new issue about how to add cap counting, other metrics, and how they are calculated in Reqs for a future release. Lime could open this issue, or someone else who has thoughts on this idea.
 - Resolve question about using 'null' for disallowed items. Comment in PR, reference Google example
 - For Reports, look at what other things could be added, per Lime's suggestion.
