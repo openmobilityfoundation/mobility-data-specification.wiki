@@ -24,9 +24,9 @@ X Attendees
 **Main Topics**
 
 - Finish open Policy issues/PRs for 1.2
-   - #[689](https://github.com/openmobilityfoundation/mobility-data-specification/issues/689) or #[677](https://github.com/openmobilityfoundation/mobility-data-specification/issues/677) - Matt Davis - Allow users to specify rule min/max treatment vs Clarify policy rule min and max are inclusive
-   - #[688](https://github.com/openmobilityfoundation/mobility-data-specification/issues/688) - Matt Davis - Add a rate_applies_when field to Policy Rules
-   - #[599](https://github.com/openmobilityfoundation/mobility-data-specification/issues/599) - Marie or Neil - Response when returning a single object is not clear
+   - #[689](https://github.com/openmobilityfoundation/mobility-data-specification/issues/689) or #[677](https://github.com/openmobilityfoundation/mobility-data-specification/issues/677) - Populus: Matt Davis - Allow users to specify rule min/max treatment vs Clarify policy rule min and max are inclusive
+   - #[688](https://github.com/openmobilityfoundation/mobility-data-specification/issues/688) - Populus: Matt Davis - Add a rate_applies_when field to Policy Rules
+   - #[599](https://github.com/openmobilityfoundation/mobility-data-specification/issues/599) - E&A: Marie or Neil - Response when returning a single object is not clear
 
 **WGSC Meeting Organizers**
 
