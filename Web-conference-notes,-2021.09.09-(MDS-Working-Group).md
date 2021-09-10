@@ -37,12 +37,18 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 
 ## Action Items
 
-- Thank Populus and E&A for their contributions
+- Thanks to POPULUS and E&A for their contributions
 - Remove rate as rule type 662 - please review for next release and breaking change
-- Add hierarchy/grouping to policy rules 663
-- Matt Davis create examples for 688 to account for min/max
+  - DONE: Flagged as 2.0
+- Add hierarchy/grouping to policy rules 663 - breaking change for next release
+  - DONE: Flagged as 2.0
+- Matt Davis create examples for 688 to account for min/max 
+  - TODO: Matt Davis
 - Michael send link to template schema for PR
+  - DONE: here is link to [schema template](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/schema/templates/policy/policy.json) location for policy
+  - TODO: Matt Davis incorporate into PR(s) 
 - For 599 Neil could open a new Issue for 2.0 for breaking changes with additional context
+  - TODO: Neil make new Issue for 2.0
 
 ## Minutes
 
