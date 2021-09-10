@@ -68,6 +68,7 @@ _Note_: We are now collecting attendees upon entry into the Zoom meeting. An att
 - Applies_to to see if you match, then check rule_parameters, then check rate. 
 
 **PR 677 vs 689**
+
 Allow users to specify rule min/max treatment vs Clarify policy rule min and max are inclusive
 
 677 - note to always make min or max inclusive
@@ -87,7 +88,9 @@ Zack - example when exclusion applies
 - A count rule with a min and max, then a rate of 50 cents per vehicle, then applies when out of bounds. When in bounds, min of 500 and max of infinity. 
 
 **693 - Align Policy JSON Schema & Examples with spec**
+
 and
+
 **599 - Response when returning a single object is not clear**
 
 - Align examples and schema to use policies not policy
@@ -97,6 +100,7 @@ and
 - Keep open for a week then merge
 
 [654](https://github.com/openmobilityfoundation/mobility-data-specification/issues/654) - New field for counting instead of currency
+
 - Frederick Robinet surfaced this discussion issue
 - Wanted to not have currency be ISO in feed. Change to a string to allow any value or integer.
 - But may be better to add a new field for this.
