@@ -15,7 +15,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 ## **Attendees**
 
-_Note_: We are now collecting attendees upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
+_Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
 x Attendees
 
@@ -23,7 +23,8 @@ x Attendees
 
 **Main Topics**
 
-- ...
+- Review and wrap-up of the MDS 1.2.0 release
+   - The WGSC had their release [Checkpoint #4: Review](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) and are ready to create the release candidate for OMF approval.
 
 **WGSC Meeting Organizers**
 
