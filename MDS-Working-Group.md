@@ -19,7 +19,7 @@
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | Member | Aug 11, 2021 |
+| [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | **Chair** | Aug 11, 2021 |
 | Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 11, 2021 |
 | Ben Handzo | Bird | Private | Member | Aug 11, 2021 |
 | Josh Johnson | SPIN | Private | Member | Aug 11, 2021 |
