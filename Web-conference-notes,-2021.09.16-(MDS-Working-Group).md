@@ -17,7 +17,7 @@ https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-x Attendees
+25 Attendees
 
 ## **Agenda**
 
@@ -34,6 +34,20 @@ x Attendees
 - Outreach: Michael Schnuerle
 - Note taker: Sébastien Berthaud 
 
-## Action Items
+## Discussion points
+- Release process 
+- Release features walk through
+- Release timeline
 
-- ...
+## Action Items
+- Issue 690 Michael to create a PR and to edit the wiki
+- Issue 629 Michael to create a PR and update the wiki 
+- Issue 692 : decision to add `cargo_bicycle` as a type. Michael will open a PR. 
+Remaining suggested changes will be discussed as part of the 2.0 Release.
+- PR 693 Neil to provide more examples before it can be merged.
+
+
+
+
+
+
