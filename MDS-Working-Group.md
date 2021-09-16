@@ -25,7 +25,7 @@
 | Josh Johnson | SPIN | Private | Member | Aug 11, 2021 |
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Aug 11, 2021 |
 | Harris Lummis | Automotus | Private | Member | Aug 11, 2021 |
-| [Marie Maxham](https://github.com/karcass) | E&A | Private | Member | Aug 11, 2021 |
+| [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Aug 11, 2021 |
 | [Sanjiv Nanda](https://github.com/sanjivnanda) | SANDAG | _Public_ | Member | Aug 11, 2021 |
 | Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 11, 2021 |
 | Joseph Yawn | Atlanta Regional Commission | _Public_ | Member | Aug 11, 2021 |
