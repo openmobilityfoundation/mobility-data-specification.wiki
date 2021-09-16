@@ -25,6 +25,7 @@ x Attendees
 
 - Review and wrap-up of the MDS 1.2.0 release
    - The WGSC had their release [Checkpoint #4: Review](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) and the OMF Staff is ready to create the release candidate for OMF Technology Council and Board approval.
+   - Discuss open issues on GitHub
 
 **WGSC Meeting Organizers**
 
