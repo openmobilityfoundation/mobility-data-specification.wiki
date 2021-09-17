@@ -41,10 +41,11 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items
 - Issue 690 Michael to create a PR and to edit the wiki
-- Issue 629 Michael to create a PR and update the wiki 
+- Issue 629 Michael will update the wiki 
 - Issue 692 : decision to add `cargo_bicycle` as a type. Michael will open a PR. 
-Remaining suggested changes will be discussed as part of the 2.0 Release.
-- PR 693 Neil to provide more examples before it can be merged.
+Remaining suggested changes will be discussed as part of the 2.0 Release. See new PR #[698](https://github.com/openmobilityfoundation/mobility-data-specification/pull/698)
+- PR 693 Neil - ready to merge to dev
+- PR 688 - Matt to provide more examples before it can be merged. Done.
 
 
 
