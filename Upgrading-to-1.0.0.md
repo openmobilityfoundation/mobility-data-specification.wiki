@@ -35,7 +35,7 @@ The table shows previous _old_ (0.4.1) `event_type` and `event_type_reason` valu
 | available | maintenance_drop_off | -> | available | **maintenance** |
 | available | user_drop_off | -> | available | **trip_end** |
 | available | agency_drop_off | -> | available | agency_drop_off |
-| removed | service_end | -> | removed | **off_hours** |
+| removed | service_end | -> | **unavailable** | **off_hours** |
 | removed | rebalance_pick_up | -> | removed | rebalance_pick_up |
 | removed | maintenance_pick_up | -> | removed | maintenance_pick_up |
 | removed | agency_pick_up | -> | removed | agency_pick_up |
