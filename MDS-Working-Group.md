@@ -8,9 +8,7 @@
 
 # Meeting Info
 
-* [Zoom Meeting Link](https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09)
-  * Meeting ID: 841 7098 9462 - Passcode: 612987 
-  * Dial-in +19294362866,,84170989462#,,,,*612987# US (New York)
+* [Zoom Registration Link](https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4)
 * Meetings every week on Thursday at 9am PT / 12pm ET / 6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) and here.
 * Events are on the [OMF Public Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). Subscribe to the calendar for the latest updates.
