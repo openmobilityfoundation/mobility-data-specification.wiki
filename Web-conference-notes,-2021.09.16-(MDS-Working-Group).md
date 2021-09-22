@@ -6,8 +6,7 @@
 
 ### Conference Call Info
 
-**Meeting ID:** 841 7098 9462 - Passcode 612987  
-https://us02web.zoom.us/j/84170989462?pwd=WTRlY25wOVhNeS8wQk1iM2QzYkQvUT09
+**Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
 
 **One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York)
 
