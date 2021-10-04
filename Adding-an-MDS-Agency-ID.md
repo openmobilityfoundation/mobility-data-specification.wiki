@@ -4,11 +4,11 @@ MDS uses Agency IDs in the program [Policy Requirements](https://github.com/open
 
 If you are using the Requirements endpoint, agencies must add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/agencies.csv) file, and add a link to their public Requirements URL here as well. See the [Public Hosting section](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/policy/README.md#public-hosting) for more context.
 
-You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below.
+You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below. See our [Contributor Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md) for more details about contributing and having a useful GitHub account profile.
 
 ## Pull Request
 
-If you are comfortable with GitHub, you can [create a pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) to add a new row of information needed for your company, in CSV format:
+If you are comfortable with GitHub, you can create a GitHub [pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) to add a new row of information needed for your company, in CSV format:
 
 `agency_country_iso_code,agency_state,agency_city,agency_name,agency_id,department_url,requirement_url`
 
@@ -38,7 +38,7 @@ Note: If you have more than one URL (eg, for different versions of MDS), you may
 
 ## Issue
 
-Alternatively and possibly easier, you can open an [Issue here](https://github.com/openmobilityfoundation/mobility-data-specification/issues) and describe what you'd like to have added, and then the OMF Staff can create a pull request and update it for you.
+Alternatively and possibly easier, you can open a GitHub [Issue here](https://github.com/openmobilityfoundation/mobility-data-specification/issues) and describe what you'd like to have added, and then the OMF Staff can create a pull request and update it for you.
 
 Once it looks good on your end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
 
