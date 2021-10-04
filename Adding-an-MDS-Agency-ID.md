@@ -4,7 +4,7 @@ MDS uses Agency IDs in the program [Policy Requirements](https://github.com/open
 
 If you are using the Requirements endpoint, agencies must add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/agencies.csv) file, and add a link to their public Requirements URL here as well. See the [Public Hosting section](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/policy/README.md#public-hosting) for more context.
 
-You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below. See our [Contributor Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md) for more details about contributing and having a useful GitHub account profile.
+You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below. See our [Contributor Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md) for more details about contributing and having a useful GitHub community profile.
 
 ## Pull Request
 
