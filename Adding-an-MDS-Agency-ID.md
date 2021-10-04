@@ -2,9 +2,9 @@
 
 MDS uses Agency IDs in the program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/README.md#requirement) endpoint to reference agencies in a unique, consistent, and comprehensive way.
 
-If you are using the Requirements endpoint, agencies must add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/agencies.csv) file.
+If you are using the Requirements endpoint, agencies must add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/agencies.csv) file, and add a link to their public Requirements URL here as well. See the [Public Hosting section](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/policy/README.md#public-hosting) for more context.
 
-You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub.
+You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below.
 
 ## Pull Request
 
@@ -14,7 +14,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 **Example**:
 
-`US,Atlantis,SimCity,Myst Transpo Agency,2411d395-04f2-47c9-ab66-d09e9e3c3251,https://www.simcity.gov/transporation,https://`
+`US,Atlantis,SimCity,Myst Transpo Agency,2411d395-04f2-47c9-ab66-d09e9e3c3251,https://www.simcity.gov/transporation,https://mds.simcity.gov/requirements/1.2.0`
 
 **Fields:**
 
@@ -30,9 +30,11 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 - `department_url` - URL to the home page of your agency's department.
 
-- `requirement_url` - Full https:// URL where your Policy Requirements endpoint is located.
+- `requirement_url` - Full https:// URL where your current Policy Requirements endpoint is located.
 
 Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
+
+Note: If you have more than one URL (eg, for different versions of MDS), you may add more rows for your agency.
 
 ## Issue
 
@@ -40,7 +42,11 @@ Alternatively and possibly easier, you can open an [Issue here](https://github.c
 
 Once it looks good on your end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
 
-## Using Your ID
+## OMF Staff
+
+If you are allowing the OMF to host and maintain your Requirements file for you, the staff will take care of editing the `agencies.csv` file for you. See our [OMF Hosting Guidance](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Requirements-OMF-Hosting-Guidance) document for details.
+
+# Using Your ID
 
 You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next MDS release, the OMF will push it to the `main` branch as well.
 
