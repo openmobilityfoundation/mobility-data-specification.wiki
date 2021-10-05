@@ -34,6 +34,10 @@ Maintainers:
 
 # Meeting Notes
 
+## 2.0.0 Release Planning Meetings
+
+See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.0.0-Release-Planning-Meetings).
+
 ## 1.2.0 Release Planning Meetings
 
 See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings).
