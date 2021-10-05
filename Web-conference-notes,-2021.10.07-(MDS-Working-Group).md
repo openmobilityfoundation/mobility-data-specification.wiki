@@ -2,7 +2,7 @@
 
 **MDS Working Group** 
 
-* Bi-weekly Thursday calls at 9am PT / 12pm ET / 6pm CET
+* Every other Thursday at 9am PT / 12pm ET / 6pm CET
 
 ### Conference Call Info
 
