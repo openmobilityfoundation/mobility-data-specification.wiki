@@ -23,6 +23,7 @@ X Attendees
 - Discussion about adding new modes in MDS 2.0 (review before meeting)
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
+  - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
 
 - Modes Overview Meeting (please watch recording and view slides to prepare for this meeting)
   - [Modes in 2.0 meeting details and notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.08.19-(Joint-Working-Group))
