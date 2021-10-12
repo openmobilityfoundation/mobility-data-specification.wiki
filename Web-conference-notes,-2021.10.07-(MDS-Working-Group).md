@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+24 Attendees
 
 ## **Agenda**
 
@@ -48,8 +48,8 @@ X Attendees
 
 **Recap**
 
-Review the 4 Design Goals slide
-Distilled discussions from Aug WG meeting for this meeting and presentation
+- Review the 4 Design Goals slide
+- Distilled discussions from Aug WG meeting for this meeting and presentation
 
 **Open Issues Presentation**
 
@@ -69,45 +69,16 @@ Specifying Mode
 - Connected to provider_id or at trip/event record level
 - Know what mode trips are associated with
 - Explicitly know by looking at data
-- Could allow multiple modes in one response, though we recommend different mode
+- Could allow multiple modes in one response, though we recommend different mode per URL
 
-**Discussion** 
-
-Mode
-
-Mode Trip Attributes
-
-Trip Data
-
-Specifying Mode
-
-Different solutions in agency and provider
-Ben onerous to lookup 
-Agency vs Provider could have different solutions - attached to vehicles to 
-Ben bikes and scooters in one micromobility feed
-Ben says maybe sidewalk 
-Redundancy on purpose in Provider endpoints, 
-May not be able to answer. 
-Devices be multimodal itself?
-Multiple uses at once… food and passenger
-Boundary around state machines - per mode - 
-
-Provider is like a pre-baked database schema, and does not need a lot of joins
-Add to status changes, events, trips
-Seb at least wants mode 
-Both - issue with what is canonical.
-Ben Introduce modes things, provider id to mode?
-GBFS/MDS url need to be added in CSV too.
-
-- Use case for why to mix modes across endpoints? May add more complexity and could have bad overlaps.
-- ...
-
-Ben some ability to providers to define and publish this
-Provider reqs equivalent, how trips overlap, how journeys work per trip
-
-## Action Items
-- ...
-
+## Action Items/Key Points
+- Agency and Provider may need different solutions for the level at which to specify mode. 
+  - Provider at the record level since it's like a ready-to-go database structure for trips, status changes, events. 
+  - Agency at the vehicle level since redundant data specified elsewhere is not common in Agency
+- Mode may need to be added to providers.csv, since GBFS and MDS URLs would be different per mode. But if conflict Provider mode should win over provider id.
+- Trips could have multiple uses/modes at once, eg passengers in seats and food delivery in the trunk.
+- Idea of 'Requirements' for Providers came up, where providers can publish info about modes, what they have possible/available, how trips overlap for a mode, how journeys work per trip
+- Are there any good use cases for why to mix modes in a single endpoints? Group seemed to think no in general. May add more complexity and could have bad overlaps w/ custom state machine diagrams and other mode-specific requirements.
 
 ## Minutes
 
