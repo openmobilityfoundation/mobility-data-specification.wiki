@@ -27,7 +27,7 @@ xx Attendees
   - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
 - Other potential updates in MDS 2.0
 
-** Preparatory work **
+**Preparatory work**
 
 - Modes Overview Meeting (please watch recording and view slides to prepare for this meeting)
   - [Modes in 2.0 meeting details and notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.08.19-(Joint-Working-Group))
