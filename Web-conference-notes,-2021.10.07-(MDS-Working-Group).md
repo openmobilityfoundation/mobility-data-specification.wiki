@@ -20,7 +20,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 **Main Topics**
 
-[See Modes discussion, part 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.14-(MDS-Working-Group))
+[See Modes discussion, part 2](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.14-(MDS-Working-Group)) - October 14, 2021
 
 - Discussion about adding new modes in MDS 2.0 (review before meeting)
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
