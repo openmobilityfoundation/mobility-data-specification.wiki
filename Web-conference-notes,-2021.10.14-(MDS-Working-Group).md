@@ -29,13 +29,18 @@ xx Attendees
 
 **Preparatory work**
 
-- Modes Overview Meeting (please watch recording and view slides to prepare for this meeting)
+- Last week's Modes meeting
+  - [Meeting notes and summary](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.07-(MDS-Working-Group))
+  - [Slides](https://docs.google.com/presentation/d/1yr2R4vwP5fiik-LxKqLXUkwbpWVtSi92-I2N9_bedD0/edit?usp=sharing)
+  - [Meeting Recording and Chat](https://us02web.zoom.us/rec/share/tFU-OOM6RUiWa3LGofzOHMdNDuVY4TQPCevK7DlvxyJEu4xKW9B5NbHU44fD3nq-.aDtIeRnqKa5eXO0D) - Password: `!7SM0Y3p`
+
+- Modes Overview Meeting in August (please watch recording and view slides to prepare for this meeting)
   - [Modes in 2.0 meeting details and notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.08.19-(Joint-Working-Group))
   - [Slides](https://docs.google.com/presentation/d/1Nh0xVFCiBWWMop2STi2VTfcGWZwCyGs-5M5XS0ipkS8/edit)
   - [Meeting Recording](https://us02web.zoom.us/rec/share/rwLHJ2aoMn2507BCG5G9c8rYKYWc_q6ieSeWjZES_3z5bDQY-oJ8sQN8nS6s5vyx.8KlnL3Mzq9mhfo73) - Passcode: `C71*9gZ=`
 
 - Previous WG discussions about modes
-  - [Web conference, 2021.10.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.07-(MDS-Working-Group)) - New Modes Discussion
+  - [Web conference, 2021.10.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.07-(MDS-Working-Group)) - New Modes Discussion, part 1
   - [Web conference, 2021.07.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.07.01-(Joint-Working-Group)) - New Modes Discussion
   - [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
 
@@ -48,18 +53,14 @@ xx Attendees
 
 ## Discussion points
 
-
-
-**Recap**
-
-
-
-**Open Issues Presentation**
+...
 
 ## Action Items/Key Points
 
+...
+
 ## Minutes
 
+...
 
-_related chat_
 
