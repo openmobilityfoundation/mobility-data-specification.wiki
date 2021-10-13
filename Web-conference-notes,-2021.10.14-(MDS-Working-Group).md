@@ -20,10 +20,14 @@ xx Attendees
 
 **Main Topics**
 
-- Discussion about adding new modes in MDS 2.0 (review before meeting)
+- Status on MDS 1.2 release approval
+- Continuation of discussion about adding new modes in MDS 2.0 (review before meeting)
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
   - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
+- Other potential updates in MDS 2.0
+
+** Preparatory work **
 
 - Modes Overview Meeting (please watch recording and view slides to prepare for this meeting)
   - [Modes in 2.0 meeting details and notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.08.19-(Joint-Working-Group))
@@ -31,6 +35,7 @@ xx Attendees
   - [Meeting Recording](https://us02web.zoom.us/rec/share/rwLHJ2aoMn2507BCG5G9c8rYKYWc_q6ieSeWjZES_3z5bDQY-oJ8sQN8nS6s5vyx.8KlnL3Mzq9mhfo73) - Passcode: `C71*9gZ=`
 
 - Previous WG discussions about modes
+  - [Web conference, 2021.10.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.07-(MDS-Working-Group)) - New Modes Discussion
   - [Web conference, 2021.07.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.07.01-(Joint-Working-Group)) - New Modes Discussion
   - [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
 
