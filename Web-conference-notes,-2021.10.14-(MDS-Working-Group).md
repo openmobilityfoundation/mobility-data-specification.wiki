@@ -55,18 +55,10 @@ xx Attendees
 - Outreach: Michael Schnuerle
 - Note taker: Alex Demisch, SFMTA
 
-## Discussion points
-
-...
-
-## Action Items/Key Points
-
-...
-
 ## Minutes
 
 MDS Releases
-- Reviewed by Tech Council, and under review by board
+- 1.2 Reviewed by Tech Council, and under review by board
 - 2.0 Release page is up, with tentative features.  WGSC will meet next week and potentially revise
 - WGSC moved to MDS WG meetings to bi-weekly.  WGSC will meet on alternate weeks for planning.  
 
