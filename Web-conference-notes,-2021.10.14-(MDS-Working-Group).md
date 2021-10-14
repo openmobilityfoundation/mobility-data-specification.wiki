@@ -53,7 +53,7 @@ xx Attendees
 - Host: Jascha Franklin-Hodge
 - Facilitator: Sébastien Berthaud, Blue Systems
 - Outreach: Michael Schnuerle
-- Note taker: Alex Demisch, SMTA
+- Note taker: Alex Demisch, SFMTA
 
 ## Discussion points
 
