@@ -57,6 +57,8 @@ xx Attendees
 
 ## Minutes
 
+- [Meeting Recording](https://us02web.zoom.us/rec/share/JdzINyOob4Ts2nKymi-sOfmo1WPR-YpMDxXiuK0-ByV4QztfKdLV9puLXx6gdSjr.pNvJfz2J18y0azB9) - Passcode: `rQLE@nk6`
+
 MDS Releases
 - 1.2 Reviewed by Tech Council, and under review by board
 - 2.0 Release page is up, with tentative features.  WGSC will meet next week and potentially revise
