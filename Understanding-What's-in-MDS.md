@@ -1,6 +1,9 @@
-# Parts of MDS with Potentially Personal Data
+# What's in MDS
 
-This document contains lists of potentially personal data and fields within MDS APIs and endpoints, based on the latest [MDS 1.1.0 release](https://github.com/openmobilityfoundation/mobility-data-specification). Since MDS is modular, an agency could pick from a subset of these endpoints based on their use cases. For example, by design, no agency should require everything within both Agency and Provider. Of note in [MDS 1.2.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) is a new feature called Policy Requirements which allows agencies, per their use cases, to clearly exclude any fields or data they do not want to receive via MDS.
+MDS includes information about the status of vehicles, their location, and where they are going. While MDS does not convey personal information about the users of shared mobility services, data collected about mobility can be sensitive. Therefore, MDS users should treat this data as potentially sensitive and carefully consider and manage risk throughout the lifecycle of any MDS implementation. 
+To learn more about best practices for privacy, please see the [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
+
+To further assist with the assessment and management of risk, this document contains lists of potentially sensitive data and fields within MDS APIs and endpoints, based on the latest [MDS 1.1.0 release](https://github.com/openmobilityfoundation/mobility-data-specification). Because MDS is modular, a public agency could pick from a subset of these endpoints based on their use cases. For example, by design, no agency should require everything within both Agency and Provider. Of note in [MDS 1.2.0](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) is a new feature called Policy Requirements which allows agencies, per their use cases, to clearly exclude any fields or data they do not want to receive via MDS.
 
 ## Data Not in MDS
 
@@ -35,21 +38,21 @@ This table is a list of common direct and indirect identifiers, and if they are 
 
 **Included in some MDS data fields**:
 
-_Potentially Personal_
+_Potentially Sensitive_
 
 * Vehicle or Device ID
 * Vehicle Trip Origin/Destination
 * Vehicle Trip Route
 * Vehicle Parking Photographs
 
-_Not Potentially Personal_
+_Not Sensitive_
 
 * Vehicle Trip Duration/Distance
 * Vehicle Status/Properties
 
-## Potentially Personal MDS Fields
+## Potentially Sensitive MDS Fields
 
-This table shows fields in MDS that could be used with other external data to potentially personally reidentify a subset of individuals, broken down by the relevant MDS API and endpoint, and general data category. For each endpoint there are many more fields that do **not** contain potentially personal data - these fields are not listed here for simplicity. Note this list is relevant to cities and governments using MDS, as all mobility provider companies require directly identifiable personal data for operations.
+This table shows fields in MDS that could be combined with other external data to potentially reidentify a subset of individuals, broken down by the relevant MDS API and endpoint, and general data category. For each endpoint there are many more fields that do **not** contain potentially sensitive data - these fields are not listed here for simplicity. Note this list is relevant to cities and governments using MDS, as all mobility provider companies require directly identifiable personal data for operations.
 
 
 <table>
