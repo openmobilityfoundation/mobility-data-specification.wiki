@@ -56,7 +56,7 @@ _Not Sensitive_
 
 This table shows fields in MDS that could be combined with other external data to potentially reidentify a subset of individuals, broken down by the relevant MDS API and endpoint, and general data category. For each endpoint there are many more fields that do **not** contain potentially sensitive data - these fields are not listed here for simplicity. Note this list is relevant to cities and governments using MDS, as all mobility provider companies require directly identifiable personal data for operations.
 
-Because some MDS data may be considered sensitive under specific circumstances, the OMF provides guidance on how to minimize privacy risk in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
+Because some MDS data may be considered sensitive under specific circumstances, the OMF provides guidance on how to protect privacy in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
 
 <table>
   <tr>
