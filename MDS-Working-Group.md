@@ -9,7 +9,7 @@
 # Meeting Info
 
 * [Zoom Registration Link](https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4)
-* Meetings every week on Thursday at 9am PT / 12pm ET / 6pm CET
+* Meetings every other Thursday at 9am PT / 12pm ET / 6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) and here.
 * Events are on the [OMF Public Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). Subscribe to the calendar for the latest updates.
 
