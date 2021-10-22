@@ -23,10 +23,13 @@ X Attendees
 - Status of MDS 1.2 
 - MDS 2.0 Release Planning
   - Review [release plan page](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
-    - Features: Modes, Policy
-    - Schedule 
+    - Features: Modes Infrastructure, 3 new Modes, Policy
+      - Leverage 3 Member Networks for specific mode discussions
+    - Schedule drafted
   - Goal Setting for 2.0
     - WG member thoughts for other [features](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) to consider
+    - Bring your concrete use cases and city/org support with your ideas
+  - Could have breakout meetings for certain topics
 
 **WGSC Meeting Organizers**
 
