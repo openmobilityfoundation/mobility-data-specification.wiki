@@ -23,7 +23,7 @@ X Attendees
 - Status of MDS 1.2 
 - MDS 2.0 Release Planning
   - Review [release plan page](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
-    - Features: Modes Infrastructure, 3 new Modes, Policy
+    - Features: Modes Infrastructure, 3 new Modes, Policy Reimagining, breaking changes
       - Leverage 3 Member Networks for specific mode discussions
     - Schedule drafted
   - Goal Setting for 2.0
