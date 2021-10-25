@@ -37,6 +37,7 @@ This table is a list of common direct and indirect identifiers, and if they are 
 * Trip Total Spending
 * Rider Trip History
 * Video or Audio
+* Unique individual identification number (such as a customer ID)
 
 **Included in some MDS data fields**:
 
