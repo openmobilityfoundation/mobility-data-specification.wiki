@@ -49,7 +49,7 @@ Meetings available for anyone to attend and participate in. Events are listed on
 | Version | Type | Details | Target Release | Status             |
 |---------|------|---------|----------------|--------------------|
 | **2.0.0**  | **Major**   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) | TBD | In Planning              |
-| **1.2.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) | TBD | In Approval              |
+| **1.2.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-1.2.0) | End of October | In Approval              |
 
 ### Past Releases
 
