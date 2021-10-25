@@ -27,7 +27,7 @@ X Attendees
       - Leverage 3 Member Networks for specific mode discussions
     - Schedule drafted
   - Goal Setting for 2.0
-    - WG member thoughts for other [features](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0) to consider
+    - WG member thoughts for other [features](https://github.com/openmobilityfoundation/mobility-data-specification/issues) to consider
     - Bring your concrete use cases and city/org support with your ideas
   - Could have breakout meetings for certain topics
 
