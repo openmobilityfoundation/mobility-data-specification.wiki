@@ -33,6 +33,7 @@ X Attendees
 
 - Host: Marie Maxham, E&A
 - Facilitator: Ben Handzo, Bird
+- Announcements: Sebastien Berthaud, Blue Systems
 - Outreach: Michael Schnuerle, OMF
 - Note taker: Jean Kao, Populus
 
