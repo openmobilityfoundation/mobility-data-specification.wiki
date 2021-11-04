@@ -20,6 +20,7 @@ X Attendees
 
 **Main Topics**
 
+- [Release of MDS 1.2](https://www.openmobilityfoundation.org/mds-version-1-2-0/)!
 - Policy API
   - Use cases cities need to support when digitally defining their policy using the MDS Policy API
   - How this impacts interpretation by providers
