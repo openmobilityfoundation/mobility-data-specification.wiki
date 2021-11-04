@@ -4,6 +4,7 @@
 * Responsible for the all Mobility Data Specification (MDS) APIs
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-MDS.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-MDS.pdf))
 * Join the [mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) for updates.
+* OMF Member Slack: #wg-mds
 * Combined from [City](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) and [Provider](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) WGs as of Aug 11 2021.
 
 # Meeting Info
