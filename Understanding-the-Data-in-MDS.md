@@ -59,27 +59,27 @@ This table shows fields in MDS that could be combined with other external data t
 
 Because some MDS data may be considered sensitive under specific circumstances, the OMF provides guidance on how to protect privacy in our [MDS Privacy Guide for Cities](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-MDS-Privacy-Guide-for-Cities.pdf).
 
-| MDS API & Endpoint       | Total Field Count | Potential Personal Field Names                                    |
-| ------------------------ | ----------------- | ----------------------------------------------------------------- |
-| Provider Trips           | 18 fields         | device_id, vehicle_id, route, parking_verification_url (optional) |
-| Provider Status Changes  | 15 fields         | device_id, vehicle_id, event_location, trip_id                    |
-| Provider Reports         | 7 fields          | _Considered sensitive *_                                          |
-| Provider Events          | 15 fields         | device_id, vehicle_id, event_location, trip_id                    |
-| Provider Stops           | 21 fields         | ---                                                               |
-| Provider Vehicles        | 12 fields         | device_id, vehicle_id, last_event_location, current_location      |
-| Agency Vehicles          | 11 fields         | device_id, vehicle_id                                             |
-| Agency Vehicle Register  | 7 fields          | device_id, vehicle_id                                             |
-| Agency Vehicle Update    | 1 field           | vehicle_id                                                        |
-| Agency Vehicle Event     | 6 fields          | device_id, vehicle_state, gps.lat, gps.lng                        |
-| Agency Vehicle Telemetry | 13 fields         | device_id, gps.lat, gps.lng                                       |
-| Agency Stops             | 3 fields          | ---                                                               |
-| Policy List              | 27 fields         | ---                                                               |
-| Policy Requirements      | 24 fields         | ---                                                               |
-| Geography List           | 9 fields          | ---                                                               |
-| Geography Detail         | 9 fields          | ---                                                               |
-| Jurisdiction List        | 7 fields          | ---                                                               |
-| Jurisdiction Query       | 7 fields          | ---                                                               |
-| Metrics Discovery        | 7 fields          | ---                                                               |
-| Metrics Query            | 12 fields         | _Considered sensitive *_                                          |
+| MDS API & Endpoint       | Total Fields        | Potential Personal Field Names                                    |
+| ------------------------ | ------------------- | ----------------------------------------------------------------- |
+| Provider Trips           | 4/18 fields         | device_id, vehicle_id, route, parking_verification_url (optional) |
+| Provider Status Changes  | 4/15 fields         | device_id, vehicle_id, event_location, trip_id                    |
+| Provider Reports         | */7 fields          | _Considered sensitive *_                                          |
+| Provider Events          | 4/15 fields         | device_id, vehicle_id, event_location, trip_id                    |
+| Provider Stops           | 0/21 fields         | ---                                                               |
+| Provider Vehicles        | 4/12 fields         | device_id, vehicle_id, last_event_location, current_location      |
+| Agency Vehicles          | 2/11 fields         | device_id, vehicle_id                                             |
+| Agency Vehicle Register  | 2/7 fields          | device_id, vehicle_id                                             |
+| Agency Vehicle Update    | 1/1 field           | vehicle_id                                                        |
+| Agency Vehicle Event     | 4/6 fields          | device_id, vehicle_state, gps.lat, gps.lng                        |
+| Agency Vehicle Telemetry | 3/13 fields         | device_id, gps.lat, gps.lng                                       |
+| Agency Stops             | 0/3 fields          | ---                                                               |
+| Policy List              | 0/27 fields         | ---                                                               |
+| Policy Requirements      | 0/24 fields         | ---                                                               |
+| Geography List           | 0/9 fields          | ---                                                               |
+| Geography Detail         | 0/9 fields          | ---                                                               |
+| Jurisdiction List        | 0/7 fields          | ---                                                               |
+| Jurisdiction Query       | 0/7 fields          | ---                                                               |
+| Metrics Discovery        | 0/7 fields          | ---                                                               |
+| Metrics Query            | */12 fields         | _Considered sensitive *_                                          |
 
 `*` This feature is currently in a public beta testing phase to gather operator and agency feedback. Depends on the level of aggregation and a case-by-case analysis of whether it is likely that the recipient of the data may extract info relating to single vehicles, e.g. through disaggregation and with external data sources. This endpoint contains only aggregate data counts, and k-anonymity is also used to remove low aggregate counts.
