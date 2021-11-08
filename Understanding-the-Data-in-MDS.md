@@ -5,7 +5,7 @@ To learn more about best practices for privacy, please see the [MDS Privacy Guid
 
 To further assist with the assessment and management of risk, this document contains lists of potentially sensitive data and fields within MDS APIs and endpoints, based on the latest [MDS 1.2.0 release](https://github.com/openmobilityfoundation/mobility-data-specification). 
 
-Because MDS is modular, a public agency could pick from a subset of these endpoints based on their use cases, and not every agency will require every endpoint. Of note in MDS is a new feature called [Policy Requirements](https://www.openmobilityfoundation.org/mds-version-1-2-0/) which allows agencies, per their use cases, to clearly exclude any fields or data they do not want to receive via MDS.
+Because MDS is modular, a public agency could pick from a subset of these endpoints or fields based on their use cases, and not every agency will require every piece of MDS data. Of note in MDS is a new feature called [Policy Requirements](https://www.openmobilityfoundation.org/mds-version-1-2-0/) which allows agencies, per their use cases, to clearly exclude any fields or data they do not want to receive via MDS.
 
 ## Data Not in MDS
 
