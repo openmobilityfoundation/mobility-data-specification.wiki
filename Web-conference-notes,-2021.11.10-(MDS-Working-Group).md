@@ -27,6 +27,7 @@ X Attendees
   - If you are producing or consuming Policy now, we certainly want to hear your experiences. 
 - Prework (links TBD):
   - Policy Use Case document [OMF MDS 2.0 Policy Use Cases](https://docs.google.com/document/u/0/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit)
+    - Includes list of any public Policy APIs - add yours!
   - Discussion area for your feedback [here](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/715)
 
 **WGSC Meeting Organizers**
