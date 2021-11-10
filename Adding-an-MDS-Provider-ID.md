@@ -1,4 +1,4 @@
-# How Do I Get an MDS Provider ID?
+# How Do I Get a MDS Provider ID?
 
 MDS uses Provider IDs through the spec to designate specific providers in a unique, consistent, and comprehensive way.
 
