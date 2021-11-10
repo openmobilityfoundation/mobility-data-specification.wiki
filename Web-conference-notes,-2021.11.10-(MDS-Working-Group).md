@@ -20,8 +20,8 @@ X Attendees
 
 **Main Topics**
 
-- [Release of MDS 1.2](https://www.openmobilityfoundation.org/mds-version-1-2-0/)!
-- Policy API
+- [Release of MDS 1.2](https://www.openmobilityfoundation.org/mds-version-1-2-0/)! - Michael Schnuerle, OMF
+- Policy API - E&A, Marie Maxham
   - Use cases cities need to support when digitally defining their policy using the MDS Policy API
     - Populus - Jean Kao - discuss use case doc
     - Bird - Ben Handzo - discuss example spreadsheet, ask for public feed URLs
