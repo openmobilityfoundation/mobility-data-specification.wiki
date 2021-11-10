@@ -1,4 +1,4 @@
-# How Do I Get an MDS Agency ID?
+# How Do I Get a MDS Agency ID?
 
 MDS uses Agency IDs in the program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/README.md#requirement) endpoint to reference agencies in a unique, consistent, and comprehensive way.
 
