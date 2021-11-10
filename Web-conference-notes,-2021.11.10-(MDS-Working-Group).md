@@ -23,8 +23,13 @@ X Attendees
 - [Release of MDS 1.2](https://www.openmobilityfoundation.org/mds-version-1-2-0/)!
 - Policy API
   - Use cases cities need to support when digitally defining their policy using the MDS Policy API
+    - Populus - Jean Kao - discuss use case doc
+    - Bird - Ben Handzo - discuss example spreadsheet, ask for public feed URLs
+    - What use cases are being supported now (in doc) and which are not being supported yet (in [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy+milestone%3A2.0.0))
   - How this impacts interpretation by providers
   - If you are producing or consuming Policy now, we certainly want to hear your experiences. 
+  - Is there need for on-trip policies? Or does trip start/end cover these?
+  - How is the current immutability of trips working for Policy users? Is there a better/different way?
 - Prework (links TBD):
   - Policy Use Case document [OMF MDS 2.0 Policy Use Cases](https://docs.google.com/document/u/0/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit)
     - Includes list of any public Policy APIs - add yours!
