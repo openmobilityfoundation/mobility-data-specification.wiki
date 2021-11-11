@@ -3,6 +3,7 @@
 **MDS Working Group** 
 
 * Every **other** Thursday at 9am PT / 12pm ET / 6pm CET
+* This meeting is on a WEDNESDAY
 
 ### Conference Call Info
 
@@ -14,7 +15,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting.
 
-X Attendees
+32 Attendees
 
 ## **Agenda**
 
@@ -45,8 +46,56 @@ X Attendees
 
 ## Action Items and Decisions
 
-- ...
+- MS: add relevant use cases from database to Policy use case doc
+- MS: add new issue to Github about 
+- **Everyone: add links to public Policy URLs**, or copies of content from private Policy URLs in the [document](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.ajd6fl8h8kd)
+- Everyone: contribute use cases and comments in the [use case document](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.j88pind5saei)
+- Everyone: Leave feedback in [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/715)
+- Everyone: Comment on [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy+milestone%3A2.0.0) or open your own issue about Policy
 
 ## Minutes
 
-- ...
+Goals
+- where is it working or not working now
+- simplify AND expand
+
+City Policy Examples
+- requirements with complex polygons can be very difficult to digitally implement
+- example: # vehicles per block face has a polygon for every block face
+- example: required parking corrals can be very small (and many) polygons as cutouts
+- are hyper complex polygons may not need to be part of our data model - could require complexity threshold
+  - historically used geojson because this tooling widely used and available but doesn’t work for everything, like curbs. Doesn't support points and radius directly.
+  - cap on geography complexity
+  - chunking geography
+  - reconsider data models
+- consider policy inverse if simpler, for example required parking vs no parking
+- requirements that apply to many polygons can also be unclear if it’s for each polygon or across the aggregate of polygons
+  - many to many relationship between policies and geographies may be needed
+- example: Baltimore equity zone, is the min per zone or for all zones altogether
+- example: also applies to parking corrals
+- need to be able to support more complex trip fees
+- example: LADOT wants different fees depending on the start and/or end of the trip
+- combination of multiple events + metadata
+- helpful to get smaller chunk of geographies in request using pagination
+- how can we allow flexibility to model policies while creating sensible defaults?
+- Policy should be a translation layer that takes city policies and turns them into something that’s consumable and implementable (digitally) by operators (hear, hear, all agree)
+- might be useful to have a template to define a use case, to help standardize them in some way
+
+Policy API Use Cases
+- clarity around using null
+- null means ignoring field and moving on to look for other fields
+- example: max = null is okay as long as min is specified
+- do we need a tool that helps translate Policy APIs as written to see if they make sense?
+- we don’t have access to Policy APIs that aren’t public
+- Mobility Data is discussing a GBFS validator
+- MDS repo has a compliance engine that can be used for certain types of validation
+- taking policies and having them ingested into what the world should look like, less like schema and more like rules engine
+- how will Policy be extended to new modes?
+- any changes to policy have to contemplate new modes coming picture
+- wide lens to evolve policy that don’t constrain it for what’s coming down the pipe
+- Policy API issues can be worked out in issues, real meat is in the city examples of policies and being able to clarify how we’re going to express city needs in a way that makes sense
+
+Using Policy API for consumer-facing apps
+- JE: LADOT encouraging Google and Waze to start ingesting MDS
+- JFH concerns about policy being used to convey operations to operator also at the same time as a tool conveying street closures to public, two distinct use cases, underlying data for MDS not intended to be public facing
+
