@@ -50,6 +50,8 @@ If you are allowing the OMF to host and maintain your Requirements file for you,
 
 You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next MDS release, the OMF will push it to the `main` branch as well.
 
+When complete, we will also add you to our OMF website "MDS Users" page list of [Cities Using MDS](https://www.openmobilityfoundation.org/mds-users/#cities-using-mds).
+
 # Help
 
 If you need help, please [contact](https://www.openmobilityfoundation.org/get-in-touch/) the OMF Staff.
