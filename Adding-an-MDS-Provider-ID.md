@@ -42,6 +42,8 @@ Once it looks good on your end, we will merge it to the `dev` branch so it's liv
 
 You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next MDS release, the OMF will push it to the `main` branch as well.
 
+When complete, we will also add you to our OMF website "MDS Users" page list of [Mobility Providers Using MDS](https://www.openmobilityfoundation.org/mds-users/#mobility-providers-using-mds).
+
 ## GBFS
 
 Once you are up and running with your private MDS feeds for agencies, note that there is a requirement to have public GBFS feeds as well to be MDS compliant.
