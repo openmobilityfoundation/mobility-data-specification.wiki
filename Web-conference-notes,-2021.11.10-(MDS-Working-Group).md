@@ -29,7 +29,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
     - What use cases are being supported now (in doc) and which are not being supported yet (in [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy+milestone%3A2.0.0))
   - How this impacts interpretation by providers
   - If you are producing or consuming Policy now, we certainly want to hear your experiences. 
-  - Is there need for on-trip policies? Or does trip start/end cover these?
+  - Is there need for on-trip policies? Or does trip start/end cover these? 
   - How is the current immutability of trips working for Policy users? Is there a better/different way?
 - Prework:
   - Policy Use Case document [OMF MDS 2.0 Policy Use Cases](https://docs.google.com/document/u/0/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit)
@@ -46,8 +46,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-- MS: add relevant use cases from database to Policy use case doc
-- MS: add new issue to Github about 
+- MS: add relevant [use cases from database](https://airtable.com/shrPf4QvORkjZmHIs/tblzFfU6fxQm5Sdhm) to Policy use case doc - Done, see Publish Event Areas and Emergency Guidance
+- MS: add new issue to Github about aligning CDS and MDS more - Done, [see issue in CDS](https://github.com/openmobilityfoundation/curb-data-specification/issues/17)
 - **Everyone: add links to public Policy URLs**, or copies of content from private Policy URLs in the [document](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.ajd6fl8h8kd)
 - Everyone: contribute use cases and comments in the [use case document](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.j88pind5saei)
 - Everyone: Leave feedback in [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/715)
@@ -58,6 +58,12 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 Goals
 - where is it working or not working now
 - simplify AND expand
+
+Real world issues in current policy examples 
+- Null is being used, which is allowed, but maybe bad. But Null means you don’t care what the value is - not clear in spec.
+- Different rule units, seconds vs count, can cause complecity
+- Pick a unit for speed and stick with it. Meters per second is hard. Why not just use km/hr?
+- Fees for time are more common
 
 City Policy Examples
 - requirements with complex polygons can be very difficult to digitally implement
@@ -75,11 +81,18 @@ City Policy Examples
 - example: also applies to parking corrals
 - need to be able to support more complex trip fees
 - example: LADOT wants different fees depending on the start and/or end of the trip
+  - Fees based on both start and end locations. Or cents per mile traveled, like VMT (see proposed issue #[722](https://github.com/openmobilityfoundation/mobility-data-specification/issues/722) about adding more data to trips in Agency)
+  - Two ways to address this: multi-event policies, or/and adding more metadata or event types
+  - Leaning toward the latter. And it has clear tie-ins to multi-modal support
 - combination of multiple events + metadata
 - helpful to get smaller chunk of geographies in request using pagination
+- helpful to allow querying of geographies like other MDS endpoints to reduce file size.
 - how can we allow flexibility to model policies while creating sensible defaults?
 - Policy should be a translation layer that takes city policies and turns them into something that’s consumable and implementable (digitally) by operators (hear, hear, all agree)
 - might be useful to have a template to define a use case, to help standardize them in some way
+
+Future note
+- Allow google, Waze, etc consume policy,  note about [work zone data exchange](https://www.transportation.gov/av/data/wzdx) and welcome cities and companies in for a discussion, part of a larger conversation
 
 Policy API Use Cases
 - clarity around using null
