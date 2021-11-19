@@ -44,13 +44,7 @@ X Attendees
 
 ## Action Items and Decisions
 
-
-
-- Journey and Trip ID setups looks good for the first pass and we'll see if there are situations where it doesn't work as we get into release work.
-- May have common trip attributes names across modes (like 'passengers') and _could_ set default values (like '0' for micromobility). But for the most part each mode will have its own trip attributes defined.
-- For rideshare, we need operator expertise to know if passengers are tracked for all trips (even 'solo' ones where you bring a friend).
-- Can we provide some guidance on what a trip is? Eg is it a transaction (trip, ride, customer delivery) or is it a payload or vehicle state? Likely transaction unless defined otherwise, and the rest is handled in attributes, with journey connection, and in state machine.
-- Leave feedback/comments on open [Discussions](https://github.com/openmobilityfoundation/mobility-data-specification/discussions?discussions_q=label%3AModes)
+...
 
 ## Minutes
 
