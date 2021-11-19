@@ -21,7 +21,7 @@ X Attendees
 **Main Topics**
 
 - Policy in MDS 2.0 (Michael)
-  - Update on Policy work by WGSC
+  - Update on Policy work by WGSC. Preferred implementation examples, and connection to Metrics.
 - Continuation of discussion about adding new modes in MDS 2.0 (review before meeting)
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
