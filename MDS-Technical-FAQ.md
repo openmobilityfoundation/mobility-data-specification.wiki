@@ -11,3 +11,13 @@ A Provider ID is required for using MDS as a provider sharing data with agencies
 ## How do I get an Agency ID?
 
 An Agency ID is required for using [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/blob/main/policy/README.md#public-hosting). Find out how to get one in our [Adding an Agency ID](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Adding-an-MDS-Agency-ID) help document.
+
+## What format should a UUID be?
+
+UUIDs are used across MDS to identify providers, agencies, vehicles, geographies, policies, and more. They are officially [defined within MDS here](https://github.com/openmobilityfoundation/mobility-data-specification/blob/main/general-information.md#uuids).
+
+Your UUIDs should follow the UUID format, eg, 123e4567-e89b-12d3-a456-426614174000. Note the mix of numbers, letters A to F, and dashes.  See this [Wikipedia link](https://en.wikipedia.org/wiki/Universally_unique_identifier#Format) for general details.
+
+For vehicle UUIDs, you need to generate a UUID for each vehicle, and likely store it in your internal database for consistency. You can generate these at random using UUID version 4, or with your server/computer date/time plus mac address using UUID version 1. 
+
+In Python, you should be able to do this natively with the [uuid.uuid4() function](https://docs.python.org/3/library/uuid.html#uuid.uuid4)
