@@ -20,7 +20,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 **Fields:**
 
-- `provider_name` - Short name of your company.
+- `provider_name` - Short name of your company with proper capitalization.
 
 - `provider_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of way to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
@@ -30,17 +30,24 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 - `gbfs_api_url` - Full https:// URL where your public [GBFS](#GBFS) feeds are located.
 
-Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
+**Important**
+
+If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/).
+Click this ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
+
+Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
 
 ## Issue
 
 Alternatively and possibly easier, you can open an [Issue here](https://github.com/openmobilityfoundation/mobility-data-specification/issues) and describe what you'd like to have added, and then the OMF Staff can create a pull request and update it for you.
 
-Once it looks good on your end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
+Once it looks good on your end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. 
+
+It may take a few days for us to create a branch and setup a pull request. If you would like to expedite the process, please create a pull request instead of an issue.
 
 ## Using Your ID
 
-You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next MDS release, the OMF will push it to the `main` branch as well.
+You can start start referring to and using your ID as soon as it's live in the `dev` branch. In the next MDS release, the OMF will push it to the `main` (default) branch as well.
 
 When complete, we will also add you to our OMF website "MDS Users" page list of [Mobility Providers Using MDS](https://www.openmobilityfoundation.org/mds-users/#mobility-providers-using-mds).
 
@@ -48,7 +55,7 @@ When complete, we will also add you to our OMF website "MDS Users" page list of 
 
 Once you are up and running with your private MDS feeds for agencies, note that there is a requirement to have public GBFS feeds as well to be MDS compliant.
 
-Please come back and add your GBFS URL to the end of your agencies.csv listing when it's live.
+Please come back and add your GBFS URL to the end of your providers.csv listing when it's live.
 
 Note that [GBFS has a similar file](https://github.com/NABSA/gbfs#systems-catalog---systems-implementing-gbfs) called [systems.csv](https://github.com/NABSA/gbfs/blob/master/systems.csv), and you should add yourself there too when you get your feeds up and running.
 
