@@ -24,7 +24,7 @@ If you are comfortable with GitHub, you can create a GitHub [pull request](https
 
 - `agency_city` - Geographic name of the city where your agency is located.
 
-- `agency_name` - Full name of your governmental city/agency.
+- `agency_name` - Full name of your governmental city/agency with proper capitalization.
 
 - `agency_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of way to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
@@ -32,15 +32,22 @@ If you are comfortable with GitHub, you can create a GitHub [pull request](https
 
 - `requirement_url` - Full https:// URL where your current Policy Requirements endpoint is located.
 
-Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
+**Important**
 
-Note: If you have more than one URL (eg, for different versions of MDS), you may add more rows for your agency.
+If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/).
+Click this ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
+
+Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
+
+_Note_: If you have more than one URL (eg, for different versions of MDS), you may add more rows for your agency.
 
 ## Issue
 
 Alternatively and possibly easier, you can open a GitHub [Issue here](https://github.com/openmobilityfoundation/mobility-data-specification/issues) and describe what you'd like to have added, and then the OMF Staff can create a pull request and update it for you.
 
 Once it looks good on your end, we will merge it to the `dev` branch so it's live and you can start referring to and using it.
+
+It may take a few days for us to create a branch and setup a pull request. If you would like to expedite the process, please create a pull request instead of an issue.
 
 ## OMF Staff
 
