@@ -33,7 +33,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 **Important**
 
 If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/).
-Click this ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
+Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) button on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
 
 Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
 
