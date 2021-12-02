@@ -28,7 +28,7 @@ X Attendees
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
   - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
-  - Have a [feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes) now and a PR soon where work can start
+  - Have a [feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes) now and a [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733) where work can start
 
 ### Preparatory work
 
