@@ -28,12 +28,13 @@ X Attendees
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
   - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
+  - Have a [feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes) now and a PR soon where work can start
 
 ### Preparatory work
 
 - **Policy ideas based on real-world usage**
   - See [LADOT work](https://github.com/lacuna-tech/mobility-data-specification/tree/add-taxi-mode/policy#rules) to incorporate taxis via a 'modality' option. Updates to [existing Rules](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes/policy#rules)
-    - In Policy API Rules, they add `modality`, `accessibility_options` array, and  `service_type` (essentially, if the vehicle is on a trip, is it a luxury, shared, or standard ride - not in spec draft yet)
+    - In Policy API Rules, they add `modality`, `accessibility_options` array, and `service_type` (essentially, if the vehicle is on a trip, is it a luxury, shared, or standard ride - not in spec draft yet)
     - [Modality](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#modalities) has 'micromobility' and taxi' as options. And this note "Given the nature of the differing operational flows, and need for regulators to capture this information, each modality may have different state machines, and different data requirements throughout MDS."
     - [Accessibility Options](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#accessibility-options) has one option 'wheelchair_accessible' and note "currently only used by the Taxi mode, and is not used by micromobility".
     - Includes different state machines per mode. [Micromobility](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#micromobility-vehicle-states--events) and [Taxi](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#taxi-vehicle-states--events).
