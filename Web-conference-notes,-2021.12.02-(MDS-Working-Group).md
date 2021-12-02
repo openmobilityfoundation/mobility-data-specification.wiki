@@ -23,7 +23,7 @@ X Attendees
 - Policy in MDS 2.0 (Michael)
   - Update on Policy work for 2.0. 
     - Reminder to [put your public or private Policy API links here](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.ajd6fl8h8kd). Call out to Bergen/Nivel and Baltimore/Populus for direct MDS links
-    - We will discuss connection ideas to Modes today.
+    - We will discuss connection ideas between Modes and Policy today.
 - Continuation of discussion about adding new modes in MDS 2.0 (review before meeting)
   - Draft [Extending MDS to New Modes](https://docs.google.com/document/d/1fcvSozqDq5iozcexVAc9mtMxOflNFhj8a27pcphVS-E/edit#) document
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
