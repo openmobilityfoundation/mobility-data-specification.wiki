@@ -18,7 +18,7 @@ X Attendees
 
 ## **Agenda**
 
-**Main Topics**
+### Main Topics
 
 - Policy in MDS 2.0 (Michael)
   - Update on Policy work by WGSC. Preferred implementation examples, and connection to Metrics.
@@ -27,7 +27,7 @@ X Attendees
   - [Discussion and Feedback](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652)
   - [New: Modes Open Issues](https://docs.google.com/document/d/1q6cHyBEsvv8PHJiE0Gv5-XprAogKGMweo2b9dNiaMqs/edit?usp=sharing) document
 
-**Preparatory work**
+### Preparatory work
 
 - **Policy ideas based on real-world usage**
   - See [LADOT work](https://github.com/lacuna-tech/mobility-data-specification/tree/add-taxi-mode/policy#rules) to incorporate taxis via a 'modality' option.
@@ -44,7 +44,7 @@ X Attendees
   - [Web conference, 2021.07.01](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.07.01-(Joint-Working-Group)) - New Modes Discussion
   - [Web conference, 2021.01.28](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.01.28-(Joint-Working-Group)) - Modes, Robots
 
-**WGSC Meeting Organizers**
+### WGSC Meeting Organizers
 
 - Host: Jascha Franklin-Hodge, Michael Schnuerle
 - Facilitator: Sébastien Berthaud, Blue Systems
