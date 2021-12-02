@@ -61,7 +61,63 @@ X Attendees
 
 ## Minutes
 
-...
+* **MS** summary of the policy document with real use cases. Suggestion to add new real use case from other cities.
+* **JFH** overview of the changes to the new modes document since v1 [here](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit#heading=h.u1w7e9qkl7wp)
+* changes made based on last call + discussion thread
+* most updates were clarification, to be seen in the tracked change version
+* What is a mode section added. 
+   * Clear rules to determine when a new mode is required
+   * note an exact science
+   * proposed split of approach : 
+    * provider api: adding a mode for each query, specify a mode in the request
+    * agency api: each vehicles is associated to a mode upon registration
+   * rationale: agency has already the look up mechanism in place
+* **WH** I know this is tangential, but what is the latest thinking on reconciling Agency and Provider in 2.0? It is concerning to me that we would have more operators/modes building implementation on our a fractured scheme
+* **JFH** don't think multiple modes for the same vehicle will happen frequently
+* clarified hierarchy: introduction of an optional journey_id to accommodate for bots and ride hail for instance
+* addition  of trip_attributes to reflect that trip properties may depend on the modes
+ * key values pairs
+ * example shared for a taxi
+* outstanding item: how does policy work in a multi mode approach?
+*  **WH** suggest not to widen the gap between agency and provider.
+* **SB/MS** should we implement on one api only ?
+* **WH** if start fresh, would do similar api for push /pull. ridereport use only providers
+* **MM** no strong opinion, no need api to be completely identical. Getting the data aligned is what matters. Today some missing data in agency (like after trip metrics distance etc...)
+* **WH** we turned a technical flavor (push pull) into some functional complexity
+* **JFH** point of **WH** very well taken. fair point not an ideal way of starting. We should be talking more about agency provider convergence. Having a dedicated discussion on the matter
+* **MS** dedicated issue for this topic to be created
+* **RH** For endpoints that will require a “mode” field, is there a notion of exposing a list of supported modes?
+* **JFH** that could make sense. Have a way to know what mode is supported?
+* **MS** it is a good question. Could be part of the requirement api? Multiple ways to solve for this
+* **JFH** http headers could be used too
+* **SB** best way to achieve convergence between provider and agency is not to widen the gap
+* **JFH** fair point but need to make sure new modes work on both
+* **WH** Reminder that MDS 1.0 did reconciliation work over a year ago and has yet to be adopted by the majority of operators and cities
+The reality is that reconciliation work offers very little benefit to individual cities or operators, and is thus unlikely to be prioritized.
+* **MS** overview of E&A real world implementation for taxi (here) [https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.12.02-(MDS-Working-Group)#preparatory-work]
+* **NG** more option on taxi than on scooters, example access for mobility disabled travelers addign to the rules. policy requires events and states and those may differ by mode. ex non operational for taxis different than for scooters. Adding modality to policy, at the rule level. Question about the level. Are modes interacting together? might be good to move it up
+* **WH** +1 to moving it up a level
+* **NG** service type is the equivalent of trip type and added to the rules
+mode and accessibility part of the vehicle
+* **JFH** wondering if trip attributes and vehicle attributes could be used in the policy rules. for ex, accessibility in this case. 
+* **NG** yes could be based on trip attributes. interesting ideas. today all is optional in the current taxi design
+* **WH** little worried how abstract this can get. I don't think other cities automatically policy json. Suggest out of the box approach, super explicit for a new modes. Suggest 80 - 20 approach
+What if the OMF could take a more explicitly defined approach ? + variations for more complex cities
+* **JFH** so rather of having a hyper configurable rules engine, we go for common policy and very simple while keeping a generic model for complex use cases
+* **WH** yes like canonical Ride Hail implementation
+* **JFH** echo the policy challenge about several ways for coding the same policy
+* **MS** suggest recipe.
+* **WH** not saying 1st class example. at the model level let's do different. At a modeling level, mode is a collection of policy rules.
+* **BH** probably need to customer segmentation as city requirements differ to adjust policy
+
+
+
+
+
+
+
+
+
 
 
 
