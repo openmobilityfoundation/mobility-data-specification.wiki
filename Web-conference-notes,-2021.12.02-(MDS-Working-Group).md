@@ -38,6 +38,7 @@ X Attendees
     - [Accessibility Options](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#accessibility-options) has one option 'wheelchair_accessible' and note "currently only used by the Taxi mode, and is not used by micromobility".
     - Includes different state machines per mode. [Micromobility](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#micromobility-vehicle-states--events) and [Taxi](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#taxi-vehicle-states--events).
     - Taxi gets its own [state machine diagram too](https://raw.githubusercontent.com/lacuna-tech/mobility-data-specification/add-taxi-mode/taxi-state-machine-diagram.svg).
+    - What about geographies? Any other rule changes needed?
 
 - Previous WG discussions about modes
   - [Web conference, 2021.12.02](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.12.02-(MDS-Working-Group)) - Modes in MDS (today)
