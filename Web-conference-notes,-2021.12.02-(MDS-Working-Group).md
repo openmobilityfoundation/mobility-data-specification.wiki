@@ -61,6 +61,42 @@ X Attendees
 
 ## Minutes
 
+
+Jascha reviewing Modes document
+What is a Mode section is new. Defined by data framework needed by regulators, so micromobility can be bikes and scooters if regulated the same. Review of changes:
+- How to extend the spec
+- Put modes in Provider mode field in request and response
+- In Agency it is not there and instead looked up by ID since Agency has this already 
+- Only data for a single mode in an endpoint, not combined
+- Trips now have a trip_type and journey_id
+- journey_id does not have properties, just an ID to link trips
+- Trip attributes - custom array per mode
+- Outstanding items
+    - How does policy work in multimodal world? Are they specific to a mode
+
+Question in chat: but what is the latest thinking on reconciling Agency and Provider in 2.0? It is concerning to me that we would have more operators/modes building implementation on our a fractured scheme
+- Goal? Don’t want new modes to have that
+- Push and pull is split? Could be reconciled so there is one system with some push functionality and some pull for history?
+- Marie don’t need them to be identical, but need data aligned, like trips info in agency
+- Credentials in MDS is easier in Agency for cities. Who is doing the burden of storage? Burden to holder, taxis don’t want Provider to 
+- Need more discussion about this… Could be part of MDS 3.0 but we need to talk about it now
+- Ensure gap between them is at least not getting bigger
+- [MS] Create issue to discuss
+
+Question: how do you expose a list of supported modes?
+
+Policy work in LADOT for taxi modality
+- Policy already supported well
+- Accessibility was important to provide preferential access in certain areas for that in Policy. Added like vehicle type
+- States might mean different things per mode, like what non_operational means for example. So need to define per mode. Put it at the Rules level. It could instead go in the Policy level instead, multimodal policy not fit well with current paradigm. Interaction between modes in a Policy doesn’t make sense.
+- Service type added, like trip type in suggestion. Types of rides may need different policies or locations.
+- Service type and accessibility may stay in rule instead of at Policy level
+- Could work in vehicle attributes or trip attributes
+- Need docs and policy generator to make it clear how to do very general things… Some sort of plug and play
+- OMF stance on modes, starting point for policy with 80% of common options. Lead with recipe or canonical standards/templates to get started.
+    - Could do it at a modeling level instead of 
+    - [] Open issue about adding to spec or docs. Customer segmentation is needed, LA vs Louisville vs Nashville, etc
+
 * **MS** summary of the policy document with real use cases. Suggestion to add new real use case from other cities.
 * **JFH** overview of the changes to the new modes document since v1 [here](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit#heading=h.u1w7e9qkl7wp)
 * changes made based on last call + discussion thread
