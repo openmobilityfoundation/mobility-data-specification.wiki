@@ -29,6 +29,14 @@ X Attendees
 
 **Preparatory work**
 
+- **Policy ideas based on real-world usage**
+  - See [LADOT work](https://github.com/lacuna-tech/mobility-data-specification/tree/add-taxi-mode/policy#rules) to incorporate taxis via a 'modality' option.
+    - In Policy API Rules, they add `modality`, `accessibility_options` array, and  `service_type` (essentially, if the vehicle is on a trip, is it a luxury, shared, or standard ride - not in spec draft yet)
+    - [Modality](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#modalities) has 'micromobility' and taxi' as options. And this note "Given the nature of the differing operational flows, and need for regulators to capture this information, each modality may have different state machines, and different data requirements throughout MDS."
+    - [Accessibility Options](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#accessibility-options) has one option 'wheelchair_accessible' and note "currently only used by the Taxi mode, and is not used by micromobility".
+    - Includes different state machines per mode. [Micromobility](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#micromobility-vehicle-states--events) and [Taxi](https://github.com/lacuna-tech/mobility-data-specification/blob/add-taxi-mode/general-information.md#taxi-vehicle-states--events).
+    - Taxi gets its own [state machine diagram too](https://raw.githubusercontent.com/lacuna-tech/mobility-data-specification/add-taxi-mode/taxi-state-machine-diagram.svg).
+
 - Previous WG discussions about modes
   - [Web conference, 2021.12.02](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.12.02-(MDS-Working-Group)) - Modes in MDS (today)
   - [Web conference, 2021.10.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2021.10.14-(MDS-Working-Group)) - New Modes Discussion, part 2
