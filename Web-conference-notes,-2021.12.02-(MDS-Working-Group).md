@@ -60,6 +60,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 - [Add yours Policy API feeds here](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.ajd6fl8h8kd)
 - Discussion area for [Agency/Provider Convergence](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644). Leave your thoughts. Schedule meeting for just this topic.
 - New issue for how to provide modeling level examples in spec to account for 80% of policy use cases and implementations
+- Have a [feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes) now and a [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733) where work can start on Modes infrastructure
 
 ## Minutes
 
