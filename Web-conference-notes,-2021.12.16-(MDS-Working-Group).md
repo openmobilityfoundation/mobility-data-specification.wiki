@@ -20,14 +20,15 @@ X Attendees
 
 **Main Topics**
 
-- TBD
+- Modes in MDS
+  - Review work done by LADOT on taxis in MDS and suggested PR on how they have incorporated that work into MDS based on the WG's collaborative [Modes draft document](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit). Presented by Neil and Marie from E&A.
 
 **WGSC Meeting Organizers**
 
-- Host: Jascha Franklin-Hodge, Michael Schnuerle
-- Facilitator: Sébastien Berthaud, Blue Systems
+- Host: Sébastien Berthaud, Blue Systems
+- Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle
-- Note taker: TBD
+- Note taker: Marie Maxham, E&A
 
 ## Action Items and Decisions
 
