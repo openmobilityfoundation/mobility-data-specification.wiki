@@ -24,6 +24,7 @@ X Attendees
   - Review work done by LADOT on taxis in MDS and suggested PR on how they have incorporated that work into MDS based on the WG's collaborative [Modes draft document](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit). Presented by Neil and Marie from E&A.
   - See [PR #735 here](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
 - Meetings Dec 23/30 cancelled, but back Jan 6.
+- OMF announcement, interim executive director
 
 **WGSC Meeting Organizers**
 
