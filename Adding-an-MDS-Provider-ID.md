@@ -22,7 +22,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 - `provider_name` - Short name of your company with proper capitalization.
 
-- `provider_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of way to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
+- `provider_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of ways to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
 - `url` - URL to the home page of your company.
 
