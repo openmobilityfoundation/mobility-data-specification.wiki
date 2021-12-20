@@ -26,7 +26,7 @@ If you are comfortable with GitHub, you can create a GitHub [pull request](https
 
 - `agency_name` - Full name of your governmental city/agency with proper capitalization.
 
-- `agency_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of way to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
+- `agency_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of ways to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
 - `department_url` - URL to the home page of your agency's department.
 
