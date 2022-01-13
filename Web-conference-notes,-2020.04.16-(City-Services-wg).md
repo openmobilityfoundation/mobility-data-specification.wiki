@@ -38,8 +38,8 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
 * MDS maturity survey results
   * The results are ready and to be sent shortly. Please, bring up any subjects you would like to discuss about the results during the next city-services call, on April 30.
 * Provider/Agency reconciliation progress
-  * Adam Kidder and Mark Maxham are working up a presentation deck, to be given first to the tech council and board at Jascha's request, then to WGs. Specific dates TBD, early May.
-  * Mark Maxham will draft a PR in parallel to describe the changes.
+  * Adam Kidder and Marie Maxham are working up a presentation deck, to be given first to the tech council and board at Jascha's request, then to WGs. Specific dates TBD, early May.
+  * Marie Maxham will draft a PR in parallel to describe the changes.
   * [Notes](https://docs.google.com/document/d/1-KggZnPtdmiDvJJOzb4NWa8v7MfdNK88quWc0y7dzyo/edit#)
   * [Spreadsheet](https://docs.google.com/spreadsheets/d/1rs6pGI3LudXIFQfZLkqE5sJ4A6_WfM1439hG4IK6B0Y/edit#)
   * [State Machine](https://docs.google.com/drawings/d/152tp6X3sntFbUtxMi1U2vMPGvCLurvdS9KbEY3lPucY/edit#)
@@ -56,14 +56,14 @@ Find your local number: https://zoom.us/u/aeJWJsuC2b
     * Subjects discussed: see comment in issue https://github.com/openmobilityfoundation/mobility-data-specification/issues/480#issuecomment-614779788
 * Old issues and PR candidates for 1.0.0
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/432 - Policy - consistency for timestamp specifications
-    * PR to be done => Mark Maxham
+    * PR to be done => Marie Maxham
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/433 - Policy - clarify UUID specification
-    * PR to be done => Mark Maxham
+    * PR to be done => Marie Maxham
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/434 - Policy - specify default for 
 optional rule_id
     * Ask Andrew Scherkus about the intentions behind this PR => William Henderson
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/474 - Policy - clarify "municipality boundaries"
-    * "Jurisdiction API" issue to be created and linked to this issue => Mark Maxham
+    * "Jurisdiction API" issue to be created and linked to this issue => Marie Maxham
   * https://github.com/openmobilityfoundation/mobility-data-specification/issues/389 - Policy - JSON schemas
-    * PR to be done => Mark Maxham
+    * PR to be done => Marie Maxham
   
