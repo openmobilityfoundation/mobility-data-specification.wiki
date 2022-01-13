@@ -20,7 +20,7 @@ _Add your own name, link, and organization during call_
 - [Bill Dirks](https://github.com/billdirks/), [Ride Report](https://ridereport.com)
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Kegan Maher](https://github.com/thekaveman)
-- [Mark Maxham](https://github.com/karcass), E&A / LADOT
+- [Marie Maxham](https://github.com/marie-x), E&A / LADOT
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Jascha Franklin-Hodge](https://github.com/jfh01/), OMF
 - [Thibault Castagne](https://github.com/tybaltspark/), Vianova
