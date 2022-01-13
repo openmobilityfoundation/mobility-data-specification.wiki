@@ -21,7 +21,7 @@ _Add your own name, link, and organization during call_
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Steve Brining](https://github.com/stevebrining), Blue Systems
-- [Mark Maxham](https://github.com/karcass), E&A/LADOT
+- [Marie Maxham](https://github.com/marie-x), E&A/LADOT
 - 21 attendees
 
 ## **Agenda**
