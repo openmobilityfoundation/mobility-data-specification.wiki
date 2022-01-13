@@ -20,7 +20,7 @@ _Add your own name, link, and organization during call_
 - [Henri Bourdeau](https://github.com/retzoh), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
-- [Mark Maxham](https://github.com/karcass), E&A
+- [Marie Maxham](https://github.com/marie-x), E&A
 - [Neil Goldader](https://github.com/avatarneil), E&A
 - [Matt Davis](https://github.com/jiffyclub), Populus
 - [Alex Demisch](https://github.com/alexdemisch), SFMTA
