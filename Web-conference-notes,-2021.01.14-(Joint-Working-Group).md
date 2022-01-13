@@ -22,7 +22,7 @@ _Add your own name, link, and organization during call_
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
 - [Kegan Maher](https://github.com/thekaveman)
-- [Mark Maxham](https://github.com/karcass)
+- [Marie Maxham](https://github.com/marie-x)
 - [Jascha Franklin-Hodge](https://github.com/jfh01)
 - [William Henderson](https://github.com/quicklywilliam), Ride Report
 - [Seth Herr](https://github.com/sethherr), Tranzito
