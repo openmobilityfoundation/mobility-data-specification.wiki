@@ -19,7 +19,7 @@ _Add your own name, link, and organization during call_
 
 - [Steve Brining](https://github.com/stevebrining), BlueSystems
 - [Michael Schnuerle](https://github.com/schnuerle), OMF
-- [Mark Maxham](https://github.com/karcass), E&A/LADOT
+- [Marie Maxham](https://github.com/marie-x), E&A/LADOT
 - Sharada Strasmore, DDOT
 - [Josh Johnson](https://github.com/joshuaandrewjohnson1), Spin
 - [Seth Herr](https://github.com/sethherr), Tranzito
