@@ -1,0 +1,15 @@
+Work to reimagine the MDS Policy API to ensure it clearly handles the most common use cases and new ones for MDS 2.0.
+
+Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki).
+
+* WGSC Leaders: 
+* [Zoom Meeting Room](https://us02web.zoom.us/j/81947905141?pwd=bHpSeUF2c2lJUG8wSEdLV01xcGYvdz09)
+* [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-policy-reimagining)
+
+# Reference
+1. [Policy related issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy)
+1. [Policy Improvement Issue #734](https://github.com/openmobilityfoundation/mobility-data-specification/issues/734)
+1. [Policy Use Cases](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#heading=h.ajd6fl8h8kd)
+1. [Policy API](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency)
+1. [Geography API](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider)
+1. [MDS contributor guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md)
