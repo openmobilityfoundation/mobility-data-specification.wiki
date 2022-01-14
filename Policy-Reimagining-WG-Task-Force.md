@@ -1,6 +1,6 @@
 Work to reimagine the MDS Policy API to ensure it clearly handles the most common use cases and new ones for MDS 2.0.
 
-Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki).
+Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group).
 
 * WGSC Leaders: Josh Johnson, Jean Kao, Sebastien Berthaud
 * [Zoom Meeting Room](https://us02web.zoom.us/j/82502172753?pwd=VkpLTmlGNGR2S2toTDR6SUs3cjVRUT09)
