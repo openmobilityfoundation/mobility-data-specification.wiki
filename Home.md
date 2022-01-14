@@ -26,6 +26,9 @@ Get the latest OMF event information by using the OMF public calendar.
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
 
 * [MDS Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group)
+   * [Modes Architecture WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force)
+   * [Policy Reimagining WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force)
+   * [Unification WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
 * [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-info)
 * [OMF Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
