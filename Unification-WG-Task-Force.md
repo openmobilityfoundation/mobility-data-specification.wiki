@@ -3,7 +3,7 @@ Work to unify the API protocols (push, pull) and data parts of MDS Agency and Pr
 Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki).
 
 * WGSC Leaders: Marie Maxham
-* [Zoom Meeting Room](https://us02web.zoom.us/j/81947905141?pwd=bHpSeUF2c2lJUG8wSEdLV01xcGYvdz09).
+* [Zoom Meeting Room](https://us02web.zoom.us/j/88253725007?pwd=K3MvWWZDSlFxMFArMkF4QVZiNDdRdz09)
 * [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-unification)
 
 # Reference
