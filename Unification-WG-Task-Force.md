@@ -1,6 +1,6 @@
 Work to unify the API protocols (push, pull) and data parts of MDS Agency and Provider into a cohesive, unified whole.
 
-Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki).
+Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group).
 
 * WGSC Leaders: Marie Maxham
 * [Zoom Meeting Room](https://us02web.zoom.us/j/88253725007?pwd=K3MvWWZDSlFxMFArMkF4QVZiNDdRdz09)
