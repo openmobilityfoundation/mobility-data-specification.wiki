@@ -9,4 +9,5 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 # Reference
 1. [Extending MDS to New Modes document](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit?usp=sharing)
 1. [Modes draft PR #733](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
+1. Leverage 3 Member Networks
 1. [MDS contributor guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md)
