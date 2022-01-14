@@ -4,7 +4,7 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 
 * WGSC Leaders: Marie Maxham
 * [Zoom Meeting Room](https://us02web.zoom.us/j/81947905141?pwd=bHpSeUF2c2lJUG8wSEdLV01xcGYvdz09).
-* Mailing list [wg-ops@openmobilityfoundation.org](https://groups.google.com/a/openmobilityfoundation.org/g/wg-ops)
+* [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-unification)
 
 # Reference
 1. [Discussion Area #644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644)
