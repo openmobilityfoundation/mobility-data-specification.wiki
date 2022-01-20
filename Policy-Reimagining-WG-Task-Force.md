@@ -2,7 +2,7 @@ Work to reimagine the MDS Policy API to ensure it clearly handles the most commo
 
 Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group).
 
-* WGSC Leaders: Josh Johnson, Jean Kao, Sebastien Berthaud
+* WGSC Leaders: Jean Kao, Sebastien Berthaud
 * [Zoom Meeting Room](https://us02web.zoom.us/j/82502172753?pwd=VkpLTmlGNGR2S2toTDR6SUs3cjVRUT09)
 * [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-policy-reimagining)
 
