@@ -20,11 +20,12 @@ X Attendees
 
 **Main Topics**
 
-- MDS Working Group Task Forces
+- Kickoff - Sébastien Berthaud, Blue Systems
+- MDS Working Group Task Forces - Michael Schnuerle (OMF) and Task Force Members
   - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
   - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
   - [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
-- OMF announcement: [Curb Data Spec](https://github.com/openmobilityfoundation/curb-data-specification/wiki) launch next week
+- OMF announcement: [Curb Data Spec](https://github.com/openmobilityfoundation/curb-data-specification/wiki) launch next week - Angela Giacchetti (OMF)
 
 **WGSC Meeting Organizers**
 
@@ -39,4 +40,5 @@ X Attendees
 
 ## Minutes
 
-...
+- [Task Force Slides](https://docs.google.com/presentation/d/1ONOnwaY-PWzQUa_0nuElen-at2307ktweHiWky54Cmc/edit?usp=sharing)
+
