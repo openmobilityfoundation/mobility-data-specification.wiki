@@ -14,8 +14,6 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
-
 ## **Agenda**
 
 **Main Topics**
@@ -32,7 +30,7 @@ X Attendees
 - Host: Sébastien Berthaud, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: N/A
-- Note taker: TBD
+- Note taker: Alex Demisch, SFMTA
 
 ## Action Items and Decisions
 
