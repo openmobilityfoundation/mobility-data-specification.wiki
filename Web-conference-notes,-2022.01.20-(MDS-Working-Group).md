@@ -39,6 +39,15 @@ Go to Wiki pages for each Task Force you're interested in, and join the mailing 
 * [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
 * [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
 
+Important items to consider for MDS 2.0:
+- Increase adoption of latest MDS by cities to make it easier for providers
+- Encourage more provider participation in working group since MDS features impacts them a lot
+- OMF possibly shepherd more open source tooling to help with MDS adoption and use by cities and providers
+- Refine MDS, not expand with new features
+   - 2.0 is doing this with focus on: 3 modes already in use in multiple cities, policy changes to make it clearer, and unifying disparate APIs
+- Get commitment to real use of new MDS releases by operators, cities, companies
+   - Maybe an OMF Upgrade Cohort to get buy in up front and help each other with upgrading
+
 ## Minutes
 **MDS 2.0 Goals**
 * Add new modes: delivery robots, ridehail, carshare
