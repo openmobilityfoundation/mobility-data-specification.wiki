@@ -36,9 +36,32 @@ X Attendees
 
 ## Action Items and Decisions
 
-...
+Go to Wiki pages for each Task Force you're interested in, and join the mailing list!
+* [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
+* [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
+* [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
 
 ## Minutes
+**MDS 2.0 Goals**
+* Add new modes: delivery robots, ridehail, carshare
+* Policy Improvements
+* Agency/Provider Unification
 
-- [Task Force Slides](https://docs.google.com/presentation/d/1ONOnwaY-PWzQUa_0nuElen-at2307ktweHiWky54Cmc/edit?usp=sharing)
+**Task Forces**
+* [Task Force Slides](https://docs.google.com/presentation/d/1ONOnwaY-PWzQUa_0nuElen-at2307ktweHiWky54Cmc/edit?usp=sharing)
+* The scope is expansive, and while the WG has made progress on all items at previous meetings, the WGSC has created three Task Forces to work on each of the three items simultaneously.  This allows members of the WG to also dedicate time to the topics they are interested in.  We have precedent for this: API Reconciliation and Working Group Operations
+* WGSC members have volunteered to lead and organize the Task Forces. Each Task Force has its own mailing list, Zoom meeting room, and wiki page. WGSC to decide how full WG meetings will be utilized.  Could be report outs from each Task Force  or deep dives into individual topics.
+* Modes Architecture: Sanjiv Nanda & Alex Demisch co-leading
+* Policy Reimagining: Jean Kao & Sebastien Berthaud co-leading
+* API Unification: Marie Maxham leading
+
+**Discussion**
+* William: In order for 2.0 to be successful, we need to maintain an eye on ease of implementation.  How can we ensure this at the design phase?  Need operator representation.  Task Forces should be allowed to focus on technical work, and Working Group can serve as a counterbalance. We need greater operator participation, particularly for new modes.
+* Angela/Michael: We've implemented additional processes/tools to consider implementation, e.g., Member Networks, feature evaluation rubric, establish outreach role in WGSC for each meeting's topics
+* William: In contrast to GBFS, MDS has many features in recent versions that haven't been implemented.  We need to shift burden of proof back on ourselves.  Perhaps ease of implementation should be a design goal for 2.0.
+* Michael: Many features have been brought into MDS because forks already exist.  We're focusing on taxi/ridehail, delivery robots, and car share as new modes because MDS is already being used for them in the wild.
+* Marie: Providing new tools can help adoption.
+* Brandon: We should also keep a focus on refining existing features rather than expanding features.
+* Josh: Cities determine MDS requirements for operators through permits, so they drive development priorities for operators.
+* Group agreed that implementation is a challenge, and that greater operator participation is needed, as well as commitment to real use (both on the city and operator side).
 
