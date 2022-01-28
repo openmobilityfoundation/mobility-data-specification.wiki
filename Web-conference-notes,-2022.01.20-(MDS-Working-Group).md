@@ -14,6 +14,8 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
+26 Attendees
+
 ## **Agenda**
 
 **Main Topics**
