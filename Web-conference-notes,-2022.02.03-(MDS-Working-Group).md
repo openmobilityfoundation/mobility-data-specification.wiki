@@ -24,8 +24,7 @@ X attendees
 - Actions based on [last meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.01.20-(MDS-Working-Group)#minutes)
 - MDS Task Force recruiting - Michael Schnuerle (OMF)
 - Task Force Status and Next Steps - Task Force Members
-  - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-
-Force) Task Force
+  - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
   - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
   - [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
 
