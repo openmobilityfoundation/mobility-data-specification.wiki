@@ -6,6 +6,8 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 * [Zoom Meeting Room](https://us02web.zoom.us/j/82502172753?pwd=VkpLTmlGNGR2S2toTDR6SUs3cjVRUT09)
 * [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-policy-reimagining)
 
+* [[Taskforce meeting notes]]
+
 # Reference
 1. [Policy related issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy)
 1. [Policy Improvement Issue #734](https://github.com/openmobilityfoundation/mobility-data-specification/issues/734)
