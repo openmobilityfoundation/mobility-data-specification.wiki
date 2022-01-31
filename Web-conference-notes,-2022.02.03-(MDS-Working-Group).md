@@ -21,8 +21,8 @@ X attendees
 **Main Topics**
 
 - Kickoff - Sébastien Berthaud, Blue Systems
-- Actions based on [last meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.01.20-(MDS-Working-Group)#minutes)
-- MDS Task Force recruiting - Michael Schnuerle (OMF)
+- Actions based on [last meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.01.20-(MDS-Working-Group)#minutes) - Michael Schnuerle (OMF)
+- MDS Task Force recruiting - Michael Schnuerle (OMF), Angela Giacchetti (OMF)
 - Task Force Status and Next Steps - Task Force Members
   - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
   - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
