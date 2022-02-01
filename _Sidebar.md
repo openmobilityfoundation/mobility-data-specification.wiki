@@ -17,9 +17,7 @@
 * [Release 2.0.0 Plan](/openmobilityfoundation/governance/wiki/Release-2.0.0)
 * [Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.0.0-Release-Planning-Meetings)
 
-**1.2.0 Release**
-* [Release 1.2.0 Plan](/openmobilityfoundation/governance/wiki/Release-1.2.0)
-* [Planning Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/1.2.0-Release-Planning-Meetings)
+**[1.2.0 Release Plan](/openmobilityfoundation/governance/wiki/Release-1.2.0)**
 
 **[1.1.0 Release Plan](/openmobilityfoundation/governance/wiki/Release-1.1.0)**
 
