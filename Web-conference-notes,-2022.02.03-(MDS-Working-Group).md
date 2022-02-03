@@ -33,7 +33,7 @@ X attendees
 - Host: Sébastien Berthaud, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: N/A
-- Note taker: TBD
+- Note taker: Jean Kao, Populus
 
 ## Action Items and Decisions
 ...
