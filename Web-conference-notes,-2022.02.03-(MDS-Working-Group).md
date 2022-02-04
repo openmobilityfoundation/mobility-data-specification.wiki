@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+17 attendees
 
 ## **Agenda**
 
@@ -40,7 +40,61 @@ X attendees
 
 ## Minutes
 
-Modes Task Force
+- [Slide presentation](https://docs.google.com/presentation/d/17yIv3DViHiuFcCyB4t-xgG2Ic2ATzL4Gewrp10EDvMY/edit?usp=sharing)
+
+### Recap from last week's meeting ideas
+
+- Ease MDS implementation
+- Increase adoption of recent MDS versions
+- Commitment to real world use of new features
+- Refine not expand MDS
+- Continue focus on provider participation
+
+Have reviewed with WGSC and other OMF committees and will bring some possible ideas to a future WG meeting.
+
+**Ease MDS implementation**
+
+What’s in place:
+- Some open source tooling, but it’s unsupported
+- Have 2 open source projects in OMF org, though not actively maintained, have some traction again
+- Maintain list of any community open source tools available
+- Implementation Slack channel for members, though not used much
+
+**Increase adoption of recent MDS versions**
+
+What’s in place:
+- MDS Versions webpage as resource
+- Language samples for how and when to upgrade
+- Officially deprecating old versions
+- Clearly list benefits of upgrading
+- Feature the highlights of each release
+- Social media/blog/webinars before and after release, additional focus on features
+
+**Commitment to real world use of new features**
+
+What’s in place:
+- MDS features only get added by community members intending to use
+- Have some orgs commit to using (eg Requirements, Metrics, Provider Reports)
+- State of MDS survey: shows use of newer versions and APIs more than we can each individually see
+
+**Refine not expand MDS**
+
+What’s in place:
+- MDS features only get added by community members intending to use them
+- Expansion for 2.0 is only from real-world use case needs and current implementations which have created ‘variants’ outside of MDS:
+  - New modes in use already. Cities/companies working to incorporate
+  - Policy updates are focused on making it clearer and easier
+  - API unification aimed at making implementation & understanding easier
+
+**Continue focus on provider participation**
+
+What’s in place:
+- Have 3 providers as OMF members who are active in the community and leadership roles
+- Additional providers active in public Working Group meeting and providing feedback on OMF products like releases, GDPR guidance, etc.
+- Benefits for provider participation are well documented and the OMF engages with prospective members and participants regularly
+
+### Modes Task Force
+
 - Alex Demisch (co-lead)
   - Top down approach - architecture white paper
   - Bottom up approach - some work with taxi, sidewalk robots, carshare
@@ -58,7 +112,8 @@ Modes Task Force
   - take what’s in technical documentation and put it into spec
   - see wiki link to review work done so far and comment
 
-Policy Reimagining
+### Policy Reimagining
+
 - Seb (co-lead)
   - mission: increase adoption by a) cover all main use cases, and b) simplify and make sure it’s easy to implement
   - next steps
@@ -75,7 +130,8 @@ Policy Reimagining
   - 2 reasons, accuracy, dynamic nature
   - Seb: if hard to implement from operator maybe it’s the bottom of the list
 
-API Unification
+### API Unification
+
 - Marie (lead)
   - Provider conceived as historical database
   - Agency build in parallel more of a real-time active management
@@ -95,9 +151,7 @@ API Unification
   - now a number of cities are using both, provider to get historical data to do analysis, agency to do more dynamic management
   - by unifying will be less of a burden on both
 
-Taxi Work at LA
-- Todd Petersen
-  - how does API Unification intersect with taxi work at LA?
+- Todd Petersen: how does API Unification intersect with taxi work at LA?
 - Marie: main driver at LA is to be able to implement use cases around taxis that needs trip data - in provider but not available in agency
 - ideal taxi companies are sitting here with us instead they’re being reactive
 - having to act as proxies because they aren’t here
