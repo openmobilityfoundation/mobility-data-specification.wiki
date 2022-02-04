@@ -36,7 +36,12 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 - Note taker: Jean Kao, Populus
 
 ## Action Items and Decisions
-...
+
+1. Michael - first pass at [Modes PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
+1. Policy Use Cases: [Add and capture](https://docs.google.com/document/d/1rgQiIisWT49WItF-NL0zJFgT1xYlUe9UbaZhy2SKW7Q/edit#) these question to help with prioritizing work
+  - Why is this needed?
+  - Why should this be included in Policy?
+
 
 ## Minutes
 
@@ -132,13 +137,13 @@ What’s in place:
   - some discrepancies between them, some resolved in v1.0
   - shape of API, some fields, some things missing
   - mission: rest of cleanup, APIs should be symmetrical so that they work mostly the same
-  - push vs pull
-  - cities can implement what makes the most sense but the implementation is the same
+    - push vs pull
+    - cities can implement what makes the most sense but the implementation is the same
   - goals
-  - full data parity so both APIs can cover same use cases
-  - document design decisions
-  - straightforward to implement
-  - don’t want to cause any migration headaches
+    - full data parity so both APIs can cover same use cases
+    - document design decisions
+    - straightforward to implement
+    - don’t want to cause any migration headaches
 
 - Michael (OMF)
   - traditionally cities have to choose either provider or agency
