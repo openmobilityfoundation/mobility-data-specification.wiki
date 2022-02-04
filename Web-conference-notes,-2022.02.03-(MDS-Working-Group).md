@@ -44,15 +44,9 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ### Recap from last week's meeting ideas
 
-- Ease MDS implementation
-- Increase adoption of recent MDS versions
-- Commitment to real world use of new features
-- Refine not expand MDS
-- Continue focus on provider participation
-
 Have reviewed with WGSC and other OMF committees and will bring some possible ideas to a future WG meeting.
 
-**Ease MDS implementation**
+**1 Ease MDS implementation**
 
 What’s in place:
 - Some open source tooling, but it’s unsupported
@@ -60,7 +54,7 @@ What’s in place:
 - Maintain list of any community open source tools available
 - Implementation Slack channel for members, though not used much
 
-**Increase adoption of recent MDS versions**
+**2 Increase adoption of recent MDS versions**
 
 What’s in place:
 - MDS Versions webpage as resource
@@ -70,14 +64,14 @@ What’s in place:
 - Feature the highlights of each release
 - Social media/blog/webinars before and after release, additional focus on features
 
-**Commitment to real world use of new features**
+**3 Commitment to real world use of new features**
 
 What’s in place:
 - MDS features only get added by community members intending to use
 - Have some orgs commit to using (eg Requirements, Metrics, Provider Reports)
 - State of MDS survey: shows use of newer versions and APIs more than we can each individually see
 
-**Refine not expand MDS**
+**4 Refine not expand MDS**
 
 What’s in place:
 - MDS features only get added by community members intending to use them
@@ -86,7 +80,7 @@ What’s in place:
   - Policy updates are focused on making it clearer and easier
   - API unification aimed at making implementation & understanding easier
 
-**Continue focus on provider participation**
+**5 Continue focus on provider participation**
 
 What’s in place:
 - Have 3 providers as OMF members who are active in the community and leadership roles
