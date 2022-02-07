@@ -8,7 +8,7 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 
 ## Taskforce meeting notes
 
-- [Meeting 1 TBD](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Task-Force-Policy-2022-02-15)
+- [Meeting Notes](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Task-Force-Policy-2022-02-15)
 
 # Reference
 1. [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0#policy-reimagining)
