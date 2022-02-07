@@ -8,6 +8,6 @@
 * Cities participation to the taskforce
   * NYDOT is willing to contribute
   * Seb checking if San Jose is willing to participate
-  * Jean to reach out to Alex for SF and to DDOT
+  * Jean to reach out to Alex for SF and to DDOT - DONE
   * Seb to reach out to Alex and Angela for European cities participation + Minneapolis
 * Next step will be the policy use case short list 
