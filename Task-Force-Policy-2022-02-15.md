@@ -16,3 +16,8 @@
 ### Attendees
 * Jean
 * Seb
+
+### Topics
+* New endpoint for Fees? or existing endpoint for both Policy and Fees
+* Policy short list: https://docs.google.com/spreadsheets/d/11pvKL2GTs90rW0kKwszlQQBfHRG4JVtfM9mMHv468No/edit?usp=sharing
+
