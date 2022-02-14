@@ -14,13 +14,13 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-17 attendees
+X attendees
 
 ## **Agenda**
 
 **Main Topics**
 
-- Kickoff - Sébastien Berthaud, Blue Systems
+- Kickoff - Steve Brining, Blue Systems
 - Review of Modes work so far - Michael Schnuerle (OMF)
 - Task Force Updates
   - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
@@ -31,7 +31,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 **WGSC Meeting Organizers**
 
-- Host: Sébastien Berthaud, Blue Systems
+- Host: Steve Brining, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: N/A
 - Note taker: TBD
