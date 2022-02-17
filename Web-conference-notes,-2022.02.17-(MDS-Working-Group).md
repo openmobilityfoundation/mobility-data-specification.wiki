@@ -26,7 +26,10 @@ X attendees
 - Task Force Updates
   - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
     - Volunteer work on feature branch - see [PR #745](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
-    - 10 min mode presentations
+    - Specific mode updates
+      - kiwibot/san jose
+      - taxi/lacuna/LADOT
+      - carshare/oakland/populus
   - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
   - [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
 
