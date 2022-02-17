@@ -21,8 +21,8 @@ X attendees
 **Main Topics**
 
 - Kickoff - Steve Brining, Blue Systems
-- Sharing MobilityData Survey link
-- Review of Modes work so far - Michael Schnuerle (OMF)
+- Sharing [MobilityData Survey link](https://mobilitydata.typeform.com/21IndustrySurv)
+- [Review of Modes](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit#) work so far - Michael Schnuerle (OMF)
 - Task Force Updates
   - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
     - Volunteer work on feature branch - see [PR #745](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
