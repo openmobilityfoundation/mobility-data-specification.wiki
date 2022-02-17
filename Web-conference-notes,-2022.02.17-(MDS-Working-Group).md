@@ -38,7 +38,7 @@ X attendees
 - Host: Steve Brining, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: N/A
-- Note taker: TBD
+- Note taker: Steve and Michael
 
 ## Action Items and Decisions
 
