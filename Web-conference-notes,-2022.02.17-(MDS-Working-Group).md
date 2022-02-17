@@ -28,7 +28,7 @@ X attendees
     - Volunteer work on feature branch - see [PR #745](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
     - Specific mode updates
       - kiwibot/san jose
-      - taxi/lacuna/LADOT
+      - taxi/lacuna/LADOT/SFMTA
       - carshare/oakland/populus
   - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
   - [Unification](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) Task Force
