@@ -153,11 +153,6 @@ JJ - Related to the fees discussion, it would be great if this can spark some ag
           - WH - Heartbeat is smart. Then we could say at a technical level &quot;the heartbeat period is always X&quot; but cities could still say &quot;the consequence of a failed heartbeat is Y&quot;
         - WH – maybe we could solve with documentation
 
-- (These are my side notes during the meeting, disregard from meeting notes) Me –
-  - should modes think about placeholders for trip min/max (in the context of modes, would be different, as a trip definition would likely change by mode?
-  - New field for billable event? \&gt; what is the delay for determining this, but could be used for determining trips that were cancelled, never happened, etc.
-  - On lookback \&gt; should there be a heartbeat event daily that&#39;s treated as an &quot;I&#39;m still here if telemetry able to be sent?&quot;
-
 #### Ad hoc discussion on MDS implementation
 
 PP - Is it worth thinking about the philosophy of process for adopting existing implementations / encouraging implementations to be created with adoption in mind. It brings to mind the way the W3C has developed HTML and HTTP standards, sometimes playing catchup to browsers and servers and sometimes leading the way. How can we think about what practices to encourage for implementations where we don&#39;t have a spec yet, and what practices can we follow to create specs people are more likely to actually implement?
