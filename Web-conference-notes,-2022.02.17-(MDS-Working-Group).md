@@ -42,8 +42,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1. 
-
+1. Continue work in Task Forces
+1. Someone can make a proposal for defining a what a trip is, and a lookback period
 
 ## Minutes
 
