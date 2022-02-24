@@ -21,10 +21,11 @@ X attendees
 **Main Topics**
 
 - Kickoff - Sebastien Berthaud, Blue Systems
+- WGSC [Plan Checkpoint](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Plan) results - Michael S, OMF and WGSC members
 - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
     - Review latest pull request details and technical solution for implementing modes in general in MDS, splitting out micromobility into its own mode, and allowing space for other new modes to be added.
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
-   - New Issues from last meeting action items
+   - New Issues create from last meeting action items
 
 **WGSC Meeting Organizers**
 
