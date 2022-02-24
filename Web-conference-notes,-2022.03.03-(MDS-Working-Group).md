@@ -1,0 +1,42 @@
+### Web Conference
+
+**MDS Working Group** 
+
+* Every other Thursday at 9am PT / 12pm ET / 6pm CET
+
+### Conference Call Info
+
+**Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
+
+## **Attendees**
+
+_Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
+
+X attendees
+
+## **Agenda**
+
+**Main Topics**
+
+- Kickoff - Sebastien Berthaud, Blue Systems
+- [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force
+    - Review latest pull request details and technical solution for implementing modes in general in MDS, splitting out micromobility into its own mode, and allowing space for other new modes to be added.
+- [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force
+   - New Issues from last meeting action items
+
+**WGSC Meeting Organizers**
+
+- Host: Sebastien Berthaud, Blue Systems
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: N/A
+- Note taker: TBD
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+...
