@@ -44,10 +44,10 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 1. Continue work in Task Forces
 1. Someone can make a proposal for Policy discussions:
-  - defining a what a trip is?
-  - what is the lookback period?
-  - are fees part of policy object or outside?
-  - implement the idea of a device heartbeat
+   - defining a what a trip is?
+   - what is the lookback period?
+   - are fees part of policy object or outside?
+   - implement the idea of a device heartbeat
 
 ## Minutes
 
