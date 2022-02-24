@@ -1,6 +1,6 @@
 The MDS City and Provider [Working Group Steering Committees](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-meetings) meet for [Checkpoints](https://github.com/openmobilityfoundation/governance/blob/main/technical/ReleaseGuidelines.md#checkpoints) during the release creation to evaluate proposed features for the current release.  This lets them review feature proposals, align current work to goals, and ensure the release features and work is on track. Read more about [evaluating feature proposals on our blog](https://www.openmobilityfoundation.org/how-to-make-a-strong-new-feature-proposal/).
 
-For this review process, we have created a new (_draft_) rubric to help guide the evaluation, which looks at feature utility, stakeholder adoption, implementation simplicity, direction consensus, and work completed as part of the evaluation criteria. The outcomes from this review are provided back to the OMF Member leadership committees and the MDS community. 
+For this review process, we have created a new rubric to help guide the evaluation, which looks at feature utility, stakeholder adoption, implementation simplicity, direction consensus, and work completed as part of the evaluation criteria. The outcomes from this review are provided back to the OMF Member leadership committees and the MDS community. 
 
 # Evaluation Rubric
 
