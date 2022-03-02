@@ -32,7 +32,7 @@ X attendees
 - Host: Sebastien Berthaud, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: N/A
-- Note taker: TBD
+- Note taker: Alex Demisch, SFMTA
 
 ## Action Items and Decisions
 
