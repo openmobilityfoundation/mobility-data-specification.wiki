@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+29 attendees
 
 ## **Agenda**
 
@@ -27,7 +27,11 @@ X attendees
         - [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
         - [Browsable spec changes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-initial-refactor#modes)
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus
-   - New Issues create from last meeting action items
+   - New Issues create from last meeting action items:
+   - [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750)
+   - [Standardize lookback period](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749)
+   - [Trip definition](https://github.com/openmobilityfoundation/mobility-data-specification/issues/748)
+   - [Should MDS Policy include fees or should fees be separate](https://github.com/openmobilityfoundation/mobility-data-specification/issues/747)
 
 **WGSC Meeting Organizers**
 
