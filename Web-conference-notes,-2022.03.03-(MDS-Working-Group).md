@@ -46,4 +46,30 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Minutes
 
-...
+**WGSC Plan Checkpoint Results**
+
+* We have clarity on what MDS 2.0 will contain: Modes Architecture, Policy Reimagining, and Agency/Provider Unification.
+* This is the first of four checkpoints.
+* Report has been sent to Privacy Committee and Strategy Committee
+ 
+**Modes Architecture Task Force**
+
+* Marie took the white paper and developed PR 745 to show what micromobility under the new modes framework in MDS would look like.
+* Michael also prepared a new feature branch with browsable spec changes.
+* Created separate files for some of the general architecture (e.g., readme, event_types, vehicle_states), and created a separate micromobility file to describe the micromobility mode.
+* Event types and vehicle states are intended to be relevant across all modes.
+* Defining a mode involves describing what overall elements are relevant/not relevant to the mode, indicate which attributes are relevant, enumerate valid micromobility states, describe what the states mean, and define the state machine diagram.
+* Marie's proposal is for a provider_id applies to a provider implementing a single mode.  The other option is to have provider_id apply to multiple modes, but this requires being specific in every relevant endpoint.
+* Michael also proposed vehicle_attributes in the trips endpoint -- this helps with Agency/Provider Unification
+* Need to consider implementation of trips in Agency API.
+* Provider/Agency Unification will likely influence how modes are implemented across both APIs as well.
+* Differences in TNC and Taxi appear in state machine, largely due to TNCs sometimes operating as private vehicles and separate regulatory authority.  Taxis are currently being implemented in LA, but there are no TNC implementation.  We will still need to decide if/how TNC would be reflected in MDS 2.0.
+* Very little changes to Jurisdiction, Geographies, and Policy.
+* Please leave comments in PR 745, either as a general comment or inline.
+ 
+**Policy Reimagining Task Force**
+
+* Jean posed a couple of issues for consideration https://github.com/openmobilityfoundation/mobility-data-specification/issues/created_by/jean-populus
+* Should fees be included in Policy? What should be counted when we are counting fees?  E.g., if we are assessing per trip fees, how do we define a trip?
+* Should we standardize the lookback period?  When counting vehicles via status changes, we need to determine how far back in time to look for events. 
+* Leave feedback in the relevant Issues linked in agenda.
