@@ -1,6 +1,10 @@
 # Policy in Practice
 _Guidelines, Examples, Discussion of MDS Policy_
 
+## Purpose
+
+This guide is for implementers of MDS Policy (tooling companies and Providers and Agencies) to describe some of the best-practices and pitfalls when using MDS to communicate rules and regulations. 
+
 ## Immutable Data
 
 The MDS Policy specification contains a note as to how a given Policy is updated:
