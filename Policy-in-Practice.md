@@ -41,14 +41,16 @@ This raises a number of questions about the practical implications of using this
 **Q:** What if all Policy objects were on a blockchain? <br/>
 **A:** No.
 
-**Q:** What does an empty Policy look like?
-**A:** ```json
+**Q:** What does an empty Policy look like? <br/>
+**A:** <br/>
+```json
 {
-  name:
-  policy_id:
-  description:
-  start_date:
-  published_date:
-  prev_policies: []
-  rules: []
-}```
+  "name": "Terminate Policy XX",
+  "policy_id": "some-uuid",
+  "description": "Sunset previous policy XX as of [date]",
+  "start_date": 1646425651,
+  "published_date": 1646425651,
+  "prev_policies": ["previous-policy-uuid"],
+  "rules": []
+}
+```
