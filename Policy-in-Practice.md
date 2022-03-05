@@ -33,7 +33,7 @@ This raises a number of questions about the practical implications of using this
 **Q:** How much lead-time is required for obsoleting or updating a Policy? <br/>
 **A:** This is outside of the spec and should be addressed in an SLA.  Generally cities and other regulatory agencies should allow ample lead-time whenever possible, as fully-automated consumption of MDS Policy has yet to be implemented by any Provider to the best of our knowledge.  OTOH one could imagine emergency situations such as a natural disaster where a Policy might need to be updated as soon as humanly possible.
 
-**Q:** Why not make just `end_date` immutable? <br/>
+**Q:** Why not make just `end_date` mutable? <br/>
 **A:** Picking-and-choosing which fields are immutable seems perilous, and this document should make it easier to understand the way to reason about immutable policy data without resorting to short-cuts.
 
 **Q:** Have you thought about digitally signing Policy objects to make sure that they haven't changed, and that the publisher is verifiable? <br/>
