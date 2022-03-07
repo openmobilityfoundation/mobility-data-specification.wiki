@@ -21,3 +21,12 @@
 * New endpoint for Fees? or existing endpoint for both Policy and Fees
 * Policy short list: https://docs.google.com/spreadsheets/d/11pvKL2GTs90rW0kKwszlQQBfHRG4JVtfM9mMHv468No/edit?usp=sharing
 
+## Task force meeting 07MAR22
+### Attendees
+* Jean
+* Seb
+
+### Topics
+* Policy shortlist
+* Review feedback so far
+* Target to issue the shortlist by this Thursday
