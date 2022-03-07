@@ -42,7 +42,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave comments on Mode Architecture [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
+1. Leave comments on the 4 new Policy Issues (see agenda above for links)
 
 ## Minutes
 
