@@ -24,7 +24,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 - WGSC [Plan Checkpoint](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Plan) results - Michael S, OMF and WGSC members
 - [Modes Architecture](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force) Task Force - Marie Maxham, Lacuna
     - Review latest pull request details and technical solution for implementing modes in general in MDS, splitting out micromobility into its own mode, and allowing space for other new modes to be added.
-        - [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
+        - [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745) (merged) - see [this PR for the latest](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
         - [Browsable spec changes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes-initial-refactor#modes)
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus
    - New Issues create from last meeting action items:
@@ -42,7 +42,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1. Leave comments on Mode Architecture [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
+1. Leave comments on Mode Architecture [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
 1. Leave comments on the 4 new Policy Issues (see agenda above for links)
 
 ## Minutes
