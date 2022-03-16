@@ -10,7 +10,7 @@
 # Meeting Info
 
 * [Zoom Registration Link](https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4)
-* Meetings **every other Thursday** at 9am PT / 12pm ET / 5/6pm CET
+* Meetings **every other Thursday** at 9am PT, 12pm ET, 5/6pm CET
 * Agenda to be published to the [mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) and here.
 * If you are subscribed to the [WG-MDS mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) you will also be send calendar invites for each event.
   * If you would only like emails and not event invites, then sign up for the [MDS-announce mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-announce)
