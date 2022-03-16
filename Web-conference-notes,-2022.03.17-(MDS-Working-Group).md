@@ -2,7 +2,7 @@
 
 **MDS Working Group** 
 
-* Every other Thursday at 9am PT / 12pm ET / 5/6pm CET
+* Every other Thursday at 9am PT, 12pm ET, 5/6pm CET
 
 ### Conference Call Info
 
