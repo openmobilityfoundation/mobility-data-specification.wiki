@@ -27,7 +27,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
         - [Browsable spec changes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes#modes)
     - Refactoring work to be done to bring existing taxi work into passenger services - [see PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus
-   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [commit for comments/feedback](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-in-Practice) - Marie Maxham, Lacuna 
+   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [commit for comments/feedback](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - Marie Maxham, Lacuna 
       - note this is now moved to [governance repo](https://github.com/openmobilityfoundation/governance/pull/11/files)
    1. [Prioritization of Policies](https://github.com/openmobilityfoundation/mobility-data-specification/issues/752) 
    1. [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750) - part of Unification work?
