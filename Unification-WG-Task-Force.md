@@ -7,7 +7,7 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 * [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-unification)
 
 # Reference
-1. [Defining Possbile Options](https://docs.google.com/document/d/19st5iquPKZ81aKDxiXZVFZUcEdruV8Hi1RWXsyn73NM/edit#)
+1. [Defining Possbile Options](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit#)
 1. [Discussion Area #644](https://github.com/openmobilityfoundation/mobility-data-specification/discussions/644)
 1. [Agency API](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/agency)
 1. [Provider API](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider)
