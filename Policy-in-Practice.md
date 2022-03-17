@@ -1,7 +1,8 @@
-# Policy in Practice
-_Guidelines, Examples, Discussion of MDS Policy_
+**DRAFT** - please leave comments/feedback in this [commit](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25).
 
 ## Purpose
+
+_Guidelines, Examples, Discussion of MDS Policy_
 
 This guide is for implementers of MDS Policy (tooling companies and Providers and Agencies) to describe some of the best-practices and pitfalls when using MDS to communicate rules and regulations. 
 
