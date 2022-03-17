@@ -27,11 +27,13 @@ X attendees
         - [Browsable spec changes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes#modes)
     - Refactoring work to be done to bring existing taxi work into passenger services - [see PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus
-   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [commit for comments/feedback](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-in-Practice) - Marie Maxham, Lacuna
+   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [commit for comments/feedback](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-in-Practice) - Marie Maxham, Lacuna - note this could be moved to [governance repo](https://github.com/openmobilityfoundation/governance)
    1. [Prioritization of Policies](https://github.com/openmobilityfoundation/mobility-data-specification/issues/752) 
-   1. [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750)
+   1. [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750) - part of Agency/Provider work?
    1. [Standardize lookback period](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749)
    1. [Trip definition](https://github.com/openmobilityfoundation/mobility-data-specification/issues/748)
+- [Unification Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
+   - [Defining Possbile Options](https://docs.google.com/document/d/19st5iquPKZ81aKDxiXZVFZUcEdruV8Hi1RWXsyn73NM/edit#)
 
 **WGSC Meeting Organizers**
 
