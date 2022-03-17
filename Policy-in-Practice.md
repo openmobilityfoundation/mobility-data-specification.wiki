@@ -1,4 +1,6 @@
-**DRAFT** - please leave comments/feedback in this [commit](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25).
+**DRAFT** - please leave comments/feedback on this [pull request](https://github.com/openmobilityfoundation/governance/pull/11). 
+
+**This page will be deleted soon in favor of the new location in the OMF Governance repo!**
 
 ## Purpose
 
