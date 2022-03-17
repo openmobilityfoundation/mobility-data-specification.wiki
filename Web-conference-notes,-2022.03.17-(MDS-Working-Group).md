@@ -27,7 +27,7 @@ X attendees
         - [Browsable spec changes](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes#modes)
     - Refactoring work to be done to bring existing taxi work into passenger services - [see PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus
-   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - Marie Maxham, Lacuna
+   1. [Policy In Practice FAQ](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [commit for comments/feedback](https://github.com/openmobilityfoundation/mobility-data-specification/commit/f99c06f8da26e5aaac37fff5d7354a7e6586df25) - [wiki page](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-in-Practice) - Marie Maxham, Lacuna
    1. [Prioritization of Policies](https://github.com/openmobilityfoundation/mobility-data-specification/issues/752) 
    1. [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750)
    1. [Standardize lookback period](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749)
