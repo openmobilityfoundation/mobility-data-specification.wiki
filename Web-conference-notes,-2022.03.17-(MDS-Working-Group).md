@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+27 attendees
 
 ## **Agenda**
 
@@ -33,7 +33,7 @@ X attendees
    1. [Standardize lookback period](https://github.com/openmobilityfoundation/mobility-data-specification/issues/749)
    1. [Trip definition](https://github.com/openmobilityfoundation/mobility-data-specification/issues/748)
 - [Unification Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force) - Marie Maxham
-   - [Defining Possbile Options](https://docs.google.com/document/d/19st5iquPKZ81aKDxiXZVFZUcEdruV8Hi1RWXsyn73NM/edit#) - please request access
+   - [Defining Possibile Options](https://docs.google.com/document/d/19st5iquPKZ81aKDxiXZVFZUcEdruV8Hi1RWXsyn73NM/edit#) - please request access
 
 **WGSC Meeting Organizers**
 
