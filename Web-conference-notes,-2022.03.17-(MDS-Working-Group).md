@@ -52,7 +52,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
    1. [vehicle "heartbeat"](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750) (minimum, maximum time)
    2. Where does it sit  - i.e., events or vehicles end point? 
    3. What fields are used for heartbeat?
-1. All: please comment on [Agency/Provider reconciliation doc](https://docs.google.com/document/d/19st5iquPKZ81aKDxiXZVFZUcEdruV8Hi1RWXsyn73NM/edit#heading=h.ukwib4461cox)
+1. All: please comment on [Agency/Provider reconciliation doc](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit#heading=h.p87pym8wz2i)
 
 ## Minutes
 
