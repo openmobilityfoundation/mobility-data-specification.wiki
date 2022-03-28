@@ -27,9 +27,9 @@
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Aug 11, 2021 |
 | Harris Lummis | Automotus | Private | Member | Aug 11, 2021 |
 | [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Aug 11, 2021 |
-| [Sanjiv Nanda](https://github.com/sanjivnanda) | SANDAG | _Public_ | Member | Aug 11, 2021 |
-| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 11, 2021 |
 | [Matthew Mills](https://github.com/WMatthewARC) | Atlanta Regional Commission | _Public_ | Member | Aug 11, 2021 |
+| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 11, 2021 |
+| Liang Tian | SANDAG | _Public_ | Member | Aug 11, 2021 |
 | [Jonathan Yuan](https://github.com/jonoyuan) | City of San Jose | _Public_ | Member | Aug 11, 2021 |
 
 Maintainers: 
