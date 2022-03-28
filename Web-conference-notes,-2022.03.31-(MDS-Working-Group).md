@@ -26,7 +26,7 @@ X attendees
     - Focus on Passenger Services mode now, loop in Passenger Services Member Network members after taxi draft is incorporated, then other mode Member Networks after that to work on next mode integration
 - [Policy Reimagining](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force) Task Force - Jean Kao, Populus (40 mins)
    1. Continue to leave your feedback on many open [Policy issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy)
-   1. [Fees](https://github.com/openmobilityfoundation/mobility-data-specification/issues/747) - 
+   1. [Fees](https://github.com/openmobilityfoundation/mobility-data-specification/issues/747) - how can fees be more robust in MDS?
       - Geography, Policy, Events together with MDS data from providers can lead to compliance
       - Should MDS handle fees more robustly, penalty calcs when there are violations, permit suspension events, etc?
       - Can compliance checks/fees be part of Metrics API (since it is an output of MDS data, calculations, and methodologies)?
