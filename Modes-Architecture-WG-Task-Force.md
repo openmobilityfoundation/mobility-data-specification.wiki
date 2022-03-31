@@ -14,7 +14,7 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 1. [Extending MDS to New Modes White Paper](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit?usp=sharing)
 1. [Modes Feature Branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes)
      1. [Refactoring MDS in preparation for new modes PR#745](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
-     1. [Add Taxi to feature-modes branch #735](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
+     1. [Add passenger-services to feature-modes branch #735](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
      1. [Modes draft PR #733](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
 1. Leverage 3 OMF Member Networks, one for each new mode
 1. [MDS contributor guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md)
