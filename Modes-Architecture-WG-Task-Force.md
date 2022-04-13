@@ -2,7 +2,7 @@ Improve MDS architecture to allow for new modes and add 3 proposed new modes for
 
 Created by the MDS [Working Group Steering Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group).
 
-* WGSC Leaders: Sanjiv Nanda, Alex Demisch
+* WGSC Leaders: Alex Demisch
 * [Zoom Meeting Room](https://us02web.zoom.us/j/84004440696?pwd=Zk1SeEdkVXBnVWFKQkhUNit6MEFrUT09)
 * [Mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-tf-modes-architecture)
 
