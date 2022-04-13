@@ -20,7 +20,7 @@ X attendees
 
 **Main Topics**
 
-- Kickoff - Michael Schnuerle, OMF (5 mins)
+- Kickoff - Sebastien Berthaud, Blue Systems (5 mins)
 - Agency and Provider Unification Discussion (40 mins)
    - [Unification Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
    - Issue #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification
