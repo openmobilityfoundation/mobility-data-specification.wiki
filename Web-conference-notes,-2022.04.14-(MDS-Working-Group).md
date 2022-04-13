@@ -21,7 +21,12 @@ X attendees
 **Main Topics**
 
 - Kickoff - Michael Schnuerle, OMF (5 mins)
-- ...
+- Agency and Provider Unification Discussion (40 mins)
+   - [Unification Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
+   - Issue #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification
+   - [Summary and 4 options](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit?usp=sharing) by Marie Maxham
+- Discuss need for schema/open api/swagger definitions (if time allows)
+   - Issue #[281](https://github.com/openmobilityfoundation/mobility-data-specification/issues/281) - Use OpenAPI to define MDS API request shapes and query parameters
 
 **WGSC Meeting Organizers**
 
