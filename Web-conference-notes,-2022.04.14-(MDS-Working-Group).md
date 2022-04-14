@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+21 attendees
 
 ## **Agenda**
 
@@ -77,7 +77,7 @@ Option 3
 Option 4
 * No questions
 
-Je* an - do Marie or Michael have a preference or recommendation of the options?
+* Jean - do Marie or Michael have a preference or recommendation of the options?
 * Marie - 3 would be easiest to do, preference for 2 over 1, make sure all use cases continue to be supported
 * Michael - just want what’s best for community, any of them can work, don’t want to lose any use cases
 * Matt D - what criteria are different groups using? Populus looking primarily what makes it most tenable to use both in same place, combine best of each, how will decision be made, what rubric will be used
