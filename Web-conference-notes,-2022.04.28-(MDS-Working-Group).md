@@ -27,6 +27,7 @@ X attendees
    - Modes Update on Pull Request #[735](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735/files/23cd4eef48440b1fda6882230ca0c938ac87b4a8)
    - Leave feedback on Issue #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification and [Summary doc with 4 options](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit?usp=sharing)
 - Wording for defining a trip in MDS - Jean Kao, Populus (20 mins)
+   - [Issue 748](https://github.com/openmobilityfoundation/mobility-data-specification/issues/748)
    - PR TBD
 
 **WGSC Meeting Organizers**
