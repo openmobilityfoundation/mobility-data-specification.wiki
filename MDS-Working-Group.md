@@ -22,7 +22,7 @@
 |---|---|---|---|---|
 | [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | **Chair** | Aug 11, 2021 |
 | Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 11, 2021 |
-| Ben Handzo | Bird | Private | Member | Aug 11, 2021 |
+| Jay Williams | Bird | Private | Member | Aug 11, 2021 |
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Aug 11, 2021 |
 | Harris Lummis | Automotus | Private | Member | Aug 11, 2021 |
 | [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Aug 11, 2021 |
