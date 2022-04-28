@@ -46,7 +46,10 @@ X attendees
 Introductions
 
 Jay Williams @ Bird
+
 Radja Kaboel @ Blue
+
+Main Items
 
 Michael (OMF): Passenger Services PR (https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) call for feedback
 Delivery bot state mode PR next.
