@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+22 attendees
 
 ## **Agenda**
 
@@ -39,17 +39,19 @@ X attendees
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave comments on Modes Update on Pull Request #[763](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) - Adding passenger services (taxis/TNCs)
+1. Leave feedback on Issue #[759](https://github.com/openmobilityfoundation/mobility-data-specification/issues/759) - MDS Agency and Provider Unification and [Summary doc with 4 options](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit?usp=sharing)
+1. Leave comments on [PR 762](https://github.com/openmobilityfoundation/mobility-data-specification/pull/762) about defining a trip
 
 ## Minutes
 
-Introductions
+**Introductions**
 
 Jay Williams @ Bird
 
-Radja Kaboel @ Blue
+Radja Kaboel @ Blue Systems
 
-Main Items
+**Main Items**
 
 Michael (OMF): Passenger Services PR (https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) call for feedback
 Delivery bot state mode PR next.
@@ -61,11 +63,11 @@ Super-short trips, Phantom trips, trips that end outside the city, etc.  Mitch f
 
 PR has descriptive text rather than any new fields or endpoints.  Approximately no change to what Providers send, just guidance for the Agency to filter.
 
-Nivedya: Should we add some sort of upper-bound as well?
+Nivedya (SANDAG): Should we add some sort of upper-bound as well?
 
 Michael: Would we have different thresholds per-mode?  Should we add distance-traveled as well?
 
-Emmett: Let’s be clear that Providers should still provide ALL trips to whatever endpoints are in use (Agency or Provider or whatever).
+Emmett (Superpedestrian): Let’s be clear that Providers should still provide ALL trips to whatever endpoints are in use (Agency or Provider or whatever).
 
 Michael: Any computed trip-metrics should be applied post-filtering
 
@@ -73,7 +75,7 @@ Michael: Are there valid trips of length 0?
 
 Emmett: Yes, occasionally there’s a glitch leading to multi-minute 0-distance trips
 
-Sebastien (Blue): Should we ask GBFS team why they didn’t use distance?
+Sebastien (Blue Systems): Should we ask GBFS team why they didn’t use distance?
 
 Mitch (GBFS): Distance measurement can be tricky due to GPS accuracy. Distance qualifier is probably a reasonable idea.
 
