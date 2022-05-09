@@ -22,20 +22,21 @@ X attendees
 
 - Kickoff - Sebastien Berthaud, Blue Systems (5 mins)
 - Task Force Updates (5 mins)
-   - Pass Services Pull Request - feedback and digest info
-   - Delivery Robots Mode - Blue Systems, Kiwibot working on it
-- pros cons list of vehicle heartbeat https://github.com/openmobilityfoundation/mobility-data-specification/issues/750 
-- Consensus on policy rules https://github.com/openmobilityfoundation/mobility-data-specification/issues/764 - RR and Vianova
-- Required implementations would be more concrete - https://github.com/openmobilityfoundation/mobility-data-specification/issues/752 
+   - [Passenger Services Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763#issuecomment-1119045435) - feedback from agencies getting taxi/TNC data now - does it meet your needs?
+   - [Delivery Robots Mode](https://github.com/openmobilityfoundation/mobility-data-specification/issues/521#issuecomment-770076563) - Blue Systems, Kiwibot are working on draft - feedback on Issue from other agencies/operators welcome
+   - [Vehicle heartbeat](https://github.com/openmobilityfoundation/mobility-data-specification/issues/750) - location in spec, duration
+- [Consensus on common policy rules](https://github.com/openmobilityfoundation/mobility-data-specification/issues/764)
+  - Populus and Blue systems agree to update to new rules, consensus in 2.0. Ride Report and Vianova?
+- [Required implementations of common rules would be more concrete](https://github.com/openmobilityfoundation/mobility-data-specification/issues/752)
   - Define constrained guidelines, preferred methods, rules for main use cases
-  - list of common use cases, get buy in with main companies.
+  - list of common use cases, get buy-in with main companies
 
 **WGSC Meeting Organizers**
 
 - Host: Sebastien Berthaud, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: Liang, SANDAG
+- Note taker: Liang Tian, SANDAG
 
 ## Action Items and Decisions
 
