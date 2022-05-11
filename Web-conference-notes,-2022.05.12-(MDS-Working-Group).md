@@ -43,5 +43,5 @@ X attendees
 1. ...
 
 ## Minutes
-
+- Welcome from Sebastien 
 ...
