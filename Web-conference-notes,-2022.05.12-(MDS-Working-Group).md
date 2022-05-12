@@ -43,5 +43,5 @@ X attendees
 1. ...
 
 ## Minutes
--Welcome and kick-off from Sebastien
+- Welcome and kick-off from Sebastien
 ...
