@@ -40,7 +40,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1. ...
+1. Feedback on [Passenger Services Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763#issuecomment-1119045435) - from agencies getting taxi/TNC data now - does it meet your needs?
+1. Chime in on [consensus for common policy rules](https://github.com/openmobilityfoundation/mobility-data-specification/issues/764)
 
 ## Minutes
 
