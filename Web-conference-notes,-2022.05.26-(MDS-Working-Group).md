@@ -25,7 +25,7 @@ X attendees
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/749
 - Unification
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/759#issuecomment-1131402128 
-- Policy standard rule types
+- Policy: defining standard rule types
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/764#issuecomment-1129963329 
 
 **WGSC Meeting Organizers**
