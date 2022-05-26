@@ -37,11 +37,125 @@ X attendees
 
 ## Action Items and Decisions
 
-1. ...
+**Unknown**
+1. Jay Williams - create an issue around standardizing usage of "unknown" state 
+1. Jean Kao - create an issue around whether "unknown" should be counted in the PROW 
+1. continue discussion around lookback period
+   - how "unknown" or a vehicle heartbeat could provide clarification and guidance on this
+   - what standardization/recommendation does MDS want to provide
+
+**Unification**
+1. OMF - Reach out to cities (including Oslo) that use both Provider and Agency to understand their use cases and leave comments
+1. leave comments on what you think the solution should be
+1. create pull requests about an idea you think is good for review and discussion
+
+**Policy Rules**
+1. get agreement on use case definition
+1. continue discussion on time/speed/count recommendations
+1. flesh out recommendations on GitHub regarding Policy rule type implementation and request feedback.
+1. create examples using recommendations
 
 ## Minutes
 
-...
+**Rethinking the use of 'Unknown' state**
+
+- Most aggregators/cities use a 'lookback' period to determine whether or not a vehicle should be counted -- if we haven't received any status changes for a given vehicle in X days, then we stop counting it.  This is less than ideal because the lookback period isn't standardized, involves assumptions that aren’t always true, and the last event state must also be considered to determine whether or not it is in PROW.  Additionally, the 'unknown' state along with the 'missing' event type was introduced to explicitly address uncertainty about state, but implementation hasn’t been standardized across operators.
+
+JK: Not sure what’s going on if they don’t hear from a vehicle in a while.
+
+- Trying to standardize lookback
+
+   - First idea was a heartbeat
+
+   - Second idea proposed by Bird around how we use the unknown vehicle state
+
+- There are two concerns: (1) policy concern about how long are operators allowed to leave them in the unknown state and must be investigated/removed from PROW, and (2) the technical concern about how long ambiguity is allowed.
+
+Jay Williams with Bird > original proposal of Unknown for MDS 1.0
+
+- Didn’t do a good enough job explaining it
+
+- Can agree after a certain time, ok to take out of PROW
+
+- Saying issue isn’t standard across cities
+
+- Suggesting a transition called “missing”
+
+   - So PROW states count in PROW all the time
+
+- It is difficult for cities to enforce how operators implement MDS and the 'unknown' state.
+
+- One option is to define a recommended lookback period (which could be communicated via MDS Policy or Requirements), and cities can choose to modify it if needed.
+
+- One option is to specify that as soon as operators have not heard from a vehicle, it must go into the 'unknown' state.  This likely involves a recommendation for a lookback period.  Cities can then define how long they are allowed to be in that state, which is more of a policy decision that should be left to cities anyhow.
+
+- The vehicles endpoint can also be used to count vehicles.  This is simpler because it does not involve going through the history of events.  This still requires consensus over how the 'unknown' state is implemented. 
+
+- 'Unknown' is not always explicitly in or out of PROW.  If a vehicle goes into the 'unknown' state due to lost comms only to come back with comms restored, then it was always in the PROW.  The event type that explains the 'unknown' state must be considered.
+
+MD: How long to wait before reporting a vehicle as lost comms?
+
+- Just because you haven’t heard from it doesn’t mean it’s off the street
+
+AD: I like the idea of using the vehicles endpoint to count devices, but don't we still need to have consensus over how 'unknown' is implemented?
+
+- WH: @alex yep! just making the case that we need an unknown state (and an explicit incentive for operators to put it in that state in a timely way)
+
+JW: wants clarification > they use lost comms for shorter interruptions. Why can’t you use the state and the transition.
+
+- WH: complicated, but should be up to city, not a technical implementation question
+
+- Three issues under discussion: (1) heartbeat, (2) lookback period, and (3) unknown state.  Need to break these out into separate discussions.
+
+JK: hearing 3 issues
+
+- Standardizing the use of unknown
+
+- Is unknown in the PROW
+
+- Idea of lookback periods > once unknown better defined, possibly can be used.
+
+**Agency/Provider Unification **
+
+- Not a lot of feedback on the four options Marie proposed.  If there isn’t broad consensus that this is important, then we do not have to push it forward.  However, some people just need time to digest this topic.
+
+- One comment on GitHub proposes a fifth option that adds telemetries to Provider and trips to Agency.  This makes both APIs symmetrical.  Data can be provided in real time via Agency, while still allowing historical data to be pulled later via Provider.  However, this requires both APIs to be implemented.
+
+- It is difficult to work with data from both Provider and Agency because the data model is different for some items.  E.g., telemetry vs status changes, and trips present in Provider but not Agency.  If the data models were the same across both, then it would be easier to use them because the downstream processing could be the same and yield the same results.
+
+- We need to consider how to made MDS easier to implement.  Agency and Provider serve different use cases.
+
+- Some cities like Oslo use both Provider and Agency.  We need to learn more about how/why.
+
+WH: Option 1 feels like a half-step. I'm a bit torn on whether that's a good thing or a bad thing
+
+- WG could propose an option 6 
+
+**Policy: defining standard rule types**
+
+- There are multiple ways to express the same rule.  Goal of this issue is to have the top use cases for Policy and creating a standard/recommended way to implement them in Policy.
+
+- The Policy Task Force has a list of top use cases – we should flesh out recommendations for implementation on GitHub for review/comment.
+
+- We can also bring this issue to the Technology Council for guidance.
+
+OJ: Have you discussed having a rule type of no-go zone within MDS
+
+- MS: I think we talked about this before
+
+   - https://github.com/openmobilityfoundation/mobility-data-specification/issues/764#issuecomment-1134901329
+
+- WH: @Oliver i sugggested that as well
+
+- MM: original intention was to not directly map the use cases
+
+   - On no-fly zones, could use several ways to express
+
+   - Seems to be bad news that operators might not know.
+
+- MS: Oliver I see now that you are @mrsimpson in the comments. Thanks for attending!
+
+- WH: IMO it's a tension between the original design goals and the actual use of MDS in practice today
 
 ## Chat
 
