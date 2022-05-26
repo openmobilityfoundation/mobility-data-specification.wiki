@@ -105,7 +105,6 @@ JW: wants clarification > they use lost comms for shorter interruptions. Why can
 
 - WH: complicated, but should be up to city, not a technical implementation question
 
-- Three issues under discussion: (1) heartbeat, (2) lookback period, and (3) unknown state.  Need to break these out into separate discussions.
 
 JK: hearing 3 issues
 
