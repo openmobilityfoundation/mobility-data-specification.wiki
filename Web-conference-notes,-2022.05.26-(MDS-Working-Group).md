@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X attendees
+22 attendees
 
 ## **Agenda**
 
@@ -115,7 +115,7 @@ JK: hearing 3 issues
 
 - Idea of lookback periods > once unknown better defined, possibly can be used.
 
-**Agency/Provider Unification **
+**Agency/Provider Unification**
 
 - Not a lot of feedback on the four options Marie proposed.  If there isn’t broad consensus that this is important, then we do not have to push it forward.  However, some people just need time to digest this topic.
 
@@ -145,7 +145,7 @@ OJ: Have you discussed having a rule type of no-go zone within MDS
 
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/764#issuecomment-1134901329
 
-- WH: @Oliver i sugggested that as well
+- WH: @Oliver i suggested that as well
 
 - MM: original intention was to not directly map the use cases
 
