@@ -22,7 +22,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 - Kickoff - Steve Brining, Blue Systems (5 mins)
 - Extra fields for new modes: Taxis/TNCs 
-   - https://github.com/openmobilityfoundation/mobility-data-specification/issues/749
+   - https://github.com/openmobilityfoundation/mobility-data-specification/pull/763
 - Review use cases and discuss 
 - Gather feedback
 
