@@ -16,5 +16,6 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
      1. [Refactoring MDS in preparation for new modes PR#745](https://github.com/openmobilityfoundation/mobility-data-specification/pull/745)
      1. [Add passenger-services to feature-modes branch #735](https://github.com/openmobilityfoundation/mobility-data-specification/pull/735)
      1. [Modes draft PR #733](https://github.com/openmobilityfoundation/mobility-data-specification/pull/733)
+     1. [Feature modes passenger services #763](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763)
 1. Leverage 3 OMF Member Networks, one for each new mode
 1. [MDS contributor guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md)
