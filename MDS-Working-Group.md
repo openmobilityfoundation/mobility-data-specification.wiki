@@ -2,6 +2,7 @@
 <a href="https://github.com/openmobilityfoundation/mobility-data-specification"><img src="https://i.imgur.com/SXlzcuU.png" width="220" align="right" alt="MDS Logo - Mobility Data Specification" border="0"></a>
 
 * Responsible for the all Mobility Data Specification (MDS) APIs
+   * [MDS Release List](https://github.com/openmobilityfoundation/governance/wiki/Releases)
 * [Full Working Group Charter](https://github.com/openmobilityfoundation/governance/blob/main/documents/OMF-Working-Group-Charter-MDS.pdf) ([PDF](https://github.com/openmobilityfoundation/governance/raw/main/documents/OMF-Working-Group-Charter-MDS.pdf))
 * Join the [mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) for updates.
 * OMF Member Slack: #wg-mds
