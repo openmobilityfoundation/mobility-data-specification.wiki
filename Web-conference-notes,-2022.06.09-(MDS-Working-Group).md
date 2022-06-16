@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-
+19 Attendees
 
 ## **Agenda**
 
@@ -36,16 +36,19 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-_none_
+1. Add your use cases and data fields as comments on the [pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763)
+1. Consolidate fields from comments into a summary document to determine details of what may need to be added to the PR
 
 ## Minutes
 
-### Kickoff - New people:
+### Kickoff 
 
-Vladimir Gallegos - LADOT - dockless planner, GIS specialist, working on taxi stuff
-Jacob Sherman, Portland DOT - regulatory for-hire division
-Marisa Rodrigues McGill - Lyft - Autonomos policy lead
-Andrew Glass Hastings - OMF - new Exec Dir
+New people:
+
+* Vladimir Gallegos - LADOT - dockless planner, GIS specialist, working on taxi stuff
+* Jacob Sherman, Portland DOT - regulatory for-hire division
+* Marisa Rodrigues McGill - Lyft - Autonomos policy lead
+* Andrew Glass Hastings - OMF - new Exec Dir
 
 ### Alex Demisch (SFMTA) presentation on SF’s taxi use-cases:
 
