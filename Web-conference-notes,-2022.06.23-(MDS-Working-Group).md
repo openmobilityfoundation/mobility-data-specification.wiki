@@ -34,7 +34,7 @@ X Attendees
 - Host: Sebastian Berthaud, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: ...
+- Note taker:  Nivedya Madankara Kottayi, SANDAG
 
 ## Action Items and Decisions
 
