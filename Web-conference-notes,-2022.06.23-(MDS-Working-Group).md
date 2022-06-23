@@ -28,6 +28,7 @@ X Attendees
 - Unification - date of working meeting
    - July 6 (Wed) or 8 (Fri) at 9am PT/12 ET/6 CET
 - 'Delivery' mode instead of 'Delivery Robots'?
+   - Comment: https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652#discussioncomment-2905838
    - Leave thoughts: https://github.com/openmobilityfoundation/mobility-data-specification/issues/521
 
 **WGSC Meeting Organizers**
