@@ -26,6 +26,7 @@ X Attendees
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/764
    - Document and [use case database](https://airtable.com/shr2cnPQvKjzONJpG/tblzFfU6fxQm5Sdhm) review
 - Unification - date of working meeting
+   - July 6 (Wed) or 8 (Fri) at 9am PT/12 ET/6 CET
 - 'Delivery' mode instead of 'Delivery Robots'?
    - Leave thoughts: https://github.com/openmobilityfoundation/mobility-data-specification/issues/521
 
