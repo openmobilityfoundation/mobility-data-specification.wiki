@@ -42,7 +42,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 1. PR: Suggest in spec Policy conversion to or from GeoJSON through tools as needed for human readability 
 1. PR: Improve `description` field description in Policy to require more human readable details 
-1. Michael create new document for Unification work
+1. Michael create new document for Unification work - done [see here](https://docs.google.com/document/d/1l-A47jig7Z5zoK7w5xmb0DUTSz4f-cV3nf7sEdGaF8I/edit#heading=h.p87pym8wz2i)
 1. Marie pick meeting date for Unification working session July 6 or 8, then email WG
 1. 'Delivery' mode instead of 'Delivery Robots'?
    - Comment: https://github.com/openmobilityfoundation/mobility-data-specification/discussions/652#discussioncomment-2905838
