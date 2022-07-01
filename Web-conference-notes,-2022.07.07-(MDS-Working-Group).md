@@ -24,14 +24,13 @@ X Attendees
 - [Reports](https://github.com/openmobilityfoundation/mobility-data-specification/issues/672)
    - Reports for all geographies?
       - Add to geographies?
-      - List in Requirements
-      - [SLAs](https://github.com/openmobilityfoundation/mobility-data-specification/issues/756)
+      - List in Requirements?
 - Requirements
    - [SFMTA new file](https://github.com/openmobilityfoundation/agency-program-requirements/pull/1/files) 
-   - Add special group types
-   - Start and end location fields [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/760)
-   - [Use Cases](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681)
-   - [Data Retention](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685)
+   - Add new [special group type](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#special-group-type)
+   - Start and end location fields - [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/760)
+   - Add [Use Cases](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681)
+   - Add [Data Retention](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685)
 
 **WGSC Meeting Organizers**
 
