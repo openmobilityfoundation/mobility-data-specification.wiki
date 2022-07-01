@@ -20,12 +20,14 @@ X Attendees
 
 **Main Topics**
 
+_**Beta Feedback: Reports and Requirements**_
+
 - Kickoff - Sebastian Berthaud, Blue Systems (5 mins)
-- [Reports](https://github.com/openmobilityfoundation/mobility-data-specification/issues/672)
+- Beta: [Reports](https://github.com/openmobilityfoundation/mobility-data-specification/issues/672)
    - Reports for all geographies?
       - Add to geographies?
       - List in Requirements?
-- Requirements
+- Beta: [Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682)
    - [SFMTA new file](https://github.com/openmobilityfoundation/agency-program-requirements/pull/1/files) 
    - Add new [special group type](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#special-group-type)
    - Start and end location fields - [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/760)
