@@ -1,0 +1,49 @@
+### Web Conference
+
+**MDS Working Group** 
+
+* Every other Thursday at 9am PT, 12pm ET, 5/6pm CET
+
+### Conference Call Info
+
+**Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
+
+## **Attendees**
+
+_Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
+
+X Attendees
+
+## **Agenda**
+
+**Main Topics**
+
+- Kickoff - Sebastian Berthaud, Blue Systems (5 mins)
+- [Reports](https://github.com/openmobilityfoundation/mobility-data-specification/issues/672)
+   - Reports for all geographies?
+      - Add to geographies?
+      - List in Requirements
+      - [SLAs](https://github.com/openmobilityfoundation/mobility-data-specification/issues/756)
+- Requirements
+   - [SFMTA new file](https://github.com/openmobilityfoundation/agency-program-requirements/pull/1/files) 
+   - Add special group types
+   - Start and end location fields [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/760)
+   - [Use Cases](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681)
+   - [Data Retention](https://github.com/openmobilityfoundation/mobility-data-specification/issues/685)
+
+**WGSC Meeting Organizers**
+
+- Host: Sebastian Berthaud, Blue Systems
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Michael Schnuerle, OMF
+- Note taker: Jean Kao, Populus
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- ...
