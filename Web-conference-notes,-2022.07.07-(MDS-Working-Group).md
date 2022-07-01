@@ -28,7 +28,7 @@ _**Beta Feedback: Reports and Requirements**_
       - Add to geographies?
       - List in Requirements?
 - Beta: [Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/issues/682)
-   - [SFMTA new file](https://github.com/openmobilityfoundation/agency-program-requirements/pull/1/files) 
+   - [SFMTA new file](https://github.com/openmobilityfoundation/agency-program-requirements/pull/1/files) in [OMF repo](https://github.com/openmobilityfoundation/agency-program-requirements)
    - Add new [special group type](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#special-group-type)
    - Start and end location fields - [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/760)
    - Add [Use Cases](https://github.com/openmobilityfoundation/mobility-data-specification/issues/681)
