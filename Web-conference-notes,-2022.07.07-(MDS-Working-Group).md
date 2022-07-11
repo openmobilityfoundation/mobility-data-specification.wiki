@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+23 Attendees
 
 ## **Agenda**
 
@@ -43,16 +43,19 @@ _**Beta Feedback: Reports and Requirements**_
 
 ## Action Items and Decisions
 
-1. ...
+REPORTS
+1. PR to add csv in reports header with note saying we know it’s not in the acceptable list
+1. Jay PR - change reports language so that way counts are calculated are based on local time zone and daylight savings as it occurs per day. not include start date and offset data fields any more
+1. PR clarify and make explicit that trips and rider counts are based on the start trip geography in reports
+1. Limit geographies returned in reports. option:
+   1. list geography types in requirements
+1. only return geographies where a trip occurred between effective and retired date
+1. which geography a trip should be tied to is similar to which geography a report should be tied to, should format similarly (ACTION ITEM FOR MS)
 
 ## Minutes
 
-my notes from this morning's meeting
-
-OMF MDS WG 7/7/2022
-
 BETA: REPORTS DISCUSSION
-Jay @ Bird: aggregated data have to do with user data, users on low income programs, etc
+- Jay @ Bird: aggregated data have to do with user data, users on low income programs, etc
 
 ViennaMike (comment in Github):
 - why monthly reports?
@@ -93,7 +96,7 @@ dirkdk (comment in Github):
 wellorder (comment in Github)
 - do we want all geography IDs to be included because not all of them are used in trips?
 
-* MS: good point, for simplicity include them all and irrelevant ones come back as 0’s
+* MS: good point, for simplicity include them all and irrelevant ones come back as -1’s
 * MS: in requirements endpoint have way for city to specify which geographies cities want reports for
 * Alex @ SFMTA: simpler if we just indicated in the geographies data itself, if we specify in requirements than have to modify the requirements file
 * MS: philosophically the way geographies is set up is really generic without lots of other data associated with it
