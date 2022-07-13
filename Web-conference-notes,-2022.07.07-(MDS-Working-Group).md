@@ -51,6 +51,14 @@ REPORTS
    1. list geography types in requirements
 1. only return geographies where a trip occurred between effective and retired date
 1. which geography a trip should be tied to is similar to which geography a report should be tied to, should format similarly (ACTION ITEM FOR MS)
+1. Alex Demisch to create a PR to specify adaptive_scooters as a special_group_type and add as “definition of adaptive scooters agreed upon between the two parties (municipality and operator)”
+
+REQUIREMENTS
+1. Move forward with adding start and end location fields to Trips
+1. MS - PR needed for use cases on Requirements
+
+UNIFICATION
+1. Marie to schedule working meeting
 
 ## Minutes
 
