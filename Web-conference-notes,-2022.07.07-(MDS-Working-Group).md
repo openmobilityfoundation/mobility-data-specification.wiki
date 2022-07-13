@@ -44,17 +44,19 @@ _**Beta Feedback: Reports and Requirements**_
 ## Action Items and Decisions
 
 REPORTS
-1. PR to add csv in reports header with note saying we know it’s not in the acceptable list
-1. Jay PR - change reports language so that way counts are calculated are based on local time zone and daylight savings as it occurs per day. not include start date and offset data fields any more
-1. PR clarify and make explicit that trips and rider counts are based on the start trip geography in reports
-1. Limit geographies returned in reports. option:
-   1. list geography types in requirements
-1. only return geographies where a trip occurred between effective and retired date
-1. which geography a trip should be tied to is similar to which geography a report should be tied to, should format similarly (ACTION ITEM FOR MS)
+1. Jay clarification PR(s)
+   - change reports language so counts are calculated based on local time zone and daylight savings as it occurs per day. 
+   - not include start date and offset data fields any more in CSV list
+   - add csv in reports header with note saying we know it’s not in the acceptable list
+   - clarify and make explicit that trips and rider counts are based on the start trip geography in reports
+1. PR to Limit geographies returned in reports:
+   1. list geography types to include in requirements
+   1. only return geographies where a trip occurred between effective and retired date as defined in that geography
+   1. which geography a trip should be tied to is similar to which geography a report should be tied to, should format similarly 
 1. Alex Demisch to create a PR to specify adaptive_scooters as a special_group_type and add as “definition of adaptive scooters agreed upon between the two parties (municipality and operator)”
 
 REQUIREMENTS
-1. Move forward with adding start and end location fields to Trips
+1. Move forward with adding start and end location fields to Trips per PR - review and open for final comment
 1. MS - PR needed for use cases on Requirements
 
 UNIFICATION
