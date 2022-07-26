@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+24 Attendees
 
 ## **Agenda**
 
@@ -36,7 +36,7 @@ Passenger Services Data Field Mapping
 
 ## Action Items and Decisions
 
-1. Steve: Review and contribution from cities specially how to implement this. The board meeting agenda is here: https://drive.google.com/file/d/1_YUGJQr16dchrdvl_F88NRzQDQY4F3AH/view
+1. Steve: Review and contribution from cities specially how to implement this. 
 1. Marie: Link to document:
 [https://docs.google.com/document/d/1OV6MiH0bZSF_jswCNwObKwXO-PYdr_uWxf3no27Slk4/edit#](https://docs.google.com/document/d/1OV6MiH0bZSF_jswCNwObKwXO-PYdr_uWxf3no27Slk4/edit)
 
