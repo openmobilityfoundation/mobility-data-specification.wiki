@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-24 Attendees
+30 Attendees
 
 ## **Agenda**
 
@@ -53,16 +53,16 @@ Passenger Services Data Field Mapping
 * MM: Discussion on Information about drivers. Where to draw the line. Do we need opaque ids, and perform regulatory functions and yet resolvable mechanism. 
 * Alex Demisch: Compensation is also a compelling use case.
 * MM: Right, drivers would give up some amount of privacy for better protections. Tell me more about ideal driver information collection looks like. What will you be willing to settle for.
-* Alex: They already established processes. I think we feel strongly about keeping atleast the operator’s ID, eg. driver’s license number.
+* Alex: They already established processes. I think we feel strongly about keeping at least the operator’s ID, eg. driver’s license number.
 * Danny Yeung: It is super critical to have their ID, we use legacy thing and collect driver’s license number and consider privacy protection feature also. 
 * MM: How privacy protecting is the driver’s license ID is? It doesn’t have name associated with it and does it have available through public records.
 * Danny: I believe no, we get it from a different database. 
 * Vlamidi Gallegor: We also have database associated with drivers and keep them disconnected and limited access. To enable Drivers to be able to log on the distance how long they have been on. Some things like over charging, not picking up seniors are looked into. 
-* Where do you envison the driver ID information stored in MDS? Is it from the license plate?
+* Where do you envision the driver ID information stored in MDS? Is it from the license plate?
 * VG:It should be unique to the company. Not certain where how.
 * MM: We found a gap and will take that to the team
-* MM: Back to SFO, Licnese Id is a Unique ID tracked across multiple vendors
-* Danny: That is correct. ID is used to log in to theor systems and easy to remember and at the back end we can infor and if they switch to a different cab company, we get that info too. We will know if they are working unhealthy hours, or any suspicious action we can go to the unique person. 
+* MM: Back to SFO, License Id is a Unique ID tracked across multiple vendors
+* Danny: That is correct. ID is used to log in to theory systems and easy to remember and at the back end we can infor and if they switch to a different cab company, we get that info too. We will know if they are working unhealthy hours, or any suspicious action we can go to the unique person. 
 * Matt: As someone who handles data from cities all over the world with a variety of regulatory regimes I'd prefer to minimize the personal data involved, I like the idea of using a UUID driver ID that operators can look up if necessary.
 * MM: We have a vehicle registry and some human registry is probably on the bail and may be left to the individual municipalizes. 
 * Matt Davis: No need of human registry and just ID is needed and get to the operator regarding the driver. 
