@@ -24,7 +24,8 @@ Agency Provider Unification Proposal
 - See [Agency and Provider Proposal](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit#heading=h.p87pym8wz2i) for comments from agencies
   - Review ‘option 5’ which is to align as much as possible between Agency and Provider
   - See doc but here is idea:
-    - Agency
+<i>
+Agency
 /register <- rename to /devices
 /trips <- optional route info, default no
 /events
@@ -35,6 +36,7 @@ Provider
 /trips <- optional route info, default no
 /status_changes <- /events
 /telemetry <- add - /telemetry?trip_id=xxxxxx -> route
+</i>
 
 
 
