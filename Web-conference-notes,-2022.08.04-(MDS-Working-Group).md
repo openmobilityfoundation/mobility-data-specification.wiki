@@ -20,12 +20,23 @@ X Attendees
 
 **Main Topics**
 
-Passenger Services Data Field Mapping
-- led by Marie M, Neil G, Alex D
-- See [Pull Request #763](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) for comments from agencies
-- Review new table mapping existing agency data requests to MDS fields
-- Categorized fields by level of difficulty (easy, medium, hard)
-- Discuss and document uses cases for new fields
+Agency Provider Unification Proposal
+- See [Agency and Provider Proposal](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/edit#heading=h.p87pym8wz2i) for comments from agencies
+      - Review ‘option 5’ which is to align as much as possible between Agency and Provider
+      - See doc but here is idea:
+Agency
+/register <- rename to /devices
+/trips <- optional route info, default no
+/events
+/telemetry
+
+Provider
+/vehicle_status <- /devices with status data
+/trips <- optional route info, default no
+/status_changes <- /events
+/telemetry <- add - /telemetry?trip_id=xxxxxx -> route
+
+
 
 **WGSC Meeting Organizers**
 
