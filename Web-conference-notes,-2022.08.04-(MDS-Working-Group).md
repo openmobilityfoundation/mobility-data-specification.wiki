@@ -25,17 +25,18 @@ Agency Provider Unification Proposal
   - Review ‘option 5’ which is to align as much as possible between Agency and Provider
   - See linked doc but here is the idea:
 
-    - Agency  
-/register <- rename to /devices  
-/trips <- optional route info, default no  
-/events  
-/telemetry  
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-5e37cf3c-7fff-fbab-f2ef-a3b61abd7420"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-    - Provider  
-/vehicle_status <- /devices with status data  
-/trips <- optional route info, default no  
-/status_changes <- /events  
-/telemetry <- add - /telemetry?trip_id=xxxxxx -> route  
+Function | Provider 1.x | Agency 1.x | Provider 2.0 | Agency 2.0 | Notes
+-- | -- | -- | -- | -- | --
+Vehicles | GET /vehicles | POST or PUT /vehicles | GET /vehicles | POST or PUT /vehicles | Agency: add bulk option; Provider: Vehicle make/model/etc. info, last event, or both; single or bulk
+Events | GET /status_changes | POST /vehicles/{device_id}/event | GET /events | POST /events | Provider: rename, drop vehicle details. Note status_changes is removed in favor of events; Agency: rename, add bulk POST
+Trips | GET /trips | n/a | GET /trips | POST /trips | Provider: drop vehicle details, make route_info optional via telemetry
+Telemetry | n/a | POST /telemetry | GET /telemetry | POST /telemetry | Add nullable trip_id to each telemetry point
+Stops | GET /stops | POST /stops | GET /stops | POST /stops | Unchanged
+Reports | GET /reports | n/a | GET /reports | n/a? | Should we add a POST to Agency?
+
+</div></b>
 
 
 
