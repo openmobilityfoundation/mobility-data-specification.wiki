@@ -49,25 +49,33 @@ Based on working meeting with eps from SFMTA, OMF, Blue Systems, E&A, and Populu
 
 ## Action Items and Decisions
 
-1. review document and leave comments and suggested edits
-1. get more providers responding. 
-1. Review Passenger Services document, then add to PR
-1. Review Justin’s work for sample JSON policy use case
+1. Review [unification document](https://docs.google.com/document/d/134DrPFjSpapW1auTT2M_BuL2E9tdO1At0yu6VII1cPA/) and leave comments and suggested edits
+   1. Ask more providers to respond to this 
+1. Review [Passenger Services document](https://docs.google.com/document/d/1OV6MiH0bZSF_jswCNwObKwXO-PYdr_uWxf3no27Slk4/) and leave thoughts, then [add content to the PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763)
+1. Review Justin’s work from Populus for sample JSON policy use case
 
 ## Minutes
 
+Recap
 * Started with idea of aligning Agency and Provider more
 * Came up with options, iterated across public working meetings and document
 * Had a working meeting last Friday with proposal details worked out
 
-* Marie presenting
+Marie presenting
+ 
+Devices
+
 * Vehicles has Agency registry, and Provider has list of vehicles
 * Call it /devices (Also could be /vehicles but devices is canonical)
 * Pull device info out of trips and put in /devices and /events
 
+Events
+
 * Merge status_changes into events
 * Since modes will have more details about devices, good to pull that out of some endpoints and reduce redundancy	
 * Agency could bulk post multiple events at once, get response of issues. Could still do one at a time if wanted.
+
+Trips
 
 * Trips, adding to Agency, to capture metadata around trips to include metadata
 * Route info would be optional, in trips, but could go in route?
@@ -78,6 +86,8 @@ Based on working meeting with eps from SFMTA, OMF, Blue Systems, E&A, and Populu
 * Pushing trips out pushes bookkeeping complexity to consumer, but maybe providers are already handling this
 * Josh at Lyft will look at look at getting more engaged and review, especially a PR, in the coming weeks. 
 * Lyft said they would have benefited from this alignment if it was ready now.
+
+Telemetry
 
 * Telemetry in provider is good in other modes, like deadheading in taxis, or out of trip movement of scooters as discussed previously
 * Increasing richness of telemetry data, and make it available outside of trips is good
@@ -93,6 +103,10 @@ Based on working meeting with eps from SFMTA, OMF, Blue Systems, E&A, and Populu
 * Could have redundant data in telemetry with overlapping trips?
 * Could have trip_id array in telemetry?
 
+Stops 
+
 * Stops is not changed, added later, already symmetrical
+
+Reports 
 
 * Reports. Could easily be added to Agency, keep push vs pull aligned here. Makes sense to add this to Agency now for when reports are ready, they can be pushed
