@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+18 Attendees
 
 ## **Agenda**
 
@@ -49,9 +49,50 @@ Based on working meeting with eps from SFMTA, OMF, Blue Systems, E&A, and Populu
 
 ## Action Items and Decisions
 
-1. Action item 1 
-1. Action item 2
+1. review document and leave comments and suggested edits
+1. get more providers responding. 
+1. Review Passenger Services document, then add to PR
+1. Review Justin’s work for sample JSON policy use case
 
 ## Minutes
 
-* here
+* Started with idea of aligning Agency and Provider more
+* Came up with options, iterated across public working meetings and document
+* Had a working meeting last Friday with proposal details worked out
+
+* Marie presenting
+* Vehicles has Agency registry, and Provider has list of vehicles
+* Call it /devices (Also could be /vehicles but devices is canonical)
+* Pull device info out of trips and put in /devices and /events
+
+* Merge status_changes into events
+* Since modes will have more details about devices, good to pull that out of some endpoints and reduce redundancy	
+* Agency could bulk post multiple events at once, get response of issues. Could still do one at a time if wanted.
+
+* Trips, adding to Agency, to capture metadata around trips to include metadata
+* Route info would be optional, in trips, but could go in route?
+* Should route even be in trips now?
+* Is telemetry as accurate as routes after trip end
+* If you have telemetry delays, do you wait and make the trip end data in there
+* Maybe more guardrails on edge case to make sure they are handled consistently 
+* Pushing trips out pushes bookkeeping complexity to consumer, but maybe providers are already handling this
+* Josh at Lyft will look at look at getting more engaged and review, especially a PR, in the coming weeks. 
+* Lyft said they would have benefited from this alignment if it was ready now.
+
+* Telemetry in provider is good in other modes, like deadheading in taxis, or out of trip movement of scooters as discussed previously
+* Increasing richness of telemetry data, and make it available outside of trips is good
+* Alex: look at telemetry around revenue trips, or deadheading, etc.
+* Does it make sense to associate a state with telemetry
+* E&A internally associates states with geography and time 
+* Adding the trip_id to telemetry helps
+* Need to think through option of adding a most recent event to telemetry?
+* Outside of on a trip, SFMTA taxi telemetry, 2 status fields for driver and vehicle status, on or off shift with driver (eg, hired, available, off duty). Good to see telemetry for driver on a shift, between paid trips.
+* Use cases: has a drive been driving too long without a mandated break, time for shift and time between shifts, per day, etc.
+* Ensure to add trip_id to telemetry
+* For journeys you could add a journey_id to telemetry, to reduce load from response
+* Could have redundant data in telemetry with overlapping trips?
+* Could have trip_id array in telemetry?
+
+* Stops is not changed, added later, already symmetrical
+
+* Reports. Could easily be added to Agency, keep push vs pull aligned here. Makes sense to add this to Agency now for when reports are ready, they can be pushed
