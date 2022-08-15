@@ -15,7 +15,7 @@ Created by the MDS [Working Group Steering Committee](https://github.com/openmob
 September 2022 will launch MDS 'Modes Month', where we focus on wrapping up work on each of the new modes. August will allow a little preparation and kickoff for some of this work.
 
 - Aug 18 - Delivery Robots kickoff
-- Sep 1 - Passenger Services - PR ready for review
+- Sep 1 - Passenger Services proposal review
 - Sep 15 - Delivery Mode deep dive
 - Sep 29 - Carshare kickoff 
 
