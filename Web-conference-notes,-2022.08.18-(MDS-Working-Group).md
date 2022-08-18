@@ -27,15 +27,16 @@ X Attendees
   * How Modes Work in MDS 2.0
 - Delivery Robots use cases and data
 - [Slide Presentation](https://docs.google.com/presentation/d/1xPSANheXTybctRxaooPoU-u6js09hYDnVZ6FNrLXc9Q/edit?usp=sharing)
+- [Meeting Recording](https://us02web.zoom.us/rec/share/tLb5LC4VxAkzv14yNvazDjLQN7Vudy8ccJaK8lcTY_J9MmuStBCFI3f3OnZ9SI62.WH2un9bou6hnvbsX) - Password: `G&zt=c1X`
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
 **WGSC Meeting Organizers**
 
-- Host: Sebastian Berthaud, Blue Systems 
+- Host: Steve Brining, Blue Systems 
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Marie Maxham, Lacuna
 
 ## Action Items and Decisions
 
