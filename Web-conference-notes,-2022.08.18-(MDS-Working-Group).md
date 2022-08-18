@@ -20,7 +20,8 @@ X Attendees
 
 **Main Topics**
 
-- Modes Month kickoff and Delivery Robots use cases
+- Modes Month kickoff 
+- Delivery Robots use cases
 - [Slide Presentation](https://docs.google.com/presentation/d/1xPSANheXTybctRxaooPoU-u6js09hYDnVZ6FNrLXc9Q/edit?usp=sharing)
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
