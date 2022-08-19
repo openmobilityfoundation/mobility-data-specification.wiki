@@ -26,6 +26,7 @@ X Attendees
   * Modes Month
   * How Modes Work in MDS 2.0
 - Delivery Robots use cases and data
+  * [Leave your comments now](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
 - [Slide Presentation](https://docs.google.com/presentation/d/1xPSANheXTybctRxaooPoU-u6js09hYDnVZ6FNrLXc9Q/edit?usp=sharing)
 - [Meeting Recording](https://us02web.zoom.us/rec/share/tLb5LC4VxAkzv14yNvazDjLQN7Vudy8ccJaK8lcTY_J9MmuStBCFI3f3OnZ9SI62.WH2un9bou6hnvbsX) - Password: `G&zt=c1X`
 
