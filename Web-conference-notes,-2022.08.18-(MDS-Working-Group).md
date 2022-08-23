@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+19 Attendees
 
 ## **Agenda**
 
@@ -41,7 +41,7 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 
 ## Action Items and Decisions
 
-1. ...
+1. [Leave your Delivery Robots use cases and data need comments now](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
 
 ## Minutes
 
