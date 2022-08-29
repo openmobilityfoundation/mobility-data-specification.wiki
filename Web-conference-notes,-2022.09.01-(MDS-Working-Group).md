@@ -20,7 +20,13 @@ X Attendees
 
 **Main Topics**
 
-- Passenger Services proposal review
+MODES MONTH
+
+- SFMTA: review current data process, regulatory authority, use cases, and overview of data collected
+- Passenger Services: proposal review
+   - [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) with comments from cities
+   - [Planning Document](https://docs.google.com/document/d/1OV6MiH0bZSF_jswCNwObKwXO-PYdr_uWxf3no27Slk4/edit#)
+   - [Active work](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-passenger-services/modes/passenger-services.md) in feature branch
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
