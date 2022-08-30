@@ -20,13 +20,13 @@ X Attendees
 
 **Main Topics**
 
-MODES MONTH
+[MODES MONTH Blog Post](https://www.openmobilityfoundation.org/september-is-modes-month/)
 
 - SFMTA: review current data process, regulatory authority, use cases, and overview of data collected
 - Passenger Services: proposal review
    - [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/763) with comments from cities
    - [Planning Document](https://docs.google.com/document/d/1OV6MiH0bZSF_jswCNwObKwXO-PYdr_uWxf3no27Slk4/edit#)
-   - [Active work](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-passenger-services/modes/passenger-services.md) in feature branch
+   - [Active work](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-passenger-services/modes/passenger-services.md) browsable in feature branch
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
@@ -43,4 +43,6 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 
 ## Minutes
 
-...
+- [Slide Presentation](https://docs.google.com/presentation/d/1CZrcU2rHKML5a-aNqEULifr32ZmU6iATdI5x2Le8O2A/edit?usp=sharing)
+- Meeting Recording TBD
+
