@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+22 Attendees
 
 ## **Agenda**
 
@@ -44,5 +44,5 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 ## Minutes
 
 - [Slide Presentation](https://docs.google.com/presentation/d/1CZrcU2rHKML5a-aNqEULifr32ZmU6iATdI5x2Le8O2A/edit?usp=sharing)
-- Meeting Recording TBD
+- [Meeting Recording](https://us02web.zoom.us/rec/share/op6Na8koaq6awbQkos1X29KoQnnQl04VZUP7ceS-N36dPci2TFAuSEOgnZVF3lbp.SaigZ5hLd-HFYMKv) - Passcode `6BC5!CLK`
 
