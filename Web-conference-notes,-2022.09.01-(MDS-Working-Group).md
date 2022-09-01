@@ -35,7 +35,7 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 - Host: Sebastian Berthaud, Blue Systems 
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Steve Brining, Blue Systems
 
 ## Action Items and Decisions
 
