@@ -21,6 +21,7 @@ X Attendees
 **Main Topics**
 
 - Delivery Mode deep dive
+  - discuss a draft of the new Delivery Robot mode and solicit feedback from Working Group
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
@@ -29,7 +30,7 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 - Host: Sebastian Berthaud, Blue Systems 
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Nivedya Madankara Kottayi, SANDAG
 
 ## Action Items and Decisions
 
