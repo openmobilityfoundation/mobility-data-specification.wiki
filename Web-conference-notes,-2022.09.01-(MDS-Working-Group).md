@@ -46,3 +46,22 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 - [Slide Presentation](https://docs.google.com/presentation/d/1CZrcU2rHKML5a-aNqEULifr32ZmU6iATdI5x2Le8O2A/edit?usp=sharing)
 - [Meeting Recording](https://us02web.zoom.us/rec/share/op6Na8koaq6awbQkos1X29KoQnnQl04VZUP7ceS-N36dPci2TFAuSEOgnZVF3lbp.SaigZ5hLd-HFYMKv) - Passcode `6BC5!CLK`
 
+AD - Gave an overview of the SFMTA taxi program (insert link if available)
+![image](https://user-images.githubusercontent.com/62347882/189679660-b5ea40f3-0b49-450f-92a1-eecb53b5599a.png)
+- Noted they are also a taxi regulator and that AD is in the Streets Division for SFMTA
+- SFMTA took over the taxis role in 2009
+- Noting 10 guiding principles for mobility services
+![image](https://user-images.githubusercontent.com/62347882/189679938-d5c56e17-008d-45e5-bd10-b8af9135a5b4.png)
+- Taxi and Mobility Services Division
+  - Grew to take on regulated mobility, like Google busses and private shuttles
+  - Rely on data to run program
+- Data Reporting Requirements
+  - 2013 – developed Taxi Data Specifications and developed Electronic Taxi Access System
+- Data required
+  - Data collected with Trip API and Telemetry API
+  - Trip API similar to MDS Trips endpoint
+
+
+
+
+
