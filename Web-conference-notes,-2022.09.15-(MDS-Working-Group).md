@@ -22,12 +22,14 @@ X Attendees
 
 - Delivery Mode deep dive
   - discuss a draft of the new Delivery Robot mode and solicit feedback from Working Group
+  - [Delivery draft PR #787](https://github.com/openmobilityfoundation/mobility-data-specification/pull/787) by Tristan at Blue Systems with Kiwibot.
+  - [Issue #782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
 **WGSC Meeting Organizers**
 
-- Host: Sebastian Berthaud, Blue Systems 
+- Host: Steve Brining, Blue Systems 
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
 - Note taker: Nivedya Madankara Kottayi, SANDAG
