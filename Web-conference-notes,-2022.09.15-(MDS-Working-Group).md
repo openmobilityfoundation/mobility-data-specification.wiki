@@ -22,7 +22,8 @@ X Attendees
 
 - Delivery Mode deep dive
   - discuss a draft of the new Delivery Robot mode and solicit feedback from Working Group
-  - [Delivery draft PR #787](https://github.com/openmobilityfoundation/mobility-data-specification/pull/787) by Tristan at Blue Systems with Kiwibot.
+  - [**Delivery** draft PR #787](https://github.com/openmobilityfoundation/mobility-data-specification/pull/787) by Tristan at Blue Systems with Kiwibot.
+  - [**Delivery Robots** draft feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-delivery-robots/modes/delivery-robots.md) based on PR #787 but limited to robots only
   - [Issue #782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
   - [See prior meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.08.18-(MDS-Working-Group)) on delivery robots for slides, recording, and notes
 
