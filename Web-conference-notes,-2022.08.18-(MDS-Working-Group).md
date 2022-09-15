@@ -32,6 +32,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
+- [Next delivery robot meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.09.15-(MDS-Working-Group))
+
 **WGSC Meeting Organizers**
 
 - Host: Steve Brining, Blue Systems 
