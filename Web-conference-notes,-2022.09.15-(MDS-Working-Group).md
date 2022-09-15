@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+22 Attendees
 
 ## **Agenda**
 
@@ -27,7 +27,7 @@ X Attendees
   - [Issue #782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
   - [See prior meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.08.18-(MDS-Working-Group)) on delivery robots for slides, recording, and notes
 - [Slide Presentation](https://docs.google.com/presentation/d/1UG0YEbhSoNevPJ-WdlfTkL02dSN9BCdTofrXCSNRfE0/edit?usp=sharing)
-- Meeting Recording - Password: ``
+- [Meeting Recording](https://us02web.zoom.us/rec/share/0xIwZQ1xT4KP_jJyK3tDMuah4qksfO2CQQ5azwIhSLotcu-7ImknnIF39mUS4-mb.6EokTSeVCtssgycO) - Password: `s2$33ShQ`
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
