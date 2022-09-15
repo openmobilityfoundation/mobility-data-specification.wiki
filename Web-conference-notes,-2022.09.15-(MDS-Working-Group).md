@@ -26,8 +26,12 @@ X Attendees
   - [**Delivery Robots** draft feature branch](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-delivery-robots/modes/delivery-robots.md) based on PR #787 but limited to robots only
   - [Issue #782](https://github.com/openmobilityfoundation/mobility-data-specification/issues/782)
   - [See prior meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.08.18-(MDS-Working-Group)) on delivery robots for slides, recording, and notes
+- [Slide Presentation](https://docs.google.com/presentation/d/1UG0YEbhSoNevPJ-WdlfTkL02dSN9BCdTofrXCSNRfE0/edit?usp=sharing)
+- Meeting Recording - Password: ``
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
+
+- [Prior delivery robot meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2022.08.18-(MDS-Working-Group)#agenda)
 
 **WGSC Meeting Organizers**
 
