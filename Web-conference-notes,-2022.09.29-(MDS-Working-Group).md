@@ -20,7 +20,10 @@ X Attendees
 
 **Main Topics**
 
-- Carshare kickoff
+Carshare Mode kickoff
+
+- [Issue #640 - Carshare Support](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
+- [Leave your use cases here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640#issue-comment-box)
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
