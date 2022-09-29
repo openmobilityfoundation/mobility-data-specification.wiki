@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+33 Attendees
 
 ## **Agenda**
 
@@ -24,7 +24,6 @@ Carshare Mode kickoff
 
 - [Issue #640 - Carshare Support](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640)
 - [Leave your use cases here](https://github.com/openmobilityfoundation/mobility-data-specification/issues/640#issue-comment-box)
-- [Meeting Slides](https://docs.google.com/presentation/d/15PD3COtQ3QccNRcu2L4ILRicm_wcWUSI5FrgZ130OVo/edit?usp=sharing)
 
 Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force).
 
@@ -41,4 +40,5 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 
 ## Minutes
 
-...
+- [Zoom Recording](https://us02web.zoom.us/rec/share/1WXngnwhPxoL7vbmlkKCaoiqX385cVNr8Au4RkLM9w7GYWE1UdQJU8vXCSaKcR3a.fmvZX3sScYXuqzZ1): password: `2n^aNFps`
+- [Meeting Slides](https://docs.google.com/presentation/d/15PD3COtQ3QccNRcu2L4ILRicm_wcWUSI5FrgZ130OVo/edit?usp=sharing)
