@@ -36,7 +36,13 @@ Part of [Modes Month](https://github.com/openmobilityfoundation/mobility-data-sp
 
 ## Action Items and Decisions
 
-1. ...
+1. How do we reconcile and connect trips across MDS modes
+1. Comment in github -- Where operators in warehouse how do we track that either trip type and event and level of details
+1. EVENTs to add: REMOTE START and REMOTE END
+1. HOW TO ADD CHARGING EVENTS to the STATE or EVENT?
+1. Break into two fields to show electric battery percent and fuel percent and fuel capacity
+1. Name fields 'fuel' and 'battery' for clarity
+1. Add separate exit and explicit fees (see passenger services)
 
 ## Minutes
 
