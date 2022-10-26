@@ -24,7 +24,7 @@ Unification Changes
 
 - MDS Agency and Provider Unification - Marie Maxham, Lacuna
    - https://github.com/openmobilityfoundation/mobility-data-specification/issues/759 Issue
-   - PR coming soon
+   - https://github.com/openmobilityfoundation/mobility-data-specification/pull/796 PR 
 
 **WGSC Meeting Organizers**
 
