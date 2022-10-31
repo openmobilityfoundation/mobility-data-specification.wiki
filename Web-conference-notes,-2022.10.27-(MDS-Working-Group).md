@@ -84,7 +84,7 @@ Should this be Devices?
 
 New query parameter for 'route' to not return route data for privacy or data payload size.
 
-**Events **(called Status Changes now)
+**Events** (called Status Changes now)
 
 Need to have both historic or recent/realtime events
 
