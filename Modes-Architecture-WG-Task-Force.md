@@ -19,6 +19,8 @@ September 2022 will launch MDS '**Modes Month**', where we focus on wrapping up 
 - Sep 15 - Delivery Mode deep dive
 - Sep 29 - Carshare kickoff 
 
+We will review all of this modes work at the Nov 10 Working Group meeting.
+
 # Reference
 1. [Extending MDS to New Modes White Paper](https://docs.google.com/document/d/1lzQl_EvrpiDWcJidmnKhn6bAlOdimEBo5u_Yx0BTfmk/edit?usp=sharing)
 1. [Modes Feature Branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/feature-modes)
