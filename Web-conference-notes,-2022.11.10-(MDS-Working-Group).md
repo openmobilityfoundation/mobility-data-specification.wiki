@@ -25,6 +25,7 @@ Modes review for MDS 2.0
 - Review entire draft for all modes work - Michael Schnuerle, OMF
    - Browsable [draft on dev branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev)
    - #[801](https://github.com/openmobilityfoundation/mobility-data-specification/pull/801) PR - Modes Feedback and Final Changes
+   - Review and leave your feedback now ahead of meeting and after
 
 **WGSC Meeting Organizers**
 
