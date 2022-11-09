@@ -32,7 +32,7 @@ Modes review for MDS 2.0
 - Host: Sebastian Berthaud, Blue Systems 
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Alex Demisch, SFMTA
 
 ## Action Items and Decisions
 
