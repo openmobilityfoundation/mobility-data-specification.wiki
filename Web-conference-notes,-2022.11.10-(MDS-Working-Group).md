@@ -46,6 +46,9 @@ Modes review for MDS 2.0
 2. Review and provide feedback/create a PR on any [open issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) if you would like to advance a topic for discussion and possible inclusion in MDS 2.0
 
 ## Minutes
+
+- [Meeting Recording](https://us02web.zoom.us/rec/share/M2Hp1JQncSj0vBs3grQjOPuOQd8wQ01-JKamvFmyc1nxyCl9-1S-Yhx48G2pamv2.p9Z7it0DVASAxhS_) - Password `7=Pux1P.`
+
 * Michael provided an overview of MDS 2.0.  It will support new modes: passenger services (taxi/TNC), delivery robots, and carshare.
 * Review of kitchen appliance analogy for MDS.  MDS contains base information, and can have attachments that allow for different modes, and support different policies/programs.
 * Mode information includes the definition of trip attributes, fare attributes, vehicle attributes, and the state machine applicable to each mode.
