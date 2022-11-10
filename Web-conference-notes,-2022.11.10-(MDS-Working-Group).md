@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+19 Attendees
 
 ## **Agenda**
 
@@ -47,10 +47,12 @@ Modes review for MDS 2.0
 
 ## Minutes
 
-- [Meeting Recording](https://us02web.zoom.us/rec/share/M2Hp1JQncSj0vBs3grQjOPuOQd8wQ01-JKamvFmyc1nxyCl9-1S-Yhx48G2pamv2.p9Z7it0DVASAxhS_) - Password `7=Pux1P.`
+**[Meeting Recording](https://us02web.zoom.us/rec/share/M2Hp1JQncSj0vBs3grQjOPuOQd8wQ01-JKamvFmyc1nxyCl9-1S-Yhx48G2pamv2.p9Z7it0DVASAxhS_) - Password `7=Pux1P.`**
 
 * Michael provided an overview of MDS 2.0.  It will support new modes: passenger services (taxi/TNC), delivery robots, and carshare.
 * Review of kitchen appliance analogy for MDS.  MDS contains base information, and can have attachments that allow for different modes, and support different policies/programs.
+* Ongoing public work for over a year with 13 working group meetings and requests for these features going back to 2018. 
+
 * Mode information includes the definition of trip attributes, fare attributes, vehicle attributes, and the state machine applicable to each mode.
 * Review of MDS 2.0 Modes work in PR #[801](https://github.com/openmobilityfoundation/mobility-data-specification/pull/801)
 * Feedback can be left as a comment or in line.
