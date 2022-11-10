@@ -20,6 +20,12 @@ X Attendees
 
 **Main Topics**
 
+Announcements
+
+- [WGSC thank you](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee) and board vote
+- [Curbivore MDS Modes 2.0 Webinar](https://www.openmobilityfoundation.org/data-the-multimodal-city-designing-mds-2-0/) recording
+- [OMF at CoMotion](https://www.openmobilityfoundation.org/connecting-with-the-omf-community-at-comotion-la-2022/) and Curbivore Happy Hour
+
 Modes review for MDS 2.0
 
 - Review entire draft for all modes work - Michael Schnuerle, OMF
