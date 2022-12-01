@@ -22,15 +22,15 @@
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Sebastien Berthaud](https://github.com/S-eb) | Blue Systems | Private | **Chair** | Aug 11, 2021 |
-| Alex Demisch | San Francisco MTA | _Public_ | Member | Aug 11, 2021 |
-| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Aug 11, 2021 |
-| Harris Lummis | Automotus | Private | Member | Aug 11, 2021 |
-| [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Aug 11, 2021 |
-| [Matthew Mills](https://github.com/WMatthewARC) | Atlanta Regional Commission | _Public_ | Member | Aug 11, 2021 |
-| Sharada Strasmore | Washington, DC, DDOT | _Public_ | Member | Aug 11, 2021 |
-| [Liang Tian](https://github.com/liang-sandag) | SANDAG | _Public_ | Member | Aug 11, 2021 |
-| [Jonathan Yuan](https://github.com/jonoyuan) | City of San Jose | _Public_ | Member | Aug 11, 2021 |
+| Pierre Bouffort | Blue Systems | Private | Member | Nov 15, 2022 |
+| [Alex Demisch](https://github.com/alexdemisch) | San Francisco MTA, CA | _Public_ | Member | Nov 15, 2022 |
+| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Nov 15, 2022 |
+| Tony Geara | Detroit, MI | _Public_ | Member | Nov 15, 2022 |
+| [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Nov 15, 2022 |
+| Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
+| Stephen Rijo | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
+| Nivedya Madankara Kottayi | SANDAG, CA | _Public_ | Member | Nov 15, 2022 |
+| [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Nov 15, 2022 |
 
 Maintainers: 
 - [Kegan Maher](https://github.com/thekaveman) 
