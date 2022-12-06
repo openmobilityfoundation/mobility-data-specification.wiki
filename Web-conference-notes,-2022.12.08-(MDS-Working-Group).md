@@ -37,6 +37,7 @@ Modes Task Force - Michael Schnuerle (OMF)
 Policy Task Force - Jean Kao (Populus)
 
 - Review latest PR #[786](https://github.com/openmobilityfoundation/mobility-data-specification/pull/786) changes
+- Review draft PR #[806](https://github.com/openmobilityfoundation/mobility-data-specification/pull/806) by Marie
 - Review any relevant [2.0 Policy issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy+milestone%3A2.0.0+sort%3Aupdated-desc) and leave your comments, or they will be closed or pushed to a future release
 
 Agency Unification Task Force - Marie Maxham (Lacuna)
