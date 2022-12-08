@@ -45,6 +45,10 @@ Agency Unification Task Force - Marie Maxham (Lacuna)
 
 - Review latest #[796](https://github.com/openmobilityfoundation/mobility-data-specification/pull/796) changes and leave comments/suggestions
 
+Miscellaneous
+
+- Discussions and updates to [Provider Reports](https://github.com/openmobilityfoundation/mobility-data-specification/pulls?q=is%3Apr+is%3Aopen+label%3AReports) 
+
 **WGSC Meeting Organizers**
 
 - Host: Michael Schnuerle, OMF
