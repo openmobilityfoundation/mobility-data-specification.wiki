@@ -26,7 +26,7 @@
 | [Alex Demisch](https://github.com/alexdemisch) | San Francisco MTA, CA | _Public_ | Member | Nov 15, 2022 |
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Nov 15, 2022 |
 | Tony Geara | Detroit, MI | _Public_ | Member | Nov 15, 2022 |
-| [Marie Maxham](https://github.com/marie-x) | E&A | Private | Member | Nov 15, 2022 |
+| [Marie Maxham](https://github.com/marie-x) | Lacuna | Private | Member | Nov 15, 2022 |
 | Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
 | Stephen Rijo | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
 | Nivedya Madankara Kottayi | SANDAG, CA | _Public_ | Member | Nov 15, 2022 |
