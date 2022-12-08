@@ -23,7 +23,7 @@ X Attendees
 Announcements
 
 - Intro new [WGSC members](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee)
-- Next meeting Dec 22 cancelled for holiday, will return Jan 5
+- Next meeting Dec 22 cancelled for holiday, will return Jan 5 w/ likely MDS 2.0 wrap up to make release candidate for OMF approval
 
 Task Force review for MDS 2.0
 
