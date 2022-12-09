@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+23 Attendees
 
 ## **Agenda**
 
@@ -58,9 +58,14 @@ Miscellaneous
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave feedback on Modes, Policy, and Agency/Provider PRs from the agenda. **All work in the next month will happen on GitHub. **
+1. Jean Kao from Populus will make a new PR for final policy work 
+1. Look at "(?)" items in the Agency/Provider Unification PR #[796](https://github.com/openmobilityfoundation/mobility-data-specification/pull/796) and leave your feedback. 
+1. Leave feedback now on open [2.0 Policy issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue+is%3Aopen+label%3APolicy+milestone%3A2.0.0+sort%3Aupdated-desc), or Michael will move to future release.
 
 ## Minutes
 
-...
+Presentations on all the topics above. 
+
+Action items listed for discussions that need immediate action.
 
