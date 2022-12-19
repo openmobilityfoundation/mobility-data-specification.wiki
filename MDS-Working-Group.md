@@ -28,7 +28,7 @@
 | Tony Geara | Detroit, MI | _Public_ | Member | Nov 15, 2022 |
 | [Marie Maxham](https://github.com/marie-x) | Lacuna | Private | Member | Nov 15, 2022 |
 | Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
-| Stephen Rijo | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
+| [Stephen Rijo](https://github.com/StephenRijo) | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
 | Nivedya Madankara Kottayi | SANDAG, CA | _Public_ | Member | Nov 15, 2022 |
 | [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Nov 15, 2022 |
 
