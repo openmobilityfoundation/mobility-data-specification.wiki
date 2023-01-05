@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+21 Attendees
 
 ## **Agenda**
 
@@ -42,13 +42,59 @@ Review High Priority Items and [Open PRs](https://github.com/openmobilityfoundat
 - Host: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: Michael Schnuerle, OMF
+- Note taker: Jean Kao, Populus
 
 ## Action Items and Decisions
 
-1. ...
+1. Review and leave feedback on any MDS 2.0 issues referenced during the meeting, on the agenda, or on GitHub by Jan 13.
 
 ## Minutes
 
-...
+**Goal**
+
+- wrap up work for v2.0
+- release candidate ready in 2 weeks
+- next week steering committee checkpoint, what needs more work, what should be cut
+- see Release 2.0.0 Plan in wiki for overview of what’s being included and schedule for release
+
+**Modes work**
+
+Tony Geara (Detroit)
+
+- no aerial or water modes yet, do we envision adding these in the future?
+
+MS
+
+- conscious decision to include new modes that were being actively used by cities with a modified version of MDS, was able to incorporate those real-life MDS changes and experience into release,
+- Tony can open a new issue for next release for other modes
+- after v2.0 can add new modes now without making a breaking change
+
+AGH
+
+- MDS is iterative and v2.0 represents a major step forward from micro mobility but this is not the end
+- some cities are interested in OMF convening a conversation around aerial mobility
+- major areas of jurisdiction with aerial, for example FAA
+
+**Policies issues and PRs**
+
+No comments
+
+**OpenAPI**
+
+TG
+- changes from json to new format, would that require IT team to make changes to how data is extracted
+MS
+- not breaking change because don’t have to use it
+
+**Provider Reports**
+
+No comments
+
+**Agency/Provider Unification**
+
+No comments
+
+**Anything else?**
+
+No comments
 
