@@ -77,24 +77,30 @@ AGH
 
 **Policies issues and PRs**
 
-No comments
+- Review of open 
+- Question about trips definition with review of defined 60 second duration
 
 **OpenAPI**
 
 TG
-- changes from json to new format, would that require IT team to make changes to how data is extracted
+- changes from jsonschema to new format, would that require IT team to make changes to how data is validate, if they are doing that now. Does not impact general use of the spec.
 MS
-- not breaking change because don’t have to use it
+- not breaking change technically because an org doesn’t have to use it
+
+**Policy Requirements**
+
+Use case work and moving out of beta looks good.
 
 **Provider Reports**
 
-No comments
+No comments or objections
 
 **Agency/Provider Unification**
 
-No comments
+- Robust review of changes and what is left to be done and how to leave feedback
+- No other comments or objections
 
-**Anything else?**
+**Anything else anyone wants to cover for MDS 2.0?**
 
 No comments
 
