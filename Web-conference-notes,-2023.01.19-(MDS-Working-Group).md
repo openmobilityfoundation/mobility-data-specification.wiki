@@ -22,7 +22,7 @@ X Attendees
 
 Announcements
 
-- ...
+- OMF held an All Member Meeting Jan 18
 
 MDS 2.0 release candidate updates
 
