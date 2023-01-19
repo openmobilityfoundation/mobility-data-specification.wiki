@@ -23,6 +23,7 @@ X Attendees
 Announcements
 
 - OMF held an All Member Meeting Jan 18
+- WGSC chair elected by next meeting
 
 MDS 2.0 release candidate updates
 
@@ -49,14 +50,14 @@ MDS 2.0 release candidate updates
 
 WGSC held consensus checkpoint meeting last week
 * Modes work merged to dev.
-* Policy work largely moved to dev.  Some work on rates remains.
-* Agency/Provider Unification draft almost complete.
+* Policy work largely moved to dev.  Some work on rates remains, since moved to dev.
+* Agency/Provider Unification draft almost complete, since moved to dev.
 * Some Miscellaneous tasks remain.  See [2.0 Checkpoint Consensus](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0-Checkpoint-Consensus) for more details.
 
 Open items
 * See items [tagged with 2.0 in Github](https://github.com/openmobilityfoundation/mobility-data-specification/milestones/2.0.0) for full list.
-* Drover AI items will be included (parking validation, scooter detection)
-* OpenAPI - OMF to hire contractor to move MDS 2.0 into OpenAPI.  This will allow MDS producers/consumers to use OpenAPI tools to validate schemas.
+* Drover AI items will be included (parking validation, scooter tip over detection, surface type)
+* OpenAPI - OMF to hire contractor to move MDS 2.0 into OpenAPI.  This will allow MDS producers/consumers to use OpenAPI tools to validate schemas. Ready before final approval of MDS 2.0.
 
 Provider/Agency Alignment
 * Big change is that both APIs will have the same endpoints and data structures.  Provider API involves cities pulling data from operators.  Agency involves operators pushing data to cities.
