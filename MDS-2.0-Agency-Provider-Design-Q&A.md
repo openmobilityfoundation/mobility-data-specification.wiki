@@ -9,9 +9,9 @@ A:
 Q: How did you arrive at the high-level approach to unification?  
 A:  
 
-Q: Why are the Provider queries of historical data limited to one-hour chunks?
-A:
+Q: Why are the Provider queries of historical data limited to one-hour chunks?  
+A:  
 
-Q: Are you expecting cities to choose either Provider or Agency?
-A:
+Q: Are you expecting cities to choose either Provider or Agency?  
+A:  
 
