@@ -2,7 +2,7 @@
 
 MDS uses Provider IDs through the spec to designate specific providers in a unique, consistent, and comprehensive way.
 
-If you are a new mobility service provider and need an MDS ID you must add a unique `provider_id` to our [providers.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/providers.csv) file.
+If you are a new mobility service provider of data solution provider and need an MDS ID you must add a unique `provider_id` to our [providers.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/dev/providers.csv) file.
 
 You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub.
 
@@ -22,6 +22,8 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 - `provider_name` - Short name of your company with proper capitalization.
 
+- `mode_id` - The mode that this provider supports. Use the [mode short identifier](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-modes-cleanup/modes/README.md#list-of-supported-modes) (e.g. `micromobility`). Register a unique ID for each mode you support.
+
 - `provider_id` - A random [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier#Version_4_(random)) version 4. There are lots of ways to generate a unique UUID, like using [this website](https://www.uuidgenerator.net/version4).
 
 - `url` - URL to the home page of your company.
@@ -32,8 +34,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 **Important**
 
-If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/).
-Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) button on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
+If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/). Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) button on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
 
 Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
 
@@ -55,7 +56,7 @@ When complete, we will also add you to our OMF website "MDS Users" page list of 
 
 Once you are up and running with your private MDS feeds for agencies, note that there is a requirement to have public GBFS feeds as well to be MDS compliant.
 
-Please come back and add your GBFS URL to the end of your providers.csv listing when it's live.
+Please come back and add your GBFS URL to the end of your `providers.csv` listing when it's live.
 
 Note that [GBFS has a similar file](https://github.com/NABSA/gbfs#systems-catalog---systems-implementing-gbfs) called [systems.csv](https://github.com/NABSA/gbfs/blob/master/systems.csv), and you should add yourself there too when you get your feeds up and running.
 
