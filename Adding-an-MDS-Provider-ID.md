@@ -10,13 +10,13 @@ You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue)
 
 If you are comfortable with GitHub, you can [create a pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) to add a new row of information needed for your company, in CSV format:
 
-`provider_name,provider_id,url,mds_api_url,gbfs_api_url`
+`provider_name,mode_id,provider_id,url,mds_api_url,gbfs_api_url`
 
 **Examples**:
 
-`Bird,2411d395-04f2-47c9-ab66-d09e9e3c3251,https://www.bird.co,https://mds.bird.co,https://mds.bird.co/gbfs`
+`Bird,micromobility,2411d395-04f2-47c9-ab66-d09e9e3c3251,https://www.bird.co,https://mds.bird.co,https://mds.bird.co/gbfs`
  
-`Spin,70aa475d-1fcd-4504-b69c-2eeb2107f7be,https://www.spin.app,https://web.spin.pm/api/mds/v1,`
+`Spin,micromobility,70aa475d-1fcd-4504-b69c-2eeb2107f7be,https://www.spin.app,https://web.spin.pm/api/mds/v1,`
 
 **Fields:**
 
