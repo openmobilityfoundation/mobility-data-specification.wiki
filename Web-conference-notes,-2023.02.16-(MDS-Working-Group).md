@@ -22,14 +22,14 @@ x Attendees
 
 Announcements
 
-- 
+- ...
 
 MDS 2.0 release candidate
 
-* Release Candidate
-   * High-level overview
-   * Release notes details
-   * How to leave feedback - RC PR 
+- Release Candidate
+   - High-level overview
+   - Release notes details
+   - How to leave feedback - RC PR 
    - Approval process
 - Supporting Materials
    - Privacy Guide for Cities revision
@@ -51,3 +51,5 @@ MDS 2.0 release candidate
 1.  ...
 
 ## Minutes
+
+- ...
