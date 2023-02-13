@@ -24,13 +24,13 @@ Announcements
 
 - ...
 
-MDS 2.0 release candidate
+MDS 2.0 Release Candidate launch
 
 - Release Candidate
    - High-level overview
    - Release notes details
-   - How to leave feedback - RC PR 
-   - Approval process
+   - How to leave feedback 
+   - OMF Approval process
 - Supporting Materials
    - Privacy Guide for Cities revision
    - Use Case database revision
