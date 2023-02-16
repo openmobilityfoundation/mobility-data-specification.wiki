@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-x Attendees
+25 Attendees
 
 ## **Agenda**
 
@@ -42,9 +42,14 @@ MDS 2.0 Release Candidate launch
 - Outreach: Michael Schnuerle, OMF
 - Note taker: Marie Maxham, Lacuna
 
+## Recap
+
+- [OMF Slide Presentation](https://docs.google.com/presentation/d/1sRftsbB11jUnj6-mHSVn2LIglKoGSkQM5Uv2pD_-svg/edit?usp=sharing)
+- [Meeting Recording](https://us02web.zoom.us/rec/share/xteO1fkoZwC4RAV0hRiNaOAzaPb8wSv8ikesL1Gz17NZHaCjsscckfqY-InNrfWZ.Gyq8Rk_uu3JwafMs) - Password `F9GQXS=5`
+
 ## Action Items and Decisions
 
-1.  ...
+1.  Please review the MDS 2.0 [release code](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.0.0) and [release notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1)
 
 ## Minutes
 
