@@ -20,13 +20,9 @@ x Attendees
 
 **Main Topics**
 
-Announcements
-
-- ...
-
 MDS 2.0 Release Candidate launch
 
-- Release Candidate
+- [Release Candidate](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1)
    - High-level overview
    - Release notes details
    - How to leave feedback 
