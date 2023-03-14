@@ -29,11 +29,11 @@ X Attendees
    - Requirements generator (hosting, needs eyes on final result)
    - Sharing Policy SLAs through OMF
 - Share details about resources we are building. GDPR, OpenAPI, Privacy Guide, Use Cases, technical playbook
-- Upgrade Cohort concept soft launch, google group ready, slack channel, discussion questions
-   - what is helpful to you? 
-   - Connection to operators. 
-   - Show suggested version language for upgrading. 
-   - Are monthly office hours helpful?
+- Upgrade Cohort Deep Dive
+   - goals
+   - details about cohort
+   - discussion of what's needed 
+   - communication channels
 
 **WGSC Meeting Organizers**
 
