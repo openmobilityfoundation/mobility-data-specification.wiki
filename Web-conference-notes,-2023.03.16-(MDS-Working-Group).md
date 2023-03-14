@@ -22,18 +22,21 @@ X Attendees
 
 [MDS 2.0](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.0-rc1) Open House
 
+- Progress on approval - Tech Council changes
+- Upgrade Cohort Deep Dive
+   - goals
+   - details about cohort
+   - discussion of what's needed 
+   - communication channels
 - Lightweight Tooling
 - MDS Validator Options (adoption, use, hosting fees, maintenance)
    - Feed Validators using OpenAPI
    - Policy generator (hosting, maintenance, edits, linking feeds)
    - Requirements generator (hosting, needs eyes on final result)
    - Sharing Policy SLAs through OMF
-- Share details about resources we are building. GDPR, OpenAPI, Privacy Guide, Use Cases, technical playbook
-- Upgrade Cohort Deep Dive
-   - goals
-   - details about cohort
-   - discussion of what's needed 
-   - communication channels
+- Share details about resources we are building. 
+   - GDPR, OpenAPI, Privacy Guide, Use Cases, technical playbook
+
 
 **WGSC Meeting Organizers**
 
