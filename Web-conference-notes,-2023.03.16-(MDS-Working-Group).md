@@ -30,13 +30,11 @@ X Attendees
    - communication channels
 - Share details about resources we are building. 
    - GDPR, OpenAPI, Privacy Guide, Use Cases, technical playbook
-- MDS Validator Options (adoption, use, hosting fees, maintenance)
+- MDS Validator and Tool Ideas (adoption, use, hosting fees, maintenance)
    - Feed Validators using OpenAPI
    - Policy generator (hosting, maintenance, edits, linking feeds)
-   - Requirements generator (hosting, needs eyes on final result)
-   - Sharing Policy SLAs through OMF
-
-
+   - Requirements generator (hosting, needs eyes on final result, use case tie in)
+   - Sharing Policy SLAs through OMF (library of program requirements)
 
 **WGSC Meeting Organizers**
 
