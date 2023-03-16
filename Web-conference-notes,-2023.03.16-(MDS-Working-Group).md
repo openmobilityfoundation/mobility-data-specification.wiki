@@ -45,7 +45,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1.  [Meeting Slides](https://docs.google.com/presentation/d/1ZIeaJOl1dP-NWHay0MY0cHr83RRU8D7OPe5DtrxlqtE/edit?usp=sharing)
+1. Use and promote MDS 2.0 and join the [upgrade cohort](https://groups.google.com/a/openmobilityfoundation.org/g/mds-upgrade-cohort)
+1. [Meeting Slides](https://docs.google.com/presentation/d/1ZIeaJOl1dP-NWHay0MY0cHr83RRU8D7OPe5DtrxlqtE/edit?usp=sharing)
 
 ## Minutes
 
