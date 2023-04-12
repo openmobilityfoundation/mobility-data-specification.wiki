@@ -21,7 +21,7 @@ X Attendees
 **Main Topics**
 
 - Progress on MDS 2.0 approval - Board Review
-- Review of Policy Requirements and use cases in MDS 2.0
+- Review of Policy Requirements and use case driven work in MDS 2.0
 - CDS-M protocol and use cases - Gemma Schepers, City of Amsterdam
    - [CDS-M on GitHub](https://github.com/CDSM-WG/CDS-M)
    - [Website](https://www.cds-m.com/)
