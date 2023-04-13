@@ -57,4 +57,5 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 ### CDS-M protocol and use cases
 
 - Presentation and Q&A with audience (see recording above)
+- Interactive [use case store website](https://usecasestore.cds-m.com/) up for EU orgs (working on international access issue)
 - [See MDS ratings](https://github.com/CDSM-WG/CDS-M/wiki/MDS/d65a2592d2e00322aa4f16c7eca45ef4cf921c5a) in CDS-M right now
