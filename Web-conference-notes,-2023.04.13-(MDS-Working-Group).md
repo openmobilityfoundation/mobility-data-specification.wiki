@@ -14,7 +14,7 @@
 
 _Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
 
-X Attendees
+21 Attendees
 
 ## **Agenda**
 
@@ -31,7 +31,7 @@ X Attendees
 - Host: Craig Dittmann, San Jose DOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
@@ -41,3 +41,20 @@ X Attendees
 
 [OMF Slides](https://docs.google.com/presentation/d/1IOFlotD2GfkBOSHcUSc38SixcNqT72C6hQRbEFKsnx8/edit?usp=sharing)
 
+[Meeting Recording](https://us02web.zoom.us/rec/share/bxmSGZX-IZnhhAPLRoTmgUv1lvoznqTm9xKdjf7HqGcpZoH_wnXhnBZ-I9Qohf4.5Ylpj2hCMOjGBzoh) - passcode `#F*117TX`
+
+### MDS 2.0 Approval
+
+- Board reviewing next week, final step is approval, should be early May
+- Resource updates are coming along: GDPR, Privacy guide done, Use cases, OpenAPI
+
+### Policy Requirements
+
+- Reviewed [Requirements in the MDS 2.0 Spec](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.0.0/policy#requirement)
+- New use cases in Requirements 
+- talk of CDS-M as umbrella over multiple specs
+
+### CDS-M protocol and use cases
+
+- Presentation and Q&A with audience (see recording above)
+- [See MDS ratings](https://github.com/CDSM-WG/CDS-M/wiki/MDS/d65a2592d2e00322aa4f16c7eca45ef4cf921c5a) in CDS-M right now
