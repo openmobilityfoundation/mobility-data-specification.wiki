@@ -35,7 +35,8 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 
 ## Action Items and Decisions
 
-1. ...
+1. Turn your agency's PDF requirements into a [digital MDS file](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Requirements-OMF-Hosting-Guidance) for [publication](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.0.0/policy#public-hosting) in [agencies table](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-2.0.0/agencies.csv)
+1. Review [CDS-M on GitHub](https://github.com/CDSM-WG/CDS-M) and [Website](https://www.cds-m.com/)
 
 ## Minutes
 
@@ -51,7 +52,7 @@ _Note_: Attendees register upon entry into the Zoom meeting. An attendee count w
 ### Policy Requirements
 
 - Reviewed [Requirements in the MDS 2.0 Spec](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.0.0/policy#requirement)
-- New use cases in Requirements 
+- New use cases in Requirements - [see example](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-2.0.0/policy/examples/requirements.md#use-cases)
 - talk of CDS-M as umbrella over multiple specs
 
 ### CDS-M protocol and use cases
