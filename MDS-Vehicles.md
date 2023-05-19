@@ -2,6 +2,8 @@
 
 The real-time MDS [Provider Vehicles](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicles) status endpoint can be used to help cities manage fleets of devices anywhere in and out of the public right of way. For cities that have been using GBFS to track vehicles for reporting and compliance purposes, _Vehicles_ offers an easy-to-use alternative that delivers several crucial benefits over GBFS when used in the governmental context. MDS is **not** intended as an alternative to GBFS in end-user facing applications. Read our OMF blog post entitled [A Kit of Parts: How to Use MDS Vehicles](https://www.openmobilityfoundation.org/a-kit-of-parts-how-to-use-mds-vehicles/) for an additional sharable summary.
 
+_This document applies to MDS 1.x versions._
+
 ## Using _Vehicles_
 
 MDS is a modular 'kit of parts' standard and cities can choose to use the only parts they need. **A city that is only interested in getting current status of deployed vehicles can choose to use just _Vehicles_ without using the other components of MDS.** A city does not need to collect trip data or event data if they do not need this information.
