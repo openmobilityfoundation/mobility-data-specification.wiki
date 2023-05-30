@@ -10,12 +10,6 @@
 
 **One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
 
-## **Attendees**
-
-_Note_: Attendees register upon entry into the Zoom meeting. An attendee count will be posted here after the meeting:
-
-X Attendees
-
 ## **Agenda**
 
 **Main Topics**
@@ -38,8 +32,8 @@ X Attendees
 
 ## Minutes
 
-[OMF Slides](https://docs.google.com/presentation/d/13gvfIla7gWjcH-QUL0HOfb2rwVRzHRulRWF2N-UpGIM/edit?usp=sharing)
-
-[Meeting Recording](...) - passcode `...`
+- 24 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/13gvfIla7gWjcH-QUL0HOfb2rwVRzHRulRWF2N-UpGIM/edit?usp=sharing)
+- [Meeting Recording](https://us02web.zoom.us/rec/share/dSV3LCc8NvwhgQ48NBVxe7frvnbSJ4sZkJ2hpjtbSPuPd6pcwIt82D8TlHFOITFx.OHroOFa_ioZ7bkvx) - passcode `G@4L&H&@`
 
 ...
