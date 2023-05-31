@@ -28,7 +28,7 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Join the [MDS 2.0 Upgrade Cohort mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/mds-upgrade-cohort)
 
 ## Minutes
 
@@ -36,4 +36,4 @@
 - [OMF Slides](https://docs.google.com/presentation/d/13gvfIla7gWjcH-QUL0HOfb2rwVRzHRulRWF2N-UpGIM/edit?usp=sharing)
 - [Meeting Recording](https://us02web.zoom.us/rec/share/dSV3LCc8NvwhgQ48NBVxe7frvnbSJ4sZkJ2hpjtbSPuPd6pcwIt82D8TlHFOITFx.OHroOFa_ioZ7bkvx) - passcode `G@4L&H&@`
 
-Notes TBD
+See the recording and slides for notes and meeting content.
