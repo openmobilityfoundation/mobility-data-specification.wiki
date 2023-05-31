@@ -24,7 +24,7 @@
 - Host: Craig Dittmann, San Jose DOT
 - Facilitator: Angela Giacchetti, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: N/A
 
 ## Action Items and Decisions
 
