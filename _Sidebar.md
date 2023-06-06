@@ -13,7 +13,7 @@
 * [Curb WG](https://github.com/openmobilityfoundation/curb-data-specification/wiki)
 * [Technical & Meeting Guidance](/openmobilityfoundation/mobility-data-specification/wiki/Technical-FAQs)
 
-**[Current MDS WG Meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Planning-Meetings)
+**[Current MDS WG Meetings](/openmobilityfoundation/mobility-data-specification/wiki/MDS-Planning-Meetings)**
 
 **[2.0.0 Release Plan](/openmobilityfoundation/governance/wiki/Release-2.0.0)**
 
