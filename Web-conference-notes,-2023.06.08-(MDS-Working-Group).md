@@ -14,7 +14,13 @@
 
 **Main Topics**
 
-- Car Share
+- Car Share discussion with Bergen, Norway
+   - [Round trip reservations](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)
+   - [Car_type vehicle attribute](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)
+   - [More vehicle attributes](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)
+- MDS 2.0 Office Hours
+   - Your Updates on Upgrading
+   - Open Q&A
 
 **WGSC Meeting Organizers**
 
