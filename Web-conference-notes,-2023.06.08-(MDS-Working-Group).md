@@ -31,7 +31,7 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave feedback on the 3 discussed issues
 
 ## Minutes
 
