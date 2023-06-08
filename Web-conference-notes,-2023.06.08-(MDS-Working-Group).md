@@ -39,8 +39,9 @@
 - OMF Slides - N/A
 - [Meeting Recording]() - passcode ``
 
-Carshare in Norway
-—
+### Notes
+
+#### Carshare in Norway    
 Lars: if a carshare vehicle is “reserved”, isn’t that reservation for the full duration of the trip as well?  Can a carshare have more than one “journey”?
 
 Michael: We left the interpretations of trips/journey somewhat ambiguous in the carshare spec to see how providers wanted to use it in practice. 
@@ -63,20 +64,17 @@ Alex: If a carshare journey is multiple trips, how would we know the whole time 
 
 Marie: Diff between first trip_start and last trip_end for all trips with a shared journey_id.
 
-—
-Car_type as a vehicle attribute
+#### Car_type as a vehicle attribute
 
 Lars: We have use-cases for knowing if a car is a compact or a sedan or SUV, etc.
 
 Michael: We deferred this in MDS 2.0 because there was no canonical way to categorize vehicles. We could try to align with GBFS, but there’s no canonical mapping from make/model/year to any particular “car type.” We should go find out what GBFS is doing on this and report back.
 
-—
-Additional vehicle attributes:
+#### Additional vehicle attributes:
 
 Lars: as long as vehicle_attributes are not constrained to a finite list, I think we’re good.
 
-—
-Updates on upgrading:
+#### Updates on upgrading:
 
 Lars: Which cities are openly using 2.0 for carshare?
 
@@ -87,6 +85,5 @@ Pierre: Blue is doing carshare in Lyon with a 1.x mod.
 Vlad: LA wants it eventually.
 
 Alex: SF eventually.
-### Notes
 
 ...
