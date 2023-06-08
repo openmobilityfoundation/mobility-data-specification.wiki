@@ -27,7 +27,7 @@
 - Host: Craig Dittmann, San Jose DOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Marie Maxham, Lacuna
 
 ## Action Items and Decisions
 
