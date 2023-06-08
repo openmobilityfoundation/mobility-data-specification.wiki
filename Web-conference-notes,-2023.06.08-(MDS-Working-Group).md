@@ -35,9 +35,9 @@
 
 ## Minutes
 
-- X Attendees
+- 25 Attendees
 - OMF Slides - N/A
-- [Meeting Recording]() - passcode ``
+- Meeting Recording - N/A
 
 ### Notes
 
@@ -78,12 +78,10 @@ Lars: as long as vehicle_attributes are not constrained to a finite list, I thin
 
 Lars: Which cities are openly using 2.0 for carshare?
 
-Michael: Oakland? Portland, San Jose, Denver. Vendors: Ride Report and Populus. Maybe Lacuna?
+Michael: Oakland maybe with Gig? Portland, San Jose, Denver. Vendors: Ride Report and Populus. Maybe Lacuna?
 
-Pierre: Blue is doing carshare in Lyon with a 1.x mod.
+Pierre: Blue Systems is doing carshare in Lyon with a 1.x mod.
 
 Vlad: LA wants it eventually.
 
 Alex: SF eventually.
-
-...
