@@ -16,7 +16,7 @@
 
 #### Overview
 
-Bring your mobility, curb management, and right-of-way problems to the Open Mobility Foundation (OMF) Curb Working Group for an interactive problem solving session. OMF will offer a collaborative environment for municipalities, companies, technical, privacy, and policy professionals to work together to help public agencies accomplish their mobility policy goals. Together, attendees will identify solutions to problem statements brought by participants, including discussing relevant stakeholders, and how to leverage data and digital tools. Goals include:
+Bring your mobility and right-of-way problems to the Open Mobility Foundation (OMF) Curb Working Group for an interactive problem-solving session. OMF will offer a collaborative environment for municipalities, companies, technical, privacy, and policy professionals to work together to help public agencies accomplish their mobility policy goals. Together, attendees will identify solutions to problem statements brought by participants, including discussing relevant stakeholders, and how to leverage data and digital tools. Goals include:
 
 - Come up with fresh solutions for stubborn issues in mobility management
 - Educate attendees about the role of data standards and digital toolsets (specifically MDS) in meeting policy goals
@@ -24,13 +24,13 @@ Bring your mobility, curb management, and right-of-way problems to the Open Mobi
 
 #### Audience
 
-Designed for policy professionals and technical team interested in collaborative problem solving around mobility management. Participants from both public and private sectors are encouraged to attend, and should come prepared with problem statements and ready to collaborate around transportation and public use issues. Examples of potential problem statements include:
+Designed for policy professionals and technical teams interested in collaborative problem-solving around mobility management. Participants from both public and private sectors are encouraged to attend and should come prepared with problem statements and ready to collaborate around transportation and public use issues. Examples of potential problem statements include:
 - How can I ensure micromobility in my city is equitable?
 - I want to manage the right of way flexibly and in real time
 - How can we make sure our delivery programs are equitable?
 - Can we communicate road closure and truck routes to navigation apps?
 - We’d love to track paratransit so that we know what’s available/effective
-- I need to reduce congestion and safety concerns caused by illegal loading
+- I need to reduce congestion and safety concerns caused by passenger services
 
 #### Agenda
 
