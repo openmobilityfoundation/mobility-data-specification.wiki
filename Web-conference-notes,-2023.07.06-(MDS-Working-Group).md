@@ -12,8 +12,6 @@
 
 ## **Agenda**
 
-**Main Topics**
-
 ### Mobility Solution Clinic
 
 #### Overview
