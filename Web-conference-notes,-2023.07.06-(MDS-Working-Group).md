@@ -14,8 +14,16 @@
 
 **Main Topics**
 
-- Mobility Solution Clinic
-   - Bring your ideas
+### Mobility Solution Clinic
+
+- Agenda and Overview - _Angela_
+- Your Mobility Question - _Angela_
+   - Free form Zoom survey 
+- General Overview of MDS - _Michael_
+- Steering Committee panel of experts reviews your questions, picks 3 (15 min each) - _WGSC, Michael, Angela_
+   - How is it possible to solve for your question?
+   - What data elements are involved?
+   - How does MDS fit in as part of the solution?
 
 **WGSC Meeting Organizers**
 
