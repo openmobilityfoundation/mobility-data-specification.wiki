@@ -39,7 +39,7 @@ Designed for policy professionals and technical team interested in collaborative
    - Free form Zoom survey 
 - General Overview of MDS - _Michael_
    - Plus intro to Steering Committee
-- Steering Committee panel of experts reviews your questions, picks 3 (15 min each) - _WGSC, Michael, Angela_
+- [Steering Committee panel](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee) of experts reviews your questions, picks 3 (15 min each) - _WGSC, Michael, Angela_
    - How is it possible to solve for your question?
    - What data elements are involved?
    - How does MDS fit in as part of the solution?
