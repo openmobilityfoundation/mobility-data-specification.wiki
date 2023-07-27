@@ -14,13 +14,13 @@
 
 ### Meeting Agenda
 
-- Overview of SMART Grant program and OMF role
-- Presentations on lessons learned from city awardees
-- Jane Wiseman, CEO at Institute for Excellence in Government
+- **Overview** of SMART Grant program and OMF role
+- **Presentations** on lessons learned from city awardees
+- **Jane Wiseman**, CEO at Institute for Excellence in Government
    - Advice, lessons learned, and takeaways
    - Innovations in Government Fellow, Harvard Ash Center for Democratic Governance and Innovation. 
    - Grant writer supporting three of the OMF SMART Grant collaborative cities
-- How MDS can address your problem statements 
+- How **MDS** can address your problem statements 
 
 ### Preparing for USDOT SMART Grants
 
