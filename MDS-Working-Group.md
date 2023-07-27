@@ -29,7 +29,6 @@
 | Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Nov 15, 2022 |
 | Nivedya Madankara Kottayi | SANDAG, CA | _Public_ | Member | Nov 15, 2022 |
-| [Marie Maxham](https://github.com/marie-x) | Lacuna | Private | Member | Nov 15, 2022 |
 | [Stephen Rijo](https://github.com/StephenRijo) | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
 
 Maintainers: 
