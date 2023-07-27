@@ -18,6 +18,8 @@ Eight cities (Seattle, Portland, San Francisco, San Jose, Los Angeles, Minneapol
 
 The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.transportation.gov/grants/smart/how-apply) (NOFO) is expected to open in August 2023. In this kickoff meeting, we'd like to discuss how MDS can be part of your problem statement, overview and successes with the last round of applications, and tips about writing your grant application.
 
+### Meeting Agenda
+
 - Overview of SMART Grant program and OMF role
 - Presentations on lessons learned from city awardees
 - Jane Wiseman, CEO at Institute for Excellence in Government
