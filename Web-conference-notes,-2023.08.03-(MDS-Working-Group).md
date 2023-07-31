@@ -16,6 +16,7 @@
 
 - **Overview** of SMART Grant program and OMF role
 - **Presentations** on lessons learned from city awardees
+   - SFTMA Award Recipient Lessons - Alex Demisch
 - **Jane Wiseman**, CEO at Institute for Excellence in Government
    - Advice, lessons learned, and takeaways
    - Innovations in Government Fellow, Harvard Ash Center for Democratic Governance and Innovation. 
