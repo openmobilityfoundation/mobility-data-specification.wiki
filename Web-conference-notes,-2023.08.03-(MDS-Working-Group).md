@@ -42,10 +42,11 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ## Minutes
 
-- x Attendees
-- [OMF Slides](TBD) - TBD
-- Recording - TBD
+- 29 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/1xDMZAKvXmPJ9OZ2lucKfVyZsgX5qFpoONdK01a3tqtQ/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/bkxnkGBzCGfICfsdFyJUzpf66a2f5oeLsWDwkIECCCflMHCSIM_O7XAaks7KkgF8.6J-9O-xg6VNrgs8X) - Password `s8STbm.P`
 
 ### Notes
 
-...
+See slides for info and links.
+
