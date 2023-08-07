@@ -38,7 +38,9 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ## Action Items and Decisions
 
-1. ...
+1. Watch for the USDOT NOFO announcement
+1. Think about your city's problem statement that can be solved using MDS (and/or CDS)
+1. Let [OMF staff](https://www.openmobilityfoundation.org/get-in-touch/) know of your interest in exploring an OMF Collaborative application
 
 ## Minutes
 
