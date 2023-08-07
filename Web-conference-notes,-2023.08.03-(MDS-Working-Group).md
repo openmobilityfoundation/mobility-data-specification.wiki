@@ -34,7 +34,7 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 - Host: Craig Dittmann, San Jose DOT
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: N/A
 
 ## Action Items and Decisions
 
