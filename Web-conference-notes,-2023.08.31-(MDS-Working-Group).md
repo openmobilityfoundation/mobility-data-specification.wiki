@@ -41,10 +41,7 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ## Action Items and Decisions
 
-1. Read the [USDOT NOFO announcement](https://www.transportation.gov/grants/smart/fy23-smart-stage-1-notice-funding-opportunity-nofo)
-1. Think about your city's problem statement that can be solved using MDS (and/or [CDS](https://github.com/openmobilityfoundation/curb-data-specification/wiki/Web-Conference-2023.08.08-Curb))
-1. Let [OMF staff](https://www.openmobilityfoundation.org/get-in-touch/) know of your interest in exploring an OMF Collaborative application
-1. Bonus: Fill out our [EV Charging survey](https://docs.google.com/forms/d/e/1FAIpQLSdFYxo0iCGr73Ap6mmmeVFCI6cQGd4NPyemrBIOY_oFJ49UVw/viewform) before Aug 16
+1. ...
 
 ## Minutes
 
