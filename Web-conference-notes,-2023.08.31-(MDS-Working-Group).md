@@ -22,8 +22,8 @@
 ### Meeting Agenda
 
 - **Overview** of SMART Grant program and OMF role
-- **Presentations** on lessons learned from city awardees
-   - TBD
+- **Presentations** on lessons learned from city awardee
+   - Philadelphia
 - How **MDS** can address your problem statements 
 
 ### Preparing for USDOT SMART Grants
