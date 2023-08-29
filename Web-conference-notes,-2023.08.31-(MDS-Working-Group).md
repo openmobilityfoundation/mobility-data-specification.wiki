@@ -22,7 +22,7 @@
 ### Meeting Agenda
 
 - **Overview** of SMART Grant program and OMF role
-- **Presentations** on lessons learned from city awardee
+- **Presentation** on lessons learned from city awardee
    - City of Philadelphia - Akshay Malik
 - MDS Problem Statements for USDOT SMART grants
 - Working Group brainstorming and Q&A 
