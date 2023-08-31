@@ -45,9 +45,9 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ## Minutes
 
-- X Attendees
+- 22 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1aREGT--OOMsGYMFZ7ed4ilTICr7pVV6dnCE69xYluCs/edit?usp=sharing)
-- [Recording](TBD) - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/3GNQG45Z5B-XmhazvyqUkPxXjGtEPdCqJA9c2TffJlPdX5cuOA9_ghmY2EbD_lr4.Gyrl22qMIa9Hi9jF) - Password `=2CyQc5!`
 
 ### Notes
 
