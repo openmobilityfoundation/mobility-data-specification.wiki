@@ -41,7 +41,8 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ## Action Items and Decisions
 
-1. ...
+1. Contact OMF staff if you may be thinking of using MDS for your SMART grant
+1. Contact INRIX or OMF if you are interested in a cohort around city-wide intersection probe data for cars, trucks, and multimodal usage using MDS for your SMART grant
 
 ## Minutes
 
@@ -51,5 +52,14 @@ The next [Stage 1 USDOT SMART Grant Notice of Funding Opportunity](https://www.t
 
 ### Notes
 
-...
+Questions about joint applications and how they work. 
+
+- Each application gets awarded individually to the city, and then the city allocates a portion of the award to support the cohort
+- Each city has their own individual grant agreement with USDOT. Each city included the Collaborative and the OMF in their applications. The OMF will have an agreement with each city to support the scope of the Collaborative effort.
+
+INRIX cohort information around intersections probe data for cars, trucks, and multimodal usage using MDS for SMART.
+
+Ideas on MDS for paratransit or transit services run by private companies like Uber.
+
+Sharing of upcoming USDOT/OMF joint webinar on [SMART Grants](https://www.eventbrite.com/e/info-session-usdot-smart-grant-program-tickets-709626270277).
 
