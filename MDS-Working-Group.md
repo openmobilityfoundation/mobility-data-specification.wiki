@@ -22,8 +22,8 @@
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | **Chair** | Nov 15, 2022 |
-| Pierre Bouffort | Blue Systems | Private | Member | Nov 15, 2022 |
+| [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Nov 15, 2022 |
+| Pierre Bouffort | Blue Systems | Private | **Chair** | Nov 15, 2022 |
 | [Alex Demisch](https://github.com/alexdemisch) | San Francisco MTA, CA | _Public_ | Member | Nov 15, 2022 |
 | Tony Geara | Detroit, MI | _Public_ | Member | Nov 15, 2022 |
 | Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
