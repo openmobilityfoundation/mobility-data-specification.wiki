@@ -10,10 +10,6 @@
 
 **One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
 
-## **Meeting Preparation**
-
-1. 
-
 ## **Agenda**
 
 ### Meeting Agenda
