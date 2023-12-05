@@ -14,7 +14,8 @@
 
 ### Meeting Agenda
 
-- [MDS 2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/16) Patch Release (5 mins)
+- Intro and announcements
+- [MDS 2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/16) Patch Release
    - Overview
    - Review of /vehicles clarification, Issue #[879](https://github.com/openmobilityfoundation/mobility-data-specification/issues/879), PR #[882](https://github.com/openmobilityfoundation/mobility-data-specification/pull/882)
 
