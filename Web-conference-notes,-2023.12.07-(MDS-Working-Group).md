@@ -24,7 +24,7 @@
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Jean Kao, Populus
 
 ## Action Items and Decisions
 
