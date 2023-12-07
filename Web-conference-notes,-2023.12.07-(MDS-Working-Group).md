@@ -28,15 +28,20 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave comments on open and closed [MDS 2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/16) items
+   1. Will be completed before Dec 15, so leave comments ASAP
+1. Decisions on Vehicles clarity
+   1. /vehicles is snapshop of all vehicles deployed at least in the last 30 days.
+   1. /vehicles/{device_id} will return info on any vehicle ever deployed, present only the last known information about that vehicle
 
 ## Minutes
 
-- X Attendees
+- 23 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1QImnleojRjRrNt92tKM6eoXXEb_evQM0s2JOylbI02I/edit?usp=sharing)
-- [Recording](TBD) - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/cCVq08XGyXOvdMAaqYY2d21QfbrMfctBlvMDhYj6jdsW94EhPtgPk6xKIy603hgW.S-7JA_OoxbTZ0Ejb) - Password `A&RmU9L1`
 
 ### Notes
+
 Request
 - please leave comments on the proposal
 - will assume no comment as approval to move forward
