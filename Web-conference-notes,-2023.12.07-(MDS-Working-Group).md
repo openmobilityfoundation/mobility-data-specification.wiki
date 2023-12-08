@@ -31,7 +31,7 @@
 1. Leave comments on open and closed [MDS 2.0.1](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/16) items
    1. Will be completed before Dec 15, so leave comments ASAP
 1. Decisions on Vehicles wording for #[882](https://github.com/openmobilityfoundation/mobility-data-specification/pull/882)
-   1. /vehicles is snapshop of all vehicles deployed at least in the last 30 days.
+   1. /vehicles is snapshot of all vehicles deployed at least in the last 30 days.
    1. /vehicles/{device_id} will return info on any vehicle ever deployed, present only the last known information about that vehicle
 
 ## Minutes
