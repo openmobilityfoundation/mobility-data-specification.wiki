@@ -36,7 +36,7 @@ Maintainers:
 
 # Meeting Notes
 
-See general [WG meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Planning-Meetings).
+See current general [WG meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Planning-Meetings).
 
 ## 2.0.0 Release Planning Meetings
 
