@@ -2,6 +2,7 @@ Meetings for an upcoming release.
 
 ## Meeting List
 
+- [2024.01.18](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.01.18-(MDS-Working-Group)) - Urban/Advanced Air Mobility (UAM/AAM)
 - [2023.12.07](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.12.07-(MDS-Working-Group)) - MDS 2.0.1 and Vehicles
 - [2023.10.26](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.10.26-(MDS-Working-Group)) - MDS for Passenger Services w/ Vianova
 - [2023.08.31](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.08.31-(MDS-Working-Group)) - USDOT SMART Grant MDS Applications
