@@ -14,15 +14,17 @@
 
 ### Meeting Agenda
 
-**Urban/Advanced Air Mobility (UAM/AAM)**
+**Urban/Advanced Air Mobility (UAM/AAM), Part 1**
 
-- Intro and announcements
+- Intro and announcements (5 min)
 - Urban Air Mobility
-   - OMF and MDS Connections and Status
-   - Orlando
-   - Los Angeles
-   - Eve Air Mobility
-   - Discussion 
+   - OMF and MDS Connections and Status (10 min)
+   - Orlando (10 min)
+   - Los Angeles (10 min)
+   - Eve Air Mobility (15 min)
+   - Next Steps
+
+Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 
 **WGSC Meeting Organizers**
 
