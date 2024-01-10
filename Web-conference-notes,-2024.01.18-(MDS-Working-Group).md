@@ -18,7 +18,7 @@
 
 - Intro and announcements (5 min)
 - Urban Air Mobility
-   - OMF and MDS Connections and Status (10 min)
+   - OMF Connection and MDS Status (10 min)
    - Orlando (10 min)
    - Los Angeles (10 min)
    - Eve Air Mobility (15 min)
