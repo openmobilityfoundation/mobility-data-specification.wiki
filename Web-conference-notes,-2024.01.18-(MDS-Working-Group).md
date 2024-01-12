@@ -21,7 +21,7 @@
    - OMF Connection and MDS Status (10 min)
    - Eve Air Mobility (15 min)
    - Orlando (10 min)
-   - Los Angeles (10 min)
+   - Los Angeles DOT (10 min)
    - Next Steps
 
 Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
