@@ -30,7 +30,7 @@ Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
-- Outreach: Michael Schnuerle, OMF
+- Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
 - Note taker: ...
 
 ## Action Items and Decisions
