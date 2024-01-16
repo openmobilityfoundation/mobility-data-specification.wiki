@@ -14,10 +14,10 @@
 
 ### Meeting Agenda
 
-**Urban/Advanced Air Mobility (UAM/AAM), Part 1**
+**Advanced Air Mobility (AAM), Part 1**
 
 - Intro and announcements (5 min)
-- Urban Air Mobility
+- Advanced Air Mobility
    - OMF Connection and MDS Status (10 min)
    - Eve Air Mobility (15 min)
    - Orlando (10 min)
