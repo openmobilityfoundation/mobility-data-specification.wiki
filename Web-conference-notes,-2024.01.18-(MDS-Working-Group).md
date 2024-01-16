@@ -22,7 +22,7 @@
    - Eve Air Mobility (15 min)
    - Los Angeles DOT (10 min)
    - Orlando (10 min)
-   - Next Steps
+   - Discussion and Next Steps
 
 Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 
