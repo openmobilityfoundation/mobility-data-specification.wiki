@@ -31,7 +31,7 @@ Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
-- Note taker: ...
+- Note taker: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
@@ -45,4 +45,98 @@ Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 
 ### Notes
 
-...
+
+## EVE Air Mobility
+
+* Key UAM Operating Environment
+* Air operations in cities will move more urban than usual and increase in tempo with more vehicles in the air
+* More flights with short turnaround times
+* Multiple vertiports for multiple operators
+* Limited ability to hover, so access to landing pad before landing is essential
+* Cities will have rules for data sharing needs and require this, like with MDS
+* Cities will demand benefits like equitability, and reduction in negative externalities
+* Integration into a multimodal system
+
+**Kinds of MDS data from UAM**
+1. Origin
+1. Destination
+1. Aircraft properties
+1. ETA info
+1. Route
+1. Passenger Numbers
+1. Altitude
+1. GPS Coordinates
+1. Speeds
+
+Additional data
+1. Vertiports landing pad, stands
+1. Electricity chargers, power
+
+Balance of proprietary data with need to know and safety
+
+ADS-B data every half a second: GPS, Altitude, Ground speed available day one
+
+VFR (visual, less data) vs IFR (instrument, more data) flight rules
+- IFR includes owner, trip duration, vehicle identifiers
+
+FAA UAM CONOPS v2.0 concept of operations data sharing concept
+- Thinking about corridors. Two way data exchange to PSU (Provider of services to UAM) to airport/operator/vertiports.
+
+Cities may be tied into this PSU about where people can or can’t fly when
+
+Urban Airtraffic managment system to streamline coordination across stakeholders
+
+Fleet operators, vertiport automation, airspace, management with cities. 
+
+Eve has done pilots around a lot of this using some data around he world in many cities, mostly using helicopters 
+
+Value of UAM data to Govs
+
+Transparency, Safety and Efficiency, Equity, Strategic Transportation Planning, Data Exchanges with users and emergency services 
+
+## LADOT
+
+MDS can help us with AAM as we work to see how we fit into the ecosystem
+- Collaboration is going to be key
+
+7 principles of local policy making
+* Susatinability
+* Low noise
+* Local workforce development
+* Safety
+* Equity of access
+* Multimodal connectivity
+* Purpose driven dat sharing 
+
+Needs data to understand the connectivity of all the different modes, time in air, distance of trip, path. Wildfires, flight patterns
+
+Urban Movement labs and Clint harper helped a lot with this
+
+MDS integration and emergency communications are important to cities like LA
+
+## Orlando
+
+* Good when industry and cities and OMF are all speaking the same language
+* Looking at AAM for a few years now since a company announced plans for a vertiport in the city
+* About considering the positive and negative impacts, want to be proactive and ready
+* Cities know what’s best for cities
+* Regional look at this is important
+* Equity and jobs and access could be a benefit, concerned about noise and visual clutter
+* In Phase One, worked with NASA and community, planning.
+* It does not make sense economically for Orlando to build a vertiport - more pressing needs now, but there are economic benefits
+* Phase Two, police powers, zoning and regulation review
+* FDOT best practices: zoning ordinances is key - Have a vertiport approval process and rules for helicopters/heliports, but outdated 1960s guides and not meeting the needs of what AAM can with tempo and building guidelines
+* What data and what impacts will this have, even though zoning allows it many parts of the city
+* Orlando table top exercise, 4 scenarios, what works and doesn’t work
+
+Questions like vertiport locations, safe operations, what type of info/data sharing will be required, who will stop the data and be responsible to update?
+
+Resources listed from NASA, FDOT, American Planning Association guidebook, TRB, Conferences all over
+
+## Questions
+
+- Who do you need to bring in from your orgs to this conversation? 
+- What operational data do cities believe they need? 
+- What challenges and policies will cities need data to support? 
+- What digital policy do cities need to publish for operators?
+- What do cities need to know and share with the public to allow this to ‘fly’ politically?
