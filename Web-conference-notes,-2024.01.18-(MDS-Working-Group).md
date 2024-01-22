@@ -35,7 +35,8 @@ Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 
 ## Action Items and Decisions
 
-1. ...
+1. Review and share these meeting notes, slides, and recording with relevant people in your orbits.
+1. 
 
 ## Minutes
 
