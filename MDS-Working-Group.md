@@ -22,17 +22,12 @@
 
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
-| [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Nov 15, 2022 |
-| [Pierre Bouffort](https://github.com/pierre-bouffort) | Blue Systems | Private | **Chair** | Nov 15, 2022 |
-| [Alex Demisch](https://github.com/alexdemisch) | San Francisco MTA, CA | _Public_ | Member | Nov 15, 2022 |
-| Tony Geara | Detroit, MI | _Public_ | Member | Nov 15, 2022 |
-| Andrew Hagewood  | Miami-Dade, FL | _Public_ | Member | Nov 15, 2022 |
-| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Nov 15, 2022 |
-| Nivedya Madankara Kottayi | SANDAG, CA | _Public_ | Member | Nov 15, 2022 |
-| [Stephen Rijo](https://github.com/StephenRijo) | Denver DOTI, CO | _Public_ | Member | Nov 15, 2022 |
-
-Maintainers: 
-- [Kegan Maher](https://github.com/thekaveman) 
+| [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Jan 24, 2024 |
+| [Pierre Bouffort](https://github.com/pierre-bouffort) | Blue Systems | Private | Member | Jan 24, 2024 |
+| [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Jan 24, 2024 |
+| Muyi Zhou | San Francisco MTA, CA | _Public_ | Member | Jan 24, 2024 |
+| Gene Leynes | City of Chicago | _Public_ | Member | Jan 24, 2024 |
+| Steven Osborn | DC, DDOT | _Public_ | Member | Jan 24, 2024 |
 
 # Meeting Notes
 
