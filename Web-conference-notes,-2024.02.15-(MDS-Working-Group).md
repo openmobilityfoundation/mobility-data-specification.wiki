@@ -1,0 +1,62 @@
+### Web Conference
+
+**MDS Working Group** 
+
+* Monthly on Thursday at 9am PT, 12pm ET, 5/6pm CET
+
+### Conference Call Info
+
+**Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
+
+## **Agenda**
+
+### Meeting Agenda
+
+**Advanced Air Mobility (AAM), Part 2**
+
+- Intro and announcements (5 min)
+- Advanced Air Mobility
+   - Recap (10 min)
+   - Questions and Discussion (40 mins)
+
+
+
+#### Meeting Preparation
+
+1. Review and share [meeting notes, slides, and recording]() with relevant people in your orbits.
+1. Review materials from LADOT, Urban Movement Labs, and LADOT AAM fellow Clint Harper:
+   1. [Principles of the Urban Sky](https://www.weforum.org/publications/principles-of-the-urban-sky/)
+   1. [LADOT's UAM Policy Framework Considerations](https://ladot.lacity.gov/aerialmobilityreport)
+1. Bring the right people from your organization and network to this public meeting and have questions/discussion.
+
+#### Questions
+
+- Who do you need to bring in from your orgs to this conversation? 
+- What operational data do cities believe they need? 
+- What challenges and policies will cities need data to support? 
+- What digital policy do cities need to publish for operators?
+- What do cities need to know and share with the public to allow this to ‘fly’ politically?
+
+**WGSC Meeting Organizers**
+
+- Host: Pierre Bouffort, Blue Systems
+- Facilitator: Michael Schnuerle, OMF
+- Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
+- Note taker: TBD
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- X Attendees
+- [OMF Slides]()
+- [Recording]() - Password `TBD`
+
+### Notes
+
+...
+
