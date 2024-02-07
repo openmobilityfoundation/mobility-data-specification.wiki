@@ -25,7 +25,7 @@
 
 #### Meeting Preparation
 
-1. Review and share [meeting notes, slides, and recording]() with relevant people in your orbits.
+1. Review and share [meeting notes, slides, and recording](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.01.18-(MDS-Working-Group)) with relevant people in your orbits.
 1. Review materials from LADOT, Urban Movement Labs, and LADOT AAM fellow Clint Harper:
    1. [Principles of the Urban Sky](https://www.weforum.org/publications/principles-of-the-urban-sky/)
    1. [LADOT's UAM Policy Framework Considerations](https://ladot.lacity.gov/aerialmobilityreport)
