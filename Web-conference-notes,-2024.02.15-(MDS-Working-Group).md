@@ -18,9 +18,8 @@
 
 - Intro and announcements (5 min)
 - Advanced Air Mobility
-   - Recap (10 min)
+   - Orientation and Recap (10 min)
    - Questions and Discussion (40 mins)
-
 
 
 #### Meeting Preparation
