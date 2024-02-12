@@ -37,6 +37,9 @@
 - What challenges and policies will cities need data to support? 
 - What digital policy do cities need to publish for operators?
 - What do cities need to know and share with the public to allow this to ‘fly’ politically?
+- What laws are in place now? City, city council, local, state, federal, etc?
+- What challenges or opportunities are there for navigation to airports, and CMAP regional planning?
+
 
 **WGSC Meeting Organizers**
 
@@ -52,7 +55,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1oPRMJydlZ6Bm5FXm1CZ29KNr1c4Fu1lhZDaAySe21Ag/edit?usp=sharing)
 - [Recording]() - Password `TBD`
 
 ### Notes
