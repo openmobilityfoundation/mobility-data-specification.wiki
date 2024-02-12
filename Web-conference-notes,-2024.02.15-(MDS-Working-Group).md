@@ -50,7 +50,7 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave your AAM and MDS thoughts on this [open discussion issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896)
 
 ## Minutes
 
