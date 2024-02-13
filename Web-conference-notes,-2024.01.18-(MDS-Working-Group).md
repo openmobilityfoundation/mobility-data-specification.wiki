@@ -36,7 +36,7 @@ Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
 ## Action Items and Decisions
 
 1. Review and share these meeting notes, slides, and recording with relevant people in your orbits.
-1. Review materials from LADOT, Urban Movement Labs, and LADOT AAM fellow Clint Harper:
+1. Review materials from LADOT, Urban Movement Labs, and former LADOT AAM fellow Clint Harper:
    1. [Principles of the Urban Sky](https://www.weforum.org/publications/principles-of-the-urban-sky/)
    1. [LADOT's UAM Policy Framework Considerations](https://ladot.lacity.gov/aerialmobilityreport)
 1. Attend next month's Advanced Air Mobility, Part 2 meeting February 15, 2024
