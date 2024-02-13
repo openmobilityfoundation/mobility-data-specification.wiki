@@ -24,7 +24,7 @@
    - Orlando (10 min)
    - Questions and Next Steps
 
-Urban/Advanced Air Mobility (UAM/AAM), Part 2: February 15, 2024
+Urban/Advanced Air Mobility (UAM/AAM), Part 2: [February 15, 2024](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.02.15-(MDS-Working-Group))
 
 **WGSC Meeting Organizers**
 
