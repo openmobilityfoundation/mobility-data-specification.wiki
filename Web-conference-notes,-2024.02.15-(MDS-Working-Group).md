@@ -18,8 +18,8 @@
 
 - Intro and announcements (5 min)
 - Advanced Air Mobility
-   - Orientation and Recap (10 min)
-   - Questions and Discussion (40 mins)
+   - Orientation and Recap (15 min) - Michael Schnuerle, OMF
+   - Questions and Discussion (40 mins) - Clint Harper, AAM Community Advocate
 
 
 #### Meeting Preparation
