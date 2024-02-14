@@ -25,7 +25,7 @@
 | [Craig Kometani-Dittmann](https://github.com/cydittmann) | City of San Jose, CA | _Public_ | Member | Jan 24, 2024 |
 | [Pierre Bouffort](https://github.com/pierre-bouffort) | Blue Systems | Private | Member | Jan 24, 2024 |
 | [Jean Kao](https://github.com/jean-populus) | Populus | Private | Member | Jan 24, 2024 |
-| Muyi Zhou | San Francisco MTA, CA | _Public_ | Member | Jan 24, 2024 |
+| [Muyi Zhou](https://github.com/Mu-yi-Zhou) | San Francisco MTA, CA | _Public_ | Member | Jan 24, 2024 |
 | [Gene Leynes](https://github.com/geneorama) | City of Chicago | _Public_ | Member | Jan 24, 2024 |
 | Steven Osborn | DC, DDOT | _Public_ | Member | Jan 24, 2024 |
 
