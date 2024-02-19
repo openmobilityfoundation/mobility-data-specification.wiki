@@ -44,7 +44,7 @@
 **WGSC Meeting Organizers**
 
 - Host: Pierre Bouffort, Blue Systems
-- Facilitator: Michael Schnuerle, OMF
+- Facilitator: Clint Harper
 - Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
 - Note taker: Gene Leynes, Chicago
 
