@@ -44,7 +44,7 @@
 **WGSC Meeting Organizers**
 
 - Host: Pierre Bouffort, Blue Systems
-- Facilitator: Clint Harper
+- Facilitator: Clint Harper, AAM Community Advocate
 - Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
 - Note taker: Gene Leynes, Chicago
 
