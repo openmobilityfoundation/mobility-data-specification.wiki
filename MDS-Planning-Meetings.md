@@ -9,7 +9,7 @@ Meetings for an upcoming release.
 - [2023.08.31](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.08.31-(MDS-Working-Group)) - USDOT SMART Grant MDS Applications w/ City of Philadelphia
 - [2023.08.03](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.08.03-(MDS-Working-Group)) - Preparing for USDOT SMART Grants w/ Jane Wiseman and SFMTA
 - [2023.07.06](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.07.06-(MDS-Working-Group)) - Mobility Solution Clinic
-- [2023.06.08](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.06.08-(MDS-Working-Group)) - Car Share updates and MDS 2.0 Upgrading
+- [2023.06.08](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.06.08-(MDS-Working-Group)) - Car Share updates and MDS 2.0 Upgrading w/ Bergen, Norway
 - [2023.05.25](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2023.05.25-(MDS-Working-Group)) - MDS 2.0 Upgrade Cohort and Resources
 
 ## Prior Meetings
