@@ -18,8 +18,8 @@
 
 - Intro and announcements (5 min)
 - State of MDS Survey
-   - Purpose and Goals, prior survey
-   - Walk through survey and fill out
+   - Purpose and Goals, prior survey, [blog](https://www.openmobilityfoundation.org/announcing-the-state-of-mds-survey-2024/)
+   - Walk through [survey](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform) and fill out
    - Social channels sample language
    - Cities and orgs to share with
 
@@ -27,8 +27,8 @@
 
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
-- Outreach: Andrew Glass Hastings, Michael Schnuerle, OMF
-- Note taker: Gene Leynes, Chicago
+- Outreach: Michael Schnuerle, OMF
+- Note taker: TBD
 
 ## Action Items and Decisions
 
