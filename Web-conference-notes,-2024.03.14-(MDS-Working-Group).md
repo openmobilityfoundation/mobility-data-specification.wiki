@@ -21,7 +21,7 @@
    - Purpose and Goals, prior survey, [blog](https://www.openmobilityfoundation.org/announcing-the-state-of-mds-survey-2024/)
    - Walk through [survey](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform) and fill out
    - Social channels sample language
-   - Cities and orgs to share with
+   - Share with cities and orgs
 
 **WGSC Meeting Organizers**
 
