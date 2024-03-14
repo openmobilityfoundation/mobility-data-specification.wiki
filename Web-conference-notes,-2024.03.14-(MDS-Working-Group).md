@@ -32,14 +32,17 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. [Fill out the Survey!](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform)
+1. Share the survey on social
+1. Share the survey with your network of cities and organizations by email
+
 
 ## Minutes
 
-- X Attendees
+- 25 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/15S3fq5DwolUS4Jst2PyhKxeoTlw2fucjTPsJ1VSVp4I/edit?usp=sharing)
-- [Recording](TBD) - Password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/1xKyoS9G2yYVHvFFjbDTZ0Q9qdojg_pjsChXK8785CsNEUeXbW4BgHrqYj_NbeNR.2UOfmwcCg1pQkS-F) - Password `2@i?h87V`
 
 ### Notes
 
-- ...
+See recording and take the [survey!](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform)
