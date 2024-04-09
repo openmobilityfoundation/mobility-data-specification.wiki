@@ -20,7 +20,7 @@
 - State of MDS Survey
    - Purpose and Goals, prior survey, [blog](https://www.openmobilityfoundation.org/announcing-the-state-of-mds-survey-2024/)
    - [Survey](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform) overview
-   - Preliminary Results Review
+   - **Preliminary Results Review**
    - Social and Sharing
 
 **WGSC Meeting Organizers**
@@ -40,7 +40,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1YyYCrzTkJkVddRulu1lCxmOZOHuDZnDBOE7MwIxqv2A/edit?usp=sharing)
 - [Recording](TBD) - Password `TBD`
 
 ### Notes
