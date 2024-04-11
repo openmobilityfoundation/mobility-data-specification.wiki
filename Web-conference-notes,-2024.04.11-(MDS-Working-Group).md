@@ -28,21 +28,26 @@
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: N/A
+- Note taker: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
 1. [Fill out the Survey!](https://docs.google.com/forms/d/e/1FAIpQLScJXaKxehyWM76BkfHqmTdNHtdV3OPCpO3PIGYKQR6Jmo-Q6Q/viewform)
-1. Share the survey on social
+1. Share the survey on social (see slides for sample language)
 1. Share the survey with your network of cities and organizations by email
-
 
 ## Minutes
 
-- X Attendees
+- 19 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1YyYCrzTkJkVddRulu1lCxmOZOHuDZnDBOE7MwIxqv2A/edit?usp=sharing)
-- [Recording](TBD) - Password `TBD`
+- [Recording](https://us02web.zoom.us/rec/share/ZA3JEK0TzkSUxUye6HpJio9QIWsGQYx1B5xZGVbmc9AJ4MULy08IgtaDFQIpDmmq.CnDUFLrSvbb7nBGS) - Password `gZZ^fkN8`
 
 ### Notes
 
-...
+See slides and recording for visuals and notes about the preliminary survey results.
+
+Discussion from group and Blue Systems and LADOT around the recent focus on CDS and the importance of cities using both MDS and CDS for their programs.
+
+Discussion about directly connecting the MDS and CDS specs. How it was important to keep them separate at CDS launch to reduce implementation burden and ease understanding, but now that cities are using both the burden could be reduced if they were connected by perception and technically. Leave your thoughts on this [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731).
+
+Discussion around how cities are not drawn to upgrade from 1.2 or 1.1 if they only are running scooter/bike programs, which makes sense since there are not many new features in 2.0 for these modes. But when a city wants to use MDS for new modes, that's when we are seeing the desire and need to upgrade to 2.0, and the survey results show that for all new modes. As cities use MDS for new modes, we will start to see more feedback and requests for new features and use cases in future MDS versions.
