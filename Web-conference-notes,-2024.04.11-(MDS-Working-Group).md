@@ -27,6 +27,7 @@
 
 - Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
+- Preparation: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
 - Note taker: Michael Schnuerle, OMF
 
