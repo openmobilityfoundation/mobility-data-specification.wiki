@@ -44,7 +44,7 @@
 
 ### Notes
 
-See slides and recording for visuals and notes about the preliminary survey results.
+See slides and recording for visuals and notes about the preliminary survey results. Thanks to Mitch Vars for creating the charts!
 
 Discussion from group and Blue Systems and LADOT around the recent focus on CDS and the importance of cities using both MDS and CDS for their programs.
 
