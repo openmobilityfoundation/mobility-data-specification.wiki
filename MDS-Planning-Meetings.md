@@ -2,6 +2,7 @@ Meetings for an upcoming release.
 
 ## Meeting List
 
+- [2024.05.16](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.05.16-(MDS-Working-Group)) - Micro Subsidies and Using MDS Policy
 - [2024.04.11](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.04.11-(MDS-Working-Group)) - State of MDS Survey - Preliminary Results
 - [2024.03.14](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.03.14-(MDS-Working-Group)) - State of MDS Survey
 - [2024.02.15](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.02.15-(MDS-Working-Group)) - Urban/Advanced Air Mobility (UAM/AAM), Part 2 w/ Clint Harper
