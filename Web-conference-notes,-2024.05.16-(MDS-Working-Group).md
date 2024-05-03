@@ -20,7 +20,7 @@ _**NOTE: This month's meeting is one week later!**_ due to CoMotion and NACTO in
 
 - Intro and announcements (5 min)
 - MDS Policy Overview (10 min)
-- Micro Subsidies w/ Dott (20 min)
+- Micro Subsidies w/ Dott (20 min) - Sebastian Schlebusch
 - Using MDS Policy Deep Dive (20 min)
 
 **WGSC Meeting Organizers**
