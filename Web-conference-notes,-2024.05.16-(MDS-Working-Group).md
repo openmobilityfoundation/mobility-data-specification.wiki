@@ -38,7 +38,7 @@ _**NOTE: This month's meeting is one week later!**_ due to CoMotion and NACTO in
 ## Minutes
 
 - X Attendees
-- [OMF Slides](TBD)
+- [OMF Slides](https://docs.google.com/presentation/d/1y8KbFfVxCwTidIQhqS1deh8G08iMZjITVAp4JE65XBY/edit?usp=sharing)
 - [Recording](TBD) - Password `TBD`
 
 ### Notes
