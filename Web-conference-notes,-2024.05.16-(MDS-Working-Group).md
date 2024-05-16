@@ -37,7 +37,7 @@ _**NOTE: This month's meeting is one week later!**_ due to CoMotion and NACTO in
 
 ## Minutes
 
-- 39 Attendees
+- 32 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1y8KbFfVxCwTidIQhqS1deh8G08iMZjITVAp4JE65XBY/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/DH0zWNKwqRJFiWBbxJ67xAxu8aHUvjFAM8agYbvli04w05TjmdpFVsapMinraQhX.CuLEIHt0Kv5aok8Y) - Password `&eq1^p&J`
 
