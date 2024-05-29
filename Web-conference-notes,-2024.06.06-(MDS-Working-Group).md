@@ -17,8 +17,9 @@
 **MDS Digital Policy for Robotaxis/AVs**
 
 - Intro and announcements (5 min)
+- MDS 2.1 Roadmap for robotaxis, real-time policy, crashes, air taxis, emergency response
 - MDS Policy Overview (10 min) - Michael Schnuerle, OMF
-- Seattle Emergency Digital Policy for Robotaxis (15 min) - Armand Shahbazian, Electric and Automated Mobility Policy Advisor, SDOT
+- Seattle Robotaxi Emergency Response Automation (15 min) - Armand Shahbazian, Electric and Automated Mobility Policy Advisor, SDOT
 
 **WGSC Meeting Organizers**
 
