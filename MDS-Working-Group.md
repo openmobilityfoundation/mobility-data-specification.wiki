@@ -30,7 +30,9 @@
 
 # Meeting Notes
 
-See current general [WG meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Planning-Meetings).
+## 2.1.0 Release Planning Meetings
+
+See all [WG Release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings).
 
 ## 2.0.0 Release Planning Meetings
 
