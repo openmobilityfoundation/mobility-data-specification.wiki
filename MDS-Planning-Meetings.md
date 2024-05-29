@@ -1,8 +1,8 @@
 Meetings for upcoming releases.
 
-## 2.1 Release
+## 2.1.0 Release
 
-See [2.1 release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
+See [2.1.0 release meetings](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/2.1.0-Release-Planning-Meetings)
 
 ## Prior Meetings
 
