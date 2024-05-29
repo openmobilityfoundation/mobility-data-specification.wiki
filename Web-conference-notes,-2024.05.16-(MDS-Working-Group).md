@@ -29,11 +29,11 @@ _**NOTE: This month's meeting is one week later!**_ due to CoMotion and NACTO in
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: None
 
 ## Action Items and Decisions
 
-1. ...
+1. Use MDS Policy in your jurisdiction
 
 ## Minutes
 
@@ -42,4 +42,4 @@ _**NOTE: This month's meeting is one week later!**_ due to CoMotion and NACTO in
 - [Recording](https://us02web.zoom.us/rec/share/DH0zWNKwqRJFiWBbxJ67xAxu8aHUvjFAM8agYbvli04w05TjmdpFVsapMinraQhX.CuLEIHt0Kv5aok8Y) - Password `&eq1^p&J`
 
 ### Notes
-...
+See recording
