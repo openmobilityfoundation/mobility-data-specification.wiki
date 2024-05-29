@@ -49,9 +49,11 @@ Meetings available for anyone to attend and participate in. Events are listed on
 
 ### Future Releases
 
-| Version | Type | Details | Target Release | Status             |
-|---------|------|---------|----------------|--------------------|
-| TBD  | TBD  | TBD | TBD | TBD   |
+
+| Version | Type | Details   | Target Release | Status             |
+|---------|------|------------|--------------------|--------------------|
+| **2.1.0**  | _Minor_   | [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) | 2025 | Under Development         |
+
 
 ### Past Releases
 
