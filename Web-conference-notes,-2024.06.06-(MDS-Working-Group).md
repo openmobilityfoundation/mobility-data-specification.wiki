@@ -14,16 +14,17 @@
 
 ### Meeting Agenda
 
-**MDS Digital Policy for Robotaxis/AVs**
+**MDS Digital Policy and Emergency Response for Robotaxis/AVs**
 
 - Intro and announcements (5 min)
-- MDS 2.1 Roadmap for robotaxis, real-time policy, crashes, air taxis, emergency response
+- MDS 2.1 [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and Roadmap for robotaxis, emergency response. real-time policy, crashes, air taxis (5 min)
 - MDS Policy Overview (10 min) - Michael Schnuerle, OMF
 - Seattle Robotaxi Emergency Response Automation (15 min) - Armand Shahbazian, Electric and Automated Mobility Policy Advisor, SDOT
+- Discussion with Participants (20 mins)
 
 **WGSC Meeting Organizers**
 
-- Host: Pierre Bouffort, Blue Systems
+- Host: Michael Schnuerle, OMF
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
