@@ -17,7 +17,7 @@
 **MDS Digital Policy and Emergency Response for Robotaxis/AVs**
 
 1. Intro and announcements (5 min)
-1. MDS 2.1 [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and Roadmap (5 min) - Michael Schnuerle, OMF
+1. MDS 2.1 [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) (5 min) - Michael Schnuerle, OMF
    1. Robotaxis, emergency response, real-time policy, crashes, air taxis
 1. MDS Policy Overview (10 min) - Michael Schnuerle, OMF
 1. Seattle Robotaxi Emergency Response Automation (15 min) - Armand Shahbazian, Electric and Automated Mobility Policy Advisor, SDOT
