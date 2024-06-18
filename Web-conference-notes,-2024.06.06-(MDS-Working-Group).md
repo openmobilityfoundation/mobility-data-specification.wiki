@@ -43,25 +43,9 @@
 
 ### Notes
 
-# Agenda
-
-1. Intro and Announcements
-
-2. MDS 2.1 release plan
-
-3. MDS policy overview
-
-4. Seattle robotaxi - Emergency Response Automation
-
-5. Discussion
-
-# Notes:
-
- 
-
 **Definition:** AV: Automated Vehicles
 
-## Introduction
+#### Introduction
 
 - Michael Schnuerle
 
@@ -73,23 +57,19 @@
 
 - Andrew Hastings
 
-     - OMF Summit this fall - November 12
+   - OMF Summit this fall - November 12
 
-           - Expanded full day event
+      - Expanded full day event
+      - Planned to coincide with the CoMotionLA conference
 
-           - Planned to coincide with the CoMotionLA conference
+   - New OMF members
 
-     - New OMF members
+      - Beam
+      - Appyway
+      - Cruise
+      - Transito 
 
-           - beam
-
-           - appyway
-
-           - cruise
-
-           - TRANZITO SMART MOBILITY
-
-## MDS 2.1 Release Plan (Michael Schnuerle)
+#### MDS 2.1 Release Plan (Michael Schnuerle)
 
 - Clearer support for Autonomous Vehicles in passenger services mode (i.e. robotaxis)
 
@@ -97,7 +77,7 @@
 
 - Considering data standards for crash reporting
 
-## MDS Policy overview
+#### MDS Policy overview
 
 - Shift from physical infrastructure to digital infrastructure
 
@@ -110,9 +90,7 @@
 - Github - where everything happens outside of meetings (asynchronous content)
 
      - Place to post comments and engage
-
      - Many purposes: issues, policy, clearinghouse of decision making.
-
      - https://github.com/openmobilityfoundation/mobility-data-specification#get-involved
 
 - MDS Policy for passenger services
@@ -121,7 +99,7 @@
 
      - Answer: it really depends on the specific connectors and
 
-## Seattle Department of Transportation
+#### Seattle Department of Transportation
 
 - Armand Shabazian - Electric and automated mobility policy advisor at SDOT
 
@@ -140,50 +118,42 @@
 - Timeline (2017-2024)
 
      - Starts with Mobility playbook in 2017
-
      - Includes collaboration with several private companies including Nvidia
-
      - Ends with 20 year plan for AVs and DATA program
 
 - Looking at San Francisco's experience (50 written reports of AV interference)
 
      - (see diagram) Complex flow of information and response when there is an incident with AVs that includes calls to AV
-
      - AVs are more challenging for engagement with first responders
 
 - Seattle's approach to avoiding AV interference is data driven and they are looking at digital tools to streamline operations.
 
      - Ingest real time data (911, crashes, etc.)
-
      - Translate to MDS
-
      - Create geofencing for "no go zones" for rerouting
-
      - monitor feed use for effectiveness
-
      - Share: create guide for other cities
 
 - Data flow
 
      - SaaS platform: (911 / Work zones / Traffic operations / events / traveler information API)
-
      - SaaS platform feeds into Policy Feed
-
      - Policy Feed feeds into Geofencing development
-
      - Geofencing feeds into downstream communication
 
 - Demonstration example of data flow (see slides)
 
 - Partners include State, OMF, University of Washington, and (TBD) private SaaS company.
 
-- Contact:
+- **Contact**:
 
 - [DOT_AutomatedMobility@seattle.gov](mailto:DOT_AutomatedMobility@seattle.gov)
 
 - https://www.seattle.gov/transportation/projects-and-programs/programs/new-mobility-program
 
-- Question: how do you evaluate the results?
+#### Questions
+
+- How do you evaluate the results?
 
      - Looking at the impact on staff time, and for better processes (currently involves manual entry)
 
