@@ -33,7 +33,7 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Start using MDS Policy to communicate your policy and rules digitally and in real time
 
 ## Minutes
 
@@ -153,10 +153,24 @@
 
 #### Questions
 
-- How do you evaluate the results?
+How do you know who is ingesting the MDS Policy feed when you talk about enforcement?
+- This will be tracked by the implementation vendor, and used to check access during negative interactions on the street
 
-     - Looking at the impact on staff time, and for better processes (currently involves manual entry)
+How do you evaluate the results and effectiveness of the pilot?
+- Starting with operators like our transit King County Metro, and test in simulation with AV companies and historic interactions with example MDS push. University of Washington creating measures of success, like how many times an operator needs to beam into the vehicle and take control. 
 
-- How will you coordinate the feeds from a staffing perspective?
+How will you coordinate the real time feeds from a staffing perspective and technical challenges?
+- A vendor will be doing this for the city, as experts in this space. There will be final implementation guide that other cities could use, especially around CAD integration. Includes a state ‘Traveller API’ data feed and merge into MDS Policy.
 
-     - Still developing, but we're getting good quotes from external services, we plan to depend on existing state APIs.
+Will you be ingesting data from the operators, like through the MDS Provider API?
+- No not yet until there are more companies operating, and to keep with our policy scope and quick one year timeline.
+
+How will the OMF be helping?
+- OMF will work with Seattle to help it be replicable to other cities like DC, Nashville, San Francisco, etc.
+
+Are you going to try to publish this using MDS Policy to Waze and Google and Apple Maps, etc which can get to public app consumers?
+- Human drivers also need this data ahead of time, just like automated vehicles. We will be pushing this data to these real time services for human drivers too. Help with future situational awareness before either have eyes on the ground.
+
+#### Help needed
+
+ITS JPO, FHWA discussions on roadway digital infrastructure. Contact Stephanie Dock in DC if you want to be part of a core group pushing this along at the city side. stephanie.dock@dc.gov
