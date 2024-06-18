@@ -33,11 +33,12 @@
 
 ## Action Items and Decisions
 
+1. Share these slides and recording with your teams and partners
 1. Start using MDS Policy to communicate your policy and rules digitally and in real time
 
 ## Minutes
 
-- 71 Attendees (100 individual registrations)
+- 71 Attendees (over 100 individual registrations)
 - [OMF Slides](https://docs.google.com/presentation/d/1dle9l_Df2JO1C8LnAxNO8h9EX1hn3SYtoKD0Q8KNcUY/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/QgziYuvpolo2GRSxweWI1Gj7jiRDj2xigWJWF656VhfpRA_5pSuQmV6HRnPt4yAG.ar7x4tF1gmIuHw-f) - Password `W9W?T*1e`
 
