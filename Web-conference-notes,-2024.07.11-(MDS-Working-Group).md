@@ -17,6 +17,8 @@
 **MDS 2.1 Kickoff**
 
 1. Intro and announcements (5 min)
+   1. Robotaxi meeting and [blog post followup](https://www.openmobilityfoundation.org/taxi-avs-mds-policy/)
+   1. USDOT SMART grant for MDS, due July 12
 1. MDS 2.1 [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and Review (30 min) - Michael Schnuerle, OMF
    1. Robotaxis, emergency response, real-time policy, crashes, air taxis
 
