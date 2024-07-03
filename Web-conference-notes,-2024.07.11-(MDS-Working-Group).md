@@ -1,0 +1,44 @@
+### Web Conference
+
+**MDS Working Group** 
+
+* Monthly on Thursday at 9am PT, 12pm ET, 5/6pm CET
+
+### Conference Call Info
+
+**Zoom Registration Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+
+**One tap mobile:** +19294362866,,84170989462#,,,,*612987# US (New York) - though we encourage Zoom
+
+## **Agenda**
+
+### Meeting Agenda
+
+**MDS 2.1 Kickoff**
+
+1. Intro and announcements (5 min)
+1. MDS 2.1 [Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and Review (30 min) - Michael Schnuerle, OMF
+   1. Robotaxis, emergency response, real-time policy, crashes, air taxis
+
+**WGSC Meeting Organizers**
+
+- Host: Michael Schnuerle, OMF
+- Facilitator: Michael Schnuerle, OMF
+- Preparation: Michael Schnuerle, OMF
+- Outreach: Michael Schnuerle, OMF
+- Note taker: TBD
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- X Attendees
+- [OMF Slides]()
+- [Recording]() - Password ``
+
+### Notes
+
+...
+
