@@ -25,7 +25,7 @@
 
 **WGSC Meeting Organizers**
 
-- Host: Michael Schnuerle, OMF
+- Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
