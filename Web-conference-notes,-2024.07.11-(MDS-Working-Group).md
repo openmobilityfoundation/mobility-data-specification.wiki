@@ -29,7 +29,7 @@
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Gene Leynes, City of Chicago
 
 ## Action Items and Decisions
 
