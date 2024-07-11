@@ -37,9 +37,9 @@
 
 ## Minutes
 
-- X Attendees
+- 48 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1dFTj3FrfkYv5a-YBjoC3IHXzDWHNEkXUbMePbQLK1nM/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/mOO-3nnX8-HyISX9k2h4KG9WlNl50YpITQNvw-rJALaDOGFKZ0rlpNSin9ujwGuH.kiY1y0YV4kwb78kW) - Password `VJ=f2%W+`
 
 ### Notes
 
