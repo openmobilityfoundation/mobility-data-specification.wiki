@@ -33,7 +33,7 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Review the [significant open Issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc) and leave your comments to participate in the development of MDS 2.1
 
 ## Minutes
 
@@ -43,5 +43,17 @@
 
 ### Notes
 
-...
+Each significant issue was presented in the slide show, and shown on GitHub during the meeting. 
 
+For issues that had feedback during the meeting, a detailed comment was added directly to the issue on GitHub. Here are the ones that had feedback:
+
+- Crash information, both historic and real-time, for Passenger Services, Car Share, and Delivery Robots [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
+- Clearer support for AV taxis (aka robotaxis) within Passenger Services mode [#905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905)
+
+And this new issue was created based on our discussions
+
+- Clarify that Policy API can require Authorization to access the published material [#915](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915)
+
+Please leave your [feedback on these and other issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aopen+is%3Aissue+milestone%3A2.1.0+-label%3A%22minor+update%22+-label%3A%22identifier+change%22+sort%3Acomments-desc).
+
+See the recording above for more detailed discussions and presentations of each major new feature.
