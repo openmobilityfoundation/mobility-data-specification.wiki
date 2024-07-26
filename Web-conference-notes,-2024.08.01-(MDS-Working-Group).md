@@ -35,7 +35,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1v7wKZxrYTrZmOzw-gXf7La44C9YTKWSC3IjVBDa8M1I/edit?usp=sharing)
 - [Recording](TBD) - Password ``
 
 ### Notes
