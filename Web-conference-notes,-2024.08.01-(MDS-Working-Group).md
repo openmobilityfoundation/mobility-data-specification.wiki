@@ -17,7 +17,7 @@
 **State of MDS Survey Results**
 
 1. Intro and announcements (5 min)
-1. Survey Results and Storytelling (20 min) - Mitch Vars, OMF
+1. Survey Results and Analysis (20 min) - Mitch Vars, OMF
 1. Discussion and feedback (20 min)
 
 **WGSC Meeting Organizers**
