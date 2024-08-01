@@ -26,7 +26,7 @@
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Mitch Vars, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Gene Leynes, Chicago
 
 ## Action Items and Decisions
 
@@ -34,7 +34,7 @@
 
 ## Minutes
 
-- X Attendees
+- 41 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1v7wKZxrYTrZmOzw-gXf7La44C9YTKWSC3IjVBDa8M1I/edit?usp=sharing)
 - [Recording](TBD) - Password ``
 
