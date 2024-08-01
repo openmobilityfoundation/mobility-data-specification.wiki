@@ -30,7 +30,8 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Add list of survey cities and their reports to the blog post - OMF
+1. Read the 'State of MDS Survey 2024 blog post](https://www.openmobilityfoundation.org/state-of-mds-survey-results-2024/)
 
 ## Minutes
 
