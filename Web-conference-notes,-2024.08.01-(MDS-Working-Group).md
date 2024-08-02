@@ -37,7 +37,7 @@
 
 - 41 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1v7wKZxrYTrZmOzw-gXf7La44C9YTKWSC3IjVBDa8M1I/edit?usp=sharing)
-- [Recording](https://www.youtube.com/watch?v=QfVAtZ-C_kI) via YouTube
+- [Recording](https://www.youtube.com/watch?v=QfVAtZ-C_kI) via YouTube (thanks to Sami Salinas from ITS America)
 - [Transcript](https://docs.google.com/document/d/1qlA-Lots5ciC8IRNZA6DtN-112brEOnX_X3g9tXh7aw/edit?usp=sharing)
 
 ### Notes
