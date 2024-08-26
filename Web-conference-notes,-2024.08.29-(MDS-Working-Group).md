@@ -35,7 +35,7 @@
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1r4S7AoZD4F2QZ2q7czjQ29L6zMhvyve5uWWp77tBx7M/edit?usp=sharing)
 - [Recording]()
 
 
