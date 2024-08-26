@@ -17,8 +17,11 @@
 **MDS 2.0 for Taxis in LADOT**
 
 1. Intro and announcements (5 min)
-1. MDS 2.0 for Taxis in LADOT (20 min) - Jarvis Murray, LADOT and Blue Systems
-1. Discussion and feedback (20 min)
+1. MDS 2.0 for Taxis in LADOT
+   1. MDS for Passenger Services (5 mins) - Michael Schnuerle, OMF
+   1. History and Taxi Companies (10 mins) - Pierre Bouffort, Blue Systems
+   1. Vision and Integration (20 min) - Jarvis Murray, LADOT 
+   1. Discussion and questions (20 min)
 
 **WGSC Meeting Organizers**
 
