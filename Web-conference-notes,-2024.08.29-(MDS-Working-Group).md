@@ -108,9 +108,9 @@ Closing Remarks:
 
 ### LADOT Taxi Permit Language
 
--  302. Permitted Taxicab Service Companies and all vehicles operating under each Taxicab Service Company’s permit shall comply with the Mobility Data Specification (MDS.) 
-- 303. Taxicab Service Companies shall provide, through their own communications platform or through a third party, accessible Application Programing Interfaces (APIs) that meet the requirements of the Los Angeles Mobility Data Specification (MDS) as published on https://github.com/openmobilityfoundation/mobility-data-specification 
-- 304. Taxicab Service Companies shall have the ability to incorporate Special Operation Zones (SOZ), Geo-Fenced areas, and underserved service areas into the digital platform as published on the MDS.   
+- 302 Permitted Taxicab Service Companies and all vehicles operating under each Taxicab Service Company’s permit shall comply with the Mobility Data Specification (MDS.) 
+- 303 Taxicab Service Companies shall provide, through their own communications platform or through a third party, accessible Application Programing Interfaces (APIs) that meet the requirements of the Los Angeles Mobility Data Specification (MDS) as published on https://github.com/openmobilityfoundation/mobility-data-specification 
+- 304 Taxicab Service Companies shall have the ability to incorporate Special Operation Zones (SOZ), Geo-Fenced areas, and underserved service areas into the digital platform as published on the MDS.   
 
 [Full permit language](https://ladot.lacity.gov/sites/default/files/documents/taxicab-rules-and-regulations-2022.pdf)
 
@@ -119,7 +119,7 @@ Closing Remarks:
 Rachel Castignoli, Austin, TX
 - Texas all anticipates legislative change for AVs very soon and Austin is working with our reps to ask for more data to be part of the updated law.
 
-Kevin Tobias
+Kevin Tobias, PennDOT
 - What legislative action are you anticipating.  Very interested.  In PA we just passed Act 130 which now allows for driverless AV's.
 
 RUPAL BAPAT, City of Chicago BACP
