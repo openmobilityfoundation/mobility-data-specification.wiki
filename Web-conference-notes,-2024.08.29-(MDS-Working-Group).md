@@ -71,6 +71,7 @@ Lessons learned from this integration have informed future versions of MDS.
    - VMT, empty w/ driver, sitting with fare, idling and roaming
 - LADOT requires real time data every 30 seconds from companies. Usually do it every 5 seconds (eg with scooters) but eased the burden for now
 - Airports around the world want to and require this data, and can ask for it
+- For taxis, LADOT is using MDS Agency to get data pushed to them, not using MDS Policy yet
 
 Current Status and Future Directions:
 
@@ -93,7 +94,27 @@ Current Status and Future Directions:
    - 100,000+ TNC drivers, harder to manage than taxis, need data for operational management 
    - 10Ks of trips per day per venue, need to understand the fleets
 
+- Matt Daus from [IATR](https://iatr.global/) commented about how if we ever want MaaS, what we are talking about today is essential
+   - Hoping to see Miami do this next
+   - International Association of Transportation Regulators is 1000% in support of MDS 2.0 and beyond
+   - You are all welcome to join us in Florida for the IATR conference where we will be talking about this and data
+
+- Julia Friedlander gave an update on the CPUC rulemaking on August 23 on the proposed decision from the CPUC on AV data. [Link to PDF](https://docs.cpuc.ca.gov/PublishedDocs/Efile/G000/M538/K140/538140669.PDF)
+
 Closing Remarks:
 
 - LADOT emphasized the importance of this work, particularly as taxis remain a significant part of the transportation ecosystem despite the rise of TNCs.
 - The integration with MDS will help LADOT manage transportation more effectively, with the potential for expanded use cases as more data becomes available.
+
+### Thoughts from the chat
+
+Rachel Castignoli, Austin, TX
+- Texas all anticipates legislative change for AVs very soon and Austin is working with our reps to ask for more data to be part of the updated law.
+
+Kevin Tobias
+- What legislative action are you anticipating.  Very interested.  In PA we just passed Act 130 which now allows for driverless AV's.
+
+RUPAL BAPAT, City of Chicago BACP
+- For reference, Chicago's Transportation Network Provider (ride-hail) Data Reporting Manual: https://chicago.github.io/tnp-reporting-manual/
+- Also, for reference, Chicago's Taxi Data Collection and Reporting rules are published at https://www.chicago.gov/content/dam/city/depts/bacp/publicvehicleinfo/taximedallionlicenseholderruleseff09012018.pdf in SECTION V. ELECTRONIC EQUIPMENT
+
