@@ -35,13 +35,13 @@
 
 ## Action Items and Decisions
 
-1. Read LADOT's permit language for taxis
-1. Review [OMF blog post with guidance on permitting](https://www.openmobilityfoundation.org/data-digital-policy-how-mds-is-used-for-passenger-services/) and asking for MDS for Passenger Services
+1. Read LADOT's [permit language for taxis](https://ladot.lacity.gov/sites/default/files/documents/taxicab-rules-and-regulations-2022.pdf) - Section 300
+1. Review [OMF blog post with guidance on permitting](https://www.openmobilityfoundation.org/data-digital-policy-how-mds-is-used-for-passenger-services/) and MDS for Passenger Services
 1. Register and attend the [OMF Summit in Los Angeles](https://www.openmobilityfoundation.org/omf-summit-2024/) where this topic will be discussed by LADOT and Jarvis
 
 ## Minutes
 
-- 65 Attendees
+- 66 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1r4S7AoZD4F2QZ2q7czjQ29L6zMhvyve5uWWp77tBx7M/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/eEZ09vqSDCR8p4VG0z8lDkxgLauCDoG9V1002zGZ2v3lx9X_yTw1fMDMtp0p_MRq.GciZZmXKX99YWWYp) - Password `wK6UA6*W`
 
@@ -105,6 +105,14 @@ Closing Remarks:
 
 - LADOT emphasized the importance of this work, particularly as taxis remain a significant part of the transportation ecosystem despite the rise of TNCs.
 - The integration with MDS will help LADOT manage transportation more effectively, with the potential for expanded use cases as more data becomes available.
+
+### LADOT Taxi Permit Language
+
+-  302. Permitted Taxicab Service Companies and all vehicles operating under each Taxicab Service Company’s permit shall comply with the Mobility Data Specification (MDS.) 
+- 303. Taxicab Service Companies shall provide, through their own communications platform or through a third party, accessible Application Programing Interfaces (APIs) that meet the requirements of the Los Angeles Mobility Data Specification (MDS) as published on https://github.com/openmobilityfoundation/mobility-data-specification 
+- 304. Taxicab Service Companies shall have the ability to incorporate Special Operation Zones (SOZ), Geo-Fenced areas, and underserved service areas into the digital platform as published on the MDS.   
+
+[Full permit language](https://ladot.lacity.gov/sites/default/files/documents/taxicab-rules-and-regulations-2022.pdf)
 
 ### Thoughts from the chat
 
