@@ -35,14 +35,15 @@
 
 ## Action Items and Decisions
 
-1. ...
+1. Read LADOT's permit language for taxis
+1. Review [OMF blog post with guidance on permitting](https://www.openmobilityfoundation.org/data-digital-policy-how-mds-is-used-for-passenger-services/) and asking for MDS for Passenger Services
+1. Register and attend the [OMF Summit in Los Angeles](https://www.openmobilityfoundation.org/omf-summit-2024/) where this topic will be discussed by LADOT and Jarvis
 
 ## Minutes
 
 - 65 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1r4S7AoZD4F2QZ2q7czjQ29L6zMhvyve5uWWp77tBx7M/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/eEZ09vqSDCR8p4VG0z8lDkxgLauCDoG9V1002zGZ2v3lx9X_yTw1fMDMtp0p_MRq.GciZZmXKX99YWWYp) - Password `wK6UA6*W`
-
 
 ### Notes
 
@@ -66,6 +67,10 @@ Technical Aspects of Integration:
 - Vehicle registration data was simplified, and some optional features, like accessibility and propulsion information, were not fully implemented.
 - These decisions allowed for a quicker integration process, though they limited some use cases.
 Lessons learned from this integration have informed future versions of MDS.
+- Data is important to understand rates and price setting, understand idling/roaming, know about accessible taxi patterns, learn hotspots to created dedicated taxi only lanes, and allows comparison of taxis and micro and bike directly. Not data for data’s sake
+   - VMT, empty w/ driver, sitting with fare, idling and roaming
+- LADOT requires real time data every 30 seconds from companies. Usually do it every 5 seconds (eg with scooters) but eased the burden for now
+- Airports around the world want to and require this data, and can ask for it
 
 Current Status and Future Directions:
 
@@ -73,6 +78,20 @@ Current Status and Future Directions:
 - By using the same data visualization tools across different modes, LADOT can better compare and analyze data from various mobility programs, including taxis.
 - Efforts are ongoing to integrate TNCs (Uber, Lyft, Flywheel) into MDS. Initial progress includes data sharing through partnerships with companies like Curb.
 - There are signs that the TNC industry is becoming more open to data sharing, which could lead to further collaboration in the future.
+- Working to add a fee per user trip so taxi companies can recover their MDS and data setup and operation costs
+- Pushing for up front pricing requirements for Taxis, like what TNCs offer now
+- Regulatory limited by state to not allow asking for data from AVs and TNCs
+- Blue Systems just finished negotiating an MDS data sharing agreement with Lyft for San Jose
+- Want to ensure taxis can 
+   - Maintain profitability
+   - Assist their growth in hotspots, loading zones, mobility hubs for olympics 
+   - Ensure equity of service
+- Los Angeles has 2026 World Cup, 2027 Super Bowl, 2028 Olympics. Want options beside personal car ownership
+   - Waymo and 35 AV companies testing in CA
+   - LA has Carshare too
+   - Looking at Taxi only lanes. Bus only lanes coming soon. Bike lanes now on Hollywood boulevard 
+   - 100,000+ TNC drivers, harder to manage than taxis, need data for operational management 
+   - 10Ks of trips per day per venue, need to understand the fleets
 
 Closing Remarks:
 
