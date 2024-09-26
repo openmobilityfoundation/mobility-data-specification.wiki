@@ -23,7 +23,7 @@ Conversation about the art of the possible around safety, crashes, and incident 
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
@@ -33,7 +33,7 @@ Conversation about the art of the possible around safety, crashes, and incident 
 
 - X Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1OERlEJZ2vACSDEB_OoUYh0Fx6YjyKJHXHYj54109e7Y/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/fXpD4fK3SjGU0cERufKyq68HXmduNbIPfiSJNEq--W6kAU6KrFimiF1CDbaSm-DG.6kT1PhVGvMVGxLi8) - Password `G0U=.LT3`
 
 ### Notes
 
