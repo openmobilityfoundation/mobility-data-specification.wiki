@@ -29,6 +29,7 @@ Conversation about the art of the possible around safety, crashes, and incident 
 ## Action Items and Decisions
 
 1. Leave your comments and thoughts now on [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
+1. Invite relevant colleagues to the [MDS mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)
 1. OMF Summit agenda live, [register now](https://www.openmobilityfoundation.org/omf-summit-2024/)
 
 ## Minutes
@@ -117,7 +118,31 @@ Conversation about the art of the possible around safety, crashes, and incident 
   - Exact location, vehicle information, exact location, non-identifying passenger information, severity, speed, injuries, fatalities, ped/bike?
    - Other types of incidents like near misses, vandalism, assaults?
 
-- 
+- Jesse - non identifying passenger info. Maybe age?
+   - MDS currently count of passengers, accessibility device use. Might need to cross reference from police reports
+
+- Alex - assume that we can't get too much detail on passengers, count might be enough. Could cross reference with police report number.
+   - Lots of optional fields in MDS, like license plate, random driver identifier to cross reference. Some cities get this already, many don't want it, up to city. Everything will be optional.
+
+- Nat - instead of incidents, think of hierarchy of safety events: harsh acceleration, near miss, crash. 
+   - What detail do you want for each level, like with crash severity level
+   - hard braking mid block vs intersection has different interventions
+
+- Jesse - vulnerable road users, age is important, weight like EVs and trucks. Homelessness people are at risk.
+
+- Christopher Rider LADOT - wants data that police departments have and send to state in data format, to compare MDS data to these reports, and what data we are lacking
+   - Police report number. 
+   - Crash report standard, US and Europe, global?
+
+- William - Most incidents don't generate a police report, need this data. Especially no fault states
+   - Conversation started in micromobility, lots of incidents not reported
+
+#### What's next
+
+- [Meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.09.26-(MDS-Working-Group)) recording, slides, notes, and action items will be emailed to all attendees.
+- Comment on our [public discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613) with your needs and use cases, to help prioritize and move this work forward.
+- Invite relevant colleagues to the [MDS mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds).
+- [Reach out to the OMF](https://www.openmobilityfoundation.org/get-in-touch/) with questions or thoughts, or if you’d like to join, which is free for cities, MPOs, governments.
 
 #### Zoom Chat
 
