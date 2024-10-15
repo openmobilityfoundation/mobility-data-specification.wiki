@@ -28,10 +28,10 @@ Conversation about the art of the possible around safety, crashes, and incident 
 
 ## Action Items and Decisions
 
-1. Leave your comments and use cases now on [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
+1. Leave your crash/incident comments and use cases now on [#613](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613)
 1. Invite relevant colleagues to the [MDS mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)
 1. [Reach out to the OMF](https://www.openmobilityfoundation.org/get-in-touch/) with questions or thoughts
-1. OMF Summit agenda live, [register now](https://www.openmobilityfoundation.org/omf-summit-2024/)
+1. OMF Summit agenda is live, [register now](https://www.openmobilityfoundation.org/omf-summit-2024/)
 
 ## Minutes
 
