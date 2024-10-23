@@ -16,6 +16,7 @@ Open office hours to discuss anything about MDS with the OMF staff, the steering
    1. Upgrading help
    1. Thoughts on MDS 2.1 issues
    1. Feature and new issue discussions
+      1. SFTMA commuter shuttles #[922](https://github.com/openmobilityfoundation/mobility-data-specification/issues/922)
 
 **WGSC Meeting Organizers**
 
