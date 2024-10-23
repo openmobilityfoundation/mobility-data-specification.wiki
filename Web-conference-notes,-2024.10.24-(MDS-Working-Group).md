@@ -9,7 +9,7 @@
 
 **MDS Office Hours, upgrading, feature discussion**
 
-Open office hours to discuss anything about MDS with the OMF staff, the steering committee, and the public and private sector experts on the call. Bring your questions about upgrading to MDS 2.0. Share your thoughts on the proposed MDS 2.1 release features. Bring your new feature ideas and issues to the group.
+Open office hours to discuss anything about MDS with the OMF staff, the steering committee, and the public and private sector experts on the call. Bring your questions about upgrading to MDS 2.0. Share your thoughts on the proposed [MDS 2.1](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) release features. Bring your new feature ideas and [issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues) to the group.
 
 1. Intro and announcements (5 min)
 1. Office hours topics
