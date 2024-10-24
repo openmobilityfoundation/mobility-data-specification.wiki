@@ -34,7 +34,7 @@ Open office hours to discuss anything about MDS with the OMF staff, the steering
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1HSqsG9RcCQqgluNd6K9sljNBZZwmdQN9mpKVzkQFz5s/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
