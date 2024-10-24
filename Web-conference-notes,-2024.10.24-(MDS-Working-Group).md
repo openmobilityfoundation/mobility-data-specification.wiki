@@ -28,15 +28,15 @@ Open office hours to discuss anything about MDS with the OMF staff, the steering
 
 ## Action Items and Decisions
 
+1. Comment on fixed route service issue #[922](https://github.com/openmobilityfoundation/mobility-data-specification/issues/922)
 1. OMF Summit agenda is live, [register now](https://www.openmobilityfoundation.org/omf-summit-2024/)
-1. ...
 
 ## Minutes
 
-- X Attendees
+- 52 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1HSqsG9RcCQqgluNd6K9sljNBZZwmdQN9mpKVzkQFz5s/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/wFuiTx8hsqZQzuT6vxCms3XxE_7M96sBAIaiBKzsC26EOIbRJRZ8YWcckqbh9EV5.b0tqt0JSEd7-jKkO) - Password `@kig8s3#`
 
 ### Notes
 
-...
+See SFTMA commuter shuttles #[922](https://github.com/openmobilityfoundation/mobility-data-specification/issues/922) comments.
