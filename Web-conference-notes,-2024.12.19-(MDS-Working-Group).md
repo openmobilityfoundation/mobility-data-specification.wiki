@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**Projects of 2024 and Into 2025 Best of MDS Awards**
+**Best of MDS Awards - Projects of 2024 and Plans for 2025**
 
 _Submit your projects [here]()._
 
