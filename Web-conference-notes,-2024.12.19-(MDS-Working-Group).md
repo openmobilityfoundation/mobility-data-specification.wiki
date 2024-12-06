@@ -9,7 +9,7 @@
 
 **Best of MDS Awards - Projects of 2024 and Plans for 2025**
 
-_Submit your projects [here]()._
+_Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr2c0ZuzOIBiydaDTN5B8luPmL0U-l7MUY-4GJkmw/viewform)!_ - Deadline Dec 16
 
 1. Intro and announcements (5 min)
    1. [OMF Summit Recap](https://www.openmobilityfoundation.org/5-key-takeaways-2024-omf-summit/)
