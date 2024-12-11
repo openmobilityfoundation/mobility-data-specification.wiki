@@ -18,7 +18,7 @@ _Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr
    1. Projects of 2024
       1. 2 minute presentations
       1. Voting on Best of MDS
-   1. Into 2025
+   1. Plans for 2025
       1. 2 minute presentations
       1. Voting on Best of MDS
 
