@@ -37,7 +37,7 @@ _Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/10dTH89SLtLSBl1vrzHOzCBfe3VmMMce9nlN5fP8ItUg/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
