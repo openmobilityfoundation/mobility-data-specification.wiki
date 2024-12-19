@@ -36,10 +36,50 @@ _Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr
 
 ## Minutes
 
-- X Attendees
+- 39 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/10dTH89SLtLSBl1vrzHOzCBfe3VmMMce9nlN5fP8ItUg/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/vuET3CNqaxjd-bVqNbiNdt3Vouck-w9qpxRLJke9CHH0DzGEnLJ-oE4Vm5SM-94z.ihT2-Vu0ygOwWgY6) - Password `95#VV@&X`
 
 ### Notes
 
-...
+[OMF Summit Recap](https://www.openmobilityfoundation.org/5-key-takeaways-2024-omf-summit/)
+
+**Conferences for 2025**
+
+* TRB - DC - January
+   * OMF Member Event - Data in Motion: Defining the Right-of-Way
+* CoMotion - Miami - April
+* Curbivore - LA - April 
+* NACTO - DC - May
+* POLIS Leadership Summit - EU - May
+* IPMI - Louisville - June
+
+- Recommended attending National League of Cities [Congressional City Conference](https://ccc.nlc.org/) (CCC) March 10-12, 2025
+
+#### Projects of 2024
+
+Submissions:
+
+- INRIX - Portland B-Line delivery into MDS
+- Blue Systems - Los Angeles 100% MDS taxi integration
+- SFMTA - San Francisco system upgrade from MDS 1.1 to 2.0
+
+Winner:
+
+**Blue Systems**
+- Los Angeles 100% MDS taxi integration
+
+#### Plans for 2025
+
+Submissions:
+
+- INRIX - Philadelphia augmenting MDS/CDS for driving lane policy and assets
+- Blue Systems - London MDS/CDS parking bay system
+- Seattle - Real-time 911 MDS Policy for autonomous vehicles
+- Chicago - Personal delivery device MDS integration
+- SFMTA - San Francisco commuter shuttle and taxi providers on MDS 2.0  
+
+Winner:
+
+**INRIX**
+- Philadelphia augmenting MDS/CDS for driving lane policy and assets
