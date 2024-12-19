@@ -64,9 +64,7 @@ Submissions:
 - Blue Systems - Los Angeles 100% MDS taxi integration
 - SFMTA - San Francisco system upgrade from MDS 1.1 to 2.0
 
-Winner:
-
-**Blue Systems**
+Winner: **Blue Systems**
 - Los Angeles 100% MDS taxi integration
 
 #### Plans for 2025
@@ -79,7 +77,5 @@ Submissions:
 - Chicago - Personal delivery device MDS integration
 - SFMTA - San Francisco commuter shuttle and taxi providers on MDS 2.0  
 
-Winner:
-
-**INRIX**
+Winner: **INRIX**
 - Philadelphia augmenting MDS/CDS for driving lane policy and assets
