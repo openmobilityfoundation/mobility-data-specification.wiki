@@ -32,7 +32,8 @@ _Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr
 
 ## Action Items and Decisions
 
-1. ...
+1. Thank Best of MDS submissions: from INRIX (Portland, Philadelphia), Blue Systems (Los Angeles, London), Seattle, Chicago, SFMTA
+1. Congratulate **Best of MDS Award** winners: Blue Systems (Los Angeles) 2024, INRIX (Philadelphia) 2025
 
 ## Minutes
 
