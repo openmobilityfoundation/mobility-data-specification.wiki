@@ -54,7 +54,7 @@ _Submit your projects [here](https://docs.google.com/forms/d/e/1FAIpQLSeUdpl_Ngr
 * POLIS Leadership Summit - EU - May
 * IPMI - Louisville - June
 
-- Recommended attending National League of Cities [Congressional City Conference](https://ccc.nlc.org/) (CCC) March 10-12, 2025
+- Recommended attending National League of Cities [Congressional City Conference](https://ccc.nlc.org/) (CCC), DC, March 10-12, 2025
 
 #### Projects of 2024
 
