@@ -10,12 +10,12 @@
 **Defining the Right of Way**
 
 1. Intro and announcements (10 min)
-1. Defining the Right of Way (45 mins)
+1. Defining the Right of Way (20 mins)
    1. Overview
    1. INRIX
    1. DC
    1. Philadelphia
-   1. Discussion
+1. Discussion (20 mins)
 
 
 **WGSC Meeting Organizers**
