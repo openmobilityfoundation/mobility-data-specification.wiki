@@ -13,7 +13,7 @@
 1. Defining the Right of Way (20 mins)
    1. Overview
    1. INRIX
-   1. DC
+   1. DDOT
    1. Philadelphia
 1. Discussion (20 mins)
 
