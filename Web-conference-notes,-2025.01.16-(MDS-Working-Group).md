@@ -9,6 +9,8 @@
 
 **Defining the Right of Way**
 
+Existing data standards – including the Curb Data Specification and Mobility Data Specification – are paving the way for smarter cities. From more effective curb management to adopting new mobility services, public agencies use these tools to create more dynamic, data-driven policies. Yet, many seek to more fully digitize the right-of-way to meet critical goals around safety, sustainability, equity, and accessibility.  We’ll identify shared priorities and craft recommendations to advance cross-sector collaboration and refine data standards for the digital public realm.
+
 1. Intro and announcements (10 min)
 1. Defining the Right of Way (20 mins)
    1. Overview
