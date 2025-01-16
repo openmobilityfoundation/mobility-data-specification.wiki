@@ -34,9 +34,9 @@ Existing data standards – including the Curb Data Specification and Mobility D
 
 ## Minutes
 
-- X Attendees
+- 51 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1rxjGvn4QN_dxwSlMHtTD_Cqr04g3JcwjGINmhmeqcdE/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/7u6p5mhfNSFT6w2OQ1n3zbxWGaXw2EEQxP7FbzD_H5Pg3oc34QJgeq_WO10DFQFa.jR9GWkCfdEmvLcRY) - Password `WP0=1*Y!`
 
 ### Notes
 
