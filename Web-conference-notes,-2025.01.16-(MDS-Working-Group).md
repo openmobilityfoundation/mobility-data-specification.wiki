@@ -51,7 +51,7 @@ OMF WG Meeting Jan 16 Right of Way
     - Curbivore - LA - April 
     - NACTO - DC - May
     - POLIS Leadership Summit - Rome - May
-    - IPMI - Louisville - June
+    - IPMI - Louisville - June - [Urban Bourbon Trail](https://www.gotolouisville.com/restaurants/ubt/), Mike King from OMF Board, OMF SMART Collab member cities and companies, Louisville DOT, Louisville Parking Authority
 - OMF All member meetings Feb 5
 
 **Right of Way**
