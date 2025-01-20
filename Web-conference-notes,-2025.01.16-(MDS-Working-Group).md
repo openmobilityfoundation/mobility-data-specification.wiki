@@ -131,12 +131,32 @@ MDS (tracks vehicles in full ROW) and CDS (rules and activity at a location).
     * New modes like fixed route transit, urban air, drones, fleets, all delivery
 * Future ideas like intersections, street lane definitions, sidewalks, etc
 
-**Discussion Questions **
+**Discussion Questions**
 
-1. What digital policies do cities want to implement in the public right-of-way?
+1. What digital policies do cities want to implement in the public right-of-way? ()
 
-1. What do digital policy consumers (i.e. mobility service providers, curb users, etc.) need to leverage this information?
+- Stephanie in DDOT: Special events and discussion around sidewalk networks and development and routing decisions around trucks and movement and pedestrian environment. 
+- How people move through an area, a pedestrian network
+- Vlad and LADOT: AVs/robots and collisions, knowing where they happen, planning for future of sidewalks and roads to account for new tech, maybe need to design streets differently. 
+- Different types of mapping, centerline vs LR. Design for humans, but need to design for robots now too.
+- Turning things from 1D to 2D and 3D in the air too
 
-1. What are the technical solutions used to address city use cases and what limitations are there?
+1. What do digital policy consumers (i.e. mobility service providers, curb users, etc.) need to leverage this information? (Aylene)
 
-1. How can OMF align public and private sector priorities to ensure equitable outcomes?
+- Liza, Eve Air Mobility: trust in new tech by residents. Digital policy can help with that trust. To enter and scale operations
+- Micromobility industry benefited from MDS to get trust from cities and then residents
+- Both public and private sector struggle with gaining trust
+
+1. What are the technical solutions used to address city use cases and what limitations are there? (Michael)
+
+- Waymo: useful to have real time info in MDS and CDS to know what's happening in the ROW
+- LA: Keeping up with this is a challenge for companies/operators. LA could have published real time MDS data and geofencing, but operators, media, social media, not ready to consume this yet. Could be like the National Weather Service where they publish it out and others interpret and consume it.
+- Blue Systems: CDS built for commercial loading zones, but could be use for more. CDS could define more of the ROW
+- Turning things digital is a big deal, need operator incentives or help, like LADOT with allowing taxi companies to recoup MDS dev costs with user feeds per trip. Spreading burden of cost to users of the system instead of city and company only.
+
+1. How can OMF align public and private sector priorities to ensure equitable outcomes? ()
+
+- Michael from INRIX - Innovation to operationalize, repeatable, justifying the time. Scalable across cities. 
+- AV will need to understand things from their reality, plus data from public sector and accurate, reliable. Permits for a month is not helpful when it's only going to close a road for 2 days.
+- Jurisdictions may not have authority, so need a value proposition for operators. Saving time, money, useful for them. Making the public safer, for example. 
+- Armand in Seattle: quantify value for cities as well. Is it cost effective, engagement with industry, investment for both.
