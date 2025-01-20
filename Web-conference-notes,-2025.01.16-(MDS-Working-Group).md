@@ -133,7 +133,7 @@ MDS (tracks vehicles in full ROW) and CDS (rules and activity at a location).
 
 **Discussion Questions**
 
-1. What digital policies do cities want to implement in the public right-of-way? ()
+1. What digital policies do cities want to implement in the public right-of-way? (Andrew)
 
 - Stephanie in DDOT: Special events and discussion around sidewalk networks and development and routing decisions around trucks and movement and pedestrian environment. 
 - How people move through an area, a pedestrian network
@@ -154,7 +154,7 @@ MDS (tracks vehicles in full ROW) and CDS (rules and activity at a location).
 - Blue Systems: CDS built for commercial loading zones, but could be use for more. CDS could define more of the ROW
 - Turning things digital is a big deal, need operator incentives or help, like LADOT with allowing taxi companies to recoup MDS dev costs with user feeds per trip. Spreading burden of cost to users of the system instead of city and company only.
 
-4. How can OMF align public and private sector priorities to ensure equitable outcomes? ()
+4. How can OMF align public and private sector priorities to ensure equitable outcomes? (Mitch)
 
 - Michael from INRIX - Innovation to operationalize, repeatable, justifying the time. Scalable across cities. 
 - AV will need to understand things from their reality, plus data from public sector and accurate, reliable. Permits for a month is not helpful when it's only going to close a road for 2 days.
