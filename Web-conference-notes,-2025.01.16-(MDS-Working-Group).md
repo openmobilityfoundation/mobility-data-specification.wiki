@@ -30,7 +30,7 @@ Existing data standards – including the Curb Data Specification and Mobility D
 
 ## Action Items and Decisions
 
-1. Leave your thoughts now and in the future one this OMF Right of Way discussion. []()
+1. Leave your thoughts now and in the future one this OMF Right of Way discussion. #[925](https://github.com/openmobilityfoundation/mobility-data-specification/issues/925)
 
 ## Minutes
 
