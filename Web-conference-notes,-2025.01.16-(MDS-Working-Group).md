@@ -30,7 +30,7 @@ Existing data standards – including the Curb Data Specification and Mobility D
 
 ## Action Items and Decisions
 
-1. ...
+1. Leave your thoughts now and in the future one this OMF Right of Way discussion. []()
 
 ## Minutes
 
@@ -159,4 +159,5 @@ MDS (tracks vehicles in full ROW) and CDS (rules and activity at a location).
 - Michael from INRIX - Innovation to operationalize, repeatable, justifying the time. Scalable across cities. 
 - AV will need to understand things from their reality, plus data from public sector and accurate, reliable. Permits for a month is not helpful when it's only going to close a road for 2 days.
 - Jurisdictions may not have authority, so need a value proposition for operators. Saving time, money, useful for them. Making the public safer, for example. 
+- Discussion around freight vehicles, defining freight routes, underpass height restrictions.
 - Armand in Seattle: quantify value for cities as well. Is it cost effective, engagement with industry, investment for both.
