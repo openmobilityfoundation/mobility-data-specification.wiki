@@ -26,7 +26,7 @@ Existing data standards – including the Curb Data Specification and Mobility D
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
-- Note taker: TBD
+- Note taker: Michael Schnuerle, OMF
 
 ## Action Items and Decisions
 
