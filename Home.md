@@ -6,11 +6,11 @@ Read a high level overview [About MDS](https://www.openmobilityfoundation.org/ab
 
 ![MDS Mobility Data Specification Logo Github](https://i.imgur.com/pWMqISj.png)
 
-# Mailing List Announcements
+# MDS Working Group Mailing List
 
 Stay informed and participate in the OMF community:
 
-* [OMF Announcement mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/forum/#!forum/mds-announce)
+* [OMF MDS Working Group mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)
 
 Discuss your thoughts with the OMF community on our [discussion board](https://github.com/openmobilityfoundation/mobility-data-specification/discussions), or contact the OMF staff directly on [Twitter](https://twitter.com/OpenMobilityFnd) or through our website [contact form](https://www.openmobilityfoundation.org/get-in-touch/).
 
