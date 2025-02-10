@@ -15,6 +15,8 @@ SFMTA would like update the Passenger Services Mode for new commuter shuttle fie
 1. Fixed Route Services (40 mins)
    1. Pull Request #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
 
+Follow-up from our Oct 24, 2024 discussion. [See recording here](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.10.24-(MDS-Working-Group)).
+
 **WGSC Meeting Organizers**
 
 - Host: Pierre Bouffort, Blue Systems
