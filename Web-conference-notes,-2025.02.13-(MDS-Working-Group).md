@@ -35,7 +35,7 @@ Follow-up from our Oct 24, 2024 discussion. [See recording here](https://github.
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1w9wD9cBkANN8WBuUsypuaklfiiItORyRzPPJYu8j7YI/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
