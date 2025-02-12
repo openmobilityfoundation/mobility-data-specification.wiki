@@ -12,8 +12,11 @@
 SFMTA would like update the Passenger Services Mode for new commuter shuttle fields, and the discussion will be around their proposal for how to make this work in MDS 2.1. See Pull Request #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927).
 
 1. Intro and announcements (10 min)
-1. Fixed Route Services (40 mins)
-   1. Pull Request #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
+1. Fixed Route Services #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927) (40 mins)
+   1. SFMTA Commuter Shuttle Overview (10 mins) - shuttle program with a focus on the shuttle data gathered
+   1. Zoom Poll (10 mins) - interest in regulating/ getting data from commuter shuttles in your jurisdictions
+   1. [Pull Request #927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927) (10 mins) - initial thoughts, planned changes based on comments
+   1. Discussion/Comments (10 mins)
 
 Follow-up from our Oct 24, 2024 discussion. [See recording here](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.10.24-(MDS-Working-Group)).
 
