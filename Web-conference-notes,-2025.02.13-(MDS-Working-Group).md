@@ -30,7 +30,7 @@ Follow-up from our Oct 24, 2024 discussion. [See recording here](https://github.
 
 ## Action Items and Decisions
 
-1. ...
+1. Review and leave comments on newly updated Fixed Route PR #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
 
 ## Minutes
 
@@ -40,4 +40,14 @@ Follow-up from our Oct 24, 2024 discussion. [See recording here](https://github.
 
 ### Notes
 
-...
+Reminded OMF members on difference between issue and pull request with respective procedures for submitting
+
+Comment from Stephen S.: Can use GTFS stop_id in events to link to GTFS stops.txt
+
+Change suggestions:
+
+* Need to add gtfs_api_url documentation somewhere
+* Note that gtfs_api_url maybe different depending on the jurisdiction
+* Stop_sequence may not be necessary in trips or telemetry (only needs to be in events)
+
+Matt made [updates](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927#issuecomment-2669595888) to the request on Feb 19, after feedback from meeting.
