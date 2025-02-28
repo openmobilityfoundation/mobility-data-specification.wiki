@@ -105,21 +105,21 @@ Reminded OMF members on difference between issue and pull request with respectiv
 
 Matthew Marwedel from SFMTA presented details of pull request. See recording and #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927).
 
-1. For stop_sequence, why not use stop_id in GTFS instead?
+**1. For stop_sequence, why not use stop_id in GTFS instead?**
 
 Agreed that seems like a good idea. Does stop_sequence need to be there for tracking where they went.
 
-1. Maybe rename route_id field to gtfs_route_id so it's clear?
+**1. Maybe rename route_id field to gtfs_route_id so it's clear?**
 
 Agree clarify name and make sure document how to link to appropriate GTFS url (zip file).
 
-1. gtfs_api_url was added to providers.csv file. But is this the right place?
+**1. gtfs_api_url was added to providers.csv file. But is this the right place?**
 
 Pointed out that each operator will need multiple URLs, for each city they are in. So URL should move to MDS data feeds, and not be in providers.
 
-There was also a discussion about the completeness and value of the MDS API Url in the providers file.  That can continue later at a future meeting or on GitHub.  Many operators don't put their org into the providers file. Maybe the file is better just to register company names, IDs, websites, as an authoritative source of that but URLs might not be needed. 
+There was also a discussion about the completeness and value of the MDS API Url in the providers file.    Many operators don't put their org into the providers file. Maybe the file is better just to register company names, IDs, websites, as an authoritative source of that but URLs might not be needed. _Discussion can continue later at a future meeting or on GitHub._
 
-1. Should stop_sequence, route_id, service_id be in the base MDS objects so they can be used for more than one mode (eg, maybe for Delivery Robots too), or should they only be in the Passenger Services mode?
+**1. Should stop_sequence, route_id, service_id be in the base MDS objects so they can be used for more than one mode (eg, maybe for Delivery Robots too), or should they only be in the Passenger Services mode?**
 
 SFMTA wants to use it for fixed routes for free shuttles for the public. 
 
@@ -127,7 +127,7 @@ Seems to be fine to keep in the base objects. Pierre says ok, required only if a
 
 Chicago delivery robots pilot can work. New York bike delivery through Amazon. General loops can be defined here and tracked deviations with GPS. 
 
-1. Do stop_sequence, route_id, service_id need to all be in Events, Telemetry, and Trips?
+**1. Do stop_sequence, route_id, service_id need to all be in Events, Telemetry, and Trips?**
 
 Stop sequence not in Trips, but in Telemetry. What is the name of this, is something better than stop_sequence.
 
@@ -135,7 +135,7 @@ Trips that have multiple stops that are not in the ids in GTFS, it would be capt
 
 Telemetry objects also have a journey ID. 
 
-1. What role does MDS Stops play in this, if any?
+**1. What role does MDS Stops play in this, if any?**
 
 Maybe GTFS is purpose built for this so it should stay there, and not be part of MDS stops?
 
