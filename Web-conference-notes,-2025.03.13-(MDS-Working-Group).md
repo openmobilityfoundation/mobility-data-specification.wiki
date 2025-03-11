@@ -14,7 +14,8 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 1. Intro and announcements (10 min)
 1. Fixed Route Services #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927) Recap (5 mins)
 1. MDS Real Time Policy Improvements
-   1. Real-time improvements for MDS Policy #[906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906) (20 mins) - Discussions:
+   1. Real-time improvements for MDS Policy (20 mins) - Discussions:
+      1. Issue #[906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906) and PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928) 
       1. Query parameter to return only last updated date/time
       1. New endpoint that allows push of new policies
       1. New Notification/Communication push endpoint/API that sends updates from city to operator
