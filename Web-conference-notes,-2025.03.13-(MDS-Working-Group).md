@@ -35,9 +35,9 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 
 ## Minutes
 
-- X Attendees
+- 41 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1QZRGnWlswlQOphkAKKFZidIxueb8zLJgGwozmUR_B3E/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/lFinKZC_GH0WL-nJ_k-XRoFxXS6duB5iB7K6OzrUrcJUNB4Y8lPjkW6QHIaTYizz.TsbICaFbHatDnECL) - Password `T#G5W4va`
 
 ### Notes
 
