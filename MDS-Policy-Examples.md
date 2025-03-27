@@ -1,6 +1,6 @@
 # Policy Examples
 
-This file presents a series of example [Policy documents](https://github.com/openmobilityfoundation/mobility-data-specification/policy/README.md#policy) for Agencies to use as templates.
+This file presents a series of example [Policy documents](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#rest-endpoints) for Agencies to use as templates. **Shows `data` payloads only unless noted otherwise.**
 
 References the latest version of MDS, which is MDS 2.1.x (when release is approved). For earlier MDS versions, see the examples in the spec files.
 
@@ -19,6 +19,7 @@ References the latest version of MDS, which is MDS 2.1.x (when release is approv
 - [Metered Parking Fees](#metered-parking-fees)
 - [Tiered Parking Fees Per Hour](#tiered-parking-fees-per-hour)
 - [Tiered Parking Fees Total](#tiered-parking-fees-total)
+- [Real-Time Check for Update](#real-time-check-for-update)
 
 ## Operating Area
 
@@ -880,6 +881,19 @@ For example, if a vehicle is parked for 6.5 hours, it will be charged $10 on exi
       "rate_recurrence": "once_on_unmatch"
     }
   ]
+}
+```
+
+[Top](#table-of-contents)
+
+## Real-Time Check for Update
+
+If the `last_updated` query string parameter is set to "true", then there is no `data` payload returned. The file will only contain the `version` and `last_updated` fields. This is useful to check for updates the Policy feed frequently (every few seconds, or even less frequently), so you then know to fetch the entire file to see what's new.
+
+```
+{
+  "version": "x.y.z",
+  "last_updated": 1570035222868
 }
 ```
 
