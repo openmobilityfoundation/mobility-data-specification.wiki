@@ -2,6 +2,8 @@
 
 This file presents a series of example [Requirements](../README.md#requirement) documents for Agencies to use as templates.
 
+References the latest version of MDS, which is MDS 2.1.x (when release is approved). For earlier MDS versions, see the examples in the spec files.
+
 ## Table of Contents
 
 - [Policy and Geography](#policy-and-geography)
