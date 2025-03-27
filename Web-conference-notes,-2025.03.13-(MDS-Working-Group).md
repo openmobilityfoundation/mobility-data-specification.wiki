@@ -32,6 +32,8 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 ## Action Items and Decisions
 
 1. ...
+1. Any feedback on OMF member voting process for new MDS WGSC members
+1. New MDS WGSC members elected, see new [roster](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee)
 
 ## Minutes
 
@@ -41,8 +43,112 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 
 ### Notes
 
-...
+**Announcements**
+
+MDS Steering Committee vote by OMF members and WG Contributors
+- email vote, requirements to vote, one vote per member org, GitHub account required
+- following bylaws to a tee, looking for feedback, possibly refine bylaws later if needed with board
+- 9 total members
+
+OMF Events
+- [Settle Open Mobility Mixer](https://www.eventbrite.com/e/open-mobility-mixer-seattle-tickets-1260419080399?aff=oddtdtcreator)
+- [Webinar for Curb Policy Regulations](https://www.eventbrite.com/e/modernizing-curb-policy-deep-dive-on-best-practices-tickets-1255154824869) next week, resource paper will be released
+- Boston, Curbivore, CoMotion Miami, IPMI, NACTO, etc
+- All up to date OMF Events: https://www.openmobilityfoundation.org/2025-calendar/
+
+**Fixed Route status**
+
+
+
+****
+
 
 **Discussion Questions**
 
 ...
+
+#### Chat
+
+Michael Schnuerle (OMF)
+11:43
+Up to date OMF Events: https://www.openmobilityfoundation.org/2025-calendar/
+
+Agenda for today if you want to follow along: https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.03.13-(MDS-Working-Group)
+
+Deb Gangopadhyay (Beam Mobility)
+15:27
+Hello, I’m Deb Gangopadhyay, Co-founder and President of Beam Mobility, a shared micromobility operator for standing e-scooters, e-bikes and e-mopeds with services across Asia Pacific across (North Asia (Korea), Oceania (Australia/New Zealand), South East Asia (Indonesia, Malaysia)) and, recently, in the U.S. where we just launched in Albuquerque and Tulsa. Very nice to meet everyone! I’m always happy to chat - feel free to reach out at [deb@ridebeam.com](mailto:deb@ridebeam.com). My background is in shared micromobility where I have been working the last 7 years, and I’m keen to work wit this group to help improve openness and collaboration between cities and operators for micromobility and to learn more about the initiatives of the OMF that I’m not as familiar with.
+
+Michael Schnuerle (OMF)
+16:49
+Fixed Route https://github.com/openmobilityfoundation/mobility-data-specification/pull/927
+
+Suresh Lokiah
+18:35
+Joining for the 1st time here, is the prev meeting recorded
+
+To learn about the background for this change
+
+Or the requirements
+
+Michael Schnuerle (OMF)
+19:38
+Here is the recording and notes from last meeting. https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.02.13-(MDS-Working-Group)
+
+Suresh Lokiah
+19:44
+TY
+
+Matt Thrasher (Waymo)
+22:13
+Hello, I am a Product Manager at Waymo.  I am excited to join this group!    I am here to facilitate Waymo’s participation in OMF from a technical and product perspective.  Great to meet you all.
+
+Michael Schnuerle (OMF)
+27:04
+Link to real time policy PR https://github.com/openmobilityfoundation/mobility-data-specification/pull/928
+
+Gene Leynes | Chicago
+35:11
+I think it's useful.
+
+Alex Demisch SFMTA
+35:32
+agreed - doesn't hurt to see the relationships visually
+
+Gene Leynes | Chicago
+35:33
+I think the ED is important and should be expanded.
+
+Gene Leynes | Chicago
+39:05
+Gene Leynes - City of Chicago  
+
+I previously worked on / led smart city and data science initiatives for the city, collaborating closely with transportation and other departments. Following our IT restructuring last year, I landed into an Enterprise Architect role, where I've been focused on AI/GenAI policy development. 
+
+I became an Open Mobility Foundation MDS Steering Committee member in 2024. Also, I strongly support the OMF/GitHub "policy as code" approach.
+
+Deb Gangopadhyay (Beam Mobility)
+47:35
+Agree on making the field optional - that allows for usage that’s urgent at the risk of some confusion until there’s a new major version that supports a push architecture, which may be better for the long-term mechanism with less timing confusion.
+
+Michael Schnuerle (OMF)
+47:44
+Push notification https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169
+
+Michael Schnuerle (OMF)
+52:17
+Could have just a few fields. Required: Description, date/time. Optional fields like: policy id, geography id, external reference id (311 request Id, permit, etc), URL, vehicle id
+
+Deb Gangopadhyay (Beam Mobility)
+01:01:06
+Maybe different keys can limit information accessed. Ex. If there is operator specific policy that should only be shared with that operator, an operator specific key can be used, and the policy would have some indication that the policy is only exposed to that operator.
+
+Alex Demisch SFMTA
+01:01:09
+I really like this idea of a push Policy API.  Agree that we'll need to think through intended audiences and authentication.  In our Stage 2 SMART application (which we didn't get), we included the idea of communicating emergency response avoid the area (ATA) zones via MDS policy.  It also got me thinking about this as a way for City departments to communicate more efficiently, e.g., SFMTA is a transit operator and we're only notified of ATAs via phone calls
+
+Rachel Castignoli - Austin, TX
+01:01:46
+@Salvador Gutierrez (LADOT) we had an issue at the Austin marathon a few weeks ago setting up cones at 3 am. So maybe ask for extra time more than the stop time in your TCP
+
+Thank you Michael & Pierre
