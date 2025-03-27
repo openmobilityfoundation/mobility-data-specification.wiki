@@ -2,6 +2,8 @@
 
 This file presents a series of example [Policy documents](https://github.com/openmobilityfoundation/mobility-data-specification/policy/README.md#policy) for Agencies to use as templates.
 
+References the latest version of MDS, which is MDS 2.1.x (when release is approved). For earlier MDS versions, see the examples in the spec files.
+
 ## Table of Contents
 
 - [Operating Area](#operating-area)
