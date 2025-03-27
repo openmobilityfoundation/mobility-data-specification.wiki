@@ -32,6 +32,7 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 ## Action Items and Decisions
 
 1. ...
+1. Fixed Route Services has been pushed to "dev" branch as part of draft MDS 2.1 Release. See #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
 1. Any feedback on OMF member voting process for new MDS WGSC members
 1. New MDS WGSC members elected, see new [roster](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee)
 
@@ -58,9 +59,74 @@ OMF Events
 
 **Fixed Route status**
 
+Fixed Route Services #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
+- Open for review for the next two weeks, read and leave your comments
+- Published to `dev` branch after that
 
+**Real Time MDS Policy**
 
-****
+MDS has from the beginning already has had real time policy
+- During years of implementing, we have suggestions for improvements, efficiencies, file sizes
+
+MDS Policy overview
+* 67 known jurisdictions around the world publish MDS Policy data feeds
+* Dozens of operators consume digital policy from these cities
+* Many vendors help cities create these feeds, or help operators ingest the feeds
+* Recent MDS Policy Projects: 
+   * Seattle’s real-time 911 for AVs 
+   * LADOT’s large events for AVs 
+   * World Cup cities
+
+Real Time Policy improvements
+
+Open Issue #[906](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906) from May, and Pull Request #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
+
+Currently includes the following changes:
+
+* Real-time language clarification and examples
+* Noting that agencies may manage their public Policy feeds, for example with an API key
+* Policy uniqueness note to prevent identical policy duplication
+* last_updated parameter to return only the last updated date
+* active_only parameter to return only current, active policies
+* A Policy object relationship diagram.
+
+To possibly come in future PRs:
+
+* Additional relevant policy examples
+* A push endpoint option
+* A new Message/Notification/Communication endpoint/API
+* Adding a max_update_interval field like in Requirements to note how frequently the file may update
+
+_Review each change_
+
+Non breaking changes
+
+Real-time language clarification and examples
+- Added more use cases in top description
+- Adding more real time language in background area
+
+Noting that agencies may manage their public Policy feeds, for example with an API key
+- language about how vendors can manage their API feeds
+- Helps with preventing unintentional abuse of data feeds
+- Communicate a recommended refresh rate of your feed by email
+
+Policy uniqueness note to prevent identical policy duplication
+- Ensure policies are not duplicated in the policy file
+
+last_updated parameter to return only the last updated date
+- returns only the version and the last updated timestamp
+- very small file 1/4 of a kilobyte
+- NOTE: add example of this file from PR, see Schema section
+
+active_only parameter to return only current, active policies
+- New option to shrink file size
+
+A Policy object relationship diagram.
+- Diagram in Mermaid code, auto generated
+- May need cleanup, how useful is this?
+- Maybe text instead of diagram, or image instead of Mermaid?
+- 2 comments saying this is useful
+
 
 
 **Discussion Questions**
