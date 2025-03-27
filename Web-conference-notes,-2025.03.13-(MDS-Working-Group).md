@@ -31,7 +31,7 @@ While MDS Policy [can be real-time](https://github.com/openmobilityfoundation/mo
 
 ## Action Items and Decisions
 
-1. ...
+1. Review and leave feedback on Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928) 
 1. Fixed Route Services has been pushed to "dev" branch as part of draft MDS 2.1 Release. See #[927](https://github.com/openmobilityfoundation/mobility-data-specification/pull/927)
 1. Any feedback on OMF member voting process for new MDS WGSC members
 1. New MDS WGSC members elected, see new [roster](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee)
