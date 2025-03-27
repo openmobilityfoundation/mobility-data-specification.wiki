@@ -127,11 +127,40 @@ A Policy object relationship diagram.
 - Maybe text instead of diagram, or image instead of Mermaid?
 - 2 comments saying this is useful
 
+**Future larger Policy changes**
 
+Additional relevant policy examples
+- probably move examples to an external file and link to it
+- add more real time examples and ones using 
 
-**Discussion Questions**
+Adding a max_update_interval field like in Requirements to note how frequently the file may update
+- iso code for refresh interval, like in MDS Requirements
+- like idea, if optional
+- might be problematic since Policy has a legal expectation, compliance, liability 
+- What is the usability of this in practice? If it's once a month, so that's the poll, but the city decides to update it in 2 weeks, then the operators don't check.
+- Understand it's meant to be indicational, but not much of MDS Policy is indicational, more rules and requirements
 
-...
+A push endpoint option
+- Instead of just pull, add a push endpoint option like we do with MDS Agency/Provider
+- Only changes go out in chunks to operator, small file sizes, only when there is an update
+
+A new Message/Notification/Communication endpoint/API
+- proposed in Pierre [comment](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169)
+- communicate things that might normally come through in an email or text or call from city to operator
+- Policy limitation is it's only regulation and policies, not just info
+- Policy limitation is it's only a pull, not a push, when you want to check for updates, does not change most of the time
+- Idea of a new API for city to push data to operators. Rely on existing APIs, not messenger, not email, not redo Policy, but let them know there is a change, go look it up in Policy/311/etc
+- Raquel from Phoenix: motorcade issues, private info, push to AV operators, but not beyond that
+- Idea is this would be private, not public
+- MDS Policy, could it be private, private feeds to operators, maybe keep Policy general so it's not a public motorcade, but info on general geofence
+- Resource consumption of endpoints is resource intensive, worse if public. 
+- Different levels of security, API key access, still public. Maybe another level with handshake key
+- Could have public and private Policy endpoints? Which ones to check
+- Salvador LADOT - interested in Notification system. LA Marathon example, efficient comm like this. Still updating Policy feed, but want to let them know there is a change
+
+Everyone leave your comments in issue and pull request. 
+
+Pierre and staff may add new ideas. Others may as well. Will revisit and discuss more later.
 
 #### Chat
 
