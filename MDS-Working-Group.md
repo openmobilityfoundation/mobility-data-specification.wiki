@@ -29,7 +29,7 @@
 | [Muyi Zhou](https://github.com/Mu-yi-Zhou) | San Francisco MTA, CA | _Public_ | Member | Mar 24, 2025 |
 | [Gene Leynes](https://github.com/geneorama) | City of Chicago | _Public_ | Member | Mar 24, 2025 |
 | [Vladimir Gallegos](https://github.com/Vladinthecity) | LADOT | _Public_ | Member | Mar 24, 2025 |
-| Armand Shahbazian | Seattle Department of Transportation | _Public_ | Member | Mar 24, 2025 |
+| [Armand Shahbazian](https://github.com/armand-shahbazian) | Seattle Department of Transportation | _Public_ | Member | Mar 24, 2025 |
 | [Joshua Lynch](https://github.com/jlynch-pdx) | Portland Bureau of Transportation | _Public_ | Member | Mar 24, 2025 |
 
 # Meeting Notes
