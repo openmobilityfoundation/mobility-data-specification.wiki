@@ -31,7 +31,7 @@ Vehicle States and Requirements Updates w/ SFMTA
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1iNxb0LVZL6RDgmlXK4DuBf3yjRv_5MN12PFJrnZDe2A/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
