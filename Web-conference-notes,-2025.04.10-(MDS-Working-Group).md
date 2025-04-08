@@ -13,7 +13,7 @@ Vehicle States and Requirements Updates w/ SFMTA
    1. New MDS WGSC [members](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee)
    1. Feedback on Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
 1. MDS 2.1 Updates Discussion (40 mins)
-   1. Add geographies to be returned in Reports in Requirements #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873), PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
+   1. Add geographies to be returned in Reports from Providers #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873), PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
    1. Add operations start and end dates to VEHICLES endpoint #[899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[913](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
 
 **WGSC Meeting Organizers**
