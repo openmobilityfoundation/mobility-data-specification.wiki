@@ -37,3 +37,29 @@ Vehicle States and Requirements Updates w/ SFMTA
 ### Notes
 
 ...
+
+
+#### Chat
+
+00:04:43	Halina Do-Linh (LADOT):	Reacted to "Here is a recording ..." with 🙌🏽
+00:06:01	Angela Giacchetti (OMF):	Replying to "Here is a recording …"
+And the slides: https://drive.google.com/file/d/1lb9Auc0W6rt6S6e1wiml1DM4TDrcAgI7/view?usp=drivesdk
+00:06:22	OMF Zoom:	Agenda https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.04.10-(MDS-Working-Group)
+00:06:26	Halina Do-Linh (LADOT):	Replying to "Here is a recording ..."
+
+Thank you so much!
+00:06:39	OMF Zoom:	Events http://openmobilityfoundation.org/2025-calendar/
+00:08:26	Aylene McCallum (OMF):	I'm beginning to think about events and Open Mobility Mixers for the second half of the year.  Let me know where you are going to be (conferences, etc.) and any cities you'd like to see for Open Mobility Mixers!
+00:08:48	Aylene McCallum (OMF):	feel free to message me directly at aylene@openmobilityfoundation.org
+00:15:34	OMF Zoom:	Please review https://github.com/openmobilityfoundation/mobility-data-specification/pull/928
+00:17:07	OMF Zoom:	Geographies in in Reports https://github.com/openmobilityfoundation/mobility-data-specification/pull/930
+00:22:03	Gene Leynes:	I'm experiencing audio issues, anyone else?
+00:22:16	Deb Gangopadhyay (Beam Mobility):	I can hear everyone
+00:22:33	Angela Giacchetti (OMF):	No issues here
+00:22:42	Gene Leynes:	Thanks! Must be me. I am getting freezing
+00:23:39	OMF Zoom:	Vehicles https://github.com/openmobilityfoundation/mobility-data-specification/pull/931
+00:27:54	Gene Leynes:	"Ship of Thesus"
+00:28:04	OMF Zoom:	Reacted to ""Ship of Thesus"" with 👍🏼
+00:37:56	Gene Leynes:	Michael, that's a much more clear articulation of what I meant. Personally, I would trust a calculation of start / end more than something that someone entered manually.
+00:43:52	Gene Leynes:	I think you're describing the difference between a transactional database and a (what's the word?) static database.
+00:49:14	Michael Schwartz:	Thanks everyone!
