@@ -23,7 +23,7 @@
 | Name | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|
 | [Pierre Bouffort](https://github.com/pierre-bouffort) | Blue Systems | Private | Member | Mar 24, 2025 |
-| [Matt Thrasher](http://github.com/MatthewThrasher) | Blue Systems | Private | Member | Mar 24, 2025 |
+| [Matt Thrasher](http://github.com/MatthewThrasher) | Waymo | Private | Member | Mar 24, 2025 |
 | [Deb Gangopadhyay](https://github.com/gangopadhyayd) | Beam | Private | Member | Mar 24, 2025 |
 | [Michael Schwartz](https://github.com/mschwartzie) | INRIX | Private | Member | Mar 24, 2025 |
 | [Muyi Zhou](https://github.com/Mu-yi-Zhou) | San Francisco MTA, CA | _Public_ | Member | Mar 24, 2025 |
