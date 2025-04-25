@@ -36,8 +36,39 @@ Vehicle States and Requirements Updates w/ SFMTA
 
 ### Notes
 
-...
+Allowed each new MDS steering committee [member](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group#steering-committee) to introduce themselves
 
+Reminded people that feedback is needed on Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928) - likely end of April so get your comment in now
+
+Reviewed new idea to return only relevant geographies in Provider Reports. See issue #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873) and PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
+
+- SFMTA - motivated by their permitees' feedback. 60 geographies in Policy API, only a subset of 20 are needed for reports
+- Geographies are immutable, so don't get removed later, need to keep them organized
+- See SFTMA's geographies in operation in their [requirements file](https://github.com/openmobilityfoundation/agency-program-requirements/blob/main/requirement/SFMTA-2.0.1_v1.json)
+- Clarify in description that it's for reports only.
+- Not breaking, will go to dev soon, looking for final feedback
+
+Discussed adding operations start and end dates to VEHICLES endpoint #[899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[913](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
+
+- Talking about when vehicles went into service, and when it left service
+- What makes a new vehicle, IoT device? Ship of Theseus
+- When a device changes, no way to know when one left service or changed, and when a new one went into service?
+- 'service' could be confusing because it could mean maintenance, or servicing. Maybe "lifecycle" may be better
+- New device id when?
+- Device ID from [spec](https://github.com/openmobilityfoundation/mobility-data-specification/blob/main/general-information.md#devices):
+   - "device_id must remain constant for the device's lifetime of service, regardless of the vehicle components that house the device." (may need to read "that are housed in the device.")
+- when attributes associated with device ID, need to know date when ID changed. 
+- History of changes to device, dates of change
+- [Vehicles definition](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicle-information):
+   -  When /vehicles is called without specifying a device ID it should return every vehicle that has been deployed in an agency's Jurisdiction and/or area of agency responsibility in the last 30 days.
+- When the vehicle changes in a significant way, without getting new device id, like accessibility attributes. Audit trail.
+- Environmental element of micromobility. NUMO lifecycle definition. Fire liability. Micro-emission guidebook.
+- State machine diagram has:
+   - Decommissioned event, after removed/missing/elsewhere/nonoperational states
+- Is this a new event type? Vehicle property update?
+- Record timestamps of when this happened and complete - tracking attribute changes
+- Do you just need the vehicle property updated date, for when something is changed in vehicle properties?
+- Providers know this better than agency, so provide this to city directly vs tracking it down and calculating it
 
 #### Chat
 
