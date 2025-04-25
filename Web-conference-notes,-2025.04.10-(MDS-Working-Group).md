@@ -41,8 +41,8 @@ Vehicle States and Requirements Updates w/ SFMTA
 
 #### Chat
 
-* 00:04:43	Halina Do-Linh (LADOT):	Reacted to "Here is a recording ..." with 🙌🏽
-* 00:06:01	Angela Giacchetti (OMF):	Replying to "Here is a recording …"
+* Asked about last month's recording and slides:
+* Recording on agenda page: https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.03.13-(MDS-Working-Group)
 * And the slides: https://drive.google.com/file/d/1lb9Auc0W6rt6S6e1wiml1DM4TDrcAgI7/view?usp=drivesdk
 * 00:06:22	OMF Zoom:	Agenda https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.04.10-(MDS-Working-Group)
 * 00:06:26	Halina Do-Linh (LADOT):	Replying to "Here is a recording ..."
