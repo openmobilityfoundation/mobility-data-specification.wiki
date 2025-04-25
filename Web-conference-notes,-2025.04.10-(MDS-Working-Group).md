@@ -56,7 +56,7 @@ Discussed adding operations start and end dates to VEHICLES endpoint #[899](http
 - 'service' could be confusing because it could mean maintenance, or servicing. Maybe "lifecycle" may be better
 - New device id when?
 - Device ID from [spec](https://github.com/openmobilityfoundation/mobility-data-specification/blob/main/general-information.md#devices):
-   - "device_id must remain constant for the device's lifetime of service, regardless of the vehicle components that house the device." (may need to read "that are housed in the device.")
+   - "device_id must remain constant for the device's lifetime of service, regardless of the vehicle components that house the device." (may need to read "that are housed in the device?" Or is the device the IoT device?)
 - when attributes associated with device ID, need to know date when ID changed. 
 - History of changes to device, dates of change
 - [Vehicles definition](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/provider#vehicle-information):
@@ -69,6 +69,31 @@ Discussed adding operations start and end dates to VEHICLES endpoint #[899](http
 - Record timestamps of when this happened and complete - tracking attribute changes
 - Do you just need the vehicle property updated date, for when something is changed in vehicle properties?
 - Providers know this better than agency, so provide this to city directly vs tracking it down and calculating it
+
+- one field that was 'vehicle last change' timestamp in the vehicle object, to know when there was a change?
+   - when does this get triggered
+   - service term might be daily, what is right term?
+   - same vehicle new license plate, battery, accessibility, etc
+   - maintenance or change audit trail, array of history of changes
+   - note each Mode has its own properties
+- vehicles object and endpoint is just the real time status of vehicles, not their history. Static snapshot of info, vs transactional
+- inspection date field is there
+
+- Action Item: love to hear move from operators, vendors, data aggregators. Comment on GitHub now
+   - challenges or issues from them
+- `vehicle_property_change` start and end term. Is it any change, what changes, any attribute in MDS?
+- Pierre at Blue Systems will weigh in and support
+
+From steering committee discussion:
+* Knowing when properties of vehicles change, like accessibility
+* Identifying what an actual vehicle is - battery, brains, frame, etc?
+* Start and end of lifecycle. Green, carbon footprint, lifetime operations process for a vehicle
+* LA fines vehicles based on condition of vehicle. Tracking of damage and repair. Safe rideable condition
+* Taxi check and inspections 
+* NYC dot escooter, don’t track specific components, maintenance frequency on street on regular basis, warehouse maintenance based on distance travelled
+* Happens now in MDS events, street or warehouse, when and how long, but not what
+* Maintenance requests as part of permits and operating agreement are common. Could add vehicle maintenance log to MDS in a new data structure. 
+
 
 #### Chat
 
