@@ -26,7 +26,8 @@ Vehicle States and Requirements Updates w/ SFMTA
 
 ## Action Items and Decisions
 
-1. ...
+1. Feedback is needed on Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928), closing in one week
+1. Feedback on tracking vehicle property changes PR #[913](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
 
 ## Minutes
 
@@ -42,7 +43,7 @@ Reminded people that feedback is needed on Policy real-time updates in PR #[928]
 
 Reviewed new idea to return only relevant geographies in Provider Reports. See issue #[873](https://github.com/openmobilityfoundation/mobility-data-specification/issues/873) and PR #[930](https://github.com/openmobilityfoundation/mobility-data-specification/pull/930)
 
-- SFMTA - motivated by their permitees' feedback. 60 geographies in Policy API, only a subset of 20 are needed for reports
+- SFMTA - motivated by their permittees' feedback. 60 geographies in Policy API, only a subset of 20 are needed for reports
 - Geographies are immutable, so don't get removed later, need to keep them organized
 - See SFTMA's geographies in operation in their [requirements file](https://github.com/openmobilityfoundation/agency-program-requirements/blob/main/requirement/SFMTA-2.0.1_v1.json)
 - Clarify in description that it's for reports only.
@@ -84,16 +85,23 @@ Discussed adding operations start and end dates to VEHICLES endpoint #[899](http
 - `vehicle_property_change` start and end term. Is it any change, what changes, any attribute in MDS?
 - Pierre at Blue Systems will weigh in and support
 
-From steering committee discussion:
+Thoughts from steering committee discussion:
 * Knowing when properties of vehicles change, like accessibility
 * Identifying what an actual vehicle is - battery, brains, frame, etc?
 * Start and end of lifecycle. Green, carbon footprint, lifetime operations process for a vehicle
 * LA fines vehicles based on condition of vehicle. Tracking of damage and repair. Safe rideable condition
 * Taxi check and inspections 
 * NYC dot escooter, don’t track specific components, maintenance frequency on street on regular basis, warehouse maintenance based on distance travelled
+* Already receive monthly maintenance reports in ad hoc format, beneficial to standardize this in MDS instead
 * Happens now in MDS events, street or warehouse, when and how long, but not what
 * Maintenance requests as part of permits and operating agreement are common. Could add vehicle maintenance log to MDS in a new data structure. 
 
+**Key Points**
+- MDS Vehicles is a real time status of vehicles, not a history
+- Vehicle lifecycle: when a vehicle was added to service, then finally retired. Useful for carbon footprint discussions, lifetime operations, green goals, etc. Events already has `decommissioned` state for when its removed from service.
+- Vehicle property change: when part of a vehicle is changed: accessibility, batter, tires, IoT device, license plate, color, etc (custom for each Mode). Useful for knowing use and rides with certain equipment. This is really what SFMTA wants to see (going to rename Issue/PR). Is this history a new data structure in MDS? Or a new event type in Events with descriptive text?
+- Vehicle maintenance: When vehicles have maintenance done on or off street - already covered in MDS with vehicle states in Events. Last inspection date is in Vehicles now. Some public agencies get this in monthly reports, but MDS should be able to handle this instead.
+- Need to hear move from operators, vendors, data aggregators. Comment on GitHub now with challenges or issues.
 
 #### Chat
 
