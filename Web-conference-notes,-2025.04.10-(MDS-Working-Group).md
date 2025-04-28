@@ -34,7 +34,7 @@ Vehicle States and Requirements Updates w/ SFMTA
 - **Vehicle property change**: when part of a vehicle is changed: accessibility, batter, tires, IoT device, license plate, color, etc (custom for each Mode). Useful for knowing use and rides with certain equipment. This is really what SFMTA wants to see (going to rename Issue/PR). Is this history a new data structure in MDS? Or a new event type in Events with descriptive text?
    - Vehicle lifecycle: when a vehicle was added to service, then finally retired. Useful for carbon footprint discussions, lifetime operations, green goals, etc. Events already has `decommissioned` state for when its removed from service.
    - Vehicle maintenance: When vehicles have maintenance done on or off street - already covered in MDS with vehicle states in Events. Last inspection date is in Vehicles now. Some public agencies get this in monthly reports, but MDS should be able to handle this instead.
-- Need to hear move from operators, vendors, data aggregators. Comment on GitHub now with challenges or issues.
+- Need to hear more from operators, vendors, data aggregators. Comment on GitHub now with challenges or issues.
 
 There are 2 ideas in the description of this issue, vehicle 1) lifecycle and 1) property changes.
 
