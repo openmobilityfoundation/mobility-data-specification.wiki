@@ -36,6 +36,11 @@ Vehicle States and Requirements Updates w/ SFMTA
    - Vehicle maintenance: When vehicles have maintenance done on or off street - already covered in MDS with vehicle states in Events. Last inspection date is in Vehicles now. Some public agencies get this in monthly reports, but MDS should be able to handle this instead.
 - Need to hear move from operators, vendors, data aggregators. Comment on GitHub now with challenges or issues.
 
+There are 2 ideas in the description of this issue, vehicle 1) lifecycle and 1) property changes.
+
+**Vehicle lifecycle** seemed to be less important during discussions, and is tracking of retirement is already in the MDS decommissioned event. Maybe there is only a need for a new event type to track when a vehicle ID is created, like start_of_service? That may be a breaking change. Or currently you could use when the device_id was first seen in the Events feed as a way to know this. Assuming operators are using device_id properly. There was practical and philosophical talk of how to know when to create a new device id. Maybe MDS could be update in 1.1 to clarify this.
+
+**Vehicle property changes** was the larger discussion and need. It's not clear how to handle this at the moment, so discussion is needed. The issue #[899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899) has been renamed to reflect this need. 
 
 ## Minutes
 
