@@ -14,7 +14,7 @@ MDS 2.0.2 Patch Release w/ Blue Systems MDS/CDS Curb Parking in London
 1. Intro and announcements (5 min)
 1. Presentation (15 mins)
    1. MDS/CDS Curb Parking in London - Blue Systems
-1. MDS 2.1 Review and Feeback (10 mins)
+1. MDS 2.1 Review and Feedback (10 mins)
    1. Feedback on Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928)
    1. Tracking Property changes in Vehicles #[899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[913](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931)
 1. MDS [2.0.2 Patch Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18) Review (20 mins)
