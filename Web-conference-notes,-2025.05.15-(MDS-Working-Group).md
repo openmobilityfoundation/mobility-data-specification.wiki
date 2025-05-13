@@ -34,7 +34,7 @@ MDS 2.0.2 Patch Release w/ Blue Systems MDS/CDS Curb Parking in London
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/16dUSWPk6HeuritjsqtpR98ZnpqVA5aB-KOoKXsWljvw/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
