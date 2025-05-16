@@ -29,11 +29,13 @@ MDS 2.0.2 Patch Release w/ Blue Systems MDS/CDS Curb Parking in London
 
 ## Action Items and Decisions
 
-1. Feedback needed: Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928). [Policies must be unique](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928#discussion_r2063841479). Is the current wording adequate to capture this and remain consistent with the rest of MDS?
+1. Feedback needed: Policy real-time updates in PR #[928](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928). 
+   - [Policies must be unique](https://github.com/openmobilityfoundation/mobility-data-specification/pull/928#discussion_r2063841479). Is the current wording adequate to capture this and remain consistent with the rest of MDS?
 2. Feedback needed: #[899](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899), PR #[931](https://github.com/openmobilityfoundation/mobility-data-specification/pull/931).
    - [Vehicle property changes](https://github.com/openmobilityfoundation/mobility-data-specification/issues/899#issuecomment-2835198543). How to implement this in MDS?
    - Vehicle lifecycle. Clarification of language for 2.1 so it’s not breaking. Could add new event type ‘start_of_service’ for future 3.0.
-3. Feedback needed: MDS [2.0.2 Patch Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18) 16 Issues and PRs. Comment on any concerns or issues by end of May
+3. Feedback needed: MDS [2.0.2 Patch Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18) 16 Issues and PRs. 
+  - Comment on any concerns or issues by end of May
 
 ## Minutes
 
