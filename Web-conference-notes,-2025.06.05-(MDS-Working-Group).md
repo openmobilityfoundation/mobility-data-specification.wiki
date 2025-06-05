@@ -17,6 +17,8 @@ MDS 2.1 Issues, CDS, AVs, AAM
    1. AV unplanned stopping events - clarification #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) - unplanned stops #[905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905#issuecomment-2142512434)
    1. Advanced Air Mobility #[896](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896) - LADOT Update
 
+Next month we will talk about [crash data](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613#issuecomment-2884535092).
+
 **WGSC Meeting Organizers**
 
 - Host: Pierre Bouffort, Blue Systems
