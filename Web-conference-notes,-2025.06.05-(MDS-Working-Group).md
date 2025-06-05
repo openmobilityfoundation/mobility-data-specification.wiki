@@ -11,7 +11,7 @@ MDS 2.1 Issues, CDS, AVs, AAM
 
 1. Intro and announcements (5 min)
    1. MDS [2.0.2 Patch Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18)
-1. MDS 2.1 Issues (10 mins)
+1. MDS 2.1 Issues (50 mins)
    1. CDS Connection #[731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), external references CDS [proposal](https://github.com/openmobilityfoundation/curb-data-specification/pull/96) 
    1. AV trip type for testing #[905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905#issuecomment-2884479096)
    1. AV unplanned stopping events - clarification #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) - unplanned stops #[905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905#issuecomment-2142512434)
