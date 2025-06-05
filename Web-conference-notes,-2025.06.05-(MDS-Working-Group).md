@@ -33,8 +33,8 @@ Next month we will talk about [crash data](https://github.com/openmobilityfounda
 
 ## Minutes
 
-- X Attendees
-- [OMF Slides]()
+- 49 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/1Mujqf3F-FsGtzQ3uzt5pvhK1V5xr2haIU-bQcQCl0_E/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
