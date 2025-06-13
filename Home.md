@@ -41,7 +41,7 @@ Meetings available for anyone to attend and participate in. Events are listed on
 
 # MDS Releases
 
-- [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) - List of all OMF releases with timelines, including in development and upcoming releases.
+- [MDS Releases page](https://github.com/openmobilityfoundation/governance/wiki/Releases) - List of all OMF MDS releases with timelines, including in development and upcoming releases.
 
 - [Github Releases page](https://github.com/openmobilityfoundation/mobility-data-specification/releases) - The list of approved and published MDS releases can be viewed on the official Github page.
 
