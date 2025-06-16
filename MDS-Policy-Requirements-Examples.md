@@ -1,6 +1,6 @@
 # Policy Requirement Examples
 
-This file presents a series of example [Requirements](../README.md#requirement) documents for Agencies to use as templates.
+This file presents a series of example [Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#requirement) documents for Agencies to use as templates.
 
 References the latest version of MDS, which is MDS 2.1.x (when release is approved). For earlier MDS versions, see the examples in the spec files.
 
