@@ -39,7 +39,46 @@ Next month we will facilitate a conversation about [crash data](https://github.c
 
 ### Notes
 
-...
+MDS 2.0.2 Patch release complete and live on MDS home page. 
+
+- [2.0.2 Patch Release](https://github.com/openmobilityfoundation/mobility-data-specification/milestone/18)
+- [Release notes](https://github.com/openmobilityfoundation/mobility-data-specification/releases/tag/2.0.2)
+
+**CDS Connection** #[731](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), **external references** CDS [proposal](https://github.com/openmobilityfoundation/curb-data-specification/pull/96) 
+
+- Can align MDS/CDS with any other specs by external reference with a URL and ID connections
+- Chicago sees value and will provide feedback
+
+- LADOT sharing screen about Traffic Management Plan TMP - printed and handed out now
+- Digital and immediate need for this now, what data systems are used internally, how to improve this process
+- Currently using RapidPlan to generate these images now
+- 1) detailed plan of the TMP does not have a full spec now
+- 2) MDS can setup geofence in Policy data feed require people to use it
+- 3) link to a digital policy with this new external reference
+
+- Action item: Make data feed more generic, like a website or document, ids optional
+
+**AV trip type for testing** #[905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905#issuecomment-2884479096)
+
+- DC using MDS for AV pilot, but needs `testing` trip type. 
+- Delivery robot setting for `roaming` using that trip type in DC
+- Fluid movement between goods and passenger movements...
+- MDS doesn't support all types of delivery b/c of complexity of goods/passengers and self/driver/AV/remote control, maybe all Delivery in 3.0
+- Maybe need 'trip_purpose' custom attribute to define something like 'mapping' as part of a testing trip type
+
+**AV unplanned stopping events** - clarification #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) - unplanned stops #[905](https://github.com/openmobilityfoundation/mobility-data-specification/issues/905#issuecomment-2142512434)
+
+- Part of incidents, lots of things to track: crashes, unplanned stops, harsh stopping/starting, vandalism, tip over, impact...
+- AV 'disengagements'
+- New incident event type in telemetry - time and location, id, object relevant to this object (id, type, severity, report id, type of report, contact info, more crash data like property/injury/alcohol/ped/vehicles)
+- incident object gets at capturing DC's needs
+- How does this get updated later at the point of impact? Can update Provider feed later historically in MDS later. Over the course of 12 hours as required they get updated with more details
+- The more we flesh this out, the more valuable MDS can be for Vision Zero and reducing injuries/deaths on our roads
+- DC has specific needs, so let's get started with that and have community chime in to implement. Real need at a real time now
+- LADOT congestion issues sometimes, prefer robots to cars sometimes, change policy, send right mode. 
+- Can apply to all modes
+
+
 
 ### Chat
 
