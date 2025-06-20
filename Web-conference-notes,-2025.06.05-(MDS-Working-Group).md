@@ -29,7 +29,9 @@ Next month we will facilitate a conversation about [crash data](https://github.c
 
 ## Action Items and Decisions
 
-1. ...
+1. Updates to External Resources proposal ([complete](https://github.com/openmobilityfoundation/curb-data-specification/pull/96#issuecomment-2992715052))
+1. [Leave your comments](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613#issuecomment-2992622537) on incidents and crashes proposal and add to discussion happening
+1. Advanced Air Mobility will be in a future release instead of 2.1
 
 ## Minutes
 
