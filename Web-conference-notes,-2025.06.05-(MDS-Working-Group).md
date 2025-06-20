@@ -78,7 +78,20 @@ MDS 2.0.2 Patch release complete and live on MDS home page.
 - LADOT congestion issues sometimes, prefer robots to cars sometimes, change policy, send right mode. 
 - Can apply to all modes
 
+- Chicago notes that police info is very specific and there are lots of edge cases police have to think of when creating report. Less chance for risk if it's more vague in MDS.
+- Proposal includes link to a police report, where more details can be found. One reason this started in 2011 and hasn't come to fruition is the complexity and legality and variety of crash data and definitions. 
+- Should detailed data come in MDS, or in linked police report? Could be multiple reports like an additional one for fatalities.
+- Many police reports never get edited and have mistakes, on purpose to record what was observed at the time.
+- DC whether it comes in MDS or another format, by law reporting requirement details need to come through in 12 hours. Level of injury can be fluid.
+- DC keep this at bare minimum for not, with option to add more details later. Don't have it in each other mode now, but would love to add that now.
+- Brooks from SFMTA question: DC is requiring MDS for Waymo with permits for this new program. There was a preexisting texting clause in the law with just notification for now, crashes, limits, etc. At the moment they can come in with no data, but once permitting and rulemaking is final, MDS will be required with the permit. 
+- Next meeting is a deep dive on crash data in MDS!
 
+
+**Advanced Air Mobility** #[896](https://github.com/openmobilityfoundation/mobility-data-specification/issues/896) - LADOT Update
+
+- Archer Aviation in CA signed an air taxi partnership with LA28 Olympics group organizing the 40 sites. Pending FAA approval at some point, LA is vested in knowing what is out there and coordinating internally (planning, world airport, LADOT, public safety divisions). There may be some air mobility, but demo level or passenger travel, unsure. Data component for any mode and integration is essential for LADOT. 
+- This might not make 2.1 cut off, but if FAA approval comes, then could be put into 2.2 or 3.0.
 
 ### Chat
 
