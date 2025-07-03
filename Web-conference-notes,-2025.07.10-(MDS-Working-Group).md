@@ -9,7 +9,7 @@
 
 **AVs and Incident Data in DC**
 
-DC requires incident and crash reporting for autonomous vehicles passenger services and sidewalk delivery robots. DDOT receives baseline notification of crashes for AVs, and collision incident reports from personal delivery devices (PDDs), both in ad-hoc formats. DDOT would like to standardize this data in MDS, and allow other jurisdictions to use the MDS for incidents in these and other modes. 
+DC requires incident and crash reporting for autonomous vehicles passenger services and sidewalk delivery robots. DDOT receives baseline notification of crashes for AVs, and collision incident reports from personal delivery devices (PDDs), both in ad-hoc formats. DDOT would like to standardize this data in MDS, and allow other jurisdictions to use the MDS for incidents in these and other modes going forward. 
 
 _Existing Background and Pre-work_
 - [Incident and crash data discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613#issuecomment-2884535092)
