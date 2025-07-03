@@ -21,7 +21,7 @@ _Agenda_
 1. AVs and Incident Data in DC (50 mins)
    1. Overview of incident data in MDS (5 mins) - Michael Schnuerle
    1. DDOT program and requirements (15 mins) - DDOT
-   1. Discussion on adding to MDS - Michael Schnuerle
+   1. Discussion on adding to MDS (30 mins) - Michael Schnuerle
       1. Draft proposal - TBD 
 
 **WGSC Meeting Organizers**
