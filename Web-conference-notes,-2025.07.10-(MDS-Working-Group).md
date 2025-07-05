@@ -39,7 +39,7 @@ _Agenda_
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1nS94ufviFRPutQCwtRsoj8SeOR_N-tlBzRJA5rYBiWs/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
