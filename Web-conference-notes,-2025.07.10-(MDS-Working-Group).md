@@ -22,7 +22,7 @@ _Agenda_
    1. Overview of incident data in MDS (5 mins) - Michael Schnuerle
    1. DDOT program and requirements (15 mins) - DDOT
    1. Discussion on adding to MDS (30 mins) - Michael Schnuerle
-      1. Draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944)
+      1. Draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944), [Incident data model](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents)
 
 **WGSC Meeting Organizers**
 
