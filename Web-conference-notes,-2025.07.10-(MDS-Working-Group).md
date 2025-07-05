@@ -13,8 +13,8 @@ DC requires incident and crash reporting for autonomous vehicles passenger servi
 
 _Existing Background and Pre-work_
 - [Incident and crash data discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613#issuecomment-2884535092)
+- [Incident draft proposal](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944) for 2.1
 - [Road Safety](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.09.26-(MDS-Working-Group)) public meeting recording, notes, slides
-- ...
 
 _Agenda_ 
 1. Intro and announcements (5 min)
