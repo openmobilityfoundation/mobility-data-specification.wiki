@@ -35,6 +35,10 @@ _Agenda_
 ## Action Items and Decisions
 
 1. Comment on draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944). See [Incident data model](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents)
+   1. Add incident types: Disengagements, Theft
+   1. Add yes/no fields: ambulance transport, medical dispatch
+   1. Add to telemetry as optional: accelerometer data
+   1. Open question: how often should telemetry be updates/sent?   1. 
 
 ## Minutes
 
@@ -126,7 +130,7 @@ Sharing [Incident data model](https://github.com/openmobilityfoundation/mobility
 #### Open questions and discussion
 
 * What other incident types are needed?
-   - Dissengagements
+   - Disengagements
    - Theft
 
 * What other fields are needed?
