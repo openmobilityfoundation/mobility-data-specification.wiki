@@ -35,10 +35,10 @@ _Agenda_
 ## Action Items and Decisions
 
 1. Comment on draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944). See [Incident data model](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents)
-   1. Add incident types: Disengagements, Theft
-   1. Add yes/no fields: ambulance transport, medical dispatch
-   1. Add to telemetry as optional: accelerometer data
-   1. Open question: how often should telemetry be updated/sent?
+   1. Add incident types: Disengagements, Theft ([done](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents))
+   1. Add yes/no fields: ambulance transport, medical dispatch ([done](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents))
+   1. Add to telemetry as optional: accelerometer data ([done](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#gps-data))
+   1. Open question: how often should telemetry be updated/sent? ([updated](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/provider/README.md#telemetry))
    1. DDOT to leave comment on crash data requirements for AVs/TNCs
 
 ## Minutes
