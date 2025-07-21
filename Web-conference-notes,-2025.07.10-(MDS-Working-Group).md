@@ -34,7 +34,7 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Comment on draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944). See [Incident data model](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents)
 
 ## Minutes
 
@@ -89,7 +89,70 @@ Common themes for all programs:
 
 #### PROPOSAL FOR ADDING INCIDENTS TO MDS
 
+Draft proposal for adding various incidents into MDS to meet DDOT’s requirements and allow standard use in other jurisdictions already interested.
+ 
+* A new ‘Incident’ data object to store the information
+* A new MDS Provider endpoint where agencies can pull data at regular intervals from operators
+* A new MDS Agency endpoint where operators can push data to agencies in real-time, only when there is new information
+* multiple incidents can be happening and recorded at one time/location
 
+Includes basic information about incidents in the short term, with more detailed future information available via an external Report ID.
+
+Connected to MDS telemetry points, which includes time and location of vehicles whether they are on a trip or not.
+
+| Field | Type |  
+-- | -- | --
+incident_id | UUID | Required
+incident_type | Enum | Required
+publication_time | Timestamp | Required
+last_updated | Timestamp | Required
+description | String | Optional
+severity | String | Optional
+report_id | String | Optional
+report_type | String | Optional
+contact_info | String | Optional
+preliminary | Boolean | Optional
+
+Endpoint info
+* Endpoints for both Agency and Provider, based on how the agency would like to receive data.
+* Provider - includes query string parameters to help filter the data and return new, changed, or only relevant data
+* Agency - includes ability to create new incidents, and update existing incidents.
+* Similar to and aligns with the rest of MDS endpoints.
+
+Review draft proposal #[994](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944). 
+
+Sharing [Incident data model](https://github.com/openmobilityfoundation/mobility-data-specification/blob/feature-incident/data-types.md#incidents)
+
+#### Open questions and discussion
+
+* What other incident types are needed?
+   - Dissengagements
+   - Theft
+
+* What other fields are needed?
+   - ambulance transport
+   - medical dispatch
+   - MMUCC will not be aligned to based on complexity and US specific context 
+
+* Do we need incident IDs in Events or vehicle states too?
+   - probably not needed in Events
+
+* How often are Telemetry points updated in practice?
+   - open question
+
+* Should we add more basic telemetry data options, like accelerometer data?
+   - probably add them as optional general telemetry fields
+
+Timeline of adding to MDS
+- Would be part of MDS 2.1 release plan
+- Oct more concrete in draft, Sept working to finalize, approve 1st quarter 2026
+- Could be pushed to development branch soon and used by agencies, usually only minor changes happen in approval phases
+
+Thanks from DDOT for OMF staff creating a draft change to MDS
+- needed a concrete proposal from DDOT, and staff needed to create pull request
+
+Vlad from LADOT
+- having 5 PDD companies, plus taxis/Avs, plus scooters, plus carshare, etc, means it's important for a city to know about incidents and improve Vision Zero outcomes. Safety a priority and this data should be incentivized to be shared and used to improve the city.
 
 ### Chat
 
