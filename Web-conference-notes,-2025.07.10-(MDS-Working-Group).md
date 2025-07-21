@@ -38,7 +38,7 @@ _Agenda_
    1. Add incident types: Disengagements, Theft
    1. Add yes/no fields: ambulance transport, medical dispatch
    1. Add to telemetry as optional: accelerometer data
-   1. Open question: how often should telemetry be updates/sent?
+   1. Open question: how often should telemetry be updated/sent?
    1. DDOT to leave comment on crash data requirements for AVs/TNCs
 
 ## Minutes
