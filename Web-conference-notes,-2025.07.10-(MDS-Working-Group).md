@@ -144,6 +144,7 @@ Sharing [Incident data model](https://github.com/openmobilityfoundation/mobility
 
 * How often are Telemetry points updated in practice?
    - open question
+   - timestamp of incident independent of Telemetry timestamp attached to.
 
 * Should we add more basic telemetry data options, like accelerometer data?
    - probably add them as optional general telemetry fields
