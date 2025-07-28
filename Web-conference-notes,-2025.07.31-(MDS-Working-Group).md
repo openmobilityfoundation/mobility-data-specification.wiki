@@ -16,7 +16,7 @@ _Agenda_
 1. Status of CDS 1.1 release (10 min)
 1. External References in MDS - [CDS](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946) (10 min)
 1. Policy Updates (30 min)
-   1. Push Policy - [idea](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169)  
+   1. Push Policy - [idea](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169), PR coming  
    1. Policy can require authorization - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915)
    1. Distance travelled rule - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
 
