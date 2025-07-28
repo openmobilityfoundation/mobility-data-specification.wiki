@@ -7,14 +7,9 @@
 
 ## **Agenda**
 
-**AVs and Incident Data in DC**
+**Push Policy and External References**
 
-DC requires incident and crash reporting for autonomous vehicles passenger services and sidewalk delivery robots. DDOT receives baseline notification of crashes for AVs, and collision incident reports from personal delivery devices (PDDs), both in ad-hoc formats. DDOT would like to standardize this data in MDS, and allow other jurisdictions to use the MDS for incidents in these and other modes going forward. 
-
-_Existing Background and Pre-work_
-- [Incident and crash data discussion](https://github.com/openmobilityfoundation/mobility-data-specification/issues/613#issuecomment-2884535092)
-- [Incident draft proposal](https://github.com/openmobilityfoundation/mobility-data-specification/pull/944) for 2.1
-- [Road Safety](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2024.09.26-(MDS-Working-Group)) public meeting recording, notes, slides
+_Congratulations and thanks to Vlad at LADOT and Pierre at Blue Systems for being elected our new committee co-chairs!_
 
 _Agenda_ 
 1. Intro and announcements (5 min)
@@ -23,7 +18,7 @@ _Agenda_
 1. Policy Updates (30 min)
    1. Push Policy - [idea](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169)  
    1. Policy can require authorization - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915)
-   1. Distance travelled rule - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908
+   1. Distance travelled rule - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908)
 
 **WGSC Meeting Organizers**
 
