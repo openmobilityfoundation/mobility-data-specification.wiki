@@ -30,13 +30,14 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Policy Push - add option to push Geography
+1. Open new Issue to track ideas on Notification/Communication API/endpoint
 
 ## Minutes
 
-- X Attendees
+- 38 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/11O0_DTTOymR93WIwUJB-HasfUuqppB6O1R8qx-6LUlg/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/Zj3BXRcrCzRNfq_8k236UjYuJNvVpchOeE4-CKxRBbn_g0D9415uTn-vu4Z64wK8.0ih8VviQYDTW37fJ) - Password `#d9@cYU3`
 
 ### Notes
 
