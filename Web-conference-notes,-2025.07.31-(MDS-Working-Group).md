@@ -41,7 +41,56 @@ _Agenda_
 
 ### Notes
 
-...
+**External References in MDS** - [CDS](https://github.com/openmobilityfoundation/mobility-data-specification/issues/731), [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/946)
+
+_An External Reference object describes a specific feature from an external data source that is relevant to a part of MDS data. This allows MDS users to reference other data sources that impact or provide information about an MDS object, and see more details at an external URL. Data sources can be anything available via a URL, including an existing data standard (CDS, WZDx, CWZ, GTFS, GBFS, MDS, etc), a custom feed, API, document, web page, report, etc._
+
+- Can link to any data spec or API, doc, URL, etc
+- External references https://github.com/openmobilityfoundation/mobility-data-specification/pull/952
+- Pierre, Blue System: has been doing this unofficially, welcome this as a big step forward in a draft proposal, great addition
+
+- Miami, SANDAG - Provider API services, external data references. Need more data in MDS, supplemental data. Revenue Hours, on time performance for transit.
+   - Data outside of MDS get external reports monthly, like crashes, can work with WG to add officially
+   - Could be added in a new time of report
+   - Could do it your way and bring it back to WG on GitHub
+   - Transit - NTD - National Transit Database definition
+   - Funding data in MDS... maybe outside of current MDS structure, maybe part of Provider Reports?
+   - 2.1 will be supporting fixed route, bus stops, breadcrumbs, links to GTFS
+
+**Push Policy** - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/906#issuecomment-2688934169), [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/951)
+
+_Allows agencies to push a newly created policies to operators, similar to the Agency API. This push method creates the opportunity for near real-time communication of policy changes._
+
+- Less overhead, data transfer, easier near real time communications of changes
+- Currently checking Policy monthly, weekly, daily, maybe down to the minute, with a lot of overhead with infrequent changes
+- Did this with CDS push Events
+- Seattle and Blue Systems are planning to use this for 911 to AV digital real time policy and geofencing
+- Pierre: really is the simpilest way to implement push Policy
+
+- Recommend adding new Geography API push - otherwise need to check/fetch it
+- Will make updates faster and maybe more straightforward is if both are push
+- Julia, SFTMA: want the flexibility to push or pull
+- Alex, SFMTA: what is the delay for push vs pull geography
+   - probably not much delay, maybe a few seconds
+   - more about parity and choice for both now - same data object either way
+   - Could get into push for Jurisdictions and Metrics too in MDS 3.0
+
+- Also note that a new issue need to be opened to add "A new Message/Notification/Communication endpoint/API" - Pierre
+
+- MDS release plan 2.1 timeline and open issues https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0
+- There is time to get your thoughts in for 2.1   
+
+**Policy can require authorization** - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/915), [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/949)
+
+- Allows for authentication when use cases justify it
+- Used to be that Policy must be public. Here we are giving the option to make it authenticated if needed.
+
+**Distance travelled rule** - [issue](https://github.com/openmobilityfoundation/mobility-data-specification/issues/908), [PR](https://github.com/openmobilityfoundation/mobility-data-specification/pull/950)
+
+- Adding a 'distance' rule type to the Policy API
+- Example from NYC DOT - every x miles travelled, vehicles need to go into maintenance
+- Maybe carshare VMT road damage fee, etc
+- Already have speed and time, adding distance
 
 ### Chat
 
