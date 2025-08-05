@@ -30,7 +30,7 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. Policy Push - add option to push Geography - Michael ([done](https://github.com/openmobilityfoundation/mobility-data-specification/blob/f18caff4ed697c15441370b5cb137fa685db472e/geography/README.md#geographies---create))
+1. Policy Push - add option to push Geography - Michael OMF ([done](https://github.com/openmobilityfoundation/mobility-data-specification/blob/f18caff4ed697c15441370b5cb137fa685db472e/geography/README.md#geographies---create))
 1. Open new Issue to track ideas on Notification/Communication API/endpoint - Blue Systems
 
 ## Minutes
