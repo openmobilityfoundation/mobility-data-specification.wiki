@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**Car share w/ Bergen, Nivel and WWC**
+**Car share updates w/ Bergen, Nivel and WWC**
 
 _Agenda_ 
 1. Intro and announcements (5 min)
