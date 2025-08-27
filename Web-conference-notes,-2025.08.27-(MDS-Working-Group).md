@@ -11,7 +11,7 @@
 
 _Agenda_ 
 1. Intro and announcements (5 min)
-1. Presentation - Bloomberg What Works Cities Certification and MDS (10 min) - Gene Lenes, Chicago
+1. Presentation - Bloomberg [What Works Cities Certification](https://whatworkscities.bloomberg.org/assessment/) and MDS (10 min) - Gene Leynes, Chicago
 1. [Car share in MDS](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Car%20Share%22%20author%3Abergenklem) - Bergen Norway and [Nivel](https://www.nivel.no/)
 
 **WGSC Meeting Organizers**
