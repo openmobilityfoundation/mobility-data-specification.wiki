@@ -24,7 +24,9 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Review comments on **[Minor additions to vehicle attributes // Car sharing](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)**
+1. Review comments on **[Car_type as an vehicle attribute](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)**
+1. Wait for real world feedback on **[Round-trip car sharing and reservation/reserved](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)**
 
 ## Minutes
 
