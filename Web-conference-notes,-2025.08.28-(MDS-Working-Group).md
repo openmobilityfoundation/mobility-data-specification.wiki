@@ -44,6 +44,7 @@ _Agenda_
 **[Minor additions to vehicle attributes // Car sharing](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870)**
 
 - Adding a new accessories sub area with many of these proposed new optional fields
+- Make sure fields are optional, including prior required field Wheel Drive
 - Use custom attributes area for this and maybe all modes, [like in CDS](https://github.com/openmobilityfoundation/curb-data-specification/pull/182/files). 
 
 **[Car_type as an vehicle attribute](https://github.com/openmobilityfoundation/mobility-data-specification/issues/869)**
@@ -66,6 +67,7 @@ _Agenda_
 **[MDS 2.0 - round-trip car sharing and reservation/reserved](https://github.com/openmobilityfoundation/mobility-data-specification/issues/867)**
 
 - No action taken for this one, moved to MDS 3.0 scope 
+- Haven't been able to demand this data from the operators yet
 
 #### Chat
 
