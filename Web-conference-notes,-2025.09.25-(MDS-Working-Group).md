@@ -29,9 +29,9 @@ _Agenda_
 
 ## Minutes
 
-- X Attendees
+- 46 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1GYdrULhRcFW34NH-Yb2RBuUkKC45uEbOKcaL-nUJ06w/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/6o9BVYNCY84s-QkL5ByyJgHQ8zY-JhdU9Vfm1z766mqjz3sgmruompF8bZP5pxoO.7mj5n5zk1ZPF4jsq) - Password `hmC06&%x`
 
 ### Notes
 
@@ -39,4 +39,52 @@ _Agenda_
 
 #### Chat
 
-...
+* 00:06:21	Bern Grush:	Michael, Bern Grush (Urban Robotics Foundation), here. I apologize that I must leave at 12:29.
+* 00:06:34	Andrew Glass Hastings (OMF):	Hi all! Great to see you. Thanks for joining!
+* 00:06:44	Raphael Dumas (City of Toronto):	Raphael Dumas, Team Lead Data Operations, City of Toronto Transportation Services
+* 00:06:45	Andrew Sedor (City of Calgary):	Andrew Sedor, City of Calgary
+* 00:06:58	Sean Wiedel - Chicago DOT:	Sean Wiedel - Chicago DOT
+* 00:07:02	Michael Schnuerle (OMF):	Agenda page for today with links: https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.09.25-(MDS-Working-Group)
+* 00:07:19	Steph Piperno, DRCOG:	Hello! Steph Piperno, Denver Regional Council of Governments
+* 00:07:22	Robert White:	Robert White - Nashville DOT
+* 00:08:25	Andrew Glass Hastings (OMF):	And more than 2 Billion shared mobility trips have been processed via MDS globally!
+* 00:08:59	Halina Do-Linh (LADOT):	Reacted to "And more than 2 Bill..." with 🎉
+* 00:09:48	Steph Piperno, DRCOG:	Reacted to "And more than 2 Bill..." with 🎉
+* 00:09:53	Raphael Dumas (City of Toronto):	Reacted to "And more than 2 Bill..." with 🎉
+* 00:10:27	Alex Demisch (SFMTA):	Reacted to "And more than 2 Bill…" with 🎉
+* 00:10:52	Melrose Pan (ORNL):	Reacted to "Robert White - Nashv..." with 👋
+* 00:11:22	Aylene McCallum (OMF):	OMF Members - please don't forget to register for CoMotion LA (with OMF Summit programming integrated into the event) using your complimentary tickets as an OMF member.  Feel free to reach out to me if you missed the instruction email I sent out earlier this month.  Each OMF Commercial Member receives 2 complimentary tickets
+* 00:12:06	Aylene McCallum (OMF):	And as a reminder all public agencies can register for CoMotionLA for free - OMF membership is not required (but encouraged!) :)
+* 00:12:30	Andrew Glass Hastings (OMF):	Hoping you all will join us next week Tuesday for a webinar on emerging uses of MDS…
+* Seattle on real-time digital policy
+* DC - crash/incident data
+* Chicago - sidewalk robots
+* Philly - ROW digitization
+* Please join and spread the word!
+* https://www.eventbrite.com/e/emerging-mds-applications-in-the-right-of-way-tickets-1669156525099?aff=oddtdtcreator
+* 00:12:31	Michael Schnuerle (OMF):	Reacted to "Robert White - Nashv..." with 👋
+* 00:13:45	Michael Schnuerle (OMF):	Reacted to "Hoping you all will ..." with 🌟
+* 00:14:03	Raphael Dumas (City of Toronto):	Reacted to "Hoping you all will ..." with 🌟
+* 00:17:54	Michael Schnuerle (OMF):	Reacted to "OMF Members - please..." with 🏔️
+* 00:18:11	Michael Schnuerle (OMF):	Reacted to "And as a reminder al..." with ✅
+* 00:20:24	Michael Schwartz (INRIX):	This is how many of INRIX’s Enterprise parking customers use our APIs — looking for available spaces near where their vehicles are
+* 00:22:41	Aylene McCallum (OMF):	This is so interesting!!
+* 00:24:44	Michael Schwartz (INRIX):	As you can see from the bullet, some of those things that were outside the spec (e.g., push API for CDS Events) are now going to be part of the spec
+* 00:25:02	Michael Schwartz (INRIX):	Part of what makes projects like this interesting is we are pushing the boundaries of specs like CDS and MDS and then making them part of the standard as it grows/evolves
+* 00:25:37	Michael Schnuerle (OMF):	Reacted to "Part of what makes p..." with 👍
+* 00:27:33	jacob sherman, portland (he/him):	Reacted to "And more than 2 Bill..." with 🎉
+* 00:27:33	Matt Davis. (Populus):	Populus has been getting CDS via push for quite a while as well.
+* 00:27:45	Michael Schwartz (INRIX):	Reacted to "Populus has been get..." with ❤️
+* 00:28:06	jacob sherman, portland (he/him):	Here's a copy of our pilot report for anyone who's interested: Zero-Emission Delivery Zones Pilot Executive Report | Portland.gov
+* 00:28:54	Michael Schnuerle (OMF):	Reacted to "Here's a copy of our..." with 👍
+* 00:29:28	Michael Schnuerle (OMF):	List of some of the 1,000 cities and 200 mobility service providers known to be using MDS: https://www.openmobilityfoundation.org/mds-users/
+* 00:31:06	Andrew Glass Hastings (OMF):	Fantastic feedback loop that makes the specs better! Props! 🥰
+* 00:31:28	jacob sherman, portland (he/him):	Reacted to "Fantastic feedback l..." with 👍
+* 00:32:56	Michael Schnuerle (OMF):	MDS 2.1 release plan: https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0
+* 00:35:15	Aylene McCallum (OMF):	Reacted to "Part of what makes p..." with 👍
+* 00:35:16	Aylene McCallum (OMF):	Reacted to "Populus has been get..." with ❤️
+* 00:39:37	Vladimir Gallegos LADOT:	Reacted to "Michael, Bern Grush ..." with 👍🏼
+* 01:06:02	Vignesh Ram (Serve Robotics):	Unfortunately have to hop for another call. Thank you all!
+* 01:06:40	Anna Ward (Blue Systems):	True that @Vladimir Gallegos LADOT!
+* 01:07:18	Andrew Sedor (City of Calgary):	Thank you!
+* 01:07:21	Magnus Ihrefors - Helsingborg:	Thank you all, very interesting!
