@@ -12,7 +12,7 @@
 _Agenda_ 
 1. Intro and announcements (5 min)
 1. Presentation - MDS for Cargo Bike Delivery - Portland PBOT
-1. MDS 2.1 Consensus Checkpoint
+1. [MDS 2.1](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) Consensus Checkpoint
    1. Breakout Groups
 
 **WGSC Meeting Organizers**
