@@ -25,7 +25,10 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Support Delivery of goods, food, packages, freight. Created a [discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements.
+1. Use of MDS for Transit (beyond [fixed route](https://docs.google.com/presentation/d/1GYdrULhRcFW34NH-Yb2RBuUkKC45uEbOKcaL-nUJ06w/edit?slide=id.g3832ba252ef_0_566#slide=id.g3832ba252ef_0_566)) - passenger counts, boardings, etc?
+1. Using [Incidents](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957) to track violations and enforcement. Other incident types needed?
+1. How can MDS support infrastructure issue recording, like sidewalk, curb cut, signal issues? Need to start detailed discussion.
 
 ## Minutes
 
@@ -35,7 +38,77 @@ _Agenda_
 
 ### Notes
 
-...
+- Over 200 commercial mobility service providers send MDS and CDS to cities, and receive it from cities. 
+- These companies operate in over 1,000 cities in dozens of countries around the world. 
+
+**MDS for Cargo Bike Delivery** - Portland PBOT
+
+- Electric box truck bikes
+- SMART curb collab, tech side digital back end (B-line)
+- MDS allowed views of trips in and around delivery area, demand
+- Real time availability for companies in the ecosystem, working with small companies now, larger ones soon.
+- INRIX already has relationship with many vehicle operators to get that info to them using MDS Policy and CDS Curbs
+- Delivery data using MDS and CDS is much like data coming in from micromobility
+- Useful for infrastructure and bike lanes, river crossings, lane widths, intersections, etc
+- Some vendors didn't use CDS right, but corrected that with city and vendors like Ride Report and INRIX devs
+- 70% of users in the delivery zones were not allowed, like Uber, Door Dash, small companies, etc.
+- Brought CDS push APIs to the next release based on needs identified in the pilot
+- Over 2 billion MDS trips known to be tracked globally. 
+- Being part of the OMF from the beginning has really helped build this ecosystem
+- helps Portland see everything in the same way: scooters, bikeshare, car share, cargo delivery
+- From a data operator perspective it makes it easier to integrate and use and visualize data.
+- INRIX providing MDS as a service rather than into custom specs, building to it
+
+**MDS 2.1 Consensus Checkpoint**
+
+- We have a [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0)
+
+_MDS 2.1 Major Features_
+
+1. Incidents and Crashes: New endpoint to capture unplanned stops, remote takeovers, ADS dis/engagement, tip overs, harsh braking/acceleration, near misses, vandalism, theft, crashes and details where possible for all Modes
+1. Real-time Policy: Better real-time options and a new push option. Also a new distance travelled rule
+1. Fixed Routes: Support for bus/shuttle/fixed route/fleets and connecting to GTFS trips, stops, and schedules
+1. AV and Robotaxi details: Clearer that MDS fully supports AVs and robotaxis, both sending and receiving data, and special stopping events
+1. Car Share Additions: new car types and vehicle attributes and properties
+
+_MDS 2.1 Additional Features_
+
+General
+- Move Stops, Metrics, Jurisdiction out of Beta
+- External references to connect to other specs/docs
+
+Provider/Agency
+- Add lifecycle operations service start and end to Vehicles
+- Clarify start, stop, cancel, end events 
+- Clarify relationship between Vehicles and Vehicles/status 
+- Multiple /vehicles requests at once 
+	
+Policy
+- Clarify Policy can require Authorization 
+- Add geographies filter to Policy Requirements
+
+Delivery
+- Support for general food, goods, package delivery
+
+**Breakout Group ideas**
+
+LA, Blue Systems. OMF
+- Real time policy improvements
+- LA use of MDS for fixed routes
+- Bikeshare operators moving to MDS
+
+Serve, LA, Toronto, Chicago, Helsingborg
+- Curb allocation using MDS to know needs
+- Help with infrastructure like curb cuts, light timing
+- Incidents
+- Right of way specifications
+
+LA, Calgary, Sweden, Populus
+- AVs on MDS
+- Bikeshare needs and MDS integration
+- Enforcement and violations knowledge 
+- transit integration and communication. Transfers between systems. Back to source systems 
+- NYC universal transit, discount programs
 
 #### Chat
 
