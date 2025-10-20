@@ -18,7 +18,7 @@ _Agenda_
 
 **WGSC Meeting Organizers**
 
-- Host: Vlad Gallegos, LADOT
+- Host: Pierre Bouffort, Blue Systems
 - Facilitator: Michael Schnuerle, OMF
 - Preparation: Michael Schnuerle, OMF
 - Outreach: Michael Schnuerle, OMF
