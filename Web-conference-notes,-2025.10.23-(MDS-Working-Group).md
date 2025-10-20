@@ -12,7 +12,9 @@
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. Support Delivery of goods, food, packages, freight 
-   1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements - led by Boston, with discussion from Portland, Blue Systems, LADOT
+   1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements
+   1. Led by Boston, with discussion from Portland, Blue Systems, LADOT
+   1. Pull Request of suggested changes forthcoming
 
 **WGSC Meeting Organizers**
 
