@@ -14,7 +14,7 @@ _Agenda_
 1. Support Delivery of goods, food, packages, freight 
    1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements
    1. Led by Boston, with discussion from Portland, Blue Systems, LADOT
-   1. Pull Request of suggested changes forthcoming
+   1. [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/959) of suggested changes
 
 **WGSC Meeting Organizers**
 
@@ -31,7 +31,7 @@ _Agenda_
 ## Minutes
 
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/1TDuABCJA-Au34JjRhlm63R8BPPmNUhawVbh_dr0JG1s/edit?usp=sharing)
 - [Recording]() - Password ``
 
 ### Notes
