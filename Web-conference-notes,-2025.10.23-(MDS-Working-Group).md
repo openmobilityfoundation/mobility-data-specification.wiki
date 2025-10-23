@@ -26,13 +26,13 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements
 
 ## Minutes
 
-- X Attendees
+- 53 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1TDuABCJA-Au34JjRhlm63R8BPPmNUhawVbh_dr0JG1s/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/Ev22Y2aLvVqIA8nHYIGsEhQULf58w4A8wKHBko5EzdeWqbp_MWy-GGNFjt-rrUfr.e44dV58RVSMDRsKJ) - Password `+&u7S?6s`
 
 ### Notes
 
@@ -40,4 +40,54 @@ _Agenda_
 
 #### Chat
 
-...
+* 00:09:46	Aylene McCallum, Open Mobility Foundation:	Welcome everyone!  I'm Aylene McCallum, Director of Partnerships & Development at the OMF and I'm based in Denver, Colorado
+* 00:09:50	Michael Schnuerle (OMF):	Agenda for today https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.10.23-(MDS-Working-Group)
+* 00:10:02	Bern Grush:	Bern Grush, Urban Robotics Foundation, we draft ISO standard series ISO 4448 - Public-area mobile robots.
+* 00:11:48	Chad Agate (Autolane):	Replying to "Welcome everyone!  I..."
+* Hi Aylene!
+* 00:14:48	Bern Grush:	Bern Grush, Pudocity Inc, we develop systems for orchestrating AV pickup/drop-off for goods and passengers according to ISO DTS 25614
+* 00:16:04	Nivel | Harald Sævareid:	Harald Sævareid from Nivel, we deliver a complete platform to empower cities and businesses to get the most out of connected mobility, with geo-fencing and MDS data exchange. Let’s connect: https://www.linkedin.com/in/haraldsaevareid/
+* 00:17:14	Andrew Glass Hastings (OMF):	Hi all - thanks for being here! If you haven’t already please change your name in Zoom to include your organization, city or company. Scroll over your name and under ‘more’ chose rename. Thanks!
+* 00:18:22	Michael Schnuerle (OMF):	Boston’s MDS issue with data request: https://github.com/openmobilityfoundation/mobility-data-specification/issues/957
+* 00:18:31	stefan w Seattle DOT:	Hello all. Stefan here - Seattle DOT Mobility Solutions Manager. Excited to learn about Boston’s approach.
+* 00:15:09	Aylene McCallum, Open Mobility Foundation:	Could you share more detail about the individual objectives related to some of the individual data requirements in the monthly reporting?
+* 00:16:10	Raphael Dumas (City of Toronto):	Fully respect the privacy concern, I feel like there's a tension between that (reducing the resolution of the dropoff location) and understanding curb usage. I would theorize some amount of illegal behaviour revolves around mismatch in supply & demand for curb
+* 00:18:26	Raphael Dumas (City of Toronto):	Replying to "Fully respect the pr..."
+* If the majority of residential curb parking is going to be "illegal" feels like the privacy concern is being voided.
+* 00:18:36	Bern Grush:	@sam Brenner. I just met with Mass Robotics and ASTM regarding RELATED standards’ issues for mobile robotics including for delivery. So considerable overlap. Not competitive. Can we talk? bern@urbanroboticsfoundation.org
+* 00:19:51	Bern Grush:	AND should apply to all types of PMRs (security, maintenance, etc., operating in SAME SPACES!)
+* 00:20:05	Raphael Dumas (City of Toronto):	Should the icon be box related so it is more inclusive of the variety of modes carrying the "boxes"?
+* 00:20:05	Sam Brenner | City of Boston:	@bern happy to chat!  My office (Office of Emerging Technology) has worked with the MassRobotics in the past
+* 00:20:26	stefan w Seattle DOT:	A few questions (that you may have covered and I missed): Is the MDS account attached to the delivery driver or a vehicle? (Thinking about someone who may switch modes or vehicles); How does the driver submit this information? (Assuming it is manually within a mobile app? If so can you talk more about the app on their phone?) Thanks!
+* EDIT: I’m also realizing that this may be targeting a larger app that is pushing this to various drivers. So, in that case, I suppose the entry is happening through the delivery app. (Strike my former questions)
+* EDIT2: agree with the Pierre comment on tracking the trip as opposed to every individual order. Seems more scalable.
+* 00:20:27	Jeff Lambart | City of Boston:	Replying to "Fully respect the ..."
+* @Amelia Capone (Boston) - correct me if I'm wrong, but I believe for illegal behavior we are primarily concerned with excessive speed and traveling the wrong way down one way streets
+* 00:21:07	Bern Grush:	@sam I sent LI connect request
+* 00:21:17	Sam Brenner | City of Boston:	@Aylene McCallum, Open Mobility Foundation -  The primary objectives are improving safety and reducing congestion.   The data requirements are all designed for understanding movement patterns with some degree of anonymity
+* 00:21:51	Shin-pei Tsay | City of Boston:	Replying to "Fully respect the pr..."
+* Excessive speed, wrong way, double parking at the curb, and mopeds using bike lanes
+* 00:24:58	Bern Grush:	Device ID is CRITICAL for many other PMR standards issues.  Not just delivery.
+* 00:24:58	Bern Grush:	Standards need to be focussed on PLACE, CONTEXT. “Delivery” is merely one case.  Already 23 states and 6 countries have this built-in language constraint. Only Estonia sorted this, and only after 2nd rewrite!
+* 00:28:53	Shin-pei Tsay | City of Boston:	The main difference between freight and food though is that delivery platforms are more point to point, 1:1 or 1:5 at most, whereas freight can have much more volume
+* 00:29:08	Shin-pei Tsay | City of Boston:	Also food platforms tend to be on-demand whereas freight isn’t necessarily on-demand
+* 00:29:12	Bern Grush:	how many PUDO points rather than “package count”
+* 00:29:38	Raphael Dumas (City of Toronto):	Re: pooling, we do this to deduplicate pooled trips by ride-hailing (reorder events by timestamps), could a post-hoc data processing do this and calculate cumulative "ons" and "offs" to get a load in the vehicle by time?
+* 00:33:10	Anna Ward (Blue Systems):	Any cities on the call that are interested in learning more about this from Blue Systems, feel free to reach out to me: anna.ward@bluesystems.ai
+* 00:35:54	Michael Schnuerle (OMF):	Pull request https://github.com/openmobilityfoundation/mobility-data-specification/pull/959
+* 00:40:20	Bern Grush:	@chad. I am reaching out to you on LI re Pudocity. (says Ben)
+* 00:45:28	Aylene McCallum, Open Mobility Foundation:	We really appreciate everyone who was able to make it today - and your robust conversation in the chat!  If you would like to set up a one on one conversation about this or anything else related to our work, please don't hesitate to reach out to me at aylene@openmobilityfoundation.org OR feel free to add to the conversation on GitHub.
+* 00:46:20	Aylene McCallum, Open Mobility Foundation:	As a reminder, this work to shepherd these conversations is supported by our public and commercial members! Thank you!
+* If your organization would like to explore membership as well, please reach out.
+* 00:48:03	Chad Agate (Autolane):	Replying to "@chad. I am reaching..."
+* @Bern Grush sounds great!  Looking forward to the chat.  chad@goautolane.com
+* 00:50:14	Raphael Dumas (City of Toronto):	I have to bounce. Interesting discussion!
+* 00:50:34	Amelia Capone (Boston):	Thanks everyone for the support and ideas!
+* 00:51:41	Michael Schwartz, INRIX:	How does the proposal want to work out the fact that the beginning of a chained trip (journey) is also the end of the previous trip? Kind of negates the privacy approach of having the trip ends relate to geographies rather than lat/longs
+* 00:52:22	Shin-pei Tsay | City of Boston:	Thanks for the great discussion
+* 00:53:06	Bern Grush:	Thank you for all this, Michael, Aylene, and Andrew!
+* 00:53:46	stefan w Seattle DOT:	Thank you Boston, and OMF team. Will be considering much of this with our team in Seattle.
+* 00:53:59	Aylene McCallum, Open Mobility Foundation:	The question Michael poses is a great example of a question our community can help address
+* 00:54:52	Jeff Lambart | City of Boston:	I have to jump off but this is so useful for our implementation - thank you all!
+* 00:56:48	Chad Agate (Autolane):	I’m really curious if anyone has started to put this in practice with the TNCs and Delivery Apps?  Do the APIs exist to get this data?
+* 00:58:36	Jeannie Park (LADOT):	Thanks everyone!
