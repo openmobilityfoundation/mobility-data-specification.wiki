@@ -34,11 +34,11 @@ _Agenda_
 - [OMF Slides](https://docs.google.com/presentation/d/1TDuABCJA-Au34JjRhlm63R8BPPmNUhawVbh_dr0JG1s/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/Ev22Y2aLvVqIA8nHYIGsEhQULf58w4A8wKHBko5EzdeWqbp_MWy-GGNFjt-rrUfr.e44dV58RVSMDRsKJ) - Password `+&u7S?6s`
 
-### Notes
+## Notes
 
 ...
 
-#### Chat
+## Chat
 
 * 00:09:46	Aylene McCallum, Open Mobility Foundation:	Welcome everyone!  I'm Aylene McCallum, Director of Partnerships & Development at the OMF and I'm based in Denver, Colorado
 * 00:09:50	Michael Schnuerle (OMF):	Agenda for today https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.10.23-(MDS-Working-Group)
