@@ -27,6 +27,8 @@ _Agenda_
 ## Action Items and Decisions
 
 1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements
+   1. how to track "unsafe and illegal operations by delivery drivers - i.e. speeding, illegal turn, double-parking, etc." - MDS incidents
+
 
 ## Minutes
 
@@ -37,7 +39,30 @@ _Agenda_
 
 ## Notes
 
-...
+Over 200 commercial mobility service providers send MDS and CDS to cities, and receive it from cities. These companies operate in over 1,000 cities in dozens of countries around the world. 
+
+New OMF members: Serv Robotics, Bicycle Transit Systems, Turnstone
+
+**Boston Delivery Ordinance**
+
+- Art Pierce from Boston OMF Board is on call
+- Sam and Amelia from Boston on call explaining ordinance
+
+- Amelia sharing slides 
+- Focussed on companies that have 1 million orders or more and start or end in Boston
+- Permit with OMF member Passport
+- Use this as an educational opportunity as well for delivery drivers
+- Info to support congestion management
+- Came from concern on our streets from residents
+- Also includes other info like "unsafe and illegal operations by delivery drivers - i.e. speeding, illegal turn, double-parking, etc." Could be put into new issue
+
+**MDS Delivery proposal**
+
+- Incidents in 2.1 including things that interrupt a trip
+- MDS will support delivery of goods, food, packages, freight
+- Portland and LADOT included their needs for Delivery
+- MDS support all in Boston requirements, except for census FIPS code (in proposed change)
+- Blue Systems: 
 
 ## Chat
 
