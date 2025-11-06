@@ -27,8 +27,13 @@ _Agenda_
 ## Action Items and Decisions
 
 1. [Discussion area](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957), leave your needs and data requirements
-   1. how to track "unsafe and illegal operations by delivery drivers - i.e. speeding, illegal turn, double-parking, etc." - MDS incidents
-
+   1. Are Incidents enough to track "unsafe and illegal operations by delivery drivers - i.e. speeding, illegal turn, double-parking, etc." - may need more incident types, like CDS [Enforcements and Violations](https://github.com/openmobilityfoundation/curb-data-specification/blob/release-1.1.0/data-types.md#enforcement)
+   1. Clarify that shifts are made up of journeys, journeys made up of trips. Trips could have multiple orders, orders could have multiple packages.
+   1. Might need array of package/orders details (delivery type, order_id, costs) 
+   1. Shift_id allows chaining of journeys.  Is this the right name (some term bigger than a journey for freight solution), or is there another additional field needed? 
+   1. Digital policy - how does MDS Policy support density? Eg cap on number of vehicles in an area. New policy type needed?
+   1. Statistical areas - Change to array from string? Is there only one area per event?
+   1. If you want a statistical area for an end, but lat/lon for a start, how do you account for privacy? What change in spec could support this?
 
 ## Minutes
 
