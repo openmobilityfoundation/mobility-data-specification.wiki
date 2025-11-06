@@ -62,7 +62,44 @@ New OMF members: Serv Robotics, Bicycle Transit Systems, Turnstone
 - MDS will support delivery of goods, food, packages, freight
 - Portland and LADOT included their needs for Delivery
 - MDS support all in Boston requirements, except for census FIPS code (in proposed change)
-- Blue Systems: 
+- Blue Systems: want to support multiple orders on trips. With freight we are going to have 100s of parcels and trips. Dozens of parcels possible for a trip end for a skyscraper
+   - Shifts made up of journeys, journeys made up of trips. (**Action**: clarify this in spec)
+   - would like a cargo quantity field or similar
+   - might need array of package/orders details (delivery type, order_id. Cost, to assess fees?) - **Action**
+- Portland needs type of delivery field
+- With incidents, there is a report_id for external linking, could add order_id for Delivery
+- Parcels add more quantity, vs food. Need to account for that
+- Shifts made up of journeys, journeys made up of trips. Trips could have multiple orders, orders could have multiple packages... **Action**
+- Could cross link delivery to CDS Events, for each item, get details with that instead of MDS
+
+- Portland: Overlap of delivery of goods, then passenger trip in same vehicle. 
+  - Solution might be to record each trip in each relevant mode, ie Pass Services and Delivery each get trip details
+
+- LADOT: Type of driver, interventions. Can come through in incidents
+  - Multiple deliveries in a single trip
+  - Digital policy - does MDS Policy support density. Eg cap on number of vehicles in an area, like robots at a building... Would need to be per operator - **Action**
+  - Type of origin of trip/delivery
+  - Software version of device, like in CDS
+
+- Incidents proposal
+  - Delivery in text, keep Delivery Robots in code, will change in MDS 2.0
+  - Shift_id allows chaining of journeys.  Is this the right name, is there another field needed? Some term bigger than a journey for freight solution. **Action**
+  - Payload_type - might need to be an array, for each order and/or package
+  - Statistical areas - **Action** change to array from string? Is there only one per event?
+     - a company would need to know when their vehicles are in that area, eg census block, and send over that block id in MDS 
+     - vendors can help cities with this and integrations with operators
+  - Can use custom areas with event_geographies - created by city, consumed and used by operators, they send along that ID back to city when vehicle event happens
+
+- Recommend Boston and others use the Policy [Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#requirement) feature file, to clarify what fields you need for your program/ordinance. Can leave out end location, use statistical area instead, for example.
+
+- Open question about overlapping trips and privacy, if you want a statistical area for an end, but lat/lon for a start, how do you account for privacy. **Action**
+   - Maybe ask for census block for start as well, instead of lat/lon...
+
+- Chicago and NYC are also interested in this.
+
+- Leave your thoughts on GitHub, since we want to wrap this up in 2 months for CDS 2.1 release.
+
+- Confirmed that the delivery app companies are the ones sending the MDS data, not the restaurants.
 
 ## Chat
 
