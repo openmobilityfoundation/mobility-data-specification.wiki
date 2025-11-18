@@ -7,6 +7,8 @@
 
 ## **Agenda**
 
+<img src="https://i.imgur.com/bw2O9t8.png" width="200" align="right" alt="MDS Modes - Delivery Robots" border="0">
+
 **Delivery Details**
 
 _Agenda_ 
