@@ -11,6 +11,8 @@
 
 **Delivery Details**
 
+Building on our last public [working group meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.10.23-(MDS-Working-Group))
+
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. MDS Delivery Overview (10 mins)
