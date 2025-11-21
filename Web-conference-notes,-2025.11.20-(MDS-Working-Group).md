@@ -35,9 +35,10 @@ _Agenda_
 
 ## Minutes
 
-- X Attendees
+- 49 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1jDm1sNaBubi-U9RNZRWOqIRKazapuz_fiO5px4pok7c/edit?usp=sharing)
-- [Recording]() - Password ``
+- [Recording](https://us02web.zoom.us/rec/share/8jOyhtjGfbt1JXTQHmloo2F8Vx3zB1xIZlV7-UYp0ffqdCRoUY75nRStypJ05BH9.9THacieAXRy0p6RE?startTime=1763658313000)
+Passcode: `$Ski=w8o`
 
 ## Notes
 
