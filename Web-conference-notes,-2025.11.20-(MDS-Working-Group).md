@@ -32,6 +32,7 @@ _Agenda_
 ## Action Items and Decisions
 
 1. Review [Pull Request](https://github.com/openmobilityfoundation/mobility-data-specification/pull/959) of suggested changes and leave comments now
+1. Merge changes to the MDS 2.1 development branch by early December
 1. Boston to review proposal to see if it meets their needs now
 
 ## Minutes
