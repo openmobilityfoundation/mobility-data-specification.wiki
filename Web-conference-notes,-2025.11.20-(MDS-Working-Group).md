@@ -59,15 +59,21 @@ Passcode: `$Ski=w8o`
 - INRIX question, are incidents being used yet? No will be in MDS 2.1 in Q1 2026, DC may use it before then. ([meeting recap](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2025.07.10-(MDS-Working-Group)))
 - Review of the new shift, route, journey, trip, order combination examples added to spec using [Mermaid code](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 
+_Diagrams_
+
 - Journeys are flexible, can be adapted to tie trips together in a way that makes sense for the city program and vendors. 
 - Overlapping orders can be tracked separately (optional) from first order, start of delivery, to stop at location, to hand off to customer, in an array
 - Route ID allows breakdown of journeys, not tied to a worker or shift
 - Similarities to SFMTA transit services. Many of these concepts could apply to transit. Route_id in Passenger?
 - Diagrams will be updated in other modes using Mermaid and better examples
 
+_Caps_
+
 - MDS Policy does support caps on one operator for any defined geography
 - Not possible across all operators, specify for each provider
 - Would need a new MDS endpoint under Policy maybe, something like a /status or /information endpoint, that can broadcast collective information about the state of the city, like how many vehicles of which types are in which geographies. The city would get this data from each operators via MDS, then process and broadcast this out for everyone, and then could include total caps for an area that everyone would have to adjust to. A global cap would need an 'orchestrator' (ie, city). Example of max counts of robots in any crosswalk.
+
+_Location details_
 
 - How to fuzz start and not the end, with connected trips overlapping.
 - Could use order pickup_address field as the start, stat area could be used on both sides of trip
