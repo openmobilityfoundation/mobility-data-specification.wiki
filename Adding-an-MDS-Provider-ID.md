@@ -8,9 +8,11 @@ You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue)
 
 ## Pull Request
 
-If you are comfortable with GitHub, you can [create a pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) to add a new row of information needed for your company, in CSV format:
+If you are comfortable with GitHub, you fork the `dev` branch to your GitHub account, make your update there by adding a new row of information needed for your company, in CSV format with these fields:
 
 `provider_name,mode_id,provider_id,url,mds_api_url,gbfs_api_url`
+
+Then [create a pull request](https://github.com/openmobilityfoundation/mobility-data-specification/pulls) from your account's repository back to the OMF MDS `dev` branch.
 
 **Examples**:
 
@@ -34,7 +36,7 @@ If you are comfortable with GitHub, you can [create a pull request](https://gith
 
 **Important**
 
-If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/). Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) button on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
+If it's your first time contributing, you must sign the [Contributor License Agreement](https://www.openmobilityfoundation.org/how-to-contribute/) if you are doing a Pull Request. Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed) button on your Pull Request page and follow the instructions. We cannot merge your changes until this is complete.
 
 Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
 
