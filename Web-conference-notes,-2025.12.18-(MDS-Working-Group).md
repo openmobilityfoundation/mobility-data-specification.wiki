@@ -15,7 +15,6 @@ Time permitting, we will also allow attendees to share links to their CDS projec
 
 _Agenda_ 
 1. Intro and announcements (10 min)
-1. MDS Delivery Overview (10 mins)
 1. 2025 MDS Showcase
    1. Seattle DCAAMP (15 mins)
    1. Portland B-Line (15 mins)
