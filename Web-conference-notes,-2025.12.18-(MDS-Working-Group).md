@@ -11,7 +11,7 @@
 
 We will have presentations on MDS use in 2025 by Seattle and Portland.
 
-Time permitting, we will also allow attendees to share links to their CDS projects.
+Time permitting, we will also allow attendees to share links to their MDS projects.
 
 _Agenda_ 
 1. Intro and announcements (10 min)
