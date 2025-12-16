@@ -19,6 +19,7 @@ References the latest version of MDS, which is MDS 2.1.x (when release is approv
 - [Metered Parking Fees](#metered-parking-fees)
 - [Tiered Parking Fees Per Hour](#tiered-parking-fees-per-hour)
 - [Tiered Parking Fees Total](#tiered-parking-fees-total)
+- [Real-time Emergency Notifications](#real-time-emergency-notifications)
 - [Real-Time Check for Update](#real-time-check-for-update)
 
 ## Operating Area
@@ -885,6 +886,39 @@ For example, if a vehicle is parked for 6.5 hours, it will be charged $10 on exi
 ```
 
 [Top](#table-of-contents)
+
+## Real-time Emergency Notifications
+
+A no travel geofence radius around a fire reported by a 911 call.
+
+```
+{
+ "name": "No Travel Emergency", 
+ "policy_id": "d78625e9-5a7f-45ae-afab-18ee946acf8f", 
+ "provider_ids": [], 
+ "description": "A vehicle should not be in one of these defined areas, regardless of status.", 
+ "start_date": 1617260400000, 
+ "end_date": null, 
+ "published_date": 1630099948146, 
+ "rules": [
+  {
+   "name": "No Ride Zone", 
+   "rule_id": "a2393d69-18a2-44f6-8467-744313a956ed", 
+   "geographies": [
+    "f0313182-1ce6-4b3f-a7ce-87ff90051462"
+   ], 
+   "states": { }, 
+   "rule_units": "devices", 
+   "minimum": null, 
+   "maximum": 0, 
+   "start_time": 1617260400000, 
+   "end_time": 1630099948146, 
+   "messages": "Fire reported by 911. Emergency response incoming. Avoid the area.", 
+   "value_url": null
+  }
+ ]
+}
+```
 
 ## Real-Time Check for Update
 
