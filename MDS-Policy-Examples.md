@@ -891,30 +891,34 @@ For example, if a vehicle is parked for 6.5 hours, it will be charged $10 on exi
 
 A no travel geofence radius around a fire reported by a 911 call.
 
-```
+```json
 {
  "name": "No Travel Emergency", 
  "policy_id": "d78625e9-5a7f-45ae-afab-18ee946acf8f", 
  "provider_ids": [], 
- "description": "A vehicle should not be in one of these defined areas, regardless of status.", 
- "start_date": 1617260400000, 
+ "description": "A vehicle should not be in one of these defined areas, regardless of status. Policy automatically created following dispatch L1, matching rule 'High priority Geofencing'", 
+ "start_date": 1765921663499, 
  "end_date": null, 
- "published_date": 1630099948146, 
+ "published_date": 1765921663560, 
  "rules": [
   {
-   "name": "No Ride Zone", 
+   "name": "No Ride Zone. Geofence rule for incident F250172990", 
    "rule_id": "a2393d69-18a2-44f6-8467-744313a956ed", 
+   "rule_type": "time",
    "geographies": [
     "f0313182-1ce6-4b3f-a7ce-87ff90051462"
    ], 
    "states": { }, 
-   "rule_units": "devices", 
-   "minimum": null, 
-   "maximum": 0, 
+   "rule_units": "seconds", 
+   "minimum": 0, 
+   "maximum": 0,
+   "inclusive_minimum": true,
+   "inclusive_maximum": true, 
    "start_time": 1617260400000, 
    "end_time": 1630099948146, 
-   "messages": "Fire reported by 911. Emergency response incoming. Avoid the area.", 
-   "value_url": null
+   "messages": {
+      "en-US": "Fire reported by 911. Emergency response incoming. Avoid the area." 
+   }
   }
  ]
 }
@@ -924,7 +928,7 @@ A no travel geofence radius around a fire reported by a 911 call.
 
 If the `last_updated` query string parameter is set to "true", then there is no `data` payload returned. The file will only contain the `version` and `last_updated` fields. This is useful to check for updates the Policy feed frequently (every few seconds, or even less frequently), so you then know to fetch the entire file to see what's new.
 
-```
+```json
 {
   "version": "x.y.z",
   "last_updated": 1570035222868
