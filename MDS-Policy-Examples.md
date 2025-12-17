@@ -142,8 +142,7 @@ The vehicle should not be in one of these defined areas regardless of status.
    "maximum": 0, 
    "start_time": null, 
    "end_time": null, 
-   "messages": null, 
-   "value_url": null
+   "messages": null
   }
  ]
 }
