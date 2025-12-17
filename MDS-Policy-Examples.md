@@ -19,7 +19,8 @@ References the latest version of MDS, which is MDS 2.1.x (when release is approv
 - [Metered Parking Fees](#metered-parking-fees)
 - [Tiered Parking Fees Per Hour](#tiered-parking-fees-per-hour)
 - [Tiered Parking Fees Total](#tiered-parking-fees-total)
-- [Real-time Emergency Notifications](#real-time-emergency-notifications)
+- [Real-time Emergency - No Travel](#real-time-emergency---no-travel)
+- [Real-time Emergency - Slow Speed](#real-time-emergency---slow-speed)
 - [Real-Time Check for Update](#real-time-check-for-update)
 
 ## Operating Area
@@ -887,7 +888,7 @@ For example, if a vehicle is parked for 6.5 hours, it will be charged $10 on exi
 
 [Top](#table-of-contents)
 
-## Real-time Emergency Notifications
+## Real-time Emergency - No Travel
 
 A no travel geofence radius around a fire reported by a 911 call.
 
@@ -906,9 +907,12 @@ A no travel geofence radius around a fire reported by a 911 call.
    "rule_id": "a2393d69-18a2-44f6-8467-744313a956ed", 
    "rule_type": "time",
    "geographies": [
-    "f0313182-1ce6-4b3f-a7ce-87ff90051462"
+      "f0313182-1ce6-4b3f-a7ce-87ff90051462"
    ], 
    "states": { }, 
+   "vehicle_types": [
+      "car"
+   ],
    "rule_units": "seconds", 
    "minimum": 0, 
    "maximum": 0,
@@ -923,6 +927,48 @@ A no travel geofence radius around a fire reported by a 911 call.
  ]
 }
 ```
+
+[Top](#table-of-contents)
+
+## Real-time Emergency - Slow Speed
+
+A 5mph slow speed requirement for an aid response notice to a specific area around a location. 
+
+```json
+{
+   "name": "Incident F250172986 for Dispatch H1 response policy",
+   "policy_id": "651e9b5b-ae12-4e14-8bef-90a3f938abd3",
+   "provider_ids": [
+      "7e731b84-2696-41cb-8034-a3ecd5027510"
+   ],
+   "description": "Policy automatically created following dispatch H1, matching rule 'Aid response Speed limit'",
+   "start_date": 1765921303298,
+   "end_date": null,
+   "published_date": 1765921303424,
+   "prev_policies": [],
+   "rules": [
+   {
+      "name": "Speed limit rule for incident F250172986, dispatch H1 and matching rule 'Aid response Speed limit'",
+      "rule_id": "f5f5a70e-0d9e-43a4-a16b-2b2f9754f67d",
+      "rule_type": "speed",
+      "geographies": [
+         "b5dba64f-5217-4fe6-a8b7-6c4a0f59967a"
+      ],
+      "states": {},
+      "rule_units": "mph",
+      "vehicle_types": [
+         "car"
+      ],
+      "maximum": 5,
+      "minimum": 0,
+      "inclusive_minimum": true,
+      "inclusive_maximum": true
+   ]
+   }
+}
+```
+
+[Top](#table-of-contents)
 
 ## Real-Time Check for Update
 
