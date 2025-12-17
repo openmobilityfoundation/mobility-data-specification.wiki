@@ -963,8 +963,8 @@ A 5mph slow speed requirement for an aid response notice to a specific area arou
       "minimum": 0,
       "inclusive_minimum": true,
       "inclusive_maximum": true
-   ]
    }
+ ]
 }
 ```
 
