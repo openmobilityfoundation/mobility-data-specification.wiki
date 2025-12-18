@@ -2,7 +2,7 @@
 
 This file presents a series of example [Policy documents](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#rest-endpoints) for Agencies to use as templates. **Shows `data` payloads only unless noted otherwise.**
 
-References the latest version of MDS, which is MDS 2.1.x (when release is approved). For earlier MDS versions, see the examples in the spec files.
+References the latest version of MDS, which is MDS 2.x. For earlier MDS versions, see the examples in the spec files.
 
 ## Table of Contents
 
