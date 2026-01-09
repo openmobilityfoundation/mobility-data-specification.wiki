@@ -931,7 +931,7 @@ A no travel geofence radius around a fire reported by a 911 call.
 
 ## Real-time Emergency - Slow Speed
 
-A 5mph slow speed requirement for an aid response notice to a specific area around a location. 
+A 5mph slow speed recommendation for an aid response notice to a specific area around a location. 
 
 ```json
 {
