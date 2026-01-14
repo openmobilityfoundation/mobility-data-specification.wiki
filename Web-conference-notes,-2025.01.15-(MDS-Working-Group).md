@@ -7,7 +7,7 @@
 
 ## **Agenda**
 
-**Vehicle Lifecycle and MDS 2.1 Updates **
+**Vehicle Lifecycle and MDS 2.1 Updates**
 
 Review recently resolved issues for the MDS 2.1 release.
 
