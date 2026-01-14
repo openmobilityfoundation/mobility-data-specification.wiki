@@ -9,7 +9,7 @@
 
 **Vehicle Lifecycle and MDS 2.1 Updates**
 
-Review recently resolved issues for the MDS 2.1 release.
+Review and discuss recently completed changes for the MDS 2.1 release.
 
 _Agenda_ 
 1. Intro and announcements (10 min)
