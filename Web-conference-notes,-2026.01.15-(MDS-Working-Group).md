@@ -37,9 +37,9 @@ See all ‘Working Group’ tagged [issues](https://github.com/openmobilityfound
 
 ## Minutes
 
-- X Attendees
-- [OMF Slides]()
-- [Recording]() Passcode: ``
+- 51 Attendees
+- [OMF Slides](https://docs.google.com/presentation/d/1GwhwFLF1UF64T0sFAGH5_nQsKQc5R4uFc6aOy4RRP3w/edit?usp=sharing)
+- [Recording](https://us02web.zoom.us/rec/share/cOWyWQapnedB3OzMB3c_tJW0vf6G82kGOgMERe6u7QvODsAsN1JwbWzyxtrvSnPm.frihXsJbkibqtynH) Passcode: `^p+z1Fi4`
 
 ## Notes
 
