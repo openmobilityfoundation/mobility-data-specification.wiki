@@ -21,6 +21,8 @@ _Agenda_
    1. Car share attribute updates #[870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870) - Bergen Norway, Nivel
    1. Miscellaneous updates PR#[965](https://github.com/openmobilityfoundation/mobility-data-specification/pull/965) - OMF, Blue Systems
 
+See all ‘Working Group’ tagged [issues](https://github.com/openmobilityfoundation/mobility-data-specification/issues?q=state%3Aopen%20milestone%3A2.1.0%20label%3A%22Working%20Group%22).
+
 **WGSC Meeting Organizers**
 
 - Host: Michael Schnuerle, OMF
