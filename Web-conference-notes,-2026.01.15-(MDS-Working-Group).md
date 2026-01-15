@@ -18,6 +18,7 @@ _Agenda_
    1. Vehicle software/hardware properties #[705](https://github.com/openmobilityfoundation/mobility-data-specification/issues/705) - Vianova
    1. Bulk vehicles requests #[924](https://github.com/openmobilityfoundation/mobility-data-specification/issues/924) - Populus
    1. Event descriptions & passenger pickup/drop off in trips #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) - Netherlands, Populus
+   1. Car share attribute updates #[870](https://github.com/openmobilityfoundation/mobility-data-specification/issues/870) - Bergen Norway, Nivel
    1. Miscellaneous updates PR#[965](https://github.com/openmobilityfoundation/mobility-data-specification/pull/965) - OMF, Blue Systems
 
 **WGSC Meeting Organizers**
