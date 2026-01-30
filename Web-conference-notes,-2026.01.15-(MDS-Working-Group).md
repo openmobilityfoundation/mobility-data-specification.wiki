@@ -35,7 +35,7 @@ See all ‘Working Group’ tagged [issues](https://github.com/openmobilityfound
 
 1. Leave thoughts on the need for a new bulk vehicles request #[924](https://github.com/openmobilityfoundation/mobility-data-specification/issues/924)
 1. How can we implement vehicle software/hardware properties #[705](https://github.com/openmobilityfoundation/mobility-data-specification/issues/705) and maintenance (schedule and when it happened)? May be next MDS meeting topic
-1. Add passenger_pickup and passenger_drop_off booleans to Trip, per #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758)
+1. Add passenger_pickup and passenger_drop_off booleans to Trip, per #[758](https://github.com/openmobilityfoundation/mobility-data-specification/issues/758) - see new [commit](https://github.com/openmobilityfoundation/mobility-data-specification/pull/965/commits/53bbf6f376172664f9edf005198a995d0e819e00)
 1. Clarify event descriptions reservation cancel/start/stop 
 1. Clarify in State descriptions that driver waiting is happening between stopped and on trip States, and passenger waiting is between reserved and stopped
 
