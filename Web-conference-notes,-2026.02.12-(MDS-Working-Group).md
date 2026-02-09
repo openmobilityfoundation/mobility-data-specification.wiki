@@ -29,7 +29,7 @@ _Agenda_
 
 - X Attendees
 - [OMF Slides]()
-- [Recording]() Passcode: ``
+- [Recording]() - _Passcode_: ``
 
 ## Notes
 
