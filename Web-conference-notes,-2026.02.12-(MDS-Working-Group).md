@@ -12,6 +12,7 @@
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. Vehicle Hardware and Software Properties and Maintenance #[705](https://github.com/openmobilityfoundation/mobility-data-specification/issues/705) (45 mins)
+   1. Draft changes in Pull Request #[969](https://github.com/openmobilityfoundation/mobility-data-specification/pull/969)
 
 **WGSC Meeting Organizers**
 
