@@ -40,9 +40,9 @@ Michael: We've moved the timeline of the MDS 2.1 release back about a month, may
 
 ### USDOT RFI
 
-Andrew OMF: We have an opportunity to bring some really exciting new features into MDS from crash and incident data to the expansion of delivery fields. Very relevant to cities and stakeholders in Europe. And so in partnership with Polis, the European NAPDO, if you will, were able to bring some of this work front and center and be able to engage the community in Europe and make sure that what we're doing really aligns with their needs and interests as well. So it's an exciting chance to have both virtual sessions, but also be on the ground and really promote the benefits of open source data specifications like MDS and CDS that are widely used across Europe, but are not officially endorsed specifications by the European government.
+****Andrew OMF****: We have an opportunity to bring some really exciting new features into MDS from crash and incident data to the expansion of delivery fields. Very relevant to cities and stakeholders in Europe. And so in partnership with Polis, the European NAPDO, if you will, were able to bring some of this work front and center and be able to engage the community in Europe and make sure that what we're doing really aligns with their needs and interests as well. So it's an exciting chance to have both virtual sessions, but also be on the ground and really promote the benefits of open source data specifications like MDS and CDS that are widely used across Europe, but are not officially endorsed specifications by the European government.
 
-Andrew: Opportunity to respond to a request for information USDOT on their development of a digital infrastructure strategy a national digital infrastructure strategy several of you have have mentioned this brought it to our attention asked whether we were planning to respond so we wanted to make sure that we took minute or two here on the working group to highlight this opportunity to provide some insight back to USDOT on the work that the OMF and all of you are doing in this space around the digital tools like MDS and CDS as well. So you can see very high level here, they're asking, they ask a series of questions in the RFI seeking responses in these four key areas: research development and deployment, system architecture, interoperability and standards, artificial intelligence and automation, and data governance, privacy and cybersecurity. So you can see some of these topic areas are more directly relevant to the work we do and some of them a little bit less so. But we do plan on putting together a response and making sure that we're able to explain to USDOT as much as we can the work that we're doing and the relevance of digital standards like MDS and CDS.
+****Andrew****: Opportunity to respond to a request for information USDOT on their development of a digital infrastructure strategy a national digital infrastructure strategy several of you have have mentioned this brought it to our attention asked whether we were planning to respond so we wanted to make sure that we took minute or two here on the working group to highlight this opportunity to provide some insight back to USDOT on the work that the OMF and all of you are doing in this space around the digital tools like MDS and CDS as well. So you can see very high level here, they're asking, they ask a series of questions in the RFI seeking responses in these four key areas: research development and deployment, system architecture, interoperability and standards, artificial intelligence and automation, and data governance, privacy and cybersecurity. So you can see some of these topic areas are more directly relevant to the work we do and some of them a little bit less so. But we do plan on putting together a response and making sure that we're able to explain to USDOT as much as we can the work that we're doing and the relevance of digital standards like MDS and CDS.
 
 [Link to RFI](https://www.federalregister.gov/documents/2026/02/04/2026-02236/office-of-the-assistant-secretary-for-research-and-technology-request-for-information-research-to) - Due March 6
 
@@ -50,7 +50,7 @@ And we know that that U.S. DOT and specifically under the Federal Highways Admin
 
 ### Vehicle Properties and Maintenance
 
-Michael: vehicle properties and maintenance of vehicles in MDS
+****Michael****: vehicle properties and maintenance of vehicles in MDS
 
 MDS may need a way to capture things like **vehicle hardware generation or model**. When we talk about a vehicle, it could be anything that MDS supports: scooters, bikes, sidewalk delivery robots, taxis, for hire AVs, car share, fleet vehicles, anything that is a vehicle or a device in the MDS world. And so you can think about this in a lot of different ways. The original issue is open because of this specific field wanting to know like a model number of a vehicle like a scooter, but it can apply to every mode.
 
@@ -98,7 +98,7 @@ Opened by **Vianova**, another vendor for cities mostly focused in Europe. Do th
 
 Does not affect the Events and States state machine diagram. Just one new field in Vehicles, and one new field in Events, plus a description field in Events.
 
-Support expressed by Blue Systems ("Fully support this"), LADOT ("I think it would solve the questions that we get all the time." Council asks if the city is taking care of maintenance, and how they say they are and will have data.), SFMTA support. 
+****Support**** expressed by Blue Systems ("Fully support this"), LADOT ("I think it would solve the questions that we get all the time." Council asks if the city is taking care of maintenance, and how they say they are and will have data.), SFMTA support. 
 
 Future version of this in MDS could make hardware and software versions as defined values, instead of open text, but good start for now.  Simple solution now, and not over engineered. 
 
@@ -123,34 +123,34 @@ So please register if you are an OMF member.
 ## Key Answers
 
 1. What is the main purpose of the proposed additions to the Mobility Data Specification (MDS)?
-   The main purpose is to add fields that capture hardware model and software version information for vehicles, as well as a description field for events, to improve tracking and monitoring of vehicle types, software updates, and maintenance activities.
+   - The main purpose is to add fields that capture hardware model and software version information for vehicles, as well as a description field for events, to improve tracking and monitoring of vehicle types, software updates, and maintenance activities.
 
 2. Which three new fields are proposed to be added to MDS?
-   The three proposed fields are: 1) hardware model added to the vehicle object, 2) software version added to events, and 3) a description field added to events.
+   - The three proposed fields are: 1) hardware model added to the vehicle object, 2) software version added to events, and 3) a description field added to events.
 
 3. Why is the hardware model field added to the vehicle object rather than events?
-   Because the hardware model is a more static attribute that does not change often, so it fits better as a property of the vehicle object rather than being attached to individual events.
+   - Because the hardware model is a more static attribute that does not change often, so it fits better as a property of the vehicle object rather than being attached to individual events.
 
 4. How is the software version field intended to be used in events?
-   The software version field can be optionally included with any event to indicate the software version of the vehicle at the time of that event, such as during maintenance or software updates.
+   - The software version field can be optionally included with any event to indicate the software version of the vehicle at the time of that event, such as during maintenance or software updates.
 
 5. What is the purpose of the description field in events?
-   The description field provides an optional textual explanation or reason for the event, such as details about maintenance performed, software upgrades, system suspensions, or inspections.
+   - The description field provides an optional textual explanation or reason for the event, such as details about maintenance performed, software upgrades, system suspensions, or inspections.
 
 6. What challenges are mentioned regarding standardizing hardware and software version fields?
-   Currently, these fields are open text strings because different operators use different naming conventions. Standardizing these fields is challenging due to the variety of vehicle types and modes, and it may be considered in future versions after gathering initial data.
+   - Currently, these fields are open text strings because different operators use different naming conventions. Standardizing these fields is challenging due to the variety of vehicle types and modes, and it may be considered in future versions after gathering initial data.
 
 7. How does the proposed solution address the needs of cities and operators?
-   It provides a flexible way to capture detailed vehicle information and event descriptions, enabling cities to monitor deployments, maintenance, and software updates more effectively without imposing heavy implementation burdens on operators.
+   - It provides a flexible way to capture detailed vehicle information and event descriptions, enabling cities to monitor deployments, maintenance, and software updates more effectively without imposing heavy implementation burdens on operators.
 
 8. What feedback did participants give about the proposed changes?
-   Participants generally supported the proposal, noting it solves common questions about maintenance and vehicle details, and appreciated the flexibility of optional fields. They also emphasized starting simple and avoiding over-engineering.
+   - Participants generally supported the proposal, noting it solves common questions about maintenance and vehicle details, and appreciated the flexibility of optional fields. They also emphasized starting simple and avoiding over-engineering.
 
 9. What is the significance of the upcoming OMF Academy sessions mentioned in the meeting?
-   The OMF Academy sessions are designed to educate members and their colleagues about MDS, standards, and specifications to build foundational understanding, support adoption, and facilitate better communication about digital infrastructure in mobility.
+   - The OMF Academy sessions are designed to educate members and their colleagues about MDS, standards, and specifications to build foundational understanding, support adoption, and facilitate better communication about digital infrastructure in mobility.
 
 10. When is the next public working group meeting planned, and what will it focus on?
-   The next meeting is planned for late March (around March 25th or 26th), focused on Europe, with a recap of MDS 2.1 developments and an opportunity for feedback from participants.
+   - The next meeting is planned for late March (around March 25th or 26th), focused on Europe, with a recap of MDS 2.1 developments and an opportunity for feedback from participants.
 
 ## Attendees
 
