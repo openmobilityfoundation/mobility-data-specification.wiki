@@ -34,11 +34,11 @@ _Agenda_
 
 ## Notes
 
-#### MDS 2.1 Timeline
+### MDS 2.1 Timeline
 
 Michael: We've moved the timeline of the MDS 2.1 release back about a month, maybe two, because in March we really want to have a European focus and time for feedback from the European audience. OMF will be going to Europe. The staff will be going for inter-traffic, an event there. We will be presenting at European Polis online webinar and education session about MDS. We did one for CDS. And the next working group meeting,  is going to be European focused. So we'll actually shift the date and the time to align better with European timeframes. And so we really want to drive that focus for Europe. And so before we release it, we want to make sure everything aligns. The release draft may be ready March or April, depending on how that feedback goes. And the final release approved sometime April or May timeframe.
 
-#### USDOT RFI
+### USDOT RFI
 
 Andrew OMF: We have an opportunity to bring some really exciting new features into MDS from crash and incident data to the expansion of delivery fields. Very relevant to cities and stakeholders in Europe. And so in partnership with Polis, the European NAPDO, if you will, were able to bring some of this work front and center and be able to engage the community in Europe and make sure that what we're doing really aligns with their needs and interests as well. So it's an exciting chance to have both virtual sessions, but also be on the ground and really promote the benefits of open source data specifications like MDS and CDS that are widely used across Europe, but are not officially endorsed specifications by the European government.
 
@@ -48,7 +48,7 @@ Andrew: Opportunity to respond to a request for information USDOT on their devel
 
 And we know that that U.S. DOT and specifically under the Federal Highways Administration, the ITS Joint Programs Office is very interested in the work we do and interested in getting more involved in supporting our standards development work. So we want to make sure with an opportunity like this that we are able to reinforce the importance of the work you're all doing and how this co-creation of open source standards like MDS is important as a component of a broader kind of multifaceted national digital infrastructure strategy.
 
-#### Vehicle Properties and Maintenance
+### Vehicle Properties and Maintenance
 
 Michael: vehicle properties and maintenance of vehicles in MDS
 
@@ -58,7 +58,7 @@ The next thing is the main part of the **vehicle software version**. If you're d
 
 We have in events now when **maintenance** happens. There's an event where you can say maintenance has happened, whether it's on the street or it's been removed from the right of way, put into a shop and some maintenance has performed and now maintenance is over and it goes back. We have a date time of maintenance events, but no details about them. We don't really know what happened during those maintenance events. We don't know what was the maintenance for, was it new tires on a car or was it fixing a seat on a seated scooter? Was it some software or hardware fix that was needed to be done on a delivery robot, etc.
 
-#### Use Cases
+### Use Cases
 
 Why does my city and or as a city vendor and or as a operator, why would I need these pieces of data for one reason or another?
 
@@ -92,9 +92,33 @@ I'm happy to, you know, generally speaking, I'm happy to add any fields that are
 
 **Michael**: You sort of had to find a field that wasn't necessarily meant for that. And whereas this, you would be able to capture it more clearly. 
 
-#### Draft Solution
+### Draft Solution
 
+Opened by **Vianova**, another vendor for cities mostly focused in Europe. Do these 3 optional new fields meet the needs of the use cases that you have, and does anyone have any recommended updates or changes to this draft?
 
+Does not affect the Events and States state machine diagram. Just one new field in Vehicles, and one new field in Events, plus a description field in Events.
+
+Support expressed by Blue Systems ("Fully support this"), LADOT ("I think it would solve the questions that we get all the time." Council asks if the city is taking care of maintenance, and how they say they are and will have data.), SFMTA support. 
+
+Future version of this in MDS could make hardware and software versions as defined values, instead of open text, but good start for now.  Simple solution now, and not over engineered. 
+
+### MDS March Europe Month
+
+The next meeting is planned for March 12, a month from now, four weeks from now. But we will probably have it at an earlier time to accommodate Europe. So it'll be a European-focused public working group meeting, maybe on March 25th or 26th at an earlier time. You'll get an email about it on the mailing list. But because it's focused on Europe, it'll probably be half a recap of what is going to be in MDS 2.1 and the other half available for feedback from anyone who's participating in the meeting. So if you're interested in that, maybe as an operator or even a city that's interested in learning about MDS or learning about what's happening in Europe or feedback they might have, you can come to that meeting, look at the agenda when we send it out, decide if you want to attend or not. 
+
+### OMF Academy
+
+Hope that members will take advantage of this learning opportunity.
+
+****Aylene****: OMF Academy is a really great new tool, especially if I don't doubt that anyone on this call really doesn't understand MDS, this is for your colleagues who you keep trying to explain MDS to. It is very introductory. We're going to really build some foundational understanding of why standards and specifications are not just critical to digital infrastructure, but like why they're really normal and also very standard in industries, in the growth of that industry and how that helps that industry scale. And this is meant to give everyone a foundational understanding of these, to help with some talking points. We're going to do some storytelling. And so it's really going to be ideal to have your colleagues that don't understand what you do, help them understand what you do. For our public sector employees, I think this session is going to be ideal if you need to convince some of your elected officials and their staff why to invest in this.
+
+Maybe some of our commercial partners, if you are dealing with a similar situation with an OMF member customer, it might be great to make sure they head on over to these sessions. So they're duplicate sessions on March 4th and March 19th at a little bit different times.
+
+If for whatever reason you can't attend these and we get a really great interest, I'm actually already very pleased with how many members have registered. We are absolutely going to be doing some more in the future.
+
+If this is too elementary for you, don't worry. We're going to have MDS and CDS 101 in April and May. And then we'll have some more implementation-oriented sessions later on in the year. And then from that, we're going to take your feedback from the community on what sessions we need to expand upon and build. And then preview, we have some funding proposals out to request an infusion, a big chunk of money to scale the implementation of this program. It's so far successful in those. You can see some like really exciting plans for this, maybe like a certification or in-person sessions or cohort experience. So I will also give a shout out to Passport for underwriting this initial program portion of the Academy. And we have a suite of advisors, our OMF Academy advisory group that is helping to give us feedback to help grow this program. Great. Thank you, Aileen, for that. We're excited about the Academy. I think it's going to be really great.
+
+So please register if you are an OMF member.
 
 ## Chat
 
