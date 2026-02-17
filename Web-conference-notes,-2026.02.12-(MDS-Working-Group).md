@@ -34,7 +34,11 @@ _Agenda_
 
 ## Notes
 
+#### MDS 2.1 Timeline
+
 Michael: We've moved the timeline of the MDS 2.1 release back about a month, maybe two, because in March we really want to have a European focus and time for feedback from the European audience. OMF will be going to Europe. The staff will be going for inter-traffic, an event there. We will be presenting at European Polis online webinar and education session about MDS. We did one for CDS. And the next working group meeting,  is going to be European focused. So we'll actually shift the date and the time to align better with European timeframes. And so we really want to drive that focus for Europe. And so before we release it, we want to make sure everything aligns. The release draft may be ready March or April, depending on how that feedback goes. And the final release approved sometime April or May timeframe.
+
+#### USDOT RFI
 
 Andrew OMF: We have an opportunity to bring some really exciting new features into MDS from crash and incident data to the expansion of delivery fields. Very relevant to cities and stakeholders in Europe. And so in partnership with Polis, the European NAPDO, if you will, were able to bring some of this work front and center and be able to engage the community in Europe and make sure that what we're doing really aligns with their needs and interests as well. So it's an exciting chance to have both virtual sessions, but also be on the ground and really promote the benefits of open source data specifications like MDS and CDS that are widely used across Europe, but are not officially endorsed specifications by the European government.
 
@@ -44,8 +48,51 @@ Andrew: Opportunity to respond to a request for information USDOT on their devel
 
 And we know that that U.S. DOT and specifically under the Federal Highways Administration, the ITS Joint Programs Office is very interested in the work we do and interested in getting more involved in supporting our standards development work. So we want to make sure with an opportunity like this that we are able to reinforce the importance of the work you're all doing and how this co-creation of open source standards like MDS is important as a component of a broader kind of multifaceted national digital infrastructure strategy.
 
+#### Vehicle Properties and Maintenance
+
 Michael: vehicle properties and maintenance of vehicles in MDS
 
+MDS may need a way to capture things like **vehicle hardware generation or model**. When we talk about a vehicle, it could be anything that MDS supports: scooters, bikes, sidewalk delivery robots, taxis, for hire AVs, car share, fleet vehicles, anything that is a vehicle or a device in the MDS world. And so you can think about this in a lot of different ways. The original issue is open because of this specific field wanting to know like a model number of a vehicle like a scooter, but it can apply to every mode.
+
+The next thing is the main part of the **vehicle software version**. If you're driving a regular car or let's focus on a Waymo maybe, they have a certain software version that the main car is running. Scooters as well, these things get updated either over the air or when they're taken in for maintenance. We already have this field in delivery robots right now as part of the conversations. It's something that cities were requiring in permits for delivery robots.
+
+We have in events now when **maintenance** happens. There's an event where you can say maintenance has happened, whether it's on the street or it's been removed from the right of way, put into a shop and some maintenance has performed and now maintenance is over and it goes back. We have a date time of maintenance events, but no details about them. We don't really know what happened during those maintenance events. We don't know what was the maintenance for, was it new tires on a car or was it fixing a seat on a seated scooter? Was it some software or hardware fix that was needed to be done on a delivery robot, etc.
+
+#### Use Cases
+
+Why does my city and or as a city vendor and or as a operator, why would I need these pieces of data for one reason or another?
+
+**Vladimir here from LADOT**. I think I'll just start it off because we had this discussion. This is something that's been going on in the city of LA. We use MDS to manage so many different things. As I always say, it's the backbone to just how we even have programs at LADOT. In the micro mobility space, we're starting to see, let's just say one company sometimes have multiple different types of vehicles in their fleet.
+
+And as these new technologies are being introduced in the public space, there's multiple questions that pop up from them. How are they doing? Is it a scooter? Is it a bicycle? Is it something that you just sit on and there's no pedal assist? Is it this or that in the different form factors? And we want innovation. We want new things being brought to all our customer base and all our residents.
+
+Because people want different types of technology, right? But how do we measure that, right? We don't know. So sometimes that's why we need to know what model the vehicle is. And is it the latest model? Was it updated? Now these fleets and these companies are having maybe two or three different versions of a vehicle. And how can we track them? What can we learn from them? How do we let council offices know, like, oh, these new vehicles are non-pedal vehicles or something are doing this or that. So there's that. We want to know that. It's important to know that. 
+
+And also with, for example, robot delivery, there's different versions also that are popping up from these different vehicles. So like a city, we need to know all these different things and we need to say, are they running what version of softwares and things like that? And did they do it update maintenance? It's helpful also to have this kind information. 
+
+Even insurance and maintenance stuff is also very important, because that is something that for managing car fleets, which we're trying to get all our city cars within our department also on this. So there's just multiple, multiple cases that we're trying to learn about. We really want to hear everybody else's experience on this or even possibilities of this.
+
+**Michael**: I think the city fleets is a great example of why you might want to know maintenance and of course all the other modes you talked about too.
+
+**Pierre from Blue Systems**. So essentially, I so 100% concur with what Vlad just said about the vehicle hardware and software versions. Most importantly about the hardware version, because it's true that for existing providers, one of the challenges that we have is like dealing with different generations of devices. And so being able to get the generation model would really be useful even for operators themselves who are trying to, you know, make the case that such new generation of devices is more useful.
+
+I mean, I don't know, is safer or such and such, you know, being able to differentiate it in the data so that we build the metrics to prove those points and for them to be able to prove those points, I think is really valuable. For the software, I get what Vlad is saying. I see like there is a potential use case in the future, but I don't have like it's super fleshed out just yet. But while we're at it, and since it's optional, it only adds possibilities and removes nothing from anyone. So I'm happy with that. 
+
+Everything around the maintenance events is something that we already actually pretty much. Well, it's something that we already use with New York City DOT. We have a use case where we help New York City DOT track for their e-scooter program the frequency of maintenance for devices. And for e-scooters in two different ways because right now, while you're absolutely correct, the maintenance events do not allow us to know what happened during the maintenance. We're still able to tell apart on-street maintenance from warehouse or workshop maintenance. And so we're already able to help cities monitor frequency of maintenance events. I mean frequency both from like a time perspective, meaning every week, every month, every quarter, whatever, but also from a vehicle miles traveled perspective. So for example, this vehicle, this type of vehicle should go into maintenance every say a hundred miles, 200 miles traveled. Right. And so these are policies and things that we already have implemented, and that have already been running for quite some time in New York City. So that's where I think this idea of leaning more on the maintenance events than adding a last maintenance date at the end at the vehicle level stemmed from. 
+
+I'm happy to, you know, generally speaking, I'm happy to add any fields that are optional to add some data to the standard and to the data structure. If there's a use case that's well-defined by a city, and that seems to be the case now, and it's not breaking or problematic for anyone else. I'm all for it, generally speaking. 
+
+**Michael**: I see two operator participants at the moment from Bird and Zoox. Do you all have any questions? Are you maybe already wanting to share this or sharing this in some other way, like a manual report about maintenance and maybe be good to have it in MDS? 
+
+**Zoox**: Not that I'm aware of, Michael. I don't want to speak out of turn. 
+
+**Michael Schwartz from INRIX**. So we've gotten stuff a little bit like this, but I think probably even more so something we've been trying to do is clean up and get a consistency around vehicle type and propulsion type, just because there's now particularly a micromobility, such a wide variety where there's like a pedal assist bike versus a throttle only bike. And I think each operator is mostly following something similar but there's a little bit of a difference and it gets at some of these same use cases of really being able to distinguish what is a very particular vehicle type making but I could see where building on those same questions where like having a generation could also be interesting too where we're starting to see okay what is how many vehicles in our fleet are of a certain generation and how are they performing versus other ones are people you know looking at uh you know if they see two bikes right next to each other one looks completely newer um are they using those differently.
+
+**Matt at Populus** - We had a case where like a a city and an operator were in negotiations where the city wanted them to deploy a new vehicle, around sidewalk detections, so the operator was under pressure to deploy new generation of vehicles, and the city wanted that info flowing into our platform so they could monitor whether or not the operator was doing that deployment of new vehicles. Came up with a non-standard way to include model number in payload. 
+
+**Michael**: You sort of had to find a field that wasn't necessarily meant for that. And whereas this, you would be able to capture it more clearly. 
+
+#### Draft Solution
 
 
 
