@@ -154,7 +154,7 @@ So please register if you are an OMF member.
 
 ## Attendees
 
-Attendees from LADOT, Blue Systems, SFMTA, OMF, Populus, Zoox, Bird, INRIX, IPS Group, Serve Robotics, DRCOG, King County, Fire Flies, Coco Delivery, Oslo, Omaha, and others. 
+Attendees from LADOT, Blue Systems, SFMTA, OMF, Populus, Zoox, Bird, INRIX, IPS Group, Serve Robotics, DRCOG, King County, Coco Delivery, Oslo, Omaha, and others. 
 
 ## Chat
 
