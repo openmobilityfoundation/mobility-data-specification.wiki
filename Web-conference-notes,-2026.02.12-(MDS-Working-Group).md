@@ -98,7 +98,7 @@ Opened by **Vianova**, another vendor for cities mostly focused in Europe. Do th
 
 Does not affect the Events and States state machine diagram. Just one new field in Vehicles, and one new field in Events, plus a description field in Events.
 
-****Support**** expressed by Blue Systems ("Fully support this"), LADOT ("I think it would solve the questions that we get all the time." Council asks if the city is taking care of maintenance, and how they say they are and will have data.), SFMTA support. 
+****Support**** expressed by Blue Systems ("Fully support this"), LADOT ("I think it would solve the questions that we get all the time." Council asks LADOT if the city is taking care of maintenance of operator vehicles, and with this now they can say they are and will have data.), SFMTA supports. 
 
 Future version of this in MDS could make hardware and software versions as defined values, instead of open text, but good start for now.  Simple solution now, and not over engineered. 
 
