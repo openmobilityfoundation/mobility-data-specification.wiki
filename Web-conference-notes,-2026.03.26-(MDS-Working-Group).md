@@ -1,0 +1,40 @@
+### MDS Working Group 
+
+* **Monthly** on a Thursday _open to the public_
+
+> [!IMPORTANT]
+> **Note new date and time!**
+>
+> March 26 at 14:00 UK GMT, 15:00 Paris CET, 16:00 EET, 10am EST
+
+* **Zoom Registration and Join Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+   * _One tap mobile_: +19294362866,,84170989462#,,,,*612987# US (New York) 
+* **Signup to the [Mailing List](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)** for emails and calendar invites
+
+## **Agenda**
+
+**Europe’s March MDS Mobility Month**
+
+We will be reviewing the features and changes coming in MDS 2.1, and are looking for attendance and feedback from a European audience. We would like to ensure it meets the needs of cities and countries in the region.  
+
+> [!CAUTION]
+> The time is shifted to accommodate our friends in Europe: **14:00 GMT** / **15:00 CET**
+
+_Agenda_ 
+1. Intro and announcements (10 min)
+1. Review of MDS 2.1 features and changes (20 mins)
+1. Feedback and questions from attendees (25 mins)
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+
+- X Attendees
+- [OMF Slides]()
+- [Recording]() - _Passcode_: ``
+
+## Notes
+
+...
