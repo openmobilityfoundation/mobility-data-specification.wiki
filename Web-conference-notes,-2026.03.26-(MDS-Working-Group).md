@@ -1,5 +1,7 @@
 ### MDS Working Group 
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Flag_of_Europe_%28vertical%29.svg/40px-Flag_of_Europe_%28vertical%29.svg.png?_=20100824195809" width="50px" align="right" />
+
 * **Monthly** on a Thursday _open to the public_
 
 > [!IMPORTANT]
