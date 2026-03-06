@@ -19,6 +19,8 @@
 
 We will be reviewing the features and changes coming in MDS 2.1, and are looking for attendance and feedback from a European audience. We would like to ensure it meets the needs of cities and countries in the region.  
 
+Read our blog post about [March MDS Month in Europe](https://www.openmobilityfoundation.org/europe-spring/).
+
 > [!CAUTION]
 > The time is shifted to accommodate our friends in Europe: **14:00 GMT** / **15:00 CET**
 
