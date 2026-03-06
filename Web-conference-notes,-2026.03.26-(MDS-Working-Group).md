@@ -29,6 +29,8 @@ _Agenda_
 1. Review of MDS 2.1 features and changes (20 mins)
 1. Feedback and questions from attendees (25 mins)
 
+To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and browse the updates here in our [development branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev#about).
+
 ## Action Items and Decisions
 
 1. ...
