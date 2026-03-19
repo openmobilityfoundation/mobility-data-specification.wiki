@@ -15,6 +15,8 @@
 
 ## **Agenda**
 
+<img src="https://i.imgur.com/Ob9E5Xf.png" width="400px" align="right" />
+
 **Europe’s March MDS Mobility Month**
 
 We will be reviewing the features and changes coming in MDS 2.1, and are looking for attendance and feedback from a European audience. We would like to ensure it meets the needs of cities and countries in the region.  
@@ -40,6 +42,8 @@ To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfounda
 - X Attendees
 - [OMF Slides]()
 - [Recording]() - _Passcode_: ``
+
+![MDS Overview Diagram](https://i.imgur.com/Mx8qHwz.png)
 
 ## Notes
 
