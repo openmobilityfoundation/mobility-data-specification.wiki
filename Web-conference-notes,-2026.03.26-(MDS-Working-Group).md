@@ -29,6 +29,13 @@ Read our blog post about [March MDS Month in Europe](https://www.openmobilityfou
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. Review of MDS 2.1 features and changes (20 mins)
+   * Modes Overhaul
+   * Incidents and Crashes
+   * Delivery
+   * Transit fixed route
+   * For-hire Autonomous Vehicles
+   * Real-time Policy
+   * Enforcement and Violations
 1. Feedback and questions from attendees (25 mins)
 
 To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) and browse the updates here in our [development branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev#about).
