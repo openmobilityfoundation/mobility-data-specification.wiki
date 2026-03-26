@@ -42,7 +42,7 @@ To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfounda
 
 ## Action Items and Decisions
 
-1. Send feedback or questions about the release via email or on GitHub
+1. Watch the [recording](#Minutes), browse the [draft spec](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev) then send feedback or questions about the release via email or on GitHub
 1. [Join the OMF](https://www.openmobilityfoundation.org/participate/) to get more involved and participate in our [OMF Academy](https://www.linkedin.com/posts/openmobility_omfacademy-digitalinfrastructure-mds-activity-7439408157615075329-GA7T) courses
 
 ## Minutes
