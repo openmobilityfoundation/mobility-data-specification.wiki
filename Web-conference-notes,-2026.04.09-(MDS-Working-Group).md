@@ -12,6 +12,8 @@
 
 We will be reviewing and deep diving on the features and changes coming in MDS 2.1.  
 
+_This will be the last public meeting before the release begins the official OMF approval process!_
+
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. Review of MDS 2.1 (30 mins)
