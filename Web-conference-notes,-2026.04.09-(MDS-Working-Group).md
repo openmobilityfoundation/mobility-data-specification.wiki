@@ -1,0 +1,63 @@
+### MDS Working Group 
+
+* **Monthly** on a Thursday _open to the public_
+
+* **Zoom Registration and Join Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+   * _One tap mobile_: +19294362866,,84170989462#,,,,*612987# US (New York) 
+* **Signup to the [Mailing List](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)** for emails and calendar invites
+
+## **Agenda**
+
+**MDS 2.1 Release Review**
+
+We will be reviewing and deep diving on the features and changes coming in MDS 2.1.  
+
+_Agenda_ 
+1. Intro and announcements (10 min)
+1. Review of MDS 2.1 (30 mins)
+   * Modes Overhaul
+   * Incidents and Crashes
+   * Delivery
+   * Transit fixed route
+   * For-hire Autonomous Vehicles
+   * Real-time Policy
+   * Enforcement and Violations
+   * and more
+1. Feedback and questions from attendees (15 mins)
+
+To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0), browse the updates here in our [development branch](https://github.com/openmobilityfoundation/mobility-data-specification/tree/dev#about), and watch the [recording from last month's meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2026.03.26-(MDS-Working-Group)#action-items-and-decisions) with a European focus.
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+- X Attendees
+- [OMF Slides]()
+- [Recording]() - _Passcode_: ``
+
+![MDS Global Scope Map](https://i.imgur.com/Mx8qHwz.png)
+
+## Notes
+
+...
+
+## Chat
+
+<details>
+
+<summary>Click to view meeting chat</summary>
+
+...
+
+</details>
+
+## Transcript 
+
+<details>
+
+<summary>Click to view full meeting transcript</summary>
+
+...
+
+</details>
