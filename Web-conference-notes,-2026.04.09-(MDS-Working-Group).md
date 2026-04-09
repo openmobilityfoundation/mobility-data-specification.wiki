@@ -34,9 +34,9 @@ To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfounda
 1. ...
 
 ## Minutes
-- X Attendees
+- 31 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1U8F95r9Ube3z3CYaQzhs_r4AkVAFkxu3z2_rEz7QFF8/edit?usp=sharing)
-- [Recording]() - _Passcode_: ``
+- [Recording](https://us02web.zoom.us/rec/share/mCS28GIp2JFWY8Nio9_SPuj7icTf43Q0BFy_y73vSCkgddULptpTjIYtpnf5EL-8.nCdU1O404BEmp3IW) - _Passcode_: `p3*K8+nJ`
 
 ![MDS Global Scope Map](https://i.imgur.com/Mx8qHwz.png)
 
