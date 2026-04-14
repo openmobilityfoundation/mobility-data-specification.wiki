@@ -31,7 +31,7 @@ To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfounda
 
 ## Action Items and Decisions
 
-1. ...
+1. No specific changes requested, but good questions and discussions
 
 ## Minutes
 - 31 Attendees
@@ -42,7 +42,9 @@ To prepare, see our [MDS 2.1 Release Plan](https://github.com/openmobilityfounda
 
 ## Notes
 
-...
+See chat, transcript, and meeting recording for details. 
+
+MDS 2.1 Release will begin the OMF approval process starting the week of April 13. 
 
 ## Chat
 
