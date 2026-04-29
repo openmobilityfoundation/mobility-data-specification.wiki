@@ -16,7 +16,8 @@ Cities and vendors will be presenting on their use of MDS 2.1 features ahead of 
 
 _Agenda_ 
 1. Intro and announcements (10 min)
-1. City Presentations (30 mins)
+1. City Presentations (50 mins)
+   1. Possible TBD presenters include Boston, DC, Amsterdam, LADOT, SFMTA, INRIX, Denver, Seattle... around delivery, crash data, emergency policy, commuter shuttles, World Cup and TNCs, etc.
 
 Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) progress.
 
