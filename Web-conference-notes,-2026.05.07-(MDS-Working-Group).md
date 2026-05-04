@@ -17,8 +17,8 @@ Cities and vendors will be presenting on their use of MDS 2.1 features ahead of 
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. City Presentations around MDS 2.1 (50 mins)
-   1. Boston - MDS and Delivery
-   1. INRIX - Denver and DC - Special fare programs
+   1. Boston - MDS and Delivery - ([link](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957))
+   1. INRIX - Denver and DC - Special fare programs ([link](https://github.com/openmobilityfoundation/mobility-data-specification/pull/975))
    1. Seattle - World Cup real-time digital infrastructure
    1. TBD LADOT?
 
