@@ -19,7 +19,8 @@ _Agenda_
 1. City Presentations around MDS 2.1 (50 mins)
    1. Boston - MDS and Delivery
    1. INRIX - Denver and DC - Special fare programs
-   1. TBD, Seattle, LADOT?
+   1. Seattle - World Cup real-time digital infrastructure
+   1. TBD LADOT?
 
 Possible TBD presenters include Boston, DC, Amsterdam, LADOT, SFMTA, INRIX, Denver, Seattle... around delivery, crash data, emergency policy, commuter shuttles, World Cup and TNCs, etc.
 
