@@ -22,9 +22,6 @@ _Agenda_
    1. Seattle - real time digital policy and Geofencing communications for AV ride-hail ([link](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0/policy#policies---create))
    1. LADOT - MDS Policy API for Ciclavia vehicles
 
-
-Possible TBD presenters include Boston, DC, Amsterdam, LADOT, SFMTA, INRIX, Denver, Seattle... around delivery, crash data, emergency policy, commuter shuttles, World Cup and TNCs, etc.
-
 Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) progress.
 
 ## Action Items and Decisions
