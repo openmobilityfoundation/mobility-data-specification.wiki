@@ -30,7 +30,7 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 
 ## Minutes
 - X Attendees
-- [OMF Slides]()
+- [OMF Slides](https://docs.google.com/presentation/d/17pzgScB1DB1jKlbzvpVudY66GuGIuuS8YCIASEpoIME/edit?usp=sharing)
 - [Recording]() - _Passcode_: ``
 
 ![MDS Global Scope Map](https://i.imgur.com/Mx8qHwz.png)
