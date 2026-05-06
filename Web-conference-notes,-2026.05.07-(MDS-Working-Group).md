@@ -19,8 +19,9 @@ _Agenda_
 1. City Presentations around MDS 2.1 (50 mins)
    1. Boston - MDS and Delivery - ([link](https://github.com/openmobilityfoundation/mobility-data-specification/issues/957))
    1. INRIX - Denver and DC - Special fare programs ([link](https://github.com/openmobilityfoundation/mobility-data-specification/pull/975))
-   1. Seattle - real time digital policy and Geofencing communications for AV ride-hail
-   1. TBD LADOT?
+   1. Seattle - real time digital policy and Geofencing communications for AV ride-hail ([link](https://github.com/openmobilityfoundation/mobility-data-specification/tree/release-2.1.0/policy#policies---create))
+   1. LADOT - MDS Policy API for Ciclavia vehicles
+
 
 Possible TBD presenters include Boston, DC, Amsterdam, LADOT, SFMTA, INRIX, Denver, Seattle... around delivery, crash data, emergency policy, commuter shuttles, World Cup and TNCs, etc.
 
