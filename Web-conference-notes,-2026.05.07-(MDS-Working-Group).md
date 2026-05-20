@@ -26,15 +26,12 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 
 ## Action Items and Decisions
 
-1. ...
+1. See meeting slides, chat log, and recording for full details
 
 ## Minutes
 - 62 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/17pzgScB1DB1jKlbzvpVudY66GuGIuuS8YCIASEpoIME/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/NmnUyEDVxDggk1a8zd4_yp9b6BdtQqOSMnbtW2meWo2m12zh2384o6FOVgYzVzh8.Ytcgw5-qSzUuQM0N) - _Passcode_: `8+K.r@#C`
-
-Passcode: 
-![MDS Global Scope Map](https://i.imgur.com/Mx8qHwz.png)
 
 ## Notes
 
@@ -1423,3 +1420,6 @@ Vladimir Gallegos (LADOT): Thank you all.
 
 
 </details>
+
+![MDS Global Scope Map](https://i.imgur.com/Mx8qHwz.png)
+
