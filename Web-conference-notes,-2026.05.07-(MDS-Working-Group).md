@@ -26,7 +26,7 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 
 ## Action Items and Decisions
 
-1. See meeting slides, chat log, and recording for full details
+1. Watch the recording, view the slides, and read the chat log for all the details
 
 ## Minutes
 - 62 Attendees
@@ -35,7 +35,7 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 
 ## Notes
 
-... 
+See meeting slides, chat log, and recording for full details.
 
 ## Chat
 
