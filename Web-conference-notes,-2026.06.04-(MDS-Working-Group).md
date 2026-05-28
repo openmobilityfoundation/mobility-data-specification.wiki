@@ -12,12 +12,13 @@
 
 **MDS 2.1 Features in Practice: Crash data**
 
-Cities and vendors will be presenting on their use of MDS 2.1 features ahead of the official release, and other interesting real-world uses of MDS. 
+Cities and vendors will be presenting on their use of MDS 2.1 features and ([crash and incident data](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-2.1.0/data-types.md#incidents)) ahead of the official release, and other interesting real-world uses of MDS. 
 
 _Agenda_ 
 1. Intro and announcements (10 min)
 1. City Presentations around MDS 2.1 (50 mins)
-   1. Amsterdam - Cowboy e-bikes with crash and near miss data ([link](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-2.1.0/data-types.md#incidents))
+   1. Amsterdam - Cowboy e-bikes with crash and near miss data 
+   1. DC's DDOT - Personal Delivery Devices and crash and incident data
 
 Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0) progress.
 
