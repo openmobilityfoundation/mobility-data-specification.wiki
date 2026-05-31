@@ -16,7 +16,7 @@
 * If you are subscribed to the [WG-MDS mailing list](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds) you will also be send calendar invites for each event.
   * If you would only like emails and not event invites, then sign up for the [MDS-announce mailing list](https://groups.google.com/a/groups.openmobilityfoundation.org/g/mds-announce)
 * Events are on the [OMF Public Calendar](https://github.com/openmobilityfoundation/mobility-data-specification/wiki#omf-public-calendar). Subscribe to the calendar for the latest updates.
-* [Current release meeting schedule](https://github.com/openmobilityfoundation/governance/wiki/Release-2.0.0)
+* [Current release meeting schedule](https://github.com/openmobilityfoundation/governance/wiki/Release-2.1.0)
 
 # Steering Committee
 
