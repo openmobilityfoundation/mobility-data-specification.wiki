@@ -31,7 +31,7 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 ## Minutes
 - X Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1GFamrqwFtnfQitNPSvuPeFvj8vInhFTBJn1_warAIK8/edit?usp=sharing)
-- [Recording]() - _Passcode_: ``
+- [Recording](https://us02web.zoom.us/rec/share/yA021c605D12y-Jm_9AOo6GhbkxnorAgt8zZIHXWkmTsoxKx0YjktyhDLq405smv.f1-OC-1rT0YSlvXx) - _Passcode_: `5F#RQ8Gd`
 
 ## Notes
 
