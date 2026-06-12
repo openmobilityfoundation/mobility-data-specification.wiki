@@ -26,7 +26,7 @@ Track [MDS 2.1 Release Plan](https://github.com/openmobilityfoundation/governanc
 
 ## Action Items and Decisions
 
-1. ...
+1. N/A
 
 ## Minutes
 - 50 Attendees
