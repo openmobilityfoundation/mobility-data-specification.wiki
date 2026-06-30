@@ -6,11 +6,11 @@
    * _One tap mobile_: +19294362866,,84170989462#,,,,*612987# US (New York) 
 * **Signup to the [Mailing List](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)** for emails and calendar invites
 
-📅 **NEW DATE - JULY 9 **‼️ (moved from July 2)
-
 ![MDS 2.1 Modes Banner](https://i.imgur.com/pQzLDhx.png)
 
 ## **Agenda**
+
+📅 **NEW DATE - JULY 9**‼️ (moved from July 2)
 
 **MDS 2.1 Launch**
 
