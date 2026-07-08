@@ -20,16 +20,27 @@
 
 # Steering Committee
 
-| Name | Organization | Sector | Role | Elected Date |
-|---|---|---|---|---|
-| [Pierre Bouffort](https://github.com/pierre-bouffort) | Blue Systems | Private | **Chair** | Mar 24, 2025 |
-| [Matt Thrasher](http://github.com/MatthewThrasher) | Waymo | Private | Member | Mar 24, 2025 |
-| [Michael Schwartz](https://github.com/mschwartzie) | INRIX | Private | Member | Mar 24, 2025 |
-| [Vladimir Gallegos](https://github.com/Vladinthecity) | LADOT | _Public_ | **Chair** | Mar 24, 2025 |
-| [Muyi Zhou](https://github.com/Mu-yi-Zhou) | San Francisco MTA, CA | _Public_ | Member | Mar 24, 2025 |
-| [Gene Leynes](https://github.com/geneorama) | City of Chicago | _Public_ | Member | Mar 24, 2025 |
-| [Armand Shahbazian](https://github.com/armand-shahbazian) | Seattle Department of Transportation | _Public_ | Member | Mar 24, 2025 |
-| [Joshua Lynch](https://github.com/jlynch-pdx) | Portland Bureau of Transportation | _Public_ | Member | Mar 24, 2025 |
+| Name | Organization | Title | Sector | Role | Elected Date |
+|---|---|---|---|---|---|
+| [Joshua Lynch](https://github.com/jlynch-pdx) | Regulatory Policy Analyst | Portland Bureau of Transportation | Public | Member | Jul 8, 2026 |
+| [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | Private | Member | Jul 8, 2026 |
+| [Vladimir Gallegos](https://github.com/Vladinthecity) | Supervising Transportation Planner | LADOT | Public | Member | Jul 8, 2026 |
+| [Armand Shahbazian](https://github.com/armand-shahbazian) | Electric and Automated Mobility Policy Advisor | Seattle Department of Transportation | Public | Member | Jul 8, 2026 |
+| [Muyi Zhou](https://github.com/Mu-yi-Zhou) | Transportation Planner | San Francisco Municipal Transportation Agency | Public | Member | Jul 8, 2026 |
+| Henry Silverman | Senior Product Manager | Waymo | Private | Member | Jul 8, 2026 |
+| Rick Neubauer | Founder and CEO | Umojo | Private | Member | Jul 8, 2026 |
+| Dan Migala  | Chief Impact Officer | LAZ Parking | Public | Member | Jul 8, 2026 |
+| Vignesh Ram | Vice President, Public Policy | Serve Robotics | Private | Member | Jul 8, 2026 |
+| [Michael Schwartz](https://github.com/mschwartzie) | General Manager, City Software | INRIX | Private | Member | Jul 8, 2026 |
+| Ajjit Narayanan | Decision Scientist | Revolution (formerly Bicycle Transit Systems) | Private | Member | Jul 8, 2026 |
+| Ian Smith | Senior Analyst, City of Boston Analytics Team | City of Boston | Public | Member | Jul 8, 2026 |
+| Grant Sivesind | Co Founder | Daro Technologies Inc | Private | Member | Jul 8, 2026 |
+| Tom Hillman | Shared Mobility Planner | City of Alexandria | Public | Member | Jul 8, 2026 |
+| Noah Dubin | Senior Program Manager for Innovation and Partnerships | NYC DOT | Public | Member | Jul 8, 2026 |
+
+
+
+
 
 # Meeting Notes
 
