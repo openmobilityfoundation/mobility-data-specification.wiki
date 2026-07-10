@@ -25,12 +25,13 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Start using MDS 2.1 and write it into your RFPs, contracts, and permits (see [guidance](https://github.com/openmobilityfoundation/governance/blob/main/technical/OMF-MDS-Policy-Language-Guidance.md))
+1. Let the OMF know if you use and are interested in updating our [OpenAPI schema](https://github.com/openmobilityfoundation/mds-openapi) for MDS 2.1
 
 ## Minutes
-- X Attendees
+- 35 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/10fe90DH-ivpmUyiXAxz5pPuLUyUYv-3z25QCa1FiJzI/edit?usp=sharing)
-- [Recording]() - _Passcode_: ``
+- [Recording](https://us02web.zoom.us/rec/share/ndhOr9Ia_xpQ3vyqX5KbcXES-Krd7Zu8v5PNfm1GfU9OprNj5R-Bl_UsJvyufKdt.OYg_ttv2OhReCUHT) - _Passcode_: `.kVdZ3Cx`
 
 ## Notes
 
