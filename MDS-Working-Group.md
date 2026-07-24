@@ -20,8 +20,6 @@
 
 # Steering Committee
 
-**July 2026 Candidate Roster** - _voting by OMF Members happening now_
-
 | Name | Organization | Title | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
 | [Joshua Lynch](https://github.com/jlynch-pdx) | Regulatory Policy Analyst | Portland Bureau of Transportation | Public | Member | Jul 8, 2026 |
