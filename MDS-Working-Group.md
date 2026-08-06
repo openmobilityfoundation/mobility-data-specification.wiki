@@ -31,7 +31,7 @@
 | Rick Neubauer | Founder and CEO | Umojo | Private | Member | Jul 23, 2026 |
 | Vignesh Ram | Vice President, Public Policy | Serve Robotics | Private | Member | Jul 23, 2026 |
 | [Michael Schwartz](https://github.com/mschwartzie) | General Manager, City Software | INRIX | Private | Member | Jul 23, 2026 |
-| Ajjit Narayanan | Decision Scientist | Revolution (formerly Bicycle Transit Systems) | Private | Member | Jul 23, 2026 |
+| [Ajjit Narayanan](https://github.com/ajjitn) | Decision Scientist | Revolution (formerly Bicycle Transit Systems) | Private | Member | Jul 23, 2026 |
 | Ian Smith | Senior Analyst, City of Boston Analytics Team | City of Boston | Public | Member | Jul 23, 2026 |
 | Grant Sivesind | Co Founder | Daro Technologies Inc | Private | Member | Jul 23, 2026 |
 | Tom Hillman | Shared Mobility Planner | City of Alexandria | Public | Member | Jul 23, 2026 |
