@@ -10,12 +10,12 @@
 
 ## **Agenda**
 
-**World Cup in Seattle: TNCs, Scooters, and Managed Parking**
+**Event‑Ready Seattle: Delivering Seamless Trips During FIFA**
 
 _Agenda_ 
 1. Intro and announcements (10 min)
-1. World Cup in Seattle: TNCs, Scooters, and Managed Parking (30 mins)
-1. MDS at World Cup: Your city, vendor, operator stories  (15 mins)
+1. Event‑Ready Seattle: Delivering Seamless Trips During FIFA (30 mins)
+1. MDS at FIFA World Cup: Your city, vendor, operator stories  (15 mins)
 
 ## Action Items and Decisions
 
