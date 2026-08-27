@@ -20,7 +20,7 @@
 
 # Steering Committee
 
-| Name | Organization | Title | Sector | Role | Elected Date |
+| Name | Title | Organization | Sector | Role | Elected Date |
 |---|---|---|---|---|---|
 | [Joshua Lynch](https://github.com/jlynch-pdx) | Regulatory Policy Analyst | Portland Bureau of Transportation | Public | Member | Jul 8, 2026 |
 | [Pierre Bouffort](https://github.com/pierre-bouffort) | Head of Product | Blue Systems | Private | Member | Jul 23, 2026 |
