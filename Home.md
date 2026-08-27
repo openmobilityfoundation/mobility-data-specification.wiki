@@ -26,18 +26,18 @@ Get the latest OMF event information by using the OMF public calendar.
 Meetings available for anyone to attend and participate in. Events are listed on the OMF Public Calendar.
 
 * [MDS Working Group](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Working-Group)
-   * [Modes Architecture WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force)
-   * [Policy Reimagining WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force)
-   * [Unification WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
 * [Curb Working Group](https://github.com/openmobilityfoundation/curb-data-specification/wiki#meeting-info)
 * [OMF Privacy, Security, and Transparency Committee](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Privacy,-Security,-and-Transparency-Committee)
 
-### Retired or On Hold
+### Retired 
 
 * [MDS Provider Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-Provider-Services-Working-Group) - merged to MDS WG
 * [MDS City Services](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-City-Services-Working-Group) - merged to MDS WG
 * [OMF Working Group Operations](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Working-Group-Operations-(wg-ops)) - on hold
 * [MDS API reconciliation](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/MDS-API-reconciliation) - retired, work complete
+* [Modes Architecture WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Modes-Architecture-WG-Task-Force)
+* [Policy Reimagining WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Policy-Reimagining-WG-Task-Force)
+* [Unification WG Task Force](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Unification-WG-Task-Force)
 
 # MDS Releases
 
