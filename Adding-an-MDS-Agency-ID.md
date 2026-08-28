@@ -1,8 +1,8 @@
 # How Do I Get a MDS Agency ID?
 
-MDS uses Agency IDs in the program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/blob/ms-requirements/policy/README.md#requirement) endpoint to reference agencies in a unique, consistent, and comprehensive way.
+MDS uses Agency IDs in the program [Policy Requirements](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#requirement) endpoint to reference agencies in a unique, consistent, and comprehensive way.
 
-If you are using the Requirements endpoint, agencies **must** both add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/agencies.csv) file, and add a link to their public Requirements URL here as well. See the [Public Hosting section](https://github.com/openmobilityfoundation/mobility-data-specification/blob/release-1.2.0/policy/README.md#public-hosting) for more context.
+If you are using the Requirements endpoint, agencies **must** both add a unique `agency_id` to our [agencies.csv](https://github.com/openmobilityfoundation/mobility-data-specification/blob/main/agencies.csv) file, and add a link to their public Requirements URL here as well. See the [Public Hosting section](https://github.com/openmobilityfoundation/mobility-data-specification/tree/main/policy#public-hosting) for more context.
 
 You can do this by opening a [Pull Request](#pull-request) or an [Issue](#issue) here on GitHub, or letting the OMF Staff do it for you, per the instructions below. See our [Contributor Guidelines](https://github.com/openmobilityfoundation/governance/blob/main/CONTRIBUTING.md) for more details about contributing and having a useful GitHub community profile.
 
@@ -39,7 +39,7 @@ Click the ![CLA assistant check](https://cla-assistant.io/pull/badge/not_signed)
 
 Once it looks good on our end, we will merge it to the `dev` branch so it's live and you can start referring to and using it. This may take a few days.
 
-_Note_: If you have more than one URL (eg, for different versions of MDS), you may add more rows for your agency.
+_Note_: If you have more than one URL (eg, for different versions of MDS or archiving purposes), you may add more rows for your agency.
 
 ## Issue
 
