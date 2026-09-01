@@ -19,7 +19,7 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. N/A
 
 ## Minutes
 - 65 Attendees
