@@ -14,7 +14,7 @@
 
 _Agenda_ 
 1. Intro and announcements (5 min)
-1. Real-time MDS Policy (10 mins)
+1. Real-time MDS Policy Overview (10 mins)
 1. Current Uses
    1. Seattle Emergency Response and AVs (5 mins)
 1. **Waymo and Real-time Data Standards**  (20 mins)
