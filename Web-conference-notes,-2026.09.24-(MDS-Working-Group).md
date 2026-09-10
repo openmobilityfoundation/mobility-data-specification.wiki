@@ -1,0 +1,58 @@
+### MDS Working Group 
+
+* **Monthly** on a Thursday _open to the public_
+
+* **Zoom Registration and Join Link:** https://us02web.zoom.us/meeting/register/tZAscOmhpjIuHNakPx6CNbACpjUjw1Gsucr4
+   * _One tap mobile_: +19294362866,,84170989462#,,,,*612987# US (New York) 
+* **Signup to the [Mailing List](https://groups.google.com/a/openmobilityfoundation.org/g/wg-mds)** for emails and calendar invites
+
+![MDS 2.1 Modes Banner](https://i.imgur.com/pQzLDhx.png)
+
+## **Agenda**
+
+**Waymo and Real-time Data Standards**
+
+_Agenda_ 
+1. Intro and announcements (5 min)
+1. Real-time MDS Policy (10 mins)
+1. Current Uses
+   1. Seattle Emergency Response and AVs (5 mins)
+1. **Waymo and Real-time Data Standards**  (20 mins)
+1. Future Uses
+   1. LADOT and Olympic Games (tentative)
+   1. SFMTA and Emergency Events (tentative)
+
+## Action Items and Decisions
+
+1. ...
+
+## Minutes
+- X Attendees
+- [OMF Slides]()
+- [Recording]() - _Passcode_: ``
+
+## Notes
+
+...
+
+## Chat
+
+<details>
+
+<summary>Click to view meeting chat</summary>
+
+...
+
+
+</details>
+
+## Transcript 
+
+<details>
+
+<summary>Click to view full meeting transcript</summary>
+...
+
+
+
+</details>
