@@ -20,7 +20,7 @@ _Agenda_
 1. **Waymo and Real-time Data Standards**  (20 mins)
 1. Future Uses
    1. SFMTA and Emergency Events (5 min)
-   1. LADOT and Olympic Games (tentative)
+   1. LADOT (tentative)
 1. Open Q&A (10 mins) 
 
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
