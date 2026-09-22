@@ -24,12 +24,9 @@ _Agenda_
 1. Open Q&A (10 mins) 
 
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
-<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
-<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
-![Waymo]()
-![Blue Systems](https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/blue-systems-1.jpg)
-![SFMTA](https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/san-francisco.jpg)
-![LADOT](https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/la.jpg)
+<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/blue-systems-1.jpg" height="70">
+<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/san-francisco.jpg" height="70">
+<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/la.jpg" height="70">
 
 ## Action Items and Decisions
 
