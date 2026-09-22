@@ -19,8 +19,9 @@ _Agenda_
    1. Seattle Emergency Response and AVs (5 mins)
 1. **Waymo and Real-time Data Standards**  (20 mins)
 1. Future Uses
+   1. SFMTA and Emergency Events (5 min)
    1. LADOT and Olympic Games (tentative)
-   1. SFMTA and Emergency Events (tentative)
+
 
 ## Action Items and Decisions
 
