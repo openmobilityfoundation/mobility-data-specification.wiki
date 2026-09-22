@@ -25,6 +25,7 @@ _Agenda_
 
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/blue-systems-1.jpg" height="70"> &nbsp; &nbsp; &nbsp; &nbsp;
+<img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/city-of-seattle.jpg" height="70"> &nbsp; &nbsp; &nbsp; &nbsp;
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/san-francisco.jpg" height="70"> &nbsp; &nbsp; &nbsp; &nbsp;
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2019/12/la.jpg" height="70">
 
