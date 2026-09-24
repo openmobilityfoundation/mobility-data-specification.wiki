@@ -40,9 +40,9 @@ _Agenda_
 1. ...
 
 ## Minutes
-- X Attendees
+- 108 Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1W_eW5ivldv5Nn7aJ3U2ueaYqX1LLDsGIiZO3TImqCWc/edit?usp=sharing)
-- [Recording]() - _Passcode_: ``
+- [Recording](https://us02web.zoom.us/rec/share/sT8kndXGMMq43OEgLcinU0hEXtEw7i1Ko7s7FrX0t7xPrzq_sv4Lu6xh1nCvQm5B.-97wANhBTy3kxI5R) - _Passcode_: `A7G?p2#h`
 
 ## Notes
 
