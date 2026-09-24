@@ -20,7 +20,7 @@ _Agenda_
 1. **Waymo and Real-time Data Standards**  (20 mins)
 1. Future Uses
    1. SFMTA and Emergency Events (5 min)
-   1. LADOT (tentative)
+   1. LADOT and MDS (future meeting)
 1. Open Q&A (10 mins) 
 
 <img src="https://www.openmobilityfoundation.org/wp-content/uploads/2020/04/waymo.jpg" height="70">
@@ -37,7 +37,7 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Watch recording and share meeting page
 
 ## Minutes
 - 108 Attendees
@@ -46,7 +46,7 @@ _Agenda_
 
 ## Notes
 
-...
+See recording, transcript, chat log, and combined slides. 
 
 ## Chat
 
