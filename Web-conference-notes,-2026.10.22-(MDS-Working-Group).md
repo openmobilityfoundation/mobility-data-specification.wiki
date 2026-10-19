@@ -15,9 +15,9 @@
 _Agenda_ 
 1. Intro and announcements (5 min)
 1. Real-time MDS Policy Overview (10 mins)
-1. California DMV (20 mins)
+1. California DMV Presentation (20 mins)
    1. Q&A (10 mins) 
-1. DDOT (5 mins)
+1. AV Policy Examples in Cities (10 mins)
 1. Discussion
 
 **Pre-work**
