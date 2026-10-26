@@ -27,7 +27,7 @@ _Agenda_
 
 ## Action Items and Decisions
 
-1. ...
+1. Watch recording, share, and let OMF know if you'd like to present on any similar topics on For-Hire AVs policy and readiness.
 
 ## Minutes
 - 72 Attendees
@@ -36,7 +36,7 @@ _Agenda_
 
 ## Notes
 
-...
+See chat, transcript, slides, and recording.
 
 ## Chat
 
