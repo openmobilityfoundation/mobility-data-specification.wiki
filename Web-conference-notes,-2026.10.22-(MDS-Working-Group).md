@@ -21,6 +21,8 @@ _Agenda_
    1. DFHV in Washington DC 
 1. Discussion
 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJpCJbXege7DD4bEn0z58XvV__VIbYuQLZX6RUH1Q8Yw&s=10" height="100">
+
 **Pre-work**
 
 * Watch recording with Waymo from [last month's meeting](https://github.com/openmobilityfoundation/mobility-data-specification/wiki/Web-conference-notes,-2026.09.24-(MDS-Working-Group))
