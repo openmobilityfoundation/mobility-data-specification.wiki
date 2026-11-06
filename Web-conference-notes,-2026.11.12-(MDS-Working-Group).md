@@ -10,6 +10,8 @@
 
 ## **Agenda**
 
+‼️ moved one week earlier from November 19 to November 12! 🗓️
+
 **City For-Hire AV Policy Perspectives**
 
 _Agenda_ 
