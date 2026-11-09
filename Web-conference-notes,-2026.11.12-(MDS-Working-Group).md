@@ -16,8 +16,8 @@
 
 _Agenda_ 
 1. Intro and announcements (5 min)
-1. Real-time MDS Policy Overview (10 mins)
-1. **City For-Hire AV Policy Perspectives** (30 mins)
+1. Real-time MDS Policy Overview (5 mins)
+1. **City For-Hire AV Policy Perspectives** (40 mins)
    1. Washington DC, DFHV
    1. Austin, TX
    1. Umojo real-time Digital Signage
