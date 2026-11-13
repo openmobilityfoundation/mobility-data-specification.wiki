@@ -42,7 +42,7 @@ _Agenda_
 **Announcements**
 
 OMF Summit is next week
-- [Registration page][(https://www.comotionglobal.com/los-angeles26)
+- [Registration page](https://www.comotionglobal.com/los-angeles26)
 
 DC AV proposed legislation [link](https://www.charlesallenward6.com/councilmember_allen_releases_updated_bill_regulating_autonomous_vehicle_rideshare_operations_with_strong_benefits_for_dc_residents_workers)
 
