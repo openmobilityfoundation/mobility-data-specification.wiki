@@ -13,7 +13,7 @@
 **2026 Wrapped: MDS This Year and Where We're Going**
 
 _Agenda_ 
-1. Intro and announcements (5 min)
+1. Intro and announcements (10 min)
 1. A look back at some of the major themes we've seen emerging this year (15 min)
 1. A look ahead to MDS in 2027 (10 min)
 1. MDS Moonshots (20 mins)
@@ -21,7 +21,7 @@ _Agenda_
    1. What use cases are missing today?
    1. What's the biggest problem the community should tackle next?
    1. What MDS-related role do you see for state governments?
-1. Q&A and Discussion (10 mins) 
+1. Q&A and Discussion (5 mins) 
 
 **Pre-work**
 
