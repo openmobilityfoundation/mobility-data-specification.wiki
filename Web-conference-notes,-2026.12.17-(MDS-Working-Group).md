@@ -42,6 +42,7 @@ _Agenda_
 <details>
 
 <summary>Click to view meeting chat</summary>
+
 * 00:15:30	Nobel Nothstine - City of Omaha:	I was 74!
 * 00:15:46	Michael Schnuerle (OMF):	Reacted to "im 22 and mine says 86" with 💃
 * 00:15:53	Michael Schnuerle (OMF):	Reacted to "19! I’m so Gen Z" with 😁
