@@ -169,7 +169,6 @@ seconding!! the AV peer network is amazing
 01:05:49	Armand Shahbazian / Seattle DOT:	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
 01:06:25	Chris Shelley | City of Philadelphia:	"Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit
 01:06:39	Emily Warren (CalSTA):	Reacted to ""Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit" with 😂
-
 </details>
 
 ## Transcript 
@@ -177,8 +176,6 @@ seconding!! the AV peer network is amazing
 <details>
 
 <summary>Click to view full meeting transcript</summary>
-WEBVTT
-
 1
 00:00:00.000 --> 00:00:01.410
 Josh Schacht (OMF): My name is Josh Schacht.
