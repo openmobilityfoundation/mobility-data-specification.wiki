@@ -42,133 +42,134 @@ _Agenda_
 <details>
 
 <summary>Click to view meeting chat</summary>
-00:15:30	Nobel Nothstine - City of Omaha:	I was 74!
-00:15:46	Michael Schnuerle (OMF):	Reacted to "im 22 and mine says 86" with 💃
-00:15:53	Michael Schnuerle (OMF):	Reacted to "19! I’m so Gen Z" with 😁
-00:16:10	Andrew Glass Hastings (OMF):	I think I am scewing my listening age now with all the old-school Xmas/holiday classics playing in the house right now!
-00:16:28	Armand Shahbazian / Seattle DOT:	my apple music fomo is so real rn
-00:16:33	Robert White:	Robert White - Nashville DOT
-00:16:42	Anna Ward (Blue Systems):	Reacted to "my apple music fomo is so real rn" with 😯
-00:16:47	Andrew Glass Hastings (OMF):	Reacted to "my apple music fomo is so real rn" with 😂
-00:16:48	Michael Schnuerle (OMF):	Where was your twin? Mine was Edinburgh Scotland
-00:16:55	Katelyn Magney-Miller (OMF):	Replying to "my apple music fomo ..."
+* 00:15:30	Nobel Nothstine - City of Omaha:	I was 74!
+* 00:15:46	Michael Schnuerle (OMF):	Reacted to "im 22 and mine says 86" with 💃
+* 00:15:53	Michael Schnuerle (OMF):	Reacted to "19! I’m so Gen Z" with 😁
+* 00:16:10	Andrew Glass Hastings (OMF):	I think I am scewing my listening age now with all the old-school Xmas/holiday classics playing in the house right now!
+* 00:16:28	Armand Shahbazian / Seattle DOT:	my apple music fomo is so real rn
+* 00:16:33	Robert White:	Robert White - Nashville DOT
+* 00:16:42	Anna Ward (Blue Systems):	Reacted to "my apple music fomo is so real rn" with 😯
+* 00:16:47	Andrew Glass Hastings (OMF):	Reacted to "my apple music fomo is so real rn" with 😂
+* 00:16:48	Michael Schnuerle (OMF):	Where was your twin? Mine was Edinburgh Scotland
+* 00:16:55	Katelyn Magney-Miller (OMF):	Replying to "my apple music fomo ..."
 
-Armand… you use apple music!?
-00:16:59	Krishna Singh (CoB BTD):	krishna singh - city of boston streets cabinet - new mobility
-00:17:03	Justin Wiley:	Justin Wiley - UC Berkeley Institute of Transportation Studies
-00:17:05	Alia Verloes (Blue Systems):	Reacted to "my apple music fom..." with 😮
-00:17:11	Michael Schnuerle (OMF):	Replying to "my apple music fomo ..."
+* Armand… you use apple music!?
+* 00:16:59	Krishna Singh (CoB BTD):	krishna singh - city of boston streets cabinet - new mobility
+* 00:17:03	Justin Wiley:	Justin Wiley - UC Berkeley Institute of Transportation Studies
+* 00:17:05	Alia Verloes (Blue Systems):	Reacted to "my apple music fom..." with 😮
+* 00:17:11	Michael Schnuerle (OMF):	Replying to "my apple music fomo ..."
 
-I do, use both
-00:17:27	Armand Shahbazian / Seattle DOT:	Replying to "my apple music fomo is so real rn"
+* I do, use both
+* 00:17:27	Armand Shahbazian / Seattle DOT:	Replying to "my apple music fomo is so real rn"
 
-@Katelyn Magney-Miller (OMF) 🫣
-00:17:28	Michael Schnuerle (OMF):	Reacted to "krishna singh - city of boston streets cabinet - new mobility" with 👋
-00:17:30	Katelyn Magney-Miller (OMF):	Reacted to "I do, use both" with 😦
-00:17:33	Katelyn Magney-Miller (OMF):	Reacted to "@Katelyn Magney-Miller (OMF) 🫣" with 😦
-00:17:49	Bern Grush:	Bern Grush, Toronto, Ontario
-00:18:07	Aylene McCallum:	Reacted to "Justin Wiley - UC Berkeley Institute of Transportation Studies" with 👋🏻
-00:18:12	Alia Verloes (Blue Systems):	Replying to "im 22 and mine say..."
+* @Katelyn Magney-Miller (OMF) 🫣
+* 00:17:28	Michael Schnuerle (OMF):	Reacted to "krishna singh - city of boston streets cabinet - new mobility" with 👋
+* 00:17:30	Katelyn Magney-Miller (OMF):	Reacted to "I do, use both" with 😦
+* 00:17:33	Katelyn Magney-Miller (OMF):	Reacted to "@Katelyn Magney-Miller (OMF) 🫣" with 😦
+* 00:17:49	Bern Grush:	Bern Grush, Toronto, Ontario
+* 00:18:07	Aylene McCallum:	Reacted to "Justin Wiley - UC Berkeley Institute of Transportation Studies" with 👋🏻
+* 00:18:12	Alia Verloes (Blue Systems):	Replying to "im 22 and mine say..."
 
-86 as well (and I am 36) ... all thanks to too many evenings listening to Paul Desmond
-00:18:12	Aylene McCallum:	Reacted to "krishna singh - city of boston streets cabinet - new mobility" with 👋🏻
-00:18:18	Aylene McCallum:	Reacted to "Bern Grush, Toronto, Ontario" with 👋🏻
-00:18:35	Andrew Glass Hastings (OMF):	Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!
-00:18:44	Armand Shahbazian / Seattle DOT:	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
-00:19:05	Anna Ward (Blue Systems):	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
-00:19:24	Katelyn Magney-Miller (OMF):	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
-00:19:49	remi kuti:	Hi, I’m Remi, founder of UrbanShield. We use MDS to help councils track shared bike issues. My Spotify age? Old soul.
-00:20:10	Andrew Glass Hastings (OMF):	If you haven’t already we ask you to please change your name in Zoom to add your city, agency, company or organization name. This helps everyone in the OMF community understand who is on the call and participating. Click the 3 dots next to your name in Zoom and click rename.
-Thanks all!
-00:22:51	Alia Verloes (Blue Systems):	Reacted to "Hello everyone! We..." with ❤️
-00:23:17	Michael Schnuerle (OMF):	Say hi in the chat if you are a commercial member!
-00:23:40	Michael Schnuerle (OMF):	OMF calendar: https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com
-00:24:10	Katelyn Magney-Miller (OMF):	https://www.menti.com/al7d7pbxy72n
-00:25:15	Vignesh Ram - Serve Robotics:	Montreal royalty
-00:25:26	Anna Ward (Blue Systems):	I thought I was niche with her!
-00:25:39	Katelyn Magney-Miller (OMF):	Reacted to "I thought I was niche with her!" with 😂
-00:25:46	Halina Do-Linh (LADOT):	Reacted to "I thought I was niche with her!" with 😂
-00:25:55	Armand Shahbazian / Seattle DOT:	Reacted to "I thought I was niche with her!" with 😂
-00:25:56	Emily Warren (CalSTA):	This word cloud would make for a great playlist
-00:26:02	Vladimir Gallegos LADOT:	Reacted to "I thought I was ni..." with 😂
-00:26:03	Vignesh Ram - Serve Robotics:	I joined the WG so I wouldn’t have to pay a therapist
-00:26:10	Anna Ward (Blue Systems):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:26:10	Shireen Sabouri - City of San José:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:26:17	Raphael Dumas (City of Toronto):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 🥲
-00:26:18	Vladimir Gallegos LADOT:	Reacted to "I joined the WG so..." with 😂
-00:26:21	Katelyn Magney-Miller (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:26:25	Katelyn Magney-Miller (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
-00:26:33	Andrew Glass Hastings (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 👏
-00:26:42	Andrew Glass Hastings (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
-00:26:44	Armand Shahbazian / Seattle DOT:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 🥲
-00:26:48	Aylene McCallum (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
-00:26:50	Alia Verloes (Blue Systems):	Reacted to "I joined the WG so..." with 😂
-00:26:55	Pierre Bouffort (Blue Systems):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:26:57	Aylene McCallum (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:27:57	Cormac McKay:	Reacted to "This word cloud would make for a great playlist" with ❤️
-00:28:12	Josh Schacht (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
-00:28:22	Josh Schacht (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:29:59	Chris Shelley | City of Philadelphia:	Can we get the Boston legislation in the chat?
-00:30:23	Bern Grush, Urban Robotics Foundation:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
-00:32:21	Allison Moore-Farrell, City of Boulder:	What are "cowboy e-bike incidents"?
-00:32:57	Emily Warren (CalSTA):	Reacted to "What are "cowboy e-bike incidents"?" with 🤠
-00:34:03	Bern Grush, Urban Robotics Foundation:	I am lobbying US Senators from 20 states expecting cities with robotaxis by 2028 to remove pre-emptions for cities to demand-manage the city curb for robotaxis for ADA reasons. The resulting SBs need your support.  bern@urbanroboticsfoundation.org
-00:34:04	Andrew Glass Hastings (OMF):	Replying to "What are "cowboy e-b..."
+* 86 as well (and I am 36) ... all thanks to too many evenings listening to Paul Desmond
+* 00:18:12	Aylene McCallum:	Reacted to "krishna singh - city of boston streets cabinet - new mobility" with 👋🏻
+* 00:18:18	Aylene McCallum:	Reacted to "Bern Grush, Toronto, Ontario" with 👋🏻
+* 00:18:35	Andrew Glass Hastings (OMF):	Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!
+* 00:18:44	Armand Shahbazian / Seattle DOT:	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
+* 00:19:05	Anna Ward (Blue Systems):	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
+* 00:19:24	Katelyn Magney-Miller (OMF):	Reacted to "Hello everyone! Welcome to this final MDS WG meeting of 2026! Thank you all for your participation and engagement throughout the year!" with ❤️
+* 00:19:49	remi kuti:	Hi, I’m Remi, founder of UrbanShield. We use MDS to help councils track shared bike issues. My Spotify age? Old soul.
+* 00:20:10	Andrew Glass Hastings (OMF):	If you haven’t already we ask you to please change your name in Zoom to add your city, agency, company or organization name. This helps everyone in the OMF community understand who is on the call and participating. Click the 3 dots next to your name in Zoom and click rename.
+* Thanks all!
+* 00:22:51	Alia Verloes (Blue Systems):	Reacted to "Hello everyone! We..." with ❤️
+* 00:23:17	Michael Schnuerle (OMF):	Say hi in the chat if you are a commercial member!
+* 00:23:40	Michael Schnuerle (OMF):	OMF calendar: https://calendar.google.com/calendar/u/0/embed?src=openmobilityfoundation.org_g6gsaccjvijnmlhigfpj01ngp0@group.calendar.google.com
+* 00:24:10	Katelyn Magney-Miller (OMF):	https://www.menti.com/al7d7pbxy72n
+* 00:25:15	Vignesh Ram - Serve Robotics:	Montreal royalty
+* 00:25:26	Anna Ward (Blue Systems):	I thought I was niche with her!
+* 00:25:39	Katelyn Magney-Miller (OMF):	Reacted to "I thought I was niche with her!" with 😂
+* 00:25:46	Halina Do-Linh (LADOT):	Reacted to "I thought I was niche with her!" with 😂
+* 00:25:55	Armand Shahbazian / Seattle DOT:	Reacted to "I thought I was niche with her!" with 😂
+* 00:25:56	Emily Warren (CalSTA):	This word cloud would make for a great playlist
+* 00:26:02	Vladimir Gallegos LADOT:	Reacted to "I thought I was ni..." with 😂
+* 00:26:03	Vignesh Ram - Serve Robotics:	I joined the WG so I wouldn’t have to pay a therapist
+* 00:26:10	Anna Ward (Blue Systems):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:26:10	Shireen Sabouri - City of San José:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:26:17	Raphael Dumas (City of Toronto):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 🥲
+* 00:26:18	Vladimir Gallegos LADOT:	Reacted to "I joined the WG so..." with 😂
+* 00:26:21	Katelyn Magney-Miller (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:26:25	Katelyn Magney-Miller (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
+* 00:26:33	Andrew Glass Hastings (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 👏
+* 00:26:42	Andrew Glass Hastings (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
+* 00:26:44	Armand Shahbazian / Seattle DOT:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 🥲
+* 00:26:48	Aylene McCallum (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
+* 00:26:50	Alia Verloes (Blue Systems):	Reacted to "I joined the WG so..." with 😂
+* 00:26:55	Pierre Bouffort (Blue Systems):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:26:57	Aylene McCallum (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:27:57	Cormac McKay:	Reacted to "This word cloud would make for a great playlist" with ❤️
+* 00:28:12	Josh Schacht (OMF):	Reacted to "This word cloud would make for a great playlist" with ❤️
+* 00:28:22	Josh Schacht (OMF):	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:29:59	Chris Shelley | City of Philadelphia:	Can we get the Boston legislation in the chat?
+* 00:30:23	Bern Grush, Urban Robotics Foundation:	Reacted to "I joined the WG so I wouldn’t have to pay a therapist" with 😂
+* 00:32:21	Allison Moore-Farrell, City of Boulder:	What are "cowboy e-bike incidents"?
+* 00:32:57	Emily Warren (CalSTA):	Reacted to "What are "cowboy e-bike incidents"?" with 🤠
+* 00:34:03	Bern Grush, Urban Robotics Foundation:	I am lobbying US Senators from 20 states expecting cities with robotaxis by 2028 to remove pre-emptions for cities to demand-manage the city curb for robotaxis for ADA reasons. The resulting SBs need your support.  bern@urbanroboticsfoundation.org
+* 00:34:04	Andrew Glass Hastings (OMF):	Replying to "What are "cowboy e-b..."
 
-Harsh breaking
-Swerving
-Bike tipping over
-Etc
-00:34:32	Andrew Glass Hastings (OMF):	Replying to "What are "cowboy e-b..."
+* Harsh breaking
+* Swerving
+* Bike tipping over
+* Etc
+* 00:34:32	Andrew Glass Hastings (OMF):	Replying to "What are "cowboy e-b..."
 
-Cowboy is a high-end e-bike manufacturer
-00:34:38	Allison Moore-Farrell, City of Boulder:	Reacted to "Cowboy is a high-end e-bike manufacturer" with 👍
-00:37:42	Bern Grush, Urban Robotics Foundation:	Can we get state preemptions for robotaxi at the curb on the 2027 agenda?
-00:38:25	Aylene McCallum (OMF):	We will be sharing details with our OMF members in early 2027 first with more public announcements and discussions following that.
-00:43:23	Aylene McCallum (OMF):	To be clear, OMF Academy sessions will be open to anyone in 2027! Stay tuned for dates for the Q1 courses - and check the calendar in January.
-00:43:59	Michael Schnuerle (OMF):	Reacted to "Can we get state preemptions for robotaxi at the curb on the 2027 agenda?" with 👀
-00:44:35	Bern Grush, Urban Robotics Foundation:	Reacted to "Can we get state preemptions for robotaxi at the curb on the 2027 agenda?" with 🙏
-00:45:26	Michael Schnuerle (OMF):	Menti link again: https://www.menti.com/al7d7pbxy72n
-00:49:02	Cormac McKay:	CHP never heard about the new AV rules ab1777 & sb1247 and received no training
-00:49:24	Emily Warren (CalSTA):	Reacted to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training " with ❓
-00:49:59	Armand Shahbazian / Seattle DOT:	Reacted to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training " with ❓
-00:50:39	Vladimir Gallegos LADOT:	Reacted to "CHP never heard ab..." with ❓
-00:50:45	Emily Warren (CalSTA):	They were very involved in DMV’s AB 1777 implementation, and even conducted trainings for local law enforcement statewide. SB 1246 isn’t in effect yet.
-00:51:50	Bern Grush, Urban Robotics Foundation:	Replying to "I am lobbying US Sen..."
+* Cowboy is a high-end e-bike manufacturer
+* 00:34:38	Allison Moore-Farrell, City of Boulder:	Reacted to "Cowboy is a high-end e-bike manufacturer" with 👍
+* 00:37:42	Bern Grush, Urban Robotics Foundation:	Can we get state preemptions for robotaxi at the curb on the 2027 agenda?
+* 00:38:25	Aylene McCallum (OMF):	We will be sharing details with our OMF members in early 2027 first with more public announcements and discussions following that.
+* 00:43:23	Aylene McCallum (OMF):	To be clear, OMF Academy sessions will be open to anyone in 2027! Stay tuned for dates for the Q1 courses - and check the calendar in January.
+* 00:43:59	Michael Schnuerle (OMF):	Reacted to "Can we get state preemptions for robotaxi at the curb on the 2027 agenda?" with 👀
+* 00:44:35	Bern Grush, Urban Robotics Foundation:	Reacted to "Can we get state preemptions for robotaxi at the curb on the 2027 agenda?" with 🙏
+* 00:45:26	Michael Schnuerle (OMF):	Menti link again: https://www.menti.com/al7d7pbxy72n
+* 00:49:02	Cormac McKay:	CHP never heard about the new AV rules ab1777 & sb1247 and received no training
+* 00:49:24	Emily Warren (CalSTA):	Reacted to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training " with ❓
+* 00:49:59	Armand Shahbazian / Seattle DOT:	Reacted to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training " with ❓
+* 00:50:39	Vladimir Gallegos LADOT:	Reacted to "CHP never heard ab..." with ❓
+* 00:50:45	Emily Warren (CalSTA):	They were very involved in DMV’s AB 1777 implementation, and even conducted trainings for local law enforcement statewide. SB 1246 isn’t in effect yet.
+* 00:51:50	Bern Grush, Urban Robotics Foundation:	Replying to "I am lobbying US Sen..."
 
-see ISO 25614-1: 2026 just published
-00:52:00	Vladimir Gallegos LADOT:	Replying to "CHP never heard ab..."
+* see ISO 25614-1: 2026 just published
+* 00:52:00	Vladimir Gallegos LADOT:	Replying to "CHP never heard ab..."
 
-Cormac not sure what your talking about. there has been lots of work with those agencies, so that is just not a fact.
-00:52:31	Emily Warren (CalSTA):	Reacted to "Cormac not sure what your talking about. there has been lots of work with those agencies, so that is just not a fact." with 💯
-00:52:46	Cormac McKay:	Replying to "CHP never heard abou..." 
+* Cormac not sure what your talking about. there has been lots of work with those agencies, so that is just not a fact.
+* 00:52:31	Emily Warren (CalSTA):	Reacted to "Cormac not sure what your talking about. there has been lots of work with those agencies, so that is just not a fact." with 💯
+* 00:52:46	Cormac McKay:	Replying to "CHP never heard abou..." 
 
- This is information received from CHP from an FOI request after the incidents with Waymo on the highways
-00:57:03	Emily Warren (CalSTA):	Replying to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training "
+*  This is information received from CHP from an FOI request after the incidents with Waymo on the highways
+* 00:57:03	Emily Warren (CalSTA):	Replying to "CHP never heard about the new AV rules ab1777 & sb1247 and received no training "
 
-Your statement above is not accurate.
-00:59:10	Allison Moore-Farrell, City of Boulder:	Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!
-00:59:32	Michael Schnuerle (OMF):	Reacted to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!" with 🎉
-00:59:36	Adriana Lopez | City of Phoenix:	Reacted to "Cities - if you ar..." with 💯
-01:00:56	Vignesh Ram - Serve Robotics:	Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT
-01:01:05	Aylene McCallum (OMF):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with mds
-01:01:17	Emily Warren (CalSTA):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with ❤️
-01:01:20	Emily Warren (CalSTA):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with mds
-01:01:28	Katelyn Magney-Miller (OMF):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with ❤️
-01:01:33	Armand Shahbazian / Seattle DOT:	Reacted to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!" with 🎉
-01:01:48	Armand Shahbazian / Seattle DOT:	Replying to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!"
+* Your statement above is not accurate.
+* 00:59:10	Allison Moore-Farrell, City of Boulder:	Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!
+* 00:59:32	Michael Schnuerle (OMF):	Reacted to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!" with 🎉
+* 00:59:36	Adriana Lopez | City of Phoenix:	Reacted to "Cities - if you ar..." with 💯
+* 01:00:56	Vignesh Ram - Serve Robotics:	Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT
+* 01:01:05	Aylene McCallum (OMF):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with mds
+* 01:01:17	Emily Warren (CalSTA):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with ❤️
+* 01:01:20	Emily Warren (CalSTA):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with mds
+* 01:01:28	Katelyn Magney-Miller (OMF):	Reacted to "Exactly why OMF is the best forum for this! +1 @Vladimir Gallegos LADOT" with ❤️
+* 01:01:33	Armand Shahbazian / Seattle DOT:	Reacted to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!" with 🎉
+* 01:01:48	Armand Shahbazian / Seattle DOT:	Replying to "Cities - if you are a NACTO member, there are peer networks for Curb Management, Emerging Technology and Innovation, and Policy - all of which relate to the confidential conversations and policy support that have been mentioned here as a desire. The peer networks are a terrific resource!"
 
-seconding!! the AV peer network is amazing
-01:02:18	Aylene McCallum (OMF):	The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social
-01:02:25	Allison Moore-Farrell, City of Boulder:	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
-01:02:30	Allison Moore-Farrell, City of Boulder:	Reacted to "seconding!! the AV peer network is amazing" with ❤️
-01:03:09	Aylene McCallum (OMF):	(Side note - if your organization is interested in partnering on a NACTO social please reach out!)
-01:03:17	Katelyn Magney-Miller (OMF):	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
-01:03:18	Katelyn Magney-Miller (OMF):	Reacted to "(Side note - if your organization is interested in partnering on a NACTO social please reach out!)" with ❤️
-01:04:13	Cormac McKay:	Responsible integration
-01:05:49	Armand Shahbazian / Seattle DOT:	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
-01:06:25	Chris Shelley | City of Philadelphia:	"Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit
-01:06:39	Emily Warren (CalSTA):	Reacted to ""Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit" with 😂
+* seconding!! the AV peer network is amazing
+* 01:02:18	Aylene McCallum (OMF):	The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social
+* 01:02:25	Allison Moore-Farrell, City of Boulder:	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
+* 01:02:30	Allison Moore-Farrell, City of Boulder:	Reacted to "seconding!! the AV peer network is amazing" with ❤️
+* 01:03:09	Aylene McCallum (OMF):	(Side note - if your organization is interested in partnering on a NACTO social please reach out!)
+* 01:03:17	Katelyn Magney-Miller (OMF):	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
+* 01:03:18	Katelyn Magney-Miller (OMF):	Reacted to "(Side note - if your organization is interested in partnering on a NACTO social please reach out!)" with ❤️
+* 01:04:13	Cormac McKay:	Responsible integration
+* 01:05:49	Armand Shahbazian / Seattle DOT:	Reacted to "The OMF will also have a strong presence at NACTO this year - we will be hosting a workshop as well as a social" with ❤️
+* 01:06:25	Chris Shelley | City of Philadelphia:	"Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit
+* 01:06:39	Emily Warren (CalSTA):	Reacted to ""Narc'ing on random contractors digging up random streets without a permit using MDS" doesn't fit under the menti character limit" with 😂
+
 </details>
 
 ## Transcript 
