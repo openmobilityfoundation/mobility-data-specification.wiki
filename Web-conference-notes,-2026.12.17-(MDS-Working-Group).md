@@ -24,7 +24,7 @@ _Agenda_
 ## Action Items and Decisions
 
 ## Minutes
-- X Attendees
+- [To be added] Attendees
 - [OMF Slides](https://docs.google.com/presentation/d/1wFBw0eHaf0mpxqWAY1eyC-KX3Et6Oye-kGyKqo49Tr8/edit?usp=sharing)
 - [Recording](https://us02web.zoom.us/rec/share/cI8s6pNSvqKH5v7BxBlZ4V6u-mb3vN5ZQSgPXtRmij1R71jNzjdfH0liI9_tEBX5.XkSGwh90hO7Xfzic) - _Passcode_: `$?h?n+3q` 
 
